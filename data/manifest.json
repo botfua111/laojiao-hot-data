@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "bacd50a2",
-  "updatedAt": "2026-12-19T15:30:06.372Z",
+  "version": "7eb3b48c",
+  "updatedAt": "2026-12-19T15:30:16.400Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-19T15:15:06.296Z",
-      "hash": "7d870ab8",
-      "file": "data/v/7d870ab8/hot.json",
+      "syncedAt": "2026-12-19T15:30:16.400Z",
+      "hash": "65ea3972",
+      "file": "data/v/65ea3972/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -18,7 +18,7 @@
             "rank": 1,
             "id": "op8v5huiqfvd1r2aakfnaasrn",
             "storyPublicId": "a1747441-712b-4757-9229-494e0565ef59",
-            "title": "Anthropic开源研究型编程语言Rattle",
+            "title": "Anthropic开源语言Rattle，验证覆盖至机器码",
             "source": {
               "name": "微信公众号 L2"
             },
@@ -251,7 +251,7 @@
             "latestAt": "2026-12-18T08:47:49.000Z"
           }
         ],
-        "syncedAt": "2026-12-19T15:15:06.296Z"
+        "syncedAt": "2026-12-19T15:30:16.400Z"
       }
     },
     "selected": {
@@ -291,9 +291,10 @@
     }
   },
   "retained": [
-    "data/v/7d870ab8/hot.json",
+    "data/v/65ea3972/hot.json",
     "data/v/7f952c16/selected.json",
     "data/v/c8daf0e7/catalog.json",
+    "data/v/7d870ab8/hot.json",
     "data/v/57513a94/selected.json",
     "data/v/e5a7d2fd/hot.json",
     "data/v/edd0c387/selected.json"
