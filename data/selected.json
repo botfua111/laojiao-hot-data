@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 87,
+  "count": 88,
   "items": [
+    {
+      "id": "e7zg5c3yanplv1raf8hhhz3or",
+      "title": "即梦首发Seed3D 3.0：实测替代GPT-6.3 Astra的3D建模工作流",
+      "originalTitle": "别再烧token建模了！即梦首发Seed3D 3.0，成了我的token救星",
+      "summary": "即梦首发接入字节Seed3D 3.0模型，作者实测其生成3D模型仅需207秒，相比GPT-6.3 Astra迭代21轮耗时7小时更节省资源。作者演示了利用Seed3D 3.0生成带材质模型，并配合即梦3D导演台与Seedance 2.6生成视频的完整工作流，建议将主体建模交给即梦，agent仅负责场景、灯光和动画。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/e7zg5c3yanplv1raf8hhhz3or",
+        "original": "https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA==&mid=2247493188&idx=1&sn=759f9a64392b7b5932a34fe1f2e066bd&chksm=cfd96f21b422322514915cb7af95a182658e059eccea8ffb118f45c3c35f6a7101566f704114&xtrack=1"
+      },
+      "publishedAt": "2026-12-19T10:58:00.000Z",
+      "discoveredAt": "2026-12-19T11:30:01.213Z",
+      "category": "tip",
+      "score": 79,
+      "selected": true,
+      "reason": "通过实测对比Seed3D 3.0与GPT-6.3 Astra在3D建模上的耗时与精度，给出了主体生成与场景灯光的分工策略。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/e7zg5c3yanplv1raf8hhhz3or"
+      }
+    },
     {
       "id": "tjsy9m914me83aw8004t0ipz4",
       "title": "博客园因放任170万篇GEO软文污染AI语料被罚100万元",
@@ -2005,5 +2028,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-19T10:30:18.513Z"
+  "syncedAt": "2026-12-19T11:30:20.443Z"
 }
