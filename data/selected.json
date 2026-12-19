@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 83,
+  "count": 84,
   "items": [
+    {
+      "id": "m2353s0j1irhapgx4uae6xwcw",
+      "title": "GPT-6.3 Astra 音视频推理实测：听声辨故障与唇语识别",
+      "originalTitle": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "summary": "GPT-6.3 Astra 直接处理音频 Token 和视频多帧联合编码，在汽车异响诊断中准确判断了 6 个案例中的 5 个，并支持唇语识别等任务。测试显示其具备从物理现象反推隐藏信息的能力，可辅助机械故障排查，但准确率仍待系统评估。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/m2353s0j1irhapgx4uae6xwcw",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971239&idx=1&sn=75a0a7b67273da90ad86d8c5630cd73f&chksm=e93eca471ff639d4c43464adecf65340102e7d558461c04eb60cdfc7e10b73da19c9bc3a6822&xtrack=1"
+      },
+      "publishedAt": "2026-12-19T07:30:00.000Z",
+      "discoveredAt": "2026-12-19T07:54:02.424Z",
+      "category": "paper",
+      "score": 87,
+      "selected": true,
+      "reason": "通过汽车异响和唇语识别等实测，展示了GPT-6.3 Astra在音视频推理上的能力边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/m2353s0j1irhapgx4uae6xwcw"
+      }
+    },
     {
       "id": "a09c9l9v5074ejdn7lfoqju7v",
       "title": "上海 AI Lab 开源多模态决策模型 Sage-Decision-1.5",
@@ -1913,5 +1936,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-19T07:45:06.384Z"
+  "syncedAt": "2026-12-19T08:00:06.466Z"
 }
