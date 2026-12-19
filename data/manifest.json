@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "0d47c79e",
-  "updatedAt": "2026-12-19T17:45:10.423Z",
+  "version": "01e14104",
+  "updatedAt": "2026-12-19T18:00:06.333Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-19T17:45:10.423Z",
-      "hash": "2714f8e9",
-      "file": "data/v/2714f8e9/hot.json",
+      "syncedAt": "2026-12-19T18:00:06.333Z",
+      "hash": "84bcce17",
+      "file": "data/v/84bcce17/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -148,15 +148,14 @@
               "original": "https://www.ithome.com/1/043/840.htm",
               "story": "http://localhost:3000/story/319bfea9-40d6-4ee3-bab9-5f91417628eb"
             },
-            "sourceCount": 5,
+            "sourceCount": 4,
             "signalCount": 0,
-            "participantCount": 5,
+            "participantCount": 4,
             "sourceNames": [
               "MarkTechPost",
               "The Decoder",
               "IT之家·人工智能",
-              "9to5Mac",
-              "The New Stack"
+              "9to5Mac"
             ],
             "latestAt": "2026-12-19T01:33:27.000Z"
           },
@@ -249,7 +248,7 @@
             "latestAt": "2026-12-19T06:30:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-19T17:45:10.423Z"
+        "syncedAt": "2026-12-19T18:00:06.333Z"
       }
     },
     "selected": {
@@ -289,12 +288,12 @@
     }
   },
   "retained": [
-    "data/v/2714f8e9/hot.json",
+    "data/v/84bcce17/hot.json",
     "data/v/d325c161/selected.json",
     "data/v/c8daf0e7/catalog.json",
+    "data/v/2714f8e9/hot.json",
     "data/v/65ea3972/hot.json",
     "data/v/c2b0f3c1/selected.json",
-    "data/v/7f952c16/selected.json",
-    "data/v/7d870ab8/hot.json"
+    "data/v/7f952c16/selected.json"
   ]
 }
