@@ -115,7 +115,7 @@ https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/
 
 ## 缓存说明
 
-jsDelivr 对同一 URL 有缓存。每次同步结束后（无论数据是否有变化），都会调用 `purge.jsdelivr.net` 刷新本次数据集全部文件与 `data/manifest.json` 的 CDN 缓存（被限流会自动重试）。小程序端读取时也可在 URL 后附加时间戳查询参数（如 `?t=…`）进一步避免命中旧缓存；`data/manifest.json` 里的 `datasets.*.syncedAt` 可用于判断数据新鲜度。
+jsDelivr 对同一 URL 有缓存。每次同步结束后（无论数据是否有变化），都会调用 `purge.jsdelivr.net` 刷新本次数据集全部文件的 CDN 缓存；`data/manifest.json` 有变化时一并刷新。若 jsDelivr 返回限流（`throttled`，该路径有约 30~45 分钟冷却），会按返回的 `throttlingReset` 登记到延后队列，由每 5 分钟的 retry 定时任务在冷却结束后重试（最多 8 次）。小程序端读取时也可在 URL 后附加时间戳查询参数（如 `?t=…`）进一步避免命中旧缓存；`data/manifest.json` 里的 `datasets.*.syncedAt` 可用于判断数据新鲜度。
 
 ## 同步机制（本机运维）
 
@@ -137,3 +137,4 @@ node scripts/hot-data-sync.mjs <selected|hot|daily|weekly|monthly|retry|init>
   - 同步失败时在 `~/.local/state/laojiao-hot-data/retry/<kind>.json` 登记，由每 5 分钟的 `laojiao-hot-data-retry.timer` 在到期后重跑
   - 普通失败按 5/10/20/30/60 分钟退避，最多 8 次，成功一次即清除
   - 报表同步时若当期尚未产出，按 5 分钟间隔推迟重试，最多 12 次；超限后放弃，等待下一次定时同步兜底
+  - CDN 刷新被 jsDelivr 限流或失败时，写入 `~/.local/state/laojiao-hot-data/purge-pending.json`，由同一个 retry 定时任务按冷却时间或 5 分钟间隔延后重试（最多 8 次）
