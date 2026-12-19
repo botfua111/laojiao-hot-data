@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "a57f31b2",
-  "updatedAt": "2026-12-19T16:45:10.406Z",
+  "version": "0d47c79e",
+  "updatedAt": "2026-12-19T17:45:10.423Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-19T15:30:16.400Z",
-      "hash": "65ea3972",
-      "file": "data/v/65ea3972/hot.json",
+      "syncedAt": "2026-12-19T17:45:10.423Z",
+      "hash": "2714f8e9",
+      "file": "data/v/2714f8e9/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -162,6 +162,28 @@
           },
           {
             "rank": 7,
+            "id": "qcjgvoht4mun18ll5tco57pja",
+            "storyPublicId": "71c36f46-ba36-4a0a-b225-d24e23a26ccf",
+            "title": "OpenAI发布GPT-Live-1.2实时视频语音模型",
+            "source": {
+              "name": "爱范儿"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/qcjgvoht4mun18ll5tco57pja",
+              "original": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
+              "story": "http://localhost:3000/story/71c36f46-ba36-4a0a-b225-d24e23a26ccf"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "t3n",
+              "爱范儿"
+            ],
+            "latestAt": "2026-12-19T16:22:17.000Z"
+          },
+          {
+            "rank": 8,
             "id": "uomsps1z2dpuc1cfpnxgo4oq2",
             "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
             "title": "Anthropic宣布下一代Opus屏蔽LLM预训练研究",
@@ -183,7 +205,7 @@
             "latestAt": "2026-12-19T12:04:45.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "rv4trh4q7f3cs2w41w0n325eo",
             "storyPublicId": "ca583b15-7e26-4778-8d07-dbb04228055b",
             "title": "腾讯WorkBuddy接入阿里Qwen4-Max模型",
@@ -205,7 +227,7 @@
             "latestAt": "2026-12-19T04:06:28.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "r9o8qwgxm3ysugfqlree4se0z",
             "storyPublicId": "38718ef3-4780-43be-b3a0-807bfc188024",
             "title": "OpenAI 报告：Codex 自主决策增多，人类披露不足",
@@ -225,33 +247,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-19T06:30:00.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "r8tqxqfqt9av2111pfqakexm9",
-            "storyPublicId": "d4ba7f8a-0fae-4272-bc04-981ead9e2826",
-            "title": "Anthropic 扩展 Claude 语音功能与跨应用写作",
-            "source": {
-              "name": "TechCrunch · AI"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/r8tqxqfqt9av2111pfqakexm9",
-              "original": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-              "story": "http://localhost:3000/story/d4ba7f8a-0fae-4272-bc04-981ead9e2826"
-            },
-            "sourceCount": 4,
-            "signalCount": 0,
-            "participantCount": 4,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "微信公众号 L2",
-              "CNET",
-              "TechCrunch · AI"
-            ],
-            "latestAt": "2026-12-18T08:47:49.000Z"
           }
         ],
-        "syncedAt": "2026-12-19T15:30:16.400Z"
+        "syncedAt": "2026-12-19T17:45:10.423Z"
       }
     },
     "selected": {
@@ -291,12 +289,12 @@
     }
   },
   "retained": [
-    "data/v/65ea3972/hot.json",
+    "data/v/2714f8e9/hot.json",
     "data/v/d325c161/selected.json",
     "data/v/c8daf0e7/catalog.json",
+    "data/v/65ea3972/hot.json",
     "data/v/c2b0f3c1/selected.json",
     "data/v/7f952c16/selected.json",
-    "data/v/7d870ab8/hot.json",
-    "data/v/e5a7d2fd/hot.json"
+    "data/v/7d870ab8/hot.json"
   ]
 }
