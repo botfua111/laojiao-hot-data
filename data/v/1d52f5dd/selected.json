@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 84,
+  "count": 83,
   "items": [
+    {
+      "id": "pesa4o90fbvruxah738ctb1tk",
+      "title": "工程师基于真实事故构建的 AI 代码评审量规",
+      "originalTitle": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
+      "summary": "当 AI 编写大部分代码时，稀缺的技能变成判断代码架构是否合理、安全及在边缘条件下的表现，而非生成代码本身。作者团队基于生产环境事故构建了一套评审量规，核心维度包括资源生命周期、授权范围、并发幂等性、架构一致性以及不存在的声明，并将这些维度转化为具体问题与通过条件。",
+      "source": {
+        "name": "The New Stack"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/pesa4o90fbvruxah738ctb1tk",
+        "original": "https://thenewstack.io/ai-code-review-rubric-2/"
+      },
+      "publishedAt": "2026-12-19T16:30:00.000Z",
+      "discoveredAt": "2026-12-19T16:39:02.945Z",
+      "category": "tip",
+      "score": 82,
+      "selected": true,
+      "reason": "文章分享了一套基于真实事故构建的AI代码评审量规，展示了如何将其嵌入工作流以改变评审行为。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/pesa4o90fbvruxah738ctb1tk"
+      }
+    },
     {
       "id": "dvninizogdbozbp1g3t5s1s6x",
       "title": "即梦首发上线字节跳动Seedance 2.6视频生成模型",
@@ -1844,29 +1867,6 @@
       }
     },
     {
-      "id": "ubttp7v31t2vyer1isur6g803",
-      "title": "美国四州总检察长起诉 OpenAI、Anthropic、Google、Meta 等公司，主张无需新法即可约束前沿 AI",
-      "originalTitle": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "美国罗德岛、肯塔基、新墨西哥和新罕布什尔四州总检察长周三起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 以及阿里巴巴、DeepSeek、Moonshot AI、Z.ai，主张约束前沿 AI 所需的法律已经存在，不必等待新立法。",
-      "source": {
-        "name": "TechCrunch · AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ubttp7v31t2vyer1isur6g803",
-        "original": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
-      },
-      "publishedAt": "2026-12-16T20:48:54.000Z",
-      "discoveredAt": "2026-12-16T21:38:04.361Z",
-      "category": "industry",
-      "score": 85,
-      "selected": true,
-      "reason": "起诉书把公共妨害、过失等既有法律原则用于前沿模型，并提出算力分配等具体救济请求。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ubttp7v31t2vyer1isur6g803"
-      }
-    },
-    {
       "id": "khhyrgd45vbvg64axurex673n",
       "title": "谷歌全新模型 Gemini Titanium 上线，仅限白名单使用",
       "originalTitle": "刚刚，谷歌全新模型Gemini Titanium上线！",
@@ -1887,29 +1887,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/khhyrgd45vbvg64axurex673n"
-      }
-    },
-    {
-      "id": "jtgnicr3zh73ygtg1baxn6bo1",
-      "title": "如何用 scikit-learn 从 score 到交叉验证判断模型好坏",
-      "originalTitle": "如何用 scikit-learn 判断模型好坏：从score到交叉验证",
-      "summary": "scikit-learn 可通过 score、metrics 指标函数和交叉验证三层工具评估模型，文中用 model_eval.py 的实跑结果说明各指标的适用场景。",
-      "source": {
-        "name": "掘金 AI 分类"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/jtgnicr3zh73ygtg1baxn6bo1",
-        "original": "https://juejin.cn/post/7719531869453713449"
-      },
-      "publishedAt": "2026-12-16T09:09:20.000Z",
-      "discoveredAt": "2026-12-16T21:15:00.751Z",
-      "category": "tip",
-      "score": 76,
-      "selected": true,
-      "reason": "通过同一组脚本实跑结果，对比准确率、PR-AUC、回归指标和交叉验证，并定位数据泄漏对评估结果的影响。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/jtgnicr3zh73ygtg1baxn6bo1"
       }
     },
     {
@@ -1936,5 +1913,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-19T16:15:10.449Z"
+  "syncedAt": "2026-12-19T21:45:10.393Z"
 }
