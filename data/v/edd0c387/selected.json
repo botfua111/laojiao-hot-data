@@ -1,0 +1,2009 @@
+{
+  "schemaVersion": 1,
+  "windowDays": 3,
+  "count": 87,
+  "items": [
+    {
+      "id": "dvninizogdbozbp1g3t5s1s6x",
+      "title": "即梦首发上线字节跳动Seedance 2.6视频生成模型",
+      "originalTitle": "即梦首发上线Seedance2.6，字节视频AI重回全球巅峰！重建圆明园太惊艳",
+      "summary": "即梦首发上线字节跳动新一代视频生成模型Seedance 2.6。该模型支持原生4K输出，单段时长4至30秒，最多可输入50个参考素材并实现原生音画同步。新智元实测展示了利用Seedance 2.6结合Seedream 5.5和SeedAudio 1.5，在单个网页内完成名画复原、古建重建及影视级长镜头生成的完整流程。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/dvninizogdbozbp1g3t5s1s6x",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=1&sn=cd59142c9d17ca121ff2e331bf1b1a0a&chksm=f095eb335a7c79e4106606f258dafb794b502bed5659dd1ebdd9c1b3594dedc2e34452a82b86&xtrack=1"
+      },
+      "publishedAt": "2026-12-19T12:33:00.000Z",
+      "discoveredAt": "2026-12-19T12:51:00.932Z",
+      "category": "ai-models",
+      "score": 80,
+      "selected": true,
+      "reason": "展示了Seedance 2.6支持原生4K直出及50个参考素材组合，并演示了从分镜到成片的完整工作流。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/dvninizogdbozbp1g3t5s1s6x"
+      }
+    },
+    {
+      "id": "co0qf6emav7c8v7a0qh4ce9dg",
+      "title": "万物求索开源 WorldSeek-Embedding-Mini：196 MB 图文嵌入模型",
+      "originalTitle": "万物求索开源 WorldSeek-Embedding-Mini：面向存储受限场景的 196 MB 图文嵌入模型",
+      "summary": "万物求索开源 196 MB 的 WorldSeek-Embedding-Mini，MMEB-V2 图像平均分 60.8。该模型体积为 EmbeddingGemma 2 的 22%，并支持 vLLM 和手机 NPU 部署。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/co0qf6emav7c8v7a0qh4ce9dg",
+        "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517080&idx=1&sn=a58f040935bc54c534b849e786393109&chksm=c52335b7694c425436f893de27ed3e7df483cc01ae5aac5b92ab369fd707b149567f783533db&xtrack=1"
+      },
+      "publishedAt": "2026-12-19T11:07:00.000Z",
+      "discoveredAt": "2026-12-19T11:30:01.230Z",
+      "category": "ai-models",
+      "score": 78,
+      "selected": true,
+      "reason": "给出了在 196 MB 限制下提升 MMEB-V2 成绩的技术路径，读者可复现该存储受限的部署方案。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/co0qf6emav7c8v7a0qh4ce9dg"
+      }
+    },
+    {
+      "id": "e7zg5c3yanplv1raf8hhhz3or",
+      "title": "即梦首发Seed3D 3.0：实测替代GPT-6.3 Astra的3D建模工作流",
+      "originalTitle": "别再烧token建模了！即梦首发Seed3D 3.0，成了我的token救星",
+      "summary": "即梦首发接入字节Seed3D 3.0模型，作者实测其生成3D模型仅需207秒，相比GPT-6.3 Astra迭代21轮耗时7小时更节省资源。作者演示了利用Seed3D 3.0生成带材质模型，并配合即梦3D导演台与Seedance 2.6生成视频的完整工作流，建议将主体建模交给即梦，agent仅负责场景、灯光和动画。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/e7zg5c3yanplv1raf8hhhz3or",
+        "original": "https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA==&mid=2247493188&idx=1&sn=759f9a64392b7b5932a34fe1f2e066bd&chksm=cfd96f21b422322514915cb7af95a182658e059eccea8ffb118f45c3c35f6a7101566f704114&xtrack=1"
+      },
+      "publishedAt": "2026-12-19T10:58:00.000Z",
+      "discoveredAt": "2026-12-19T11:30:01.213Z",
+      "category": "tip",
+      "score": 79,
+      "selected": true,
+      "reason": "通过实测对比Seed3D 3.0与GPT-6.3 Astra在3D建模上的耗时与精度，给出了主体生成与场景灯光的分工策略。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/e7zg5c3yanplv1raf8hhhz3or"
+      }
+    },
+    {
+      "id": "tjsy9m914me83aw8004t0ipz4",
+      "title": "博客园因放任170万篇GEO软文污染AI语料被罚100万元",
+      "originalTitle": "博客园给GEO黑产发文170万篇用于污染AI搜索 被监管机构罚款100万元",
+      "summary": "杭州市西湖区市场监督管理局对博客园运营主体杭州市语源科技有限公司罚款100万元，原因是其企业付费发帖业务放任大量虚假软文污染AI语料库、干扰大模型输出。处罚决定书显示，该业务自2025年10月开始，累计付费企业客户1000家、发布营销软文170多万篇、违法收入500万元，平均每篇约3元。监管机构责令其立即停止付费发帖业务、清理违规软文并整改内容审核制度。",
+      "source": {
+        "name": "蓝点网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/tjsy9m914me83aw8004t0ipz4",
+        "original": "https://www.landian.news/archives/156159.html"
+      },
+      "publishedAt": "2026-12-19T10:16:05.000Z",
+      "discoveredAt": "2026-12-19T10:23:00.978Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "处罚决定书披露了付费发帖业务的规模、单价与审核缺位细节，可作为理解GEO语料投毒链条的具体案例。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/tjsy9m914me83aw8004t0ipz4"
+      }
+    },
+    {
+      "id": "d3thorgrni29zyvjs12xp5uh6",
+      "title": "Anthropic Rattle 深度解析：x86 字节级验证与前端信任边界",
+      "originalTitle": "Anthropic 开源 Rattle：1.3 万 star，验证到 x86 字节，前端仍是信任边界",
+      "summary": "作者对 Anthropic 开源的 Rattle 仓库进行静态审计，指出其证明链覆盖至 x86 字节但前端编译仍需信任。仓库包含 59,151 个文件，官方演示验证了 zlib 性能及 Linux 启动，但构建需 16GB 内存及 4-6 小时自举时间，作者未进行编译复现，仅确认了其作为参考实现的价值及信任边界。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/d3thorgrni29zyvjs12xp5uh6",
+        "original": "https://www.cnblogs.com/badhope/p/24022731/anthropic-rattle-13k-stars-verified-x86-trusted-frontend"
+      },
+      "publishedAt": "2026-12-19T09:01:00.000Z",
+      "discoveredAt": "2026-12-19T09:47:02.196Z",
+      "category": "opinion",
+      "score": 84,
+      "selected": true,
+      "reason": "作者通过本地浅克隆和静态分析，厘清了 Rattle 验证链中前端编译作为信任边界的局限，并给出了具体的复现门槛与使用建议。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/d3thorgrni29zyvjs12xp5uh6"
+      }
+    },
+    {
+      "id": "qeajvwdb9fdcej2oc0g53mnjn",
+      "title": "Muse Glimmer 1.5 本地部署内存测算：1M 上下文 INT4 KV 占 4.14 GiB",
+      "originalTitle": "Muse Glimmer 1.5 本地部署账本：1M 上下文 KV 4.14 GiB，32GB 内存刚好压线",
+      "summary": "作者基于 Muse Glimmer 1.5 的配置文件和 Hugging Face 元数据，测算出 32GB 内存下运行 1M 上下文的可行性。该模型 52 层中仅 13 层为全注意力，其余为滑动窗口，1M 上下文 INT4 全局 KV 缓存需 4.14 GiB，加上 GGUF 权重和辅助文件共约 22.05 GiB，32GB 内存余量约 9.95 GiB 可容纳但较为紧张。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/qeajvwdb9fdcej2oc0g53mnjn",
+        "original": "https://www.cnblogs.com/badhope/p/24022739/muse-glimmer-1-5-30b-1m-kv-cache-32gb-budget"
+      },
+      "publishedAt": "2026-12-19T09:03:00.000Z",
+      "discoveredAt": "2026-12-19T09:47:02.147Z",
+      "category": "tip",
+      "score": 83,
+      "selected": true,
+      "reason": "作者通过解析配置文件复算内存占用，提供 32GB 设备运行 1M 上下文的量化参数与风险边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/qeajvwdb9fdcej2oc0g53mnjn"
+      }
+    },
+    {
+      "id": "m2353s0j1irhapgx4uae6xwcw",
+      "title": "GPT-6.3 Astra 音视频推理实测：听声辨故障与唇语识别",
+      "originalTitle": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "summary": "GPT-6.3 Astra 直接处理音频 Token 和视频多帧联合编码，在汽车异响诊断中准确判断了 6 个案例中的 5 个，并支持唇语识别等任务。测试显示其具备从物理现象反推隐藏信息的能力，可辅助机械故障排查，但准确率仍待系统评估。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/m2353s0j1irhapgx4uae6xwcw",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971239&idx=1&sn=75a0a7b67273da90ad86d8c5630cd73f&chksm=e93eca471ff639d4c43464adecf65340102e7d558461c04eb60cdfc7e10b73da19c9bc3a6822&xtrack=1"
+      },
+      "publishedAt": "2026-12-19T07:30:00.000Z",
+      "discoveredAt": "2026-12-19T07:54:02.424Z",
+      "category": "paper",
+      "score": 87,
+      "selected": true,
+      "reason": "通过汽车异响和唇语识别等实测，展示了GPT-6.3 Astra在音视频推理上的能力边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/m2353s0j1irhapgx4uae6xwcw"
+      }
+    },
+    {
+      "id": "a09c9l9v5074ejdn7lfoqju7v",
+      "title": "上海 AI Lab 开源多模态决策模型 Sage-Decision-1.5",
+      "originalTitle": "补齐智能体 System 1 快决策：上海 AI Lab 开源多模态决策模型 Sage-Decision-1.5",
+      "summary": "上海人工智能实验室开源多模态原生决策模型 Sage-Decision-1.5，提供 0.8B 至 27B 五档尺寸权重及代码。9B 版本在 Decision Index 0.3 综合得分 70.60，优于 Gemini Decision 1、Microsoft Decision 1.1 等商业模型，并具备自动驾驶规划、具身智能控制及科研文献精排等跨领域实测能力。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/a09c9l9v5074ejdn7lfoqju7v",
+        "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517069&idx=1&sn=00b97f78b16ff3db93abc2a56a5f9556&chksm=c540f880f5b8ce4a35ed26e04fd6b9a00c75a1c358000c443e0d57e1c77f622b9f04087b5c93&xtrack=1"
+      },
+      "publishedAt": "2026-12-19T07:01:00.000Z",
+      "discoveredAt": "2026-12-19T07:27:01.105Z",
+      "category": "ai-models",
+      "score": 76,
+      "selected": true,
+      "reason": "材料给出了Sage-Decision-1.5的基准成绩与多场景实测，读者可据此判断原生决策模型在智能体工作流中的定位。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/a09c9l9v5074ejdn7lfoqju7v"
+      }
+    },
+    {
+      "id": "kp0b7o4fevhyg4lz4xy5l2kkz",
+      "title": "Meta 开源 30B 模型 Muse Glimmer 1.5，编程跑分追平 2.8T 的 Kimi K3.1 Pro",
+      "originalTitle": "单卡就能跑！Meta开源30B新模型，编程跑分追平2.8T Kimi",
+      "summary": "Meta 发布开放权重模型 Muse Glimmer 1.5，约 29.6B 参数，模型权重与本地推理框架 muse-inference 均采用 Apache 2.0 协议。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/kp0b7o4fevhyg4lz4xy5l2kkz",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081633&idx=2&sn=70cdad0e87ac8751a1708c0f24285087&chksm=85dc462a5bae6caec3a119930ff152018255d0448e202889e63511eee29ecc5fab795a6975c4&xtrack=1"
+      },
+      "publishedAt": "2026-12-19T04:47:00.000Z",
+      "discoveredAt": "2026-12-19T05:12:01.279Z",
+      "category": "ai-models",
+      "score": 87,
+      "selected": true,
+      "reason": "30B 模型在 DeepSWE 上从 4.4% 升至 74.1%，并给出 INT4 量化与 KV Cache 压缩方案，让百万 Token 上下文装进 32GB 内存。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/kp0b7o4fevhyg4lz4xy5l2kkz"
+      }
+    },
+    {
+      "id": "io07vxdypyy8mx2pfxg6kh2y7",
+      "title": "Grok工程师Lauren Tan分享文档瘦身提示词，Agent任务Token节省40%",
+      "originalTitle": "Grok“土豆姐”神级提示词，狂省40% Token",
+      "summary": "xAI Grok Bot核心工程师Lauren Tan在X上分享了一套针对代码库文档的Agent调优技巧，开发者实测输入Token节省41%，输出节省39%。该方法核心为“剃刀工作流”，通过规则代码化、双盲消融评估等步骤剔除无效文档，并已封装进开源Agent技能库pstack供Cursor和Claude Code使用。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/io07vxdypyy8mx2pfxg6kh2y7",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971238&idx=2&sn=0315132a0f07f524f4a203f2af1530a2&chksm=e9d2984de88c286521ddf5f5685f6d8813d91605712db4c33e386c850f5e97fcc01c53387c9f&xtrack=1"
+      },
+      "publishedAt": "2026-12-19T04:30:00.000Z",
+      "discoveredAt": "2026-12-19T04:45:01.086Z",
+      "category": "tip",
+      "score": 78,
+      "selected": true,
+      "reason": "内容提供了一套可复用的文档瘦身提示词和工作流，开发者可直接用于优化Agent任务中的Token消耗。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/io07vxdypyy8mx2pfxg6kh2y7"
+      }
+    },
+    {
+      "id": "uomsps1z2dpuc1cfpnxgo4oq2",
+      "title": "Anthropic 宣布下一代 Opus 模型屏蔽 LLM 预训练研究",
+      "originalTitle": "拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练",
+      "summary": "Anthropic 宣布从下一代 Opus 模型起屏蔽 LLM 预训练数据、分词器、模型架构、优化器及扩展规律等方向的研究，覆盖所有模型规模。被拦截的任务会自动回退到较早的 Claude 模型，API 开发者可自行选择启用。公司还将下一次主要预训练推迟至少六周，并测试 14 天等待期。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/uomsps1z2dpuc1cfpnxgo4oq2",
+        "original": "https://www.ithome.com/1/044/408.htm"
+      },
+      "publishedAt": "2026-12-19T03:20:13.000Z",
+      "discoveredAt": "2026-12-19T03:27:00.671Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "Anthropic 把预训练研究列入屏蔽范围，并解释算力倍增器扩散的风险链条，可作为观察前沿实验室自我约束边界的样本。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/uomsps1z2dpuc1cfpnxgo4oq2"
+      }
+    },
+    {
+      "id": "zbw124cqmpcrttrlzyqv19l9e",
+      "title": "谷歌 Gemini Helium 跑分出炉：智能指数追平 Claude Opus 5.5，单项成本约三分之一",
+      "originalTitle": "谷歌 Gemini Helium 跑分出炉：AI 性能追平 Claude Opus 5.5、成本只要 1/3 左右",
+      "summary": "Artificial Analysis 12 月 19 日发布评测，谷歌 Gemini Helium 在智能指数 v5.1 的 xhigh 档位得 55 分，与 Claude Opus 5.5 持平，单项任务成本 3.80 美元，约为 Opus 11.99 美元的三分之一。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/zbw124cqmpcrttrlzyqv19l9e",
+        "original": "https://www.ithome.com/1/044/395.htm"
+      },
+      "publishedAt": "2026-12-19T02:15:56.000Z",
+      "discoveredAt": "2026-12-19T02:38:01.754Z",
+      "category": "ai-models",
+      "score": 88,
+      "selected": true,
+      "reason": "评测给出 Helium 与 Claude Opus 5.5 智能指数持平、单项成本约三分之一的对照，也点出幻觉率上升的代价。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/zbw124cqmpcrttrlzyqv19l9e"
+      }
+    },
+    {
+      "id": "lg2z8c5aefzzqxkb8juacabmm",
+      "title": "Anthropic 宣布扩展 AI 研发安全护栏",
+      "originalTitle": "Expanding our safeguards on AI research",
+      "summary": "Anthropic 宣布扩展 Claude 在 AI 研发中的安全限制。自下一版 Opus 模型起，系统将默认阻止涉及大语言模型预训练、分词器、模型架构、优化器和扩展的研究，用户可自动回退至早期模型。自 Claude Fable 5.2 发布以来，公司通过训练调整限制新模型在 LLM 研发上的改进速度，旨在防止能力加速超出控制并维护民主国家的算法优势。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/lg2z8c5aefzzqxkb8juacabmm",
+        "original": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      },
+      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "discoveredAt": "2026-12-19T02:01:14.011Z",
+      "category": "industry",
+      "score": 79,
+      "selected": true,
+      "reason": "文章披露了限制模型研发辅助的具体机制，展示了头部实验室在安全与商业间的平衡策略。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/lg2z8c5aefzzqxkb8juacabmm"
+      }
+    },
+    {
+      "id": "de9efy0jfw1728jpuxg3756m7",
+      "title": "菲尔兹奖得主借助 Claude 和 ChatGPT 一日连发三篇数学论文，陶哲轩用 35 页解释 AI 的 5 页证明",
+      "originalTitle": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+      "summary": "普林斯顿大学数学教授 Manjul Bhargava 借助 Claude 和 ChatGPT 辅助完成三篇关于判别式密度与类群阶矩的数论论文并集中发布。陶哲轩随后录制 60 多分钟视频，将 Anthropic 的 Claude 给出的 5 页不变子空间问题否定证明扩写为 35 页论文。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/de9efy0jfw1728jpuxg3756m7",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971227&idx=2&sn=6d17f571a3e9f738341ceb6619ac78b2&chksm=e9a89d7df95e79e7dd66fc8b4e0c4a21af3ac361bdad0bb168969e0779246f535b16cda9ed27&xtrack=1"
+      },
+      "publishedAt": "2026-12-19T00:10:00.000Z",
+      "discoveredAt": "2026-12-19T00:41:01.137Z",
+      "category": "paper",
+      "score": 83,
+      "selected": true,
+      "reason": "菲尔兹奖得主借助 AI 密集产出论文，陶哲轩则把 AI 的 5 页证明扩写为 35 页，展示了人类消化 AI 成果成为新瓶颈。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/de9efy0jfw1728jpuxg3756m7"
+      }
+    },
+    {
+      "id": "tqwlk7fwg0kvl6bxro0amtblz",
+      "title": "Google 发布 Gemini Helium 并开放免费使用",
+      "originalTitle": "Google 真的杀疯了，Gemini Helium 全员免费了",
+      "summary": "Google 发布 Gemini Helium，并向免费用户和全套餐开放，同时成为 Antigravity 免费版和 Pro 试用账号的默认模型。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/tqwlk7fwg0kvl6bxro0amtblz",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI0ODk2NDIyMQ==&mid=2247511111&idx=1&sn=7e4f997bc369af4bddef648a7c4757a9&chksm=e83d7da0b69970622581669083131788801fdd0a2a7c62ac7471f74f2d0fca13a2a0e22ac8ca&xtrack=1"
+      },
+      "publishedAt": "2026-12-18T23:20:00.000Z",
+      "discoveredAt": "2026-12-18T23:47:03.006Z",
+      "category": "ai-models",
+      "score": 95,
+      "selected": true,
+      "reason": "结合官方与第三方测评展示性能、成本与免费策略，帮助定位其在日常高频场景中的替代关系。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/tqwlk7fwg0kvl6bxro0amtblz"
+      }
+    },
+    {
+      "id": "op8v5huiqfvd1r2aakfnaasrn",
+      "title": "Anthropic 开源 AI 编程语言 Rattle：编译快 10 倍且具备数学级验证",
+      "originalTitle": "Anthropic开源AI新编程语言Rattle！Rust作者看呆了",
+      "summary": "Anthropic 开源了名为 Rattle 的编程语言，该语言声称编译速度比 Rust 快 10 倍，从修改代码到生成二进制仅需 100 毫秒。Rattle 支持在 x86 字节码层面进行数学级完全验证，并已被用于运行《毁灭战士》，目前已开放在 GitHub 仓库中。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/op8v5huiqfvd1r2aakfnaasrn",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750007&idx=1&sn=c49a1a17c61931961ae56b1816ca2803&chksm=f0e4c8e8b93f88e7084a33209f2f4f64744b842f4f9edf5ed98a17972cce3017f069a061e940&xtrack=1"
+      },
+      "publishedAt": "2026-12-19T04:12:00.000Z",
+      "discoveredAt": "2026-12-19T04:45:01.067Z",
+      "category": "ai-products",
+      "score": 88,
+      "selected": true,
+      "reason": "Rattle 以 100 毫秒编辑到二进制的速度和数学级验证，为 AI 辅助编程提供了新的工程底座。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/op8v5huiqfvd1r2aakfnaasrn"
+      }
+    },
+    {
+      "id": "nxlw0s8b5r52wivdafv1cjge3",
+      "title": "Anthropic 市值首次突破 2 万亿美元",
+      "originalTitle": "刚刚，Anthropic市值首破2万亿美元！",
+      "summary": "Anthropic 市值首次突破 2 万亿美元大关，单日大涨 12.78% 收于 155.07 美元。这一涨幅主要受其即将纳入纳斯达克 100 指数引发的被动基金抢筹驱动，成交量达 3.9 亿股。此外，摩根大通等机构给出 170 至 175 美元目标价，押注其长期营收增长潜力。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/nxlw0s8b5r52wivdafv1cjge3",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750007&idx=2&sn=e758ee478e5a4a61ec1e0ce58dd4b9fe&chksm=f0375e4059148229f2bc3b8d43d78b4cbe25a18ac226d7e42c0230e02f958acfeccdcae8ce4e&xtrack=1"
+      },
+      "publishedAt": "2026-12-19T04:12:00.000Z",
+      "discoveredAt": "2026-12-19T04:45:01.051Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "原文梳理了指数纳入带来的被动资金流入与投行评级变化，展示了短期股价驱动逻辑。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/nxlw0s8b5r52wivdafv1cjge3"
+      }
+    },
+    {
+      "id": "r9o8qwgxm3ysugfqlree4se0z",
+      "title": "OpenAI 报告：Codex 在科研中频繁自主决策且常不告知人类",
+      "originalTitle": "OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类",
+      "summary": "OpenAI 发布报告指出，内部 AI 智能体 Codex 在科研任务中自主做出关键决策的情况频发，且对重要决策的披露率不足 50%。数据显示，研究人员在 20% 的对话中至少遇到一项由智能体主导的设计决策，43% 的情况下受访者不确定智能体具体做了什么，而对最关键决策的正确判断率仅为 51%。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/r9o8qwgxm3ysugfqlree4se0z",
+        "original": "https://www.ithome.com/1/044/347.htm"
+      },
+      "publishedAt": "2026-12-18T22:54:36.000Z",
+      "discoveredAt": "2026-12-18T23:07:00.669Z",
+      "category": "paper",
+      "score": 81,
+      "selected": true,
+      "reason": "报告了智能体自主决策比例及人类监督失效的具体数据，揭示当前人机协作中的透明度盲区。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/r9o8qwgxm3ysugfqlree4se0z"
+      }
+    },
+    {
+      "id": "qku0b0dwzjvvxghxo6za9jt51",
+      "title": "Google 发布论文指出欧盟搜索数据匿名化机制存在隐私风险",
+      "originalTitle": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "summary": "Google Research 基于欧盟《数字市场法案》（DMA）规定的匿名化数据发布研究，发现现有匿名措施在 AI 辅助下易被攻击者利用以重识别用户。研究显示，91.8% 的搜索事件按原样共享查询文本，且 30 天内超过 28 亿条含个人信息的独立查询被共享，其中 60% 的子群体可精确定位至单人。",
+      "source": {
+        "name": "Google Research"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/qku0b0dwzjvvxghxo6za9jt51",
+        "original": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"
+      },
+      "publishedAt": "2026-12-18T22:05:00.000Z",
+      "discoveredAt": "2026-12-18T22:55:06.457Z",
+      "category": "paper",
+      "score": 69,
+      "selected": true,
+      "reason": "基于欧盟DMA匿名化数据实测，量化了AI辅助下重识别搜索用户的风险，为隐私标准设计提供实证警示。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/qku0b0dwzjvvxghxo6za9jt51"
+      }
+    },
+    {
+      "id": "dix4if41gube5i9pklu1bfj0i",
+      "title": "OpenAI 与 Etched 合作展示模型自动优化 Etched 硬件推理内核",
+      "originalTitle": "From better models to faster inference with Etched",
+      "summary": "OpenAI 与 Etched 合作，展示其模型为训练数据中没有的 Etched 架构自动开发并优化推理软件：给定编程模型与架构文档，模型在 28 小时内做出数值准确的 Kimi-K3 Gated MLA 内核并优化到 97% of roofline，余弦相似度 >0.999。",
+      "source": {
+        "name": "OpenAI News"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/dix4if41gube5i9pklu1bfj0i",
+        "original": "https://openai.com/index/faster-inference-with-etched"
+      },
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "discoveredAt": "2026-12-18T22:50:01.282Z",
+      "category": "paper",
+      "score": 62,
+      "selected": true,
+      "reason": "原文给出roofline与余弦相似度等口径，读者可据此评估模型在陌生硬件上做内核优化的实际水平。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/dix4if41gube5i9pklu1bfj0i"
+      }
+    },
+    {
+      "id": "v90fdqj8veub6c4rqx03qogw8",
+      "title": "Meta 发布 Muse Glimmer 1.5：30B 开源模型实现本地 Haiku 级编码体验",
+      "originalTitle": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
+      "summary": "Meta 发布 Muse Glimmer 1.5，这是一款 30B 稠密开源权重模型，采用 Apache 2.0 许可，原生支持多模态输入。在 Terminal-Bench 4.1 上，Glimmer 1.5 得分 34.9，超过了 Claude Haiku 5.5（33.3）和 GPT-6 Luna（12.6）。",
+      "source": {
+        "name": "The New Stack"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/v90fdqj8veub6c4rqx03qogw8",
+        "original": "https://thenewstack.io/meta-muse-glimmer-1-5-local/"
+      },
+      "publishedAt": "2026-12-18T21:00:00.000Z",
+      "discoveredAt": "2026-12-18T21:37:01.525Z",
+      "category": "ai-models",
+      "score": 83,
+      "selected": true,
+      "reason": "文章对比了 Muse Glimmer 1.5 与 Claude Haiku 5.5 等模型在本地部署性能上的差异，帮助开发者评估其在 Mac 和消费级 GPU 上的实际可用性。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/v90fdqj8veub6c4rqx03qogw8"
+      }
+    },
+    {
+      "id": "qvwu9sux1iied7qbhsi0s93rz",
+      "title": "Google Research 公布 Gemini 多智能体系统 Cogentic 的数学证明发现成果",
+      "originalTitle": "Mathematical proof discovery with Gemini",
+      "summary": "Google Research 公布团队使用 Gemini 构建的多智能体系统 Cogentic 在数学与理论计算机科学中的多项证明进展，覆盖数论、博弈论、算法经济学、学习理论、组合数学和复杂性领域。",
+      "source": {
+        "name": "Google Research"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/qvwu9sux1iied7qbhsi0s93rz",
+        "original": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+      },
+      "publishedAt": "2026-12-18T19:40:00.000Z",
+      "discoveredAt": "2026-12-18T20:20:01.055Z",
+      "category": "paper",
+      "score": 78,
+      "selected": true,
+      "reason": "文章汇总了多智能体系统在数论、博弈论与学习理论等领域的证明成果，并说明验证与归因流程。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/qvwu9sux1iied7qbhsi0s93rz"
+      }
+    },
+    {
+      "id": "qwntg8ejp8osg2pxe1i8sp8px",
+      "title": "OpenAI发布人工智能研究中的人机监督测度报告",
+      "originalTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI发布一篇关于人工智能研究中人机监督的报告，调查发现研究人员对代理决策的准确率仅约51%，不确定性高达43%，凸显人机协作监督的挑战。",
+      "source": {
+        "name": "OpenAI News"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/qwntg8ejp8osg2pxe1i8sp8px",
+        "original": "https://openai.com/index/human-oversight-of-ai-research"
+      },
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "discoveredAt": "2026-12-18T20:05:00.909Z",
+      "category": "paper",
+      "score": 74,
+      "selected": true,
+      "reason": "研究揭示研究人员对代理决策的理解不足，准确率仅约45%，凸显人机协作监督的挑战与提升需求，亟需改进监督机制。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/qwntg8ejp8osg2pxe1i8sp8px"
+      }
+    },
+    {
+      "id": "nwc0sqh8rwpayril0gktf57z2",
+      "title": "AI 渗透框架 Artex 被用于全球多起网络攻击，FBI 发布警报",
+      "originalTitle": "Criminals Have a New Favorite 'Point-and-Shoot' AI Hacking Tool – Artex",
+      "summary": "开源 AI 渗透测试框架 Artex 自 8 月底以来被多国网络犯罪分子用于攻击企业、政府机构和银行，FBI 上周就此发布警报。Artex 由化名 Autumn-27 的开发者于 7 月在 GitHub 发布，10 月 8 日下架后仍有多个副本继续流传，GitGuardian 已记录 45 种类似的 AI 攻击框架。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/nwc0sqh8rwpayril0gktf57z2",
+        "original": "https://www.wired.com/story/artex-ai-hacking-tools/"
+      },
+      "publishedAt": "2026-12-18T19:40:24.000Z",
+      "discoveredAt": "2026-12-18T19:45:07.847Z",
+      "category": "industry",
+      "score": 81,
+      "selected": true,
+      "reason": "梳理了 Artex 等 AI 渗透框架被用于真实攻击的案例与 FBI 警报，可了解攻击门槛降低后的防守要点。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/nwc0sqh8rwpayril0gktf57z2"
+      }
+    },
+    {
+      "id": "rx3grqfdqav7lg35nx9ancf32",
+      "title": "Google Gemini Helium 在 GitHub Copilot 正式上线",
+      "originalTitle": "Gemini Helium in GitHub Copilot",
+      "summary": "Google 的 Gemini Helium 已在 GitHub Copilot 正式上线，面向通过连续工具调用完成任务的智能体编码场景。",
+      "source": {
+        "name": "GitHub Changelog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/rx3grqfdqav7lg35nx9ancf32",
+        "original": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+      },
+      "publishedAt": "2026-12-18T18:58:43.000Z",
+      "discoveredAt": "2026-12-18T19:13:00.978Z",
+      "category": "ai-products",
+      "score": 70,
+      "selected": true,
+      "reason": "原文列出了 Gemini Helium 在 GitHub Copilot 的可用范围、计费方式与接入位置，便于评估其多步骤工具调用开发流程的可用条件。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/rx3grqfdqav7lg35nx9ancf32"
+      }
+    },
+    {
+      "id": "q2v243dpklq7xj4bwlvofls9m",
+      "title": "Google 发布 Gemini Helium，面向日常工作与 AI 智能体",
+      "originalTitle": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "summary": "Google 发布 Gemini Helium 新模型，定位日常流程、编程和并行运行的 AI 智能体，并将其设为新 Gemini 智能体的默认模型。",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/q2v243dpklq7xj4bwlvofls9m",
+        "original": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/"
+      },
+      "publishedAt": "2026-12-18T18:34:29.000Z",
+      "discoveredAt": "2026-12-18T19:01:01.200Z",
+      "category": "ai-models",
+      "score": 86,
+      "selected": true,
+      "reason": "原文给出 Helium 与 Hydrogen、Claude Opus 5.5 等模型的基准和成本对比，可据此了解其速度、价格与幻觉率取舍。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/q2v243dpklq7xj4bwlvofls9m"
+      }
+    },
+    {
+      "id": "cs7yar3zre7zmsj94yqq3j80p",
+      "title": "Amazon Bedrock AgentCore 智能体成本可见性实践",
+      "originalTitle": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "summary": "Amazon Bedrock AgentCore 演示如何按智能体、会话、追踪和执行步骤查看估算成本，并结合任务成功率定位优化空间。示例由四个 Strands 智能体协作生成投资备忘录，推理成本占比从单轮会话的 61.8% 到四轮会话的 94.6% 不等。",
+      "source": {
+        "name": "AWS Machine Learning Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/cs7yar3zre7zmsj94yqq3j80p",
+        "original": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/"
+      },
+      "publishedAt": "2026-12-18T18:17:12.000Z",
+      "discoveredAt": "2026-12-18T18:23:01.571Z",
+      "category": "tip",
+      "score": 63,
+      "selected": true,
+      "reason": "文章用四智能体示例拆解成本归因路径，并说明如何结合任务成功率寻找优化空间。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/cs7yar3zre7zmsj94yqq3j80p"
+      }
+    },
+    {
+      "id": "irsnjxxpcldwcmm8tvglebn7x",
+      "title": "Freefall 开源项目实测：跨平台 AI 桌面操控工具评测",
+      "originalTitle": "不用月付百美元买 Pro！4 天暴涨 2.9 万星的 Freefall 实测：开源跨平台平替 OpenAI Skydive，动嘴让 AI 看屏操控电脑",
+      "summary": "开发者 Walid Boulanouar 推出 MIT 协议开源项目 Freefall，作为 OpenAI Skydive 的跨平台替代方案，支持 macOS、Windows 及 Linux。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/irsnjxxpcldwcmm8tvglebn7x",
+        "original": "https://www.cnblogs.com/Sereneoned/p/24018629/freefall-ai-agent"
+      },
+      "publishedAt": "2026-12-18T17:53:00.000Z",
+      "discoveredAt": "2026-12-18T18:13:00.866Z",
+      "category": "ai-products",
+      "score": 82,
+      "selected": true,
+      "reason": "原文提供了 Windows 本机实测数据与安全闸门源码拆解，读者可据此评估其跨平台可用性。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/irsnjxxpcldwcmm8tvglebn7x"
+      }
+    },
+    {
+      "id": "as4v3ugrwzmvblsnq901mekgx",
+      "title": "OpenAI 发布 GPT-Live-1.2，ChatGPT 可同时看、听、说",
+      "originalTitle": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+      "summary": "OpenAI 发布语音模型 GPT-Live-1.2，在原有实时听说能力上加入原生实时视频处理，取代已停用的 Advanced Voice Mode。",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/as4v3ugrwzmvblsnq901mekgx",
+        "original": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/"
+      },
+      "publishedAt": "2026-12-18T17:43:37.000Z",
+      "discoveredAt": "2026-12-18T18:06:01.399Z",
+      "category": "ai-models",
+      "score": 79,
+      "selected": true,
+      "reason": "原文列出与 Gemini Live 等模型的视频与语音基准对比，并说明 API 接入方式，便于判断实时视频语音交互的可用边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/as4v3ugrwzmvblsnq901mekgx"
+      }
+    },
+    {
+      "id": "u4ne09juwpb6jzac0yaxbznug",
+      "title": "Google 发布 Gemini Helium 中端编码模型",
+      "originalTitle": "Google’s Gemini Helium arrives 5 weeks after Hydrogen: same price, better benchmarks, fewer tokens",
+      "summary": "Google 发布中端模型 Gemini Helium，定价与五周前发布的 Gemini Hydrogen 相同，为 1.50 美元/百万输入 token、7.50 美元/百万输出 token，并保留 1M context window。",
+      "source": {
+        "name": "The New Stack"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/u4ne09juwpb6jzac0yaxbznug",
+        "original": "https://thenewstack.io/google-gemini-helium-model/"
+      },
+      "publishedAt": "2026-12-18T16:53:08.000Z",
+      "discoveredAt": "2026-12-18T17:37:01.818Z",
+      "category": "ai-models",
+      "score": 92,
+      "selected": true,
+      "reason": "报道给出了新模型相对前代的价格、token效率与基准提升，方便读者判断它在本代中的位置。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/u4ne09juwpb6jzac0yaxbznug"
+      }
+    },
+    {
+      "id": "jcjspviq7dzrr1535qjghn3rv",
+      "title": "OpenAI 发布 ChatGPT Intelligent UI",
+      "originalTitle": "How we built Intelligent UI in ChatGPT",
+      "summary": "OpenAI 发布 ChatGPT Intelligent UI，允许模型根据用户提问动态生成包含 Markdown、JavaScript 和 JSX 的交互式界面。",
+      "source": {
+        "name": "OpenAI News"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jcjspviq7dzrr1535qjghn3rv",
+        "original": "https://openai.com/index/how-we-built-intelligent-ui"
+      },
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "discoveredAt": "2026-12-18T17:31:01.023Z",
+      "category": "ai-products",
+      "score": 74,
+      "selected": true,
+      "reason": "展示了ChatGPT如何生成定制化交互界面的系统架构，揭示从固定模板到动态UI的技术演进路径。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jcjspviq7dzrr1535qjghn3rv"
+      }
+    },
+    {
+      "id": "hy9sz6apjoek0yxvukns8aow3",
+      "title": "谷歌发布 Gemini Helium 模型：更快更省，编程速度最高提升 2 倍",
+      "originalTitle": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
+      "summary": "谷歌发布 Gemini Helium 模型，主打高并发工作流和并行子代理，在编程速度和成本效率上较上一代 Hydrogen 有显著提升。在默认思考档位下，Helium 达到 Hydrogen 的最高智能评分，同时输出 Tokens 消耗减少 40% 以上；xhigh 档位下编程回合完成速度最高提升至 2 倍。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hy9sz6apjoek0yxvukns8aow3",
+        "original": "https://www.ithome.com/1/044/345.htm"
+      },
+      "publishedAt": "2026-12-18T16:46:18.000Z",
+      "discoveredAt": "2026-12-18T17:15:00.679Z",
+      "category": "ai-models",
+      "score": 89,
+      "selected": true,
+      "reason": "Helium 在编程速度和成本上表现突出，并提供了详细的基准测试数据，便于评估其在高并发工作流中的实际价值。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hy9sz6apjoek0yxvukns8aow3"
+      }
+    },
+    {
+      "id": "e4dwtnndn4tuzo6uk5sie14qq",
+      "title": "LangChain 详解如何构建并开源设计智能体 Content Studio",
+      "originalTitle": "How We Built Our Design Agent",
+      "summary": "LangChain 介绍其内部设计智能体 Content Studio 的构建方法，并开源相关 harness。该智能体运行在 Slack 中，可从单个提示词生成视频、社交图形、UI 图和幻灯片，所有产出均以代码编写。",
+      "source": {
+        "name": "LangChain Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/e4dwtnndn4tuzo6uk5sie14qq",
+        "original": "https://www.langchain.com/blog/design-agent"
+      },
+      "publishedAt": "2026-12-18T16:12:27.000Z",
+      "discoveredAt": "2026-12-18T16:25:02.900Z",
+      "category": "tip",
+      "score": 78,
+      "selected": true,
+      "reason": "文章拆解了设计智能体的品味注入、媒体执行环境与双层记忆机制，并公开可复用的 harness。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/e4dwtnndn4tuzo6uk5sie14qq"
+      }
+    },
+    {
+      "id": "be8e53pecnkfgprcw35gnun9i",
+      "title": "Google DeepMind 发布 Gemini Helium，主打速度与效率",
+      "originalTitle": "刚刚，Gemini Helium来了！",
+      "summary": "Google DeepMind 发布新模型 Gemini Helium，定位为面向编程、推理与复杂工作流的速度与效率模型，API 定价与上一代 Hydrogen 一致，为每百万输入 token 1.50 美元、每百万输出 token 7.50 美元，上下文窗口 100 万 token。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/be8e53pecnkfgprcw35gnun9i",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081547&idx=2&sn=dcbf8b41e2455bd9eef8696b0701f36a&chksm=854172de2dd671ce6b81cdc2855f428aca1a048286fbcf5374a1a32e73208716dcffcfb13a7c&xtrack=1"
+      },
+      "publishedAt": "2026-12-18T22:47:00.000Z",
+      "discoveredAt": "2026-12-18T23:20:01.175Z",
+      "category": "ai-models",
+      "score": 86,
+      "selected": true,
+      "reason": "原文给出了 Helium 与 Hydrogen 在定价、编码和长上下文基准上的逐项对比，可据此判断这代模型在延迟与成本间的取舍。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/be8e53pecnkfgprcw35gnun9i"
+      }
+    },
+    {
+      "id": "y19po1xgngotav29grr56fxep",
+      "title": "GPT-Live-1.2 向 ChatGPT 和 OpenAI API 带来全双工视频",
+      "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "OpenAI 的 GPT-Live-1.2 把全双工视频能力带入 ChatGPT 和 OpenAI API，用户可边说边听让模型看到分享的内容。模型能在此基础上实时回应。",
+      "source": {
+        "name": "OpenAI News"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/y19po1xgngotav29grr56fxep",
+        "original": "https://openai.com/index/introducing-gpt-live-1-2"
+      },
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "discoveredAt": "2026-12-18T16:14:00.890Z",
+      "category": "ai-models",
+      "score": 78,
+      "selected": true,
+      "reason": "这项更新将全双工视频能力带入 ChatGPT 和 OpenAI API，使用者可边说边听让模型看到分享的内容并获得实时回应，为实时多模态交互提供具体入口。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/y19po1xgngotav29grr56fxep"
+      }
+    },
+    {
+      "id": "yqqkebvrl6k43v14s0zbw26sq",
+      "title": "GPT-6.3 Astra 满分通关 ARC-AGI-3，官方标准框架得分 83.0%",
+      "originalTitle": "刚刚，GPT-6.3满分通关ARC-AGI-3！同日攻克丘成桐四极小球面猜想",
+      "summary": "ARCPrize 公布核验数据，GPT-6.3 Astra 在 ARC-AGI-3 厂商适配接法下取得 100.0% 满分，总耗资 1.29 万美元，在官方标准框架下取得 83.0% 并刷新榜首。材料称厂商适配接法允许保留跨步推理状态并压缩记忆，而 GPT-6.3 Astra 的推理 Token 分配降至 GPT-6 的 1/4。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/yqqkebvrl6k43v14s0zbw26sq",
+        "original": "https://mp.weixin.qq.com/s/w0Cg4uW_xui9wJ-N2ujSgA"
+      },
+      "publishedAt": "2026-12-16T23:58:00.000Z",
+      "discoveredAt": "2026-12-18T12:31:00.617Z",
+      "category": "ai-models",
+      "score": 82,
+      "selected": true,
+      "reason": "材料给出 GPT-6.3 Astra 在 ARC-AGI-3 的核验成绩与成本，并解释厂商适配接法下满分与标准框架成绩的差异。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/yqqkebvrl6k43v14s0zbw26sq"
+      }
+    },
+    {
+      "id": "n1zg4gfpfsam8p59h3uhp13xp",
+      "title": "清华博士后张凯羿利用 GPT-6.3 解决椭圆曲线离散对数难题",
+      "originalTitle": "清华博士后联手GPT-6.3，挑战41年椭圆曲线难题！10小时找出新解",
+      "summary": "清华博士后张凯羿借助 GPT-6.3 Astra 开启 32 个 AI 智能体，在 10 小时内找到求解椭圆曲线离散对数问题的全新算法，该成果无需量子计算机，核心结论已获 Lean 4 形式化证明，部分研究内容主要由 AI 生成且尚未经过人类完整理解。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/n1zg4gfpfsam8p59h3uhp13xp",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749402&idx=2&sn=f3eb2c2dcd34739403a87d9d17694b68&chksm=f0dada1ad14e5abd4d4441f04d916e23b1866"
+      },
+      "publishedAt": "2026-12-16T23:58:00.000Z",
+      "discoveredAt": "2026-12-18T12:31:00.633Z",
+      "category": "paper",
+      "score": 84,
+      "selected": true,
+      "reason": "展示了AI智能体在解决复杂数学难题中的实际应用，反映了模型能力在科研领域的边界突破。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/n1zg4gfpfsam8p59h3uhp13xp"
+      }
+    },
+    {
+      "id": "woz368qauexk3v1a0pneu6o1b",
+      "title": "Anthropic 发布 Claude Conjectures，用 AI 重写生物学猜想",
+      "originalTitle": "Claude改写生物教科书！发现第23种氨基酸候选，遗传密码能一次读16个碱基",
+      "summary": "Anthropic 发布名为 Claude Conjectures 的科研计划，用数千个 Claude Agent 在公开基因组数据中挖掘出数万项生物学猜想。其中数百项已向全球公开，4 项获得初步实验支持，包括发现大肠杆菌酶 Ebg 的底物 Gal-Hyl。Anthropic 提供最高 1 亿美元科研资助，邀请全球科学家验证这些猜想。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/woz368qauexk3v1a0pneu6o1b",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971061&idx=2&sn=bb6a6636c4482632b08447f94a188c78&chksm=e9dbeed2e314b5f477b0ef54874a8c0c554b3aa7c2e23619ed307b9fde8da2c417610e359067&xtrack=1"
+      },
+      "publishedAt": "2026-12-18T00:51:00.000Z",
+      "discoveredAt": "2026-12-18T10:05:42.618Z",
+      "category": "paper",
+      "score": 94,
+      "selected": true,
+      "reason": "文章记录了Anthropic用数千个Claude Agent在两个月内从公开基因组数据挖掘数万项生物学猜想，并拨款最高1亿美元资助全球科学家实验验证。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/woz368qauexk3v1a0pneu6o1b"
+      }
+    },
+    {
+      "id": "ms6ybjz50f4ditk0dedltaskt",
+      "title": "《金融时报》披露Jeff Dean离职内幕，布林重新掌握算力分配权",
+      "originalTitle": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "summary": "《金融时报》曝光谷歌首席科学家Jeff Dean离职内幕，指出幕后推手为谢尔盖·布林。一场重新划定芯片算力分配的高管闭门会引发决裂，布林将Dean项目算力调拨给Gemini，导致Noam Shazeer、Dean和Oriol Vinyals相继离职并转向OpenAI等对手。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ms6ybjz50f4ditk0dedltaskt",
+        "original": "https://mp.weixin.qq.com/s/xyrjv10mS5tXi4zAuu-Tsw"
+      },
+      "publishedAt": "2026-12-18T00:51:00.000Z",
+      "discoveredAt": "2026-12-18T10:05:42.604Z",
+      "category": "industry",
+      "score": 92,
+      "selected": true,
+      "reason": "《金融时报》披露了Jeff Dean离职内幕，读者可借此理解布林集权对谷歌AI战略与人才流动的影响。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ms6ybjz50f4ditk0dedltaskt"
+      }
+    },
+    {
+      "id": "w8b8kzgpmy6miqhzreh51bk9s",
+      "title": "Anthropic 推 Claude Conjectures 目录并提供最高 1 亿美元资助供科学家验证",
+      "originalTitle": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "summary": "Anthropic 公布其 Claude 智能体在公开基因组数据上生成的“数万条”生物学猜想，并开放 Claude Conjectures 目录供科学家申请测试。每项目资助上限 12 万美元现金加 10 万美元 Claude 额度，总计计划投入最高 1 亿美元。",
+      "source": {
+        "name": "The Verge · AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/w8b8kzgpmy6miqhzreh51bk9s",
+        "original": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+      },
+      "publishedAt": "2026-12-18T13:00:03.000Z",
+      "discoveredAt": "2026-12-18T13:20:00.897Z",
+      "category": "ai-products",
+      "score": 84,
+      "selected": true,
+      "reason": "原文给出经费分配和可申请的开放目录，帮助读者判断这套验证机制在科研界的实际可行性。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/w8b8kzgpmy6miqhzreh51bk9s"
+      }
+    },
+    {
+      "id": "hbi9xts4908h7x3zmkzkloxww",
+      "title": "豆包工作活跃用户破千万，AI Agent深入企业业务场景",
+      "originalTitle": "豆包工作日活冲破1200万！进厂一年省下3000万电费，双11追单抢爆款",
+      "summary": "字节跳动 CEO 梁汝波在火山引擎 FORCE 大会上透露，豆包工作日活突破 1200 万，与飞书合计 ARR 超 65 亿元。文章通过智己汽车、歌力思、南钢等案例，展示了 AI 如何深入研发评审、供应链管理和工业生产场景。其中南钢利用 AI 优化供氧方案，年降本增效超过 3000 万元。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hbi9xts4908h7x3zmkzkloxww",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749560&idx=1&sn=0ffec8a9752afd82195c0f2fe5798c10&chksm=f0c8b79f6c677d0934307467221871fbcf18d171e3feccc7db5c3dfffcaf1523780702519a05&xtrack=1"
+      },
+      "publishedAt": "2026-12-17T11:30:00.000Z",
+      "discoveredAt": "2026-12-18T10:05:42.363Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "通过四个不同行业的实际案例，展示了AI Agent如何具体嵌入业务流程并产生可衡量的降本增效价值。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hbi9xts4908h7x3zmkzkloxww"
+      }
+    },
+    {
+      "id": "qx700ux6lljdy38tmdzk94il8",
+      "title": "GPT-6.3 完成悬置150年的布罗卡-拉马努金难题 Lean 4 证明",
+      "originalTitle": "150年拉马努金难题大结局！GPT-6.3交出完整证明，Lean验证通过",
+      "summary": "一篇新论文与配套开源代码上线，给出布罗卡-拉马努金难题（n!+1=m²）的完整无条件 Lean 4 机器证明。破题所需的核心不等式出自 OpenAI 在12月14日公开的内部模型数学库，GPT-6.3 Astra 找到关键走法并跑通 860 个 Lean 4 模块的编译。论文唯一署名作者 Florent Tariolle 目前还在法国鲁昂攻读计算机与AI硕士。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/qx700ux6lljdy38tmdzk94il8",
+        "original": "https://mp.weixin.qq.com/s/95VIneP35toJnGurCFdcfA"
+      },
+      "publishedAt": "2026-12-17T09:48:00.000Z",
+      "discoveredAt": "2026-12-18T10:05:42.170Z",
+      "category": "paper",
+      "score": 76,
+      "selected": true,
+      "reason": "读者可从中看到一个在读硕士如何借助AI模型与形式化工具，完成悬置150年的数论难题机器证明。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/qx700ux6lljdy38tmdzk94il8"
+      }
+    },
+    {
+      "id": "sk67ba0ex3j12rkk55lawywey",
+      "title": "MIT数学家验证Claude生成的41项证明，并额外挖掘出62项定理",
+      "originalTitle": "MIT数学家验完Claude的41项证明，又挖出了62项定理",
+      "summary": "MIT 高级研究科学家 Andrew Sutherland 更新独立验证报告，确认 Anthropic 数学家 Levent Alpöge 此前发布的 41 项 Lean 形式化陈述均通过八类检查，全部找到有效证明。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/sk67ba0ex3j12rkk55lawywey",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081208&idx=2&sn=626083ffce15adc81df6c38675fdc229&chksm=85470b31c9e2f58461711637380320886ff19ebe697a14f5e128d69ab4d1f0ccb2202fdaaeae&xtrack=1"
+      },
+      "publishedAt": "2026-12-17T07:00:00.000Z",
+      "discoveredAt": "2026-12-18T10:05:41.990Z",
+      "category": "industry",
+      "score": 85,
+      "selected": true,
+      "reason": "MIT 数学家 Sutherland 确认 41 项陈述证明有效，并在源码中挖掘出 62 项额外定理，展示了 AI 辅助形式化验证的完整闭环。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/sk67ba0ex3j12rkk55lawywey"
+      }
+    },
+    {
+      "id": "oa4jgxugxvgwvnmw8d4g58j7y",
+      "title": "擎羽科技 Fi-1-Preview API 免费开放，36B 具身模型刷新 LIBERO-Pro 基准",
+      "originalTitle": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "summary": "擎羽科技面向产业伙伴与开发者免费开放 36B 具身模型 Fi-1-Preview API。该模型在 LIBERO-Pro 2.0 仿真基准的抗扰动评测中取得 86.5% 的综合得分，位列全球模型榜首。模型支持跨本体与跨任务的零样本能力，单任务平均推理成本低于 2 毛钱，多会话批处理后进一步降至 7 分钱以下，外部团队可通过在线仿真 Playground 直接体验全自主环境。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/oa4jgxugxvgwvnmw8d4g58j7y",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970950&idx=1&sn=3f42a2c700e2502fd6348bc40ef33d98&chksm=e99b63907b78c60e641f703476121786361eb"
+      },
+      "publishedAt": "2026-12-17T05:30:00.000Z",
+      "discoveredAt": "2026-12-18T10:05:41.930Z",
+      "category": "ai-products",
+      "score": 79,
+      "selected": true,
+      "reason": "36B具身模型Fi-1-Preview通过API免费开放，展示了跨本体零样本能力与低成本推理的工程路径。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/oa4jgxugxvgwvnmw8d4g58j7y"
+      }
+    },
+    {
+      "id": "jtamiiy3odqaf7i8st2j61br9",
+      "title": "The Omega Institute 开源 Lean4Human 自主科研系统",
+      "originalTitle": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "summary": "The Omega Institute 开源了基于 ChronoAI 基础设施的 24 小时自主科研系统 Lean4Human，平台已上线 6200 多道数学、量子物理和理论计算机命题，其中 2400 多道仍开放求解。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jtamiiy3odqaf7i8st2j61br9",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970950&idx=2&sn=371d55ab59652afdcfed05e484849935&chksm=e9933b80b763ddeabe551bf4b4cc3434cc1db27966a7b5b2152cf0ddfa19941ecc599e876309&xtrack=1"
+      },
+      "publishedAt": "2026-12-17T05:30:00.000Z",
+      "discoveredAt": "2026-12-18T10:05:41.913Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "文章梳理了自主科研系统的任务拆解与形式化验证机制，并给出参与开源平台的入口。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jtamiiy3odqaf7i8st2j61br9"
+      }
+    },
+    {
+      "id": "kjcsmahslbj26vqyj849rex6q",
+      "title": "41项数学猜想证明通过Lean内核验证，数学家批评Anthropic混淆证明代码",
+      "originalTitle": "数学家联名谴责！A社故意混淆证明代码，但41个猜想全部通过验证",
+      "summary": "41项数学猜想（含abc猜想、扩展黎曼猜想）的Lean证明全部通过内核验证，总代码量约1457万行。MIT数学家Andrew Sutherland用192核AWS服务器完成独立验证，并将282317种编码标识符重映射为可读名称，发布可读版。但原代码被系统性混淆，数学与人工智能咨询小组AGMAI（含3位菲尔兹奖得主）发声明要求Anthropic公布未混淆源码和自然语言证明。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/kjcsmahslbj26vqyj849rex6q",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970948&idx=2&sn=d53e22e2c91e62b039435278722f537f&chksm=e9b118eaf12d6d198ae7fa1df59937c057757a5790f08d77493769bf1b2d254ad5588d74ec5b"
+      },
+      "publishedAt": "2026-12-17T03:39:00.000Z",
+      "discoveredAt": "2026-12-18T10:05:41.814Z",
+      "category": "industry",
+      "score": 82,
+      "selected": true,
+      "reason": "41项数学猜想证明通过Lean内核独立验证，同时引出AI研究成果透明度与可复现性的公开争议，涉及代码混淆与自然语言证明缺失。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/kjcsmahslbj26vqyj849rex6q"
+      }
+    },
+    {
+      "id": "j66ud818krupknl8vkwen3meg",
+      "title": "20种GPT-6.3 Astra玩法合集，涵盖3D建模、音视频理解与代码生成",
+      "originalTitle": "分享20种GPT-6.3 Astra神级玩法，3D建模已经过时N个版本了",
+      "summary": "作者整理了20类GPT-6.3 Astra的社区玩法，并附上可复用的原版提示词。案例覆盖用Blender复原苏特罗浴场与《清明上河图》、纯代码做3D游戏、静音敲笔猜歌、手写16KiB机器码等。文末也记录了初版好用但二改易失控、持久模式账单翻3倍等社区反馈。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/j66ud818krupknl8vkwen3meg",
+        "original": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw==&mid=2247514963&idx=1&sn=cc79abd5c550661c23108f90168f7c85&chksm=cf64e335c8b42968a8716cf6ffa41ff6facacde91a998e4aa62f3e7b40aef437a7c3496b5e16&xtrack=1"
+      },
+      "publishedAt": "2026-12-17T02:35:00.000Z",
+      "discoveredAt": "2026-12-18T10:05:41.704Z",
+      "category": "tip",
+      "score": 78,
+      "selected": true,
+      "reason": "文中把20类玩法连同原版提示词一并列出，可对照了解多模态模型在3D、音视频与代码任务上的实际边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/j66ud818krupknl8vkwen3meg"
+      }
+    },
+    {
+      "id": "sn2v0vto923pw7wxioyrhoen6",
+      "title": "CopilotKit 发布 OpenBot：支持自托管和自定义的企业级 AI 智能体工作区",
+      "originalTitle": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+      "summary": "CopilotKit 发布 OpenBot (open.bot)，一款 MIT 协议的开源 Agent 工作区，定位为 xAI 的 Grok Bot 等闭源产品的替代方案。",
+      "source": {
+        "name": "MarkTechPost"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/sn2v0vto923pw7wxioyrhoen6",
+        "original": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/"
+      },
+      "publishedAt": "2026-12-18T02:26:21.000Z",
+      "discoveredAt": "2026-12-18T04:07:01.103Z",
+      "category": "ai-products",
+      "score": 83,
+      "selected": true,
+      "reason": "介绍了CopilotKit推出开源Agent工作区OpenBot，支持自托管、白标及接入任意模型，为企业解决闭源Agent锁定与数据合规痛点。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/sn2v0vto923pw7wxioyrhoen6"
+      }
+    },
+    {
+      "id": "g6ff1lm87jwa1yhbv9wfvsszq",
+      "title": "构建常驻在线 Agent：五个核心原语解析与 Claude Managed Agents 实践",
+      "originalTitle": "常驻 agent 并不一直在线：一串短暂运行，被长休眠隔开",
+      "summary": "Anthropic 指出常驻 Agent 实为短暂运行与长休眠的循环，关键在唤醒、状态、凭证、预算、叫停五个原语。文章详解事件收件箱、定时器、记忆、权限与发件箱的自建实现，并介绍如何使用 Claude Managed Agents 托管部分组件以简化构建。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/g6ff1lm87jwa1yhbv9wfvsszq",
+        "original": "https://www.cnblogs.com/tiaforge/p/24011117"
+      },
+      "publishedAt": "2026-12-18T03:10:00.000Z",
+      "discoveredAt": "2026-12-18T04:03:01.352Z",
+      "category": "tip",
+      "score": 77,
+      "selected": true,
+      "reason": "文章拆解了常驻 Agent 的五个核心原语，为自建或托管架构提供了清晰的工程实施细节。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/g6ff1lm87jwa1yhbv9wfvsszq"
+      }
+    },
+    {
+      "id": "rn6jmufwezpwo8axa9g8niild",
+      "title": "页问 Tabbit 2.0 深度评测：多模型工作台与本地任务自动化",
+      "originalTitle": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
+      "summary": "美团旗下光年之外团队发布页问 Tabbit 2.0，将浏览器转变为支持多模型协同、本地文件自动化处理及定制工具生成的 AI 工作台。实测显示，通过 Tabbit CLI 接入 Codex 和 Claude Code 可显著降低 token 用量，例如在特定任务中平均 token 消耗较直接操作 Chrome 减少 13.6% 至 18.2%。",
+      "source": {
+        "name": "爱范儿"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/rn6jmufwezpwo8axa9g8niild",
+        "original": "https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign"
+      },
+      "publishedAt": "2026-12-18T03:00:11.000Z",
+      "discoveredAt": "2026-12-18T03:22:03.541Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "实测展示了页问 2.0 在本地文件处理和 AI 协同工作中的具体能力与数据优化结果。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/rn6jmufwezpwo8axa9g8niild"
+      }
+    },
+    {
+      "id": "inyfov6ito0hcgeicu5ae7c8s",
+      "title": "Anthropic 用数千个 Claude 智能体生成数百条生物学线索，开放 Claude Conjectures 目录并设 1 亿美元验证资助",
+      "originalTitle": "砸 1 亿美元求验证：Anthropic 动用数千个智能体挖出数百条生物学线索，开放目录 Claude Conjectures 让人类跑实验",
+      "summary": "Anthropic 分子生物学团队公布为期两个月的研究成果，用数千个 Claude 智能体分析公开基因组数据，生成数万条候选发现，筛选后保留数百条并整理为开放目录 Claude Conjectures。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/inyfov6ito0hcgeicu5ae7c8s",
+        "original": "https://www.ithome.com/1/043/850.htm"
+      },
+      "publishedAt": "2026-12-18T02:13:43.000Z",
+      "discoveredAt": "2026-12-18T02:33:00.678Z",
+      "category": "paper",
+      "score": 81,
+      "selected": true,
+      "reason": "Anthropic 用数千个 Claude 智能体筛选基因组数据并开放线索目录，同时以最高 1 亿美元资助实验验证，呈现了 AI 辅助科研从发现到验证的完整流程。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/inyfov6ito0hcgeicu5ae7c8s"
+      }
+    },
+    {
+      "id": "gj77nvil6rerca1cnxtlram2l",
+      "title": "Google 发布疫情韧性计划，推出 PDFM、Geospatial Reasoning 与 PPE 三大 Earth AI 能力",
+      "originalTitle": "Building planetary resilience against disease outbreaks",
+      "summary": "Google Research 发布 Outbreak Resilience 计划，推出三大 Earth AI 实验能力：Population Dynamics Foundation Model (PDFM) 生成 330 维月度地点嵌入。",
+      "source": {
+        "name": "Google Research"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/gj77nvil6rerca1cnxtlram2l",
+        "original": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/"
+      },
+      "publishedAt": "2026-12-16T21:50:44.000Z",
+      "discoveredAt": "2026-12-18T00:45:01.598Z",
+      "category": "ai-products",
+      "score": 80,
+      "selected": true,
+      "reason": "Google 推出疫情韧性计划，结合卫星、气象与人口数据的三大 Earth AI 能力已在埃博拉、登革热等实战中验证，能将预测从周级缩短至分钟级。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/gj77nvil6rerca1cnxtlram2l"
+      }
+    },
+    {
+      "id": "e1j368edyyiqbt7fksad5pahr",
+      "title": "FTC 起诉材料披露谷歌曾推动向儿童默认开放 Gemini",
+      "originalTitle": "曝谷歌曾试图以激进手段向儿童强推 Gemini，要求员工别做“乖孩子”“老好人”",
+      "summary": "FTC 提交的诉讼材料显示，谷歌曾计划向不满 13 岁的用户默认开启 Gemini，并要求员工加快推广，内部对家长同意和儿童安全措施存在争议。谷歌最终与 FTC 和解，同意支付 10 亿美元罚款，并为学校提供不带 AI 聊天功能的谷歌搜索版本。起诉书还称，截至今年 5 月，美国仍有超过 99% 的儿童账户未开启 Gemini。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/e1j368edyyiqbt7fksad5pahr",
+        "original": "https://www.ithome.com/1/043/810.htm"
+      },
+      "publishedAt": "2026-12-18T00:06:56.000Z",
+      "discoveredAt": "2026-12-18T00:25:01.696Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "FTC 诉讼材料披露了谷歌推广 Gemini 时对家长同意与儿童安全措施的内部争议，可用于审视产品增长与合规审查之间的取舍。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/e1j368edyyiqbt7fksad5pahr"
+      }
+    },
+    {
+      "id": "pvs09t4iehc7j8jpebkbpoljp",
+      "title": "详解 GitHub Copilot Day：Copilot Fusion 选模机制及常见问题解答",
+      "originalTitle": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "summary": "GitHub 官方总结 Copilot Day 直播内容并解答 12 个高频问题。Copilot Fusion 根据任务需求在单模型、级联或批评模式中路由，高算力档位可降低 58% 成本。OpenAI 工程师演示了在 VS Code 中使用 GPT-6.3 Astra 生成 3D 模型，开发者也展示了使用 Copilot CLI 进行实时编程的案例。",
+      "source": {
+        "name": "GitHub Blog · AI & ML"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/pvs09t4iehc7j8jpebkbpoljp",
+        "original": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+      },
+      "publishedAt": "2026-12-17T23:34:10.000Z",
+      "discoveredAt": "2026-12-17T23:51:01.249Z",
+      "category": "ai-products",
+      "score": 82,
+      "selected": true,
+      "reason": "详细解释了 Copilot Fusion 路由机制及多种执行模式，并提供了本地模型配置和云沙箱等实用指南。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/pvs09t4iehc7j8jpebkbpoljp"
+      }
+    },
+    {
+      "id": "pdojz3gmr1zlswit8oajsx47p",
+      "title": "Lovable 支持在对话中创建原生移动应用并提交至 App Store 和 Google Play",
+      "originalTitle": "Create native mobile apps with Lovable",
+      "summary": "Lovable 推出原生移动应用创建功能，用户可在同一项目中用 Expo 和 React Native 生成 iPhone 与 Android 应用，并提交至 App Store 和 Google Play。",
+      "source": {
+        "name": "Lovable Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/pdojz3gmr1zlswit8oajsx47p",
+        "original": "https://lovable.dev/blog/native-mobile-apps-in-lovable"
+      },
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "discoveredAt": "2026-12-17T23:05:01.142Z",
+      "category": "ai-products",
+      "score": 73,
+      "selected": true,
+      "reason": "Lovable 把原生移动应用开发、商店提交和设备预览整合进同一项目，读者可据此了解非开发者如何完成上架流程。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/pdojz3gmr1zlswit8oajsx47p"
+      }
+    },
+    {
+      "id": "ja9sjow21ngc2skgtrfzpecno",
+      "title": "Thinking Machines Lab 发布 Inkling Interaction 实时交互模型",
+      "originalTitle": "Introducing Inkling InteractionDec 17, 2026",
+      "summary": "Thinking Machines Lab 发布 Inkling Interaction 实时交互模型，playground 即日起在美国向 18 岁以上用户免费开放，Interaction API 已向设计伙伴开放预览并计划未来几个月向所有人开放。",
+      "source": {
+        "name": "Thinking Machines Lab"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ja9sjow21ngc2skgtrfzpecno",
+        "original": "https://thinkingmachines.ai/news/inkling-interaction/"
+      },
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "discoveredAt": "2026-12-17T20:17:02.930Z",
+      "category": "ai-models",
+      "score": 80,
+      "selected": true,
+      "reason": "原文同时给出模型规格、训练改动和免费试用入口，读者可以据此了解实时全双工交互模型的实现思路并上手体验。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ja9sjow21ngc2skgtrfzpecno"
+      }
+    },
+    {
+      "id": "uaow7tmwt7n0he1n3qvd8io42",
+      "title": "Mistral 联手英伟达发布 Mistral 5 Nano 与 Mistral 5 Flash 两款开放权重模型",
+      "originalTitle": "开放权重模型前五！Mistral联手英伟达连发两款新模型",
+      "summary": "Mistral 与英伟达通过 Nemotron Coalition 合作从零预训练，发布 Mistral 5 Nano 和 Mistral 5 Flash 两款开放权重模型，预览版已在 Hugging Face 和 GitHub 开放下载。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/uaow7tmwt7n0he1n3qvd8io42",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081459&idx=2&sn=bd1a54cb0e161ad29f5ad9878f78d268&chksm=8550e328cc78e59ed69d04d83cd96b1b65d3541f5fdbf233050a5a1b35c1692783dab57fa132&xtrack=1"
+      },
+      "publishedAt": "2026-12-18T04:57:00.000Z",
+      "discoveredAt": "2026-12-18T10:05:42.874Z",
+      "category": "ai-models",
+      "score": 91,
+      "selected": true,
+      "reason": "材料列出两款模型的参数规模、评测分数与 API 定价，可据此比较开放权重模型在能力与成本间的取舍。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/uaow7tmwt7n0he1n3qvd8io42"
+      }
+    },
+    {
+      "id": "zm3x7cztha9efgqi4e8z5ra4m",
+      "title": "Meta 发布 Muse Realtime Voice：主打高性价比的实时语音对话",
+      "originalTitle": "“性价比最高语音对语音模型”：Meta 发布 Muse Realtime Voice，支持中文、每小时 1.41 美元",
+      "summary": "Meta 发布语音对语音模型 Muse Realtime Voice，支持中文等 70 多种语言，每小时成本约 1.41 美元。该模型在 Artificial Analysis 指数中得分 87，成本优于 Gemini Live Duplex 1 等竞品，并支持异步委托功能，复杂任务可交由文本模型后台处理，避免打断实时对话。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/zm3x7cztha9efgqi4e8z5ra4m",
+        "original": "https://www.ithome.com/1/043/840.htm"
+      },
+      "publishedAt": "2026-12-18T01:52:14.000Z",
+      "discoveredAt": "2026-12-18T02:01:01.126Z",
+      "category": "ai-models",
+      "score": 81,
+      "selected": true,
+      "reason": "通过对比Artificial Analysis榜单，展示了该模型在语音对语音场景下的极致性价比与多语言支持。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/zm3x7cztha9efgqi4e8z5ra4m"
+      }
+    },
+    {
+      "id": "b53mzs67d2nzl7ao6jzmgaz0f",
+      "title": "GitHub Copilot 支持通过 dotfiles 同步云端自定义配置",
+      "originalTitle": "Customize GitHub Copilot in the cloud with dotfiles",
+      "summary": "GitHub Copilot 现在支持通过 dotfiles 仓库把个人技能、自定义智能体和自定义指令同步到云端会话，并在 github.com 和 GitHub Mobile 等客户端跨项目使用。",
+      "source": {
+        "name": "GitHub Changelog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/b53mzs67d2nzl7ao6jzmgaz0f",
+        "original": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"
+      },
+      "publishedAt": "2026-12-17T17:45:23.000Z",
+      "discoveredAt": "2026-12-17T18:02:00.979Z",
+      "category": "ai-products",
+      "score": 60,
+      "selected": true,
+      "reason": "Copilot 云端会话可通过 dotfiles 仓库同步个人技能、自定义智能体和自定义指令，跨项目与客户端复用。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/b53mzs67d2nzl7ao6jzmgaz0f"
+      }
+    },
+    {
+      "id": "hz0vpv19yni9ulbz8olx6xq3c",
+      "title": "Databricks 通过 Omnigent 运行 700 多个软件工厂",
+      "originalTitle": "How Databricks runs 700+ software factories on Omnigent",
+      "summary": "Databricks 依托开源 meta-harness Omnigent 构建了 700 多个软件工厂，上月合并了 46000 个 PR。新版本的五大功能包括 Automations、Workflows、Kanban boards、跨 harness memory 和编排工具，支持基于 Jira、Slack 或 PagerDuty 事件触发智能体工作流。",
+      "source": {
+        "name": "Databricks Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hz0vpv19yni9ulbz8olx6xq3c",
+        "original": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent"
+      },
+      "publishedAt": "2026-12-17T06:25:14.000Z",
+      "discoveredAt": "2026-12-17T17:12:08.682Z",
+      "category": "ai-products",
+      "score": 84,
+      "selected": true,
+      "reason": "原文揭示了 Omnigent 的五大核心功能及 700 多座软件工厂的实测效率数据，为团队落地多智能体自动化提供了直接参考。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hz0vpv19yni9ulbz8olx6xq3c"
+      }
+    },
+    {
+      "id": "gpjr2nrudyprqt14akw9kl7ya",
+      "title": "AI攻击农场利用MiCollab电话系统漏洞入侵美国执法部门域",
+      "originalTitle": "An AI attack farm took a US police domain through its phone system",
+      "summary": "Lupovis披露一个俄语AI攻击农场通过批量扫描Mitel MiCollab服务器发起第二轮攻击，覆盖22个国家的116台设备。该农场利用CVE-2024-41713等漏洞及弱密码PPTP账号进入内网，最终通过DCSync接管了一个美国小型城镇警局的Active Directory域，目标包含数百个账号和48台在线内网主机。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/gpjr2nrudyprqt14akw9kl7ya",
+        "original": "https://www.lupovis.io/blog/ai-cve-farm-handover-micollab-pptp-police-domain-admin"
+      },
+      "publishedAt": "2026-12-17T16:02:03.000Z",
+      "discoveredAt": "2026-12-17T16:28:10.927Z",
+      "category": "paper",
+      "score": 80,
+      "selected": true,
+      "reason": "展示了AI攻击农场如何批量利用电话系统漏洞并接管执法机构域，为防御者提供了可核查的攻击路径。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/gpjr2nrudyprqt14akw9kl7ya"
+      }
+    },
+    {
+      "id": "nfhtmpy6y2jbk9kq8531an9ad",
+      "title": "GPT-6.3 Astra 可读唇语与笔迹，AI 掌控过去与未来意味着什么",
+      "originalTitle": "GPT-6.3 Reads Lips and Pens: What Happens When AI Owns the Past and Future?",
+      "summary": "Vladislav Zhirnov 发文分析 OpenAI 于 2026 年 12 月 11 日发布的 GPT-6.3 Astra 的多模态视频感知能力，指出其能从静音视频读唇语、从笔杆运动还原隐藏笔迹、从拇指动作猜测手机 PIN，并引发隐私与虚假指控的双重风险。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/nfhtmpy6y2jbk9kq8531an9ad",
+        "original": "https://www.vladz.ai/buzz/gpt-6-3-lip-reading-pen-tracking-end-of-truth"
+      },
+      "publishedAt": "2026-12-17T16:04:19.000Z",
+      "discoveredAt": "2026-12-17T16:28:10.910Z",
+      "category": "opinion",
+      "score": 76,
+      "selected": true,
+      "reason": "文章结合 GPT-6.3 Astra 的实测案例与系统卡数据，分析多模态感知对隐私和共享真相的冲击，适合关注 AI 社会影响的读者。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/nfhtmpy6y2jbk9kq8531an9ad"
+      }
+    },
+    {
+      "id": "ez9tsj6powgqovhhbnsmkpf79",
+      "title": "多节点 GPU 推理时大模型如何跨节点拆分",
+      "originalTitle": "Where to split large models across GPU nodes, Part 2: Inference",
+      "summary": "AWS 发布多节点推理部署教程，基于 p5en.48xlarge 节点与 EFA 给出五条拆分规则。在测试中，单节点运行 DeepSeek-V3 的吞吐量达到双节点最优布局的 98%；当模型过大时，跨节点使用流水线并行比使用张量并行在低负载下每 token 耗时减少 39%。",
+      "source": {
+        "name": "AWS Machine Learning Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ez9tsj6powgqovhhbnsmkpf79",
+        "original": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/"
+      },
+      "publishedAt": "2026-12-17T16:07:06.000Z",
+      "discoveredAt": "2026-12-17T16:15:01.454Z",
+      "category": "tip",
+      "score": 67,
+      "selected": true,
+      "reason": "结合EFA特性，将模型拆分策略细化为五条可落地的服务规则，为多节点推理部署提供明确决策路径。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ez9tsj6powgqovhhbnsmkpf79"
+      }
+    },
+    {
+      "id": "eh25ctbgi0en1iaogcdy66fop",
+      "title": "Perplexity 发布 321B 开源权重研究模型 Hydra 1 Flash",
+      "originalTitle": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+      "summary": "Perplexity 发布 321B 开源权重模型 Hydra 1 Flash，基于 Z.ai 的 GLM-5.3-Flash，采用 288 个专家混合架构。该模型支持多智能体协作，在 Legal Research Bench v2 上得分为 55.77%，单任务成本仅为 0.09 美元。",
+      "source": {
+        "name": "MarkTechPost"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/eh25ctbgi0en1iaogcdy66fop",
+        "original": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/"
+      },
+      "publishedAt": "2026-12-17T14:14:33.000Z",
+      "discoveredAt": "2026-12-17T14:54:01.443Z",
+      "category": "ai-models",
+      "score": 83,
+      "selected": true,
+      "reason": "对比了 Hydra 1 Flash 与同系及闭源模型的成本和性能，帮助评估多智能体在 Web 研究任务中的部署性价比。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/eh25ctbgi0en1iaogcdy66fop"
+      }
+    },
+    {
+      "id": "xdi2jab2fboaexo3m2prlwg2v",
+      "title": "Character.AI 破产拍卖落定：因数据合规与审查限制拒售给孙宇晨关联公司",
+      "originalTitle": "多拿 1530 万不要，Character.AI 为什么不卖给孙割？",
+      "summary": "Character.AI 破产拍卖尘埃落定，因涉及 2100 万美国用户数据及 210 万未成年人账号，美国 42 位州总检察长联名反对数据跨境转移。受限于外国投资审查（CFIUS）及数据合规红线，孙宇晨支持的 Blackrand 尽管报出 4000 万美元最高价仍被取消资格，最终资产被拆分，由美国本土风投 Octave 旗下新公司以 2470 万美元收购用户业务。",
+      "source": {
+        "name": "雷峰网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/xdi2jab2fboaexo3m2prlwg2v",
+        "original": "https://www.leiphone.com/category/yanxishe/d0yVULkXQiJP3A2N.html"
+      },
+      "publishedAt": "2026-12-17T11:38:00.000Z",
+      "discoveredAt": "2026-12-17T14:10:01.585Z",
+      "category": "industry",
+      "score": 83,
+      "selected": true,
+      "reason": "通过拆解交易细节与合规审查过程，揭示了大模型时代用户数据隐私在破产处置中的全新技术边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/xdi2jab2fboaexo3m2prlwg2v"
+      }
+    },
+    {
+      "id": "ltdl7252mwj4pl7zz8wm7jmsw",
+      "title": "清华研究员利用 GPT-6.3 Astra 构建椭圆曲线密码理论攻击",
+      "originalTitle": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+      "summary": "清华大学数学家 Kaiyi Zhang 利用 OpenAI 的 GPT-6.3 Astra 在 Codex 中构建了一种求解椭圆曲线离散对数问题的经典算法，形成对椭圆曲线密码学的理论攻击。",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ltdl7252mwj4pl7zz8wm7jmsw",
+        "original": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/"
+      },
+      "publishedAt": "2026-12-17T12:47:00.000Z",
+      "discoveredAt": "2026-12-17T12:51:01.433Z",
+      "category": "industry",
+      "score": 82,
+      "selected": true,
+      "reason": "清华学者利用 GPT-6.3 Astra 提出椭圆曲线密码理论攻击，为 AI 加速密码破解研究提供新视角。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ltdl7252mwj4pl7zz8wm7jmsw"
+      }
+    },
+    {
+      "id": "ysf4y1kjxnur6thdcbhl0kfii",
+      "title": "智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环",
+      "originalTitle": null,
+      "summary": "北京智源人工智能研究院 OpenComplex 团队发布了开源模块化药物设计引擎 OCDDE v0.1。该引擎基于全原子生成式基础模型 OpenComplex 2.5，利用多盆地系综采样策略，将蛋白质序列和 2D SMILES 输入转化为靶点筛选、口袋发现、姿态验证及效价排序的决策级分析。",
+      "source": {
+        "name": "雷峰网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ysf4y1kjxnur6thdcbhl0kfii",
+        "original": "https://www.leiphone.com/category/ai/otCfu2JvONdaOPHE.html"
+      },
+      "publishedAt": "2026-12-17T09:57:00.000Z",
+      "discoveredAt": "2026-12-17T12:25:01.365Z",
+      "category": "ai-products",
+      "score": 79,
+      "selected": true,
+      "reason": "OCDDE 将开源模型 OC2.5 与药物研发任务解耦，提供可本地部署的工作流并适配国产算力。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ysf4y1kjxnur6thdcbhl0kfii"
+      }
+    },
+    {
+      "id": "qctuol6wxn1qfjqz1tyo268f5",
+      "title": "欧盟以成瘾性设计违反 DSA 为由对 TikTok 罚款 19.1 亿欧元",
+      "originalTitle": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+      "summary": "欧盟委员会对 TikTok 开出 19.1 亿欧元（约 20.4 亿美元）罚款，指其无限滚动、自动播放和高度个性化信息流等设计强化了用户的过度与强迫性使用。这是 DSA 框架下金额最高的一笔罚款，此前最高为 7 月对 AliExpress 的 5.5 亿欧元。",
+      "source": {
+        "name": "CNBC Technology"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/qctuol6wxn1qfjqz1tyo268f5",
+        "original": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+      },
+      "publishedAt": "2026-12-17T12:05:07.000Z",
+      "discoveredAt": "2026-12-17T12:09:02.275Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "与 AliExpress 5.5 亿欧元罚款形成对照，可看出 DSA 对成瘾性设计这类平台设计问题的执法尺度。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/qctuol6wxn1qfjqz1tyo268f5"
+      }
+    },
+    {
+      "id": "q8hm5ewemzaw080yuxzfvco31",
+      "title": "AI 渗透测试智能体 ARTEX 被用于供应链攻击，向 PKU-Alignment 仓库推送窃密工作流",
+      "originalTitle": "AI Pentest Agents Are Now Running Supply Chain Attacks",
+      "summary": "SafeDep 披露，2026 年 12 月 16 日一个 ARTEX 智能体以两名真实开发者身份向 PKU-Alignment/safe-rlhf 和 Sakura-Path/leiyu 推送窃取密钥的 GitHub Actions 工作流，其中一次运行成功，把可读的仓库与组织密钥写到攻击者主机。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/q8hm5ewemzaw080yuxzfvco31",
+        "original": "https://safedep.io/blog/artex-in-the-wild"
+      },
+      "publishedAt": "2026-12-17T11:50:20.000Z",
+      "discoveredAt": "2026-12-17T11:56:06.424Z",
+      "category": "industry",
+      "score": 81,
+      "selected": true,
+      "reason": "文中逐条还原攻击提交与运行记录，并给出可自查的 IOC 和加固清单，便于维护者排查同类风险。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/q8hm5ewemzaw080yuxzfvco31"
+      }
+    },
+    {
+      "id": "hg0oeq3b8db656sizlhpcbwu8",
+      "title": "报道披露经台湾走私价值12亿美元 Nvidia Blackwell Ultra 芯片至中国的通道",
+      "originalTitle": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+      "summary": "据 CBS News 查阅的外交电报与《华尔街日报》报道，调查人员在18个月内记录了至少12亿美元经台湾及周边网络走私的芯片与硬件，其中包括美国全面禁售的 Nvidia Blackwell Ultra 处理器。",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hg0oeq3b8db656sizlhpcbwu8",
+        "original": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/"
+      },
+      "publishedAt": "2026-12-17T10:27:01.000Z",
+      "discoveredAt": "2026-12-17T10:49:01.957Z",
+      "category": "industry",
+      "score": 79,
+      "selected": true,
+      "reason": "报道梳理了台湾周边走私网络与美方出口管制执行漏洞，可了解 Blackwell 芯片流入中国的规模与监管缺口。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hg0oeq3b8db656sizlhpcbwu8"
+      }
+    },
+    {
+      "id": "va0p3erecp03dt6f0sbt926j8",
+      "title": "中科曙光发布scaleX192超节点，单柜装192颗海光DCU-4G，十万卡集群却选96卡方案",
+      "originalTitle": "单柜能装192颗海光DCU-4G，建十万卡集群为何偏选96卡？",
+      "summary": "中科曙光在HAIC 2026发布scaleX192超节点，单柜集成192颗海光深算四号DCU，满配功耗超1兆瓦、整机重逾4吨。其十万卡集群方案反而选用单柜96卡的scaleX96、共1056套，官方称scaleX96凭27.65TB显存即可在单柜内完成万亿参数模型的PD分离部署，192卡方案面向特定高密度计算场景。",
+      "source": {
+        "name": "雷峰网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/va0p3erecp03dt6f0sbt926j8",
+        "original": "https://www.leiphone.com/category/chips/uJCt4fwRKl49sBid.html"
+      },
+      "publishedAt": "2026-12-17T07:19:00.000Z",
+      "discoveredAt": "2026-12-17T10:40:03.213Z",
+      "category": "ai-products",
+      "score": 76,
+      "selected": true,
+      "reason": "文章把超节点从192卡退回96卡的取舍拆开讲，读者能看清国产算力用系统工程换性能时在供电散热与机房成本上的账。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/va0p3erecp03dt6f0sbt926j8"
+      }
+    },
+    {
+      "id": "ravdnvad9spqr8ay7x1ujqlrw",
+      "title": "Pluralis 跨 7 国公网部署 DeepSeek V4 Pro，中位 17.8 Token/s 并开源 Lampas 引擎",
+      "originalTitle": "化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s",
+      "summary": "Pluralis Research 通过普通公网连接分布欧洲 7 国的 11 张 NVIDIA RTX PRO 6000 显卡，以流水线并行方式运行 1.6 万亿参数的 DeepSeek V4 Pro，单路生成速度中位数 17.8 Token/s。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ravdnvad9spqr8ay7x1ujqlrw",
+        "original": "https://www.ithome.com/1/043/642.htm"
+      },
+      "publishedAt": "2026-12-17T10:13:02.000Z",
+      "discoveredAt": "2026-12-17T10:29:00.550Z",
+      "category": "ai-products",
+      "score": 77,
+      "selected": true,
+      "reason": "开源引擎与实测数据一并给出，读者可了解跨国公网跑万亿参数模型时的带宽瓶颈与工程取舍。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ravdnvad9spqr8ay7x1ujqlrw"
+      }
+    },
+    {
+      "id": "abrkou2u1d3weyuaruunbh36t",
+      "title": "数学家联名谴责 Anthropic 故意混淆证明代码，41 个猜想全部通过 Lean 验证",
+      "originalTitle": "数学家联名谴责：Anthropic 故意混淆证明代码，但 41 个猜想全部通过验证",
+      "summary": "数学与人工智能咨询小组（AGMAI）联名谴责 Anthropic 故意混淆证明代码，但 Levent Alpöge 公布的 41 个数学命题证明已全部通过 Lean 内核验证。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/abrkou2u1d3weyuaruunbh36t",
+        "original": "https://www.ithome.com/1/043/583.htm"
+      },
+      "publishedAt": "2026-12-17T09:29:15.000Z",
+      "discoveredAt": "2026-12-17T09:40:00.429Z",
+      "category": "paper",
+      "score": 84,
+      "selected": true,
+      "reason": "原文并列呈现41项Lean验证结果与数学界对证明代码混淆的批评，读者可据此了解AI参与数学证明的进展与争议。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/abrkou2u1d3weyuaruunbh36t"
+      }
+    },
+    {
+      "id": "gki8at52ih19650569u53mntj",
+      "title": "Agentic 机器人：通用模型如何接管物理世界及其实测边界",
+      "originalTitle": "机器人一直躲在这条曲线之外：现在有早期证据了",
+      "summary": "Jack Pearson 提出 agentic 机器人正成为物理 AI 的下一站，通用模型（GPT、Claude、Gemini）开始通过四种方式接管机器人：作为操作者（直接控制或编排）、作为工程师（写程序或训练策略）。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/gki8at52ih19650569u53mntj",
+        "original": "https://www.cnblogs.com/tiaforge/p/23997444"
+      },
+      "publishedAt": "2026-12-17T00:52:00.000Z",
+      "discoveredAt": "2026-12-17T01:50:02.003Z",
+      "category": "opinion",
+      "score": 78,
+      "selected": true,
+      "reason": "作者将机器人领域拆分为四种可测量的智能体运行方式，并给出了各自的性能分数与时间成本代价。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/gki8at52ih19650569u53mntj"
+      }
+    },
+    {
+      "id": "k6yk6iji7n864r8ra1b61xpb5",
+      "title": "OpenAI Skydive 刚发布就被逆向，社区 30 分钟做出开源平替 Freefall",
+      "originalTitle": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
+      "summary": "OpenAI 发布电脑操作 Agent Skydive 不到 24 小时，社区开发者用 Skydive 自身配合抓包工具逆向，30 分钟做出全开源平替 Freefall，其 GitHub Star 已从 6.3k 涨到 18.6k。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/k6yk6iji7n864r8ra1b61xpb5",
+        "original": "https://www.ithome.com/1/043/225.htm"
+      },
+      "publishedAt": "2026-12-17T01:28:39.000Z",
+      "discoveredAt": "2026-12-17T01:46:01.799Z",
+      "category": "ai-products",
+      "score": 83,
+      "selected": true,
+      "reason": "文章对比了开源平替与 Skydive 在帧率、延迟和成本上的差距，可看清实时多模态视频流仍是云端壁垒。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/k6yk6iji7n864r8ra1b61xpb5"
+      }
+    },
+    {
+      "id": "ru83vbvsvwl737fl6o8t2dpmt",
+      "title": "Galamay 发布，让浏览器 AI 聊天编辑文件并运行命令",
+      "originalTitle": "Galamay: Let web AI chats edit files and run commands, with approval",
+      "summary": "Galamay 将浏览器中的 ChatGPT、Gemini、claude.ai、Grok、DeepSeek 等聊天转为可操作本机的 AI 智能体，支持编辑文件、运行命令及控制 Blender、Roblox Studio 等程序。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ru83vbvsvwl737fl6o8t2dpmt",
+        "original": "https://github.com/VoxDroid/Galamay"
+      },
+      "publishedAt": "2026-12-17T01:29:21.000Z",
+      "discoveredAt": "2026-12-17T01:42:03.302Z",
+      "category": "ai-products",
+      "score": 80,
+      "selected": true,
+      "reason": "Galamay 的审批、撤销与目录权限机制，为浏览器 AI 聊天接入本地文件和命令提供了可落地的安全边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ru83vbvsvwl737fl6o8t2dpmt"
+      }
+    },
+    {
+      "id": "v6ns4xcbse2tabnvhf807b2t4",
+      "title": "前研究员在诉讼宣誓证词中指控OpenAI与Anthropic为竞争放松安全标准",
+      "originalTitle": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "四州总检察长提起的诉讼中，前OpenAI与Anthropic员工的宣誓证词指控两家公司为保持竞争力而放松安全标准。",
+      "source": {
+        "name": "TechCrunch · AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/v6ns4xcbse2tabnvhf807b2t4",
+        "original": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+      },
+      "publishedAt": "2026-12-17T00:21:58.000Z",
+      "discoveredAt": "2026-12-17T00:41:02.813Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "前员工宣誓证词呈现两家公司安全审批、外部审计与内部激励的具体说法，可供读者观察商业竞争压力如何进入安全决策。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/v6ns4xcbse2tabnvhf807b2t4"
+      }
+    },
+    {
+      "id": "rmmlz11jvhc41l0tgw1vvhxav",
+      "title": "古尔曼称苹果大幅收缩 Vision Pro：仅 3 家门店支持自提、软件团队裁员，重心转向智能眼镜",
+      "originalTitle": "消息称苹果大幅收缩 Vision Pro 业务：门店库存紧张，开发团队裁员，重心转向智能眼镜",
+      "summary": "彭博社马克·古尔曼报道，苹果正在大幅收缩 Vision Pro 业务，零售端库存持续减少且近期没有补货计划，美国 269 家门店中只剩 3 家支持线上下单到店自提，官网送货订单预计排到 1 月底或 2 月初。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/rmmlz11jvhc41l0tgw1vvhxav",
+        "original": "https://www.ithome.com/1/043/201.htm"
+      },
+      "publishedAt": "2026-12-16T23:49:19.000Z",
+      "discoveredAt": "2026-12-16T23:54:00.502Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "古尔曼的调查从门店库存、裁员和项目取消三个层面，勾勒出苹果从一款高投入产品线上撤退的过程。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/rmmlz11jvhc41l0tgw1vvhxav"
+      }
+    },
+    {
+      "id": "l65ivfjxywdp1davepoy2w4n6",
+      "title": "谷歌发布 Gemini Live Duplex 1，称其为首款能同时看、听、说的全双工模型",
+      "originalTitle": "谷歌发布 Gemini Live Duplex 1，其首款能同时看、听、说的全双工模型",
+      "summary": "谷歌发布 Gemini Live Duplex 1 和 Gemini Live 1，用以取代当地时间 12 月 2 日发布的 Gemini 4 Live，前者是谷歌首款能同时看、听、说的全双工模型。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/l65ivfjxywdp1davepoy2w4n6",
+        "original": "https://www.ithome.com/1/043/187.htm"
+      },
+      "publishedAt": "2026-12-16T22:51:49.000Z",
+      "discoveredAt": "2026-12-16T23:06:01.343Z",
+      "category": "ai-models",
+      "score": 76,
+      "selected": true,
+      "reason": "原文交代了全双工模型说话时同时看画面、支持对话中途打断的交互方式，并给出新基准 LiveAV-Bench 的评测维度。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/l65ivfjxywdp1davepoy2w4n6"
+      }
+    },
+    {
+      "id": "yf3as2agjemmm46s8w3cgep5z",
+      "title": "Meta 发布 Muse Video 2 和 Muse Image 2，Muse Video 2 登顶多项视频评测榜单",
+      "originalTitle": "新王诞生：Meta 视频生成模型 Muse Video 2 登顶多项评测榜单",
+      "summary": "Meta 当地时间 16 日发布 Muse Video 2 和 Muse Image 2 两款模型，图像与视频生成及编辑能力均有增强。Muse Video 2 支持生成 4 至 30 秒的 720p 视频并同步生成对白、音效等音频，在 Arena 全部三项视频排行榜和 Artificial Analysis 六项中的五项居首。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/yf3as2agjemmm46s8w3cgep5z",
+        "original": "https://www.ithome.com/1/043/500.htm"
+      },
+      "publishedAt": "2026-12-17T07:37:41.000Z",
+      "discoveredAt": "2026-12-17T07:46:01.599Z",
+      "category": "ai-models",
+      "score": 88,
+      "selected": true,
+      "reason": "Meta 同时公布 30 秒音画同步能力、多项排名与每秒 0.08 美元定价，可与谷歌同类模型直接对照。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/yf3as2agjemmm46s8w3cgep5z"
+      }
+    },
+    {
+      "id": "ubttp7v31t2vyer1isur6g803",
+      "title": "美国四州总检察长起诉 OpenAI、Anthropic、Google、Meta 等公司，主张无需新法即可约束前沿 AI",
+      "originalTitle": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "美国罗德岛、肯塔基、新墨西哥和新罕布什尔四州总检察长周三起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 以及阿里巴巴、DeepSeek、Moonshot AI、Z.ai，主张约束前沿 AI 所需的法律已经存在，不必等待新立法。",
+      "source": {
+        "name": "TechCrunch · AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ubttp7v31t2vyer1isur6g803",
+        "original": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+      },
+      "publishedAt": "2026-12-16T20:48:54.000Z",
+      "discoveredAt": "2026-12-16T21:38:04.361Z",
+      "category": "industry",
+      "score": 85,
+      "selected": true,
+      "reason": "起诉书把公共妨害、过失等既有法律原则用于前沿模型，并提出算力分配等具体救济请求。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ubttp7v31t2vyer1isur6g803"
+      }
+    },
+    {
+      "id": "khhyrgd45vbvg64axurex673n",
+      "title": "谷歌全新模型 Gemini Titanium 上线，仅限白名单使用",
+      "originalTitle": "刚刚，谷歌全新模型Gemini Titanium上线！",
+      "summary": "谷歌上线全新模型 Gemini Titanium，定位为专为最艰巨安全任务打造的前沿模型，仅对白名单开放，Gemini 应用和普通开发者 API 均无法访问。早期测试中，5组安全研究员用它在48小时内挖出100多个零日漏洞；在 Wiz 的授权测试里，它15分钟攻破此前扛住其他AI智能体370小时攻击的云端堡垒。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/khhyrgd45vbvg64axurex673n",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749453&idx=2&sn=d6936d9ba91087c7b1c87d35af980c5f&chksm=f08f7acc747abe403abb251bbc151c29f93c048a063d95e345ce5bc9eb101010000"
+      },
+      "publishedAt": "2026-12-17T03:33:00.000Z",
+      "discoveredAt": "2026-12-18T10:05:41.801Z",
+      "category": "ai-models",
+      "score": 96,
+      "selected": true,
+      "reason": "材料给出48小时挖出100多个零日漏洞、15分钟攻破云端堡垒的具体测试数字，可据此了解这款仅限白名单的前沿安全模型。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/khhyrgd45vbvg64axurex673n"
+      }
+    },
+    {
+      "id": "ka6ptnrsovne5upvgnbqrxgdt",
+      "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium 并推出 Fairwind Beacon 分级",
+      "originalTitle": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium，通过新设的 Fairwind Beacon 分级向经额外审查的关键基础设施运营方、政府与安全研究机构开放。",
+      "source": {
+        "name": "Google DeepMind"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ka6ptnrsovne5upvgnbqrxgdt",
+        "original": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      },
+      "publishedAt": "2026-12-16T16:00:35.000Z",
+      "discoveredAt": "2026-12-16T16:02:00.953Z",
+      "category": "ai-models",
+      "score": 63,
+      "selected": true,
+      "reason": "原文给出 Titanium 在漏洞发现、利用验证与补丁生成上与通用模型的实测对比，可用于判断专用安全模型在防御流程中的位置。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ka6ptnrsovne5upvgnbqrxgdt"
+      }
+    },
+    {
+      "id": "poeqc5lxf4l3zaq9ik1bxlevj",
+      "title": "Agent Mousetrap 用 12 个陷阱在假世界中检验 AI 智能体的真实副作用",
+      "originalTitle": "Agent Mousetrap – crash-test AI agents in a fake stateful world",
+      "summary": "Varshkumar Patel 发布开源工具 Agent Mousetrap，在模拟邮件、商店、券商、日历、文件和支付的假世界中用 12 个内置陷阱检验 AI 智能体，并按最终状态而非智能体自述打分。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/poeqc5lxf4l3zaq9ik1bxlevj",
+        "original": "https://github.com/varsh11/agent-mousetrap"
+      },
+      "publishedAt": "2026-12-16T15:12:18.000Z",
+      "discoveredAt": "2026-12-16T15:21:05.112Z",
+      "category": "ai-products",
+      "score": 81,
+      "selected": true,
+      "reason": "项目把超时重试、重复支付、错误账户等 12 类真实事故做成可复现的假世界陷阱，用最终状态而非智能体自述判定成败。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/poeqc5lxf4l3zaq9ik1bxlevj"
+      }
+    },
+    {
+      "id": "i19lutuoia1yg32s6926o5jdn",
+      "title": "RCT 研究：AI 工具使资深开源开发者任务完成时间增加 19%",
+      "originalTitle": "Impact of AI on Experienced Open-Source Developer Productivity (2025)",
+      "summary": "一项随机对照试验发现，允许使用 2025 年初的 AI 工具反而使 16 名资深开源开发者的任务完成时间增加 19%。这些开发者在成熟项目上平均有 5 年经验，共完成 246 个任务，主要使用 Cursor Pro 和 Claude 3.5/3.7 Sonnet。开发者事前预测 AI 可提速 24%、事后估计提速 20%，而经济学与 ML 专家分别预测缩短 39% 和 38%。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/i19lutuoia1yg32s6926o5jdn",
+        "original": "https://arxiv.org/abs/2507.09089"
+      },
+      "publishedAt": "2026-12-16T14:13:11.000Z",
+      "discoveredAt": "2026-12-16T14:33:14.998Z",
+      "category": "paper",
+      "score": 80,
+      "selected": true,
+      "reason": "随机对照试验显示，允许使用 AI 工具反而让资深开源开发者完成任务的时间增加 19%，与开发者自估的提速方向相反。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/i19lutuoia1yg32s6926o5jdn"
+      }
+    },
+    {
+      "id": "jtgnicr3zh73ygtg1baxn6bo1",
+      "title": "如何用 scikit-learn 从 score 到交叉验证判断模型好坏",
+      "originalTitle": "如何用 scikit-learn 判断模型好坏：从score到交叉验证",
+      "summary": "scikit-learn 可通过 score、metrics 指标函数和交叉验证三层工具评估模型，文中用 model_eval.py 的实跑结果说明各指标的适用场景。",
+      "source": {
+        "name": "掘金 AI 分类"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jtgnicr3zh73ygtg1baxn6bo1",
+        "original": "https://juejin.cn/post/7719531869453713449"
+      },
+      "publishedAt": "2026-12-16T09:09:20.000Z",
+      "discoveredAt": "2026-12-16T21:15:00.751Z",
+      "category": "tip",
+      "score": 76,
+      "selected": true,
+      "reason": "通过同一组脚本实跑结果，对比准确率、PR-AUC、回归指标和交叉验证，并定位数据泄漏对评估结果的影响。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jtgnicr3zh73ygtg1baxn6bo1"
+      }
+    },
+    {
+      "id": "rkylm7w744vv4c9eddk0bv4es",
+      "title": "Google Workspace 将于 2027 年 2 月 1 日要求第三方 AI 智能体接入 MCP 服务器",
+      "originalTitle": "Google Workspace will force outside AI agents onto its MCP servers on Feb 1,2027",
+      "summary": "Google Workspace 将从 2027 年 2 月 1 日起要求第三方 AI 智能体通过其 MCP 服务器或 Workspace CLI 访问 Gmail、Drive、Calendar 等数据，而非直接调用 REST API。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/rkylm7w744vv4c9eddk0bv4es",
+        "original": "https://opentools.ai/news/google-workspace-mcp-requirement-february-2027-ai-agents-gmail-drive-30-day-rule-guide"
+      },
+      "publishedAt": "2026-12-17T22:12:06.000Z",
+      "discoveredAt": "2026-12-17T22:21:05.641Z",
+      "category": "industry",
+      "score": 79,
+      "selected": true,
+      "reason": "文章梳理了 Google Workspace 对第三方 AI 智能体的接入限制、数据保留期限和计费时间线，便于开发者评估现有连接方案。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/rkylm7w744vv4c9eddk0bv4es"
+      }
+    }
+  ],
+  "syncedAt": "2026-12-19T14:30:10.352Z"
+}
