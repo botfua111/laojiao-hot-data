@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 84,
+  "count": 86,
   "items": [
+    {
+      "id": "d3thorgrni29zyvjs12xp5uh6",
+      "title": "Anthropic Rattle 深度解析：x86 字节级验证与前端信任边界",
+      "originalTitle": "Anthropic 开源 Rattle：1.3 万 star，验证到 x86 字节，前端仍是信任边界",
+      "summary": "作者对 Anthropic 开源的 Rattle 仓库进行静态审计，指出其证明链覆盖至 x86 字节但前端编译仍需信任。仓库包含 59,151 个文件，官方演示验证了 zlib 性能及 Linux 启动，但构建需 16GB 内存及 4-6 小时自举时间，作者未进行编译复现，仅确认了其作为参考实现的价值及信任边界。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/d3thorgrni29zyvjs12xp5uh6",
+        "original": "https://www.cnblogs.com/badhope/p/24022731/anthropic-rattle-13k-stars-verified-x86-trusted-frontend"
+      },
+      "publishedAt": "2026-12-19T09:01:00.000Z",
+      "discoveredAt": "2026-12-19T09:47:02.196Z",
+      "category": "opinion",
+      "score": 84,
+      "selected": true,
+      "reason": "作者通过本地浅克隆和静态分析，厘清了 Rattle 验证链中前端编译作为信任边界的局限，并给出了具体的复现门槛与使用建议。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/d3thorgrni29zyvjs12xp5uh6"
+      }
+    },
+    {
+      "id": "qeajvwdb9fdcej2oc0g53mnjn",
+      "title": "Muse Glimmer 1.5 本地部署内存测算：1M 上下文 INT4 KV 占 4.14 GiB",
+      "originalTitle": "Muse Glimmer 1.5 本地部署账本：1M 上下文 KV 4.14 GiB，32GB 内存刚好压线",
+      "summary": "作者基于 Muse Glimmer 1.5 的配置文件和 Hugging Face 元数据，测算出 32GB 内存下运行 1M 上下文的可行性。该模型 52 层中仅 13 层为全注意力，其余为滑动窗口，1M 上下文 INT4 全局 KV 缓存需 4.14 GiB，加上 GGUF 权重和辅助文件共约 22.05 GiB，32GB 内存余量约 9.95 GiB 可容纳但较为紧张。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/qeajvwdb9fdcej2oc0g53mnjn",
+        "original": "https://www.cnblogs.com/badhope/p/24022739/muse-glimmer-1-5-30b-1m-kv-cache-32gb-budget"
+      },
+      "publishedAt": "2026-12-19T09:03:00.000Z",
+      "discoveredAt": "2026-12-19T09:47:02.147Z",
+      "category": "tip",
+      "score": 83,
+      "selected": true,
+      "reason": "作者通过解析配置文件复算内存占用，提供 32GB 设备运行 1M 上下文的量化参数与风险边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/qeajvwdb9fdcej2oc0g53mnjn"
+      }
+    },
     {
       "id": "m2353s0j1irhapgx4uae6xwcw",
       "title": "GPT-6.3 Astra 音视频推理实测：听声辨故障与唇语识别",
@@ -1936,5 +1982,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-19T08:45:06.639Z"
+  "syncedAt": "2026-12-19T10:00:16.362Z"
 }
