@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 87,
+  "count": 84,
   "items": [
     {
       "id": "dvninizogdbozbp1g3t5s1s6x",
@@ -1890,75 +1890,6 @@
       }
     },
     {
-      "id": "ka6ptnrsovne5upvgnbqrxgdt",
-      "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium 并推出 Fairwind Beacon 分级",
-      "originalTitle": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium，通过新设的 Fairwind Beacon 分级向经额外审查的关键基础设施运营方、政府与安全研究机构开放。",
-      "source": {
-        "name": "Google DeepMind"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ka6ptnrsovne5upvgnbqrxgdt",
-        "original": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
-      },
-      "publishedAt": "2026-12-16T16:00:35.000Z",
-      "discoveredAt": "2026-12-16T16:02:00.953Z",
-      "category": "ai-models",
-      "score": 63,
-      "selected": true,
-      "reason": "原文给出 Titanium 在漏洞发现、利用验证与补丁生成上与通用模型的实测对比，可用于判断专用安全模型在防御流程中的位置。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ka6ptnrsovne5upvgnbqrxgdt"
-      }
-    },
-    {
-      "id": "poeqc5lxf4l3zaq9ik1bxlevj",
-      "title": "Agent Mousetrap 用 12 个陷阱在假世界中检验 AI 智能体的真实副作用",
-      "originalTitle": "Agent Mousetrap – crash-test AI agents in a fake stateful world",
-      "summary": "Varshkumar Patel 发布开源工具 Agent Mousetrap，在模拟邮件、商店、券商、日历、文件和支付的假世界中用 12 个内置陷阱检验 AI 智能体，并按最终状态而非智能体自述打分。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/poeqc5lxf4l3zaq9ik1bxlevj",
-        "original": "https://github.com/varsh11/agent-mousetrap"
-      },
-      "publishedAt": "2026-12-16T15:12:18.000Z",
-      "discoveredAt": "2026-12-16T15:21:05.112Z",
-      "category": "ai-products",
-      "score": 81,
-      "selected": true,
-      "reason": "项目把超时重试、重复支付、错误账户等 12 类真实事故做成可复现的假世界陷阱，用最终状态而非智能体自述判定成败。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/poeqc5lxf4l3zaq9ik1bxlevj"
-      }
-    },
-    {
-      "id": "i19lutuoia1yg32s6926o5jdn",
-      "title": "RCT 研究：AI 工具使资深开源开发者任务完成时间增加 19%",
-      "originalTitle": "Impact of AI on Experienced Open-Source Developer Productivity (2025)",
-      "summary": "一项随机对照试验发现，允许使用 2025 年初的 AI 工具反而使 16 名资深开源开发者的任务完成时间增加 19%。这些开发者在成熟项目上平均有 5 年经验，共完成 246 个任务，主要使用 Cursor Pro 和 Claude 3.5/3.7 Sonnet。开发者事前预测 AI 可提速 24%、事后估计提速 20%，而经济学与 ML 专家分别预测缩短 39% 和 38%。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/i19lutuoia1yg32s6926o5jdn",
-        "original": "https://arxiv.org/abs/2507.09089"
-      },
-      "publishedAt": "2026-12-16T14:13:11.000Z",
-      "discoveredAt": "2026-12-16T14:33:14.998Z",
-      "category": "paper",
-      "score": 80,
-      "selected": true,
-      "reason": "随机对照试验显示，允许使用 AI 工具反而让资深开源开发者完成任务的时间增加 19%，与开发者自估的提速方向相反。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/i19lutuoia1yg32s6926o5jdn"
-      }
-    },
-    {
       "id": "jtgnicr3zh73ygtg1baxn6bo1",
       "title": "如何用 scikit-learn 从 score 到交叉验证判断模型好坏",
       "originalTitle": "如何用 scikit-learn 判断模型好坏：从score到交叉验证",
@@ -2005,5 +1936,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-19T14:30:10.352Z"
+  "syncedAt": "2026-12-19T16:15:10.449Z"
 }
