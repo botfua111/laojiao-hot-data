@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 84,
+  "count": 85,
   "items": [
     {
       "id": "m2353s0j1irhapgx4uae6xwcw",
@@ -47,6 +47,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/a09c9l9v5074ejdn7lfoqju7v"
+      }
+    },
+    {
+      "id": "yktztlfi6glecz7zmobiwyj9t",
+      "title": "Google DeepMind 员工离职并呼吁立即放缓 AI 开发",
+      "originalTitle": "I'm resigning from Google DeepMind. We must slow AI development – now",
+      "summary": "一位自称 Google DeepMind 的员工在 The Guardian 发文宣布离职，主张必须立即放缓 AI 开发。材料为聚合源提供的简短摘要，未包含完整论证细节。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/yktztlfi6glecz7zmobiwyj9t",
+        "original": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development"
+      },
+      "publishedAt": "2026-12-19T05:29:31.000Z",
+      "discoveredAt": "2026-12-19T05:45:04.541Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "作者以 Google DeepMind 员工身份宣布离职并呼吁放缓 AI 开发，第一手立场为理解行业内部人才流动提供了背景。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/yktztlfi6glecz7zmobiwyj9t"
       }
     },
     {
@@ -1936,5 +1959,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-19T08:00:06.466Z"
+  "syncedAt": "2026-12-19T08:15:18.420Z"
 }
