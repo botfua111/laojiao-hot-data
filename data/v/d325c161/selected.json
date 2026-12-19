@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 86,
+  "count": 85,
   "items": [
+    {
+      "id": "pesa4o90fbvruxah738ctb1tk",
+      "title": "工程师基于真实事故构建的 AI 代码评审量规",
+      "originalTitle": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
+      "summary": "当 AI 编写大部分代码时，稀缺的技能变成判断代码架构是否合理、安全及在边缘条件下的表现，而非生成代码本身。作者团队基于生产环境事故构建了一套评审量规，核心维度包括资源生命周期、授权范围、并发幂等性、架构一致性以及不存在的声明，并将这些维度转化为具体问题与通过条件。",
+      "source": {
+        "name": "The New Stack"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/pesa4o90fbvruxah738ctb1tk",
+        "original": "https://thenewstack.io/ai-code-review-rubric-2/"
+      },
+      "publishedAt": "2026-12-19T16:30:00.000Z",
+      "discoveredAt": "2026-12-19T16:39:02.945Z",
+      "category": "tip",
+      "score": 82,
+      "selected": true,
+      "reason": "文章分享了一套基于真实事故构建的AI代码评审量规，展示了如何将其嵌入工作流以改变评审行为。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/pesa4o90fbvruxah738ctb1tk"
+      }
+    },
     {
       "id": "dvninizogdbozbp1g3t5s1s6x",
       "title": "即梦首发上线字节跳动Seedance 2.6视频生成模型",
@@ -1890,52 +1913,6 @@
       }
     },
     {
-      "id": "ka6ptnrsovne5upvgnbqrxgdt",
-      "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium 并推出 Fairwind Beacon 分级",
-      "originalTitle": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium，通过新设的 Fairwind Beacon 分级向经额外审查的关键基础设施运营方、政府与安全研究机构开放。",
-      "source": {
-        "name": "Google DeepMind"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ka6ptnrsovne5upvgnbqrxgdt",
-        "original": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
-      },
-      "publishedAt": "2026-12-16T16:00:35.000Z",
-      "discoveredAt": "2026-12-16T16:02:00.953Z",
-      "category": "ai-models",
-      "score": 63,
-      "selected": true,
-      "reason": "原文给出 Titanium 在漏洞发现、利用验证与补丁生成上与通用模型的实测对比，可用于判断专用安全模型在防御流程中的位置。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ka6ptnrsovne5upvgnbqrxgdt"
-      }
-    },
-    {
-      "id": "poeqc5lxf4l3zaq9ik1bxlevj",
-      "title": "Agent Mousetrap 用 12 个陷阱在假世界中检验 AI 智能体的真实副作用",
-      "originalTitle": "Agent Mousetrap – crash-test AI agents in a fake stateful world",
-      "summary": "Varshkumar Patel 发布开源工具 Agent Mousetrap，在模拟邮件、商店、券商、日历、文件和支付的假世界中用 12 个内置陷阱检验 AI 智能体，并按最终状态而非智能体自述打分。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/poeqc5lxf4l3zaq9ik1bxlevj",
-        "original": "https://github.com/varsh11/agent-mousetrap"
-      },
-      "publishedAt": "2026-12-16T15:12:18.000Z",
-      "discoveredAt": "2026-12-16T15:21:05.112Z",
-      "category": "ai-products",
-      "score": 81,
-      "selected": true,
-      "reason": "项目把超时重试、重复支付、错误账户等 12 类真实事故做成可复现的假世界陷阱，用最终状态而非智能体自述判定成败。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/poeqc5lxf4l3zaq9ik1bxlevj"
-      }
-    },
-    {
       "id": "jtgnicr3zh73ygtg1baxn6bo1",
       "title": "如何用 scikit-learn 从 score 到交叉验证判断模型好坏",
       "originalTitle": "如何用 scikit-learn 判断模型好坏：从score到交叉验证",
@@ -1982,5 +1959,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-19T14:45:10.439Z"
+  "syncedAt": "2026-12-19T16:45:10.406Z"
 }
