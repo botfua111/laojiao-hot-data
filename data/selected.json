@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 86,
+  "count": 87,
   "items": [
+    {
+      "id": "tjsy9m914me83aw8004t0ipz4",
+      "title": "博客园因放任170万篇GEO软文污染AI语料被罚100万元",
+      "originalTitle": "博客园给GEO黑产发文170万篇用于污染AI搜索 被监管机构罚款100万元",
+      "summary": "杭州市西湖区市场监督管理局对博客园运营主体杭州市语源科技有限公司罚款100万元，原因是其企业付费发帖业务放任大量虚假软文污染AI语料库、干扰大模型输出。处罚决定书显示，该业务自2025年10月开始，累计付费企业客户1000家、发布营销软文170多万篇、违法收入500万元，平均每篇约3元。监管机构责令其立即停止付费发帖业务、清理违规软文并整改内容审核制度。",
+      "source": {
+        "name": "蓝点网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/tjsy9m914me83aw8004t0ipz4",
+        "original": "https://www.landian.news/archives/156159.html"
+      },
+      "publishedAt": "2026-12-19T10:16:05.000Z",
+      "discoveredAt": "2026-12-19T10:23:00.978Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "处罚决定书披露了付费发帖业务的规模、单价与审核缺位细节，可作为理解GEO语料投毒链条的具体案例。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/tjsy9m914me83aw8004t0ipz4"
+      }
+    },
     {
       "id": "d3thorgrni29zyvjs12xp5uh6",
       "title": "Anthropic Rattle 深度解析：x86 字节级验证与前端信任边界",
@@ -1982,5 +2005,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-19T10:00:16.362Z"
+  "syncedAt": "2026-12-19T10:30:18.513Z"
 }

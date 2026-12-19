@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "name": "laojiao-hot-data",
-  "updatedAt": "2026-12-19T10:00:16.362Z",
+  "updatedAt": "2026-12-19T10:30:18.513Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "datasets": {
     "selected": {
       "file": "data/selected.json",
-      "syncedAt": "2026-12-19T10:00:16.362Z",
+      "syncedAt": "2026-12-19T10:30:18.513Z",
       "windowDays": 3,
-      "count": 86
+      "count": 87
     },
     "hot": {
       "file": "data/hot.json",
