@@ -115,7 +115,7 @@ https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/
 
 ## 缓存说明
 
-jsDelivr 对同一 URL 有缓存，本次同步推送后会调用 `purge.jsdelivr.net` 清理变更文件的缓存。小程序端读取时可在 URL 后附加时间戳查询参数（如 `?t=…`）以进一步避免命中旧缓存；`data/manifest.json` 里的 `datasets.*.syncedAt` 可用于判断数据新鲜度。
+jsDelivr 对同一 URL 有缓存。每次同步结束后（无论数据是否有变化），都会调用 `purge.jsdelivr.net` 刷新本次数据集全部文件与 `data/manifest.json` 的 CDN 缓存（被限流会自动重试）。小程序端读取时也可在 URL 后附加时间戳查询参数（如 `?t=…`）进一步避免命中旧缓存；`data/manifest.json` 里的 `datasets.*.syncedAt` 可用于判断数据新鲜度。
 
 ## 同步机制（本机运维）
 
