@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 89,
+  "count": 85,
   "items": [
     {
       "id": "dvninizogdbozbp1g3t5s1s6x",
@@ -1913,52 +1913,6 @@
       }
     },
     {
-      "id": "poeqc5lxf4l3zaq9ik1bxlevj",
-      "title": "Agent Mousetrap 用 12 个陷阱在假世界中检验 AI 智能体的真实副作用",
-      "originalTitle": "Agent Mousetrap – crash-test AI agents in a fake stateful world",
-      "summary": "Varshkumar Patel 发布开源工具 Agent Mousetrap，在模拟邮件、商店、券商、日历、文件和支付的假世界中用 12 个内置陷阱检验 AI 智能体，并按最终状态而非智能体自述打分。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/poeqc5lxf4l3zaq9ik1bxlevj",
-        "original": "https://github.com/varsh11/agent-mousetrap"
-      },
-      "publishedAt": "2026-12-16T15:12:18.000Z",
-      "discoveredAt": "2026-12-16T15:21:05.112Z",
-      "category": "ai-products",
-      "score": 81,
-      "selected": true,
-      "reason": "项目把超时重试、重复支付、错误账户等 12 类真实事故做成可复现的假世界陷阱，用最终状态而非智能体自述判定成败。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/poeqc5lxf4l3zaq9ik1bxlevj"
-      }
-    },
-    {
-      "id": "i19lutuoia1yg32s6926o5jdn",
-      "title": "RCT 研究：AI 工具使资深开源开发者任务完成时间增加 19%",
-      "originalTitle": "Impact of AI on Experienced Open-Source Developer Productivity (2025)",
-      "summary": "一项随机对照试验发现，允许使用 2025 年初的 AI 工具反而使 16 名资深开源开发者的任务完成时间增加 19%。这些开发者在成熟项目上平均有 5 年经验，共完成 246 个任务，主要使用 Cursor Pro 和 Claude 3.5/3.7 Sonnet。开发者事前预测 AI 可提速 24%、事后估计提速 20%，而经济学与 ML 专家分别预测缩短 39% 和 38%。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/i19lutuoia1yg32s6926o5jdn",
-        "original": "https://arxiv.org/abs/2507.09089"
-      },
-      "publishedAt": "2026-12-16T14:13:11.000Z",
-      "discoveredAt": "2026-12-16T14:33:14.998Z",
-      "category": "paper",
-      "score": 80,
-      "selected": true,
-      "reason": "随机对照试验显示，允许使用 AI 工具反而让资深开源开发者完成任务的时间增加 19%，与开发者自估的提速方向相反。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/i19lutuoia1yg32s6926o5jdn"
-      }
-    },
-    {
       "id": "jtgnicr3zh73ygtg1baxn6bo1",
       "title": "如何用 scikit-learn 从 score 到交叉验证判断模型好坏",
       "originalTitle": "如何用 scikit-learn 判断模型好坏：从score到交叉验证",
@@ -1979,52 +1933,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/jtgnicr3zh73ygtg1baxn6bo1"
-      }
-    },
-    {
-      "id": "s9tgc7uauc233s1txa08wv8uy",
-      "title": "Google、英伟达、上海 AI 实验室同天发决策模型，单次判断 123ms 对比 18ms，自报 94% 把握实际答对 83.7%",
-      "originalTitle": "三家同天发决策模型：一次判断 123ms，8B 开源版 18ms，说 94% 把握只答对 83.7%",
-      "summary": "12 月 15 日到 16 日，Google Gemini Decision 2、英伟达 Nemotron 3.5 Decision 和上海 AI 实验室 Sage-Decision-1.5 接连放出，都是输入状态、问题与选项后直接输出概率或分数，不生成解释文本。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/s9tgc7uauc233s1txa08wv8uy",
-        "original": "https://www.cnblogs.com/badhope/p/23993277/decision-models-123ms-18ms-calibration"
-      },
-      "publishedAt": "2026-12-16T09:51:00.000Z",
-      "discoveredAt": "2026-12-16T14:24:00.973Z",
-      "category": "ai-models",
-      "score": 77,
-      "selected": true,
-      "reason": "把三家决策模型的公开延迟与价格折算到每百万次任务，并提示自报置信度与实际命中率的落差。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/s9tgc7uauc233s1txa08wv8uy"
-      }
-    },
-    {
-      "id": "fnwt0qa7wfteuv1j8xh4zblig",
-      "title": "Orca 单日涨 2915 星：我用 git worktree 隔离 3 个 coding agent，实测 1.60 秒跑完",
-      "originalTitle": null,
-      "summary": "作者没装 Orca，而是用 99 行 Python 脚本调用 git worktree，给 3 个本地 agent 替身各建独立 worktree 和分支并行跑任务，实际耗时 1.597 秒，约是串行合计 3.56 秒的 2.2 倍。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/fnwt0qa7wfteuv1j8xh4zblig",
-        "original": "https://www.cnblogs.com/badhope/p/23993299/git-worktree-3-coding-agents-orca-2915"
-      },
-      "publishedAt": "2026-12-16T09:54:00.000Z",
-      "discoveredAt": "2026-12-16T14:24:00.931Z",
-      "category": "tip",
-      "score": 83,
-      "selected": true,
-      "reason": "作者用 99 行脚本实测 git worktree 隔离多个 agent 的耗时与磁盘开销，并列出 5 个实际操作中的坑，方法可直接复用。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/fnwt0qa7wfteuv1j8xh4zblig"
       }
     },
     {
@@ -2051,5 +1959,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-19T13:30:12.357Z"
+  "syncedAt": "2026-12-19T15:30:06.372Z"
 }
