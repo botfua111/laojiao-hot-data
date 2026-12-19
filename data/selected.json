@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 88,
+  "count": 89,
   "items": [
+    {
+      "id": "co0qf6emav7c8v7a0qh4ce9dg",
+      "title": "万物求索开源 WorldSeek-Embedding-Mini：196 MB 图文嵌入模型",
+      "originalTitle": "万物求索开源 WorldSeek-Embedding-Mini：面向存储受限场景的 196 MB 图文嵌入模型",
+      "summary": "万物求索开源 196 MB 的 WorldSeek-Embedding-Mini，MMEB-V2 图像平均分 60.8。该模型体积为 EmbeddingGemma 2 的 22%，并支持 vLLM 和手机 NPU 部署。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/co0qf6emav7c8v7a0qh4ce9dg",
+        "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517080&idx=1&sn=a58f040935bc54c534b849e786393109&chksm=c52335b7694c425436f893de27ed3e7df483cc01ae5aac5b92ab369fd707b149567f783533db&xtrack=1"
+      },
+      "publishedAt": "2026-12-19T11:07:00.000Z",
+      "discoveredAt": "2026-12-19T11:30:01.230Z",
+      "category": "ai-models",
+      "score": 78,
+      "selected": true,
+      "reason": "给出了在 196 MB 限制下提升 MMEB-V2 成绩的技术路径，读者可复现该存储受限的部署方案。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/co0qf6emav7c8v7a0qh4ce9dg"
+      }
+    },
     {
       "id": "e7zg5c3yanplv1raf8hhhz3or",
       "title": "即梦首发Seed3D 3.0：实测替代GPT-6.3 Astra的3D建模工作流",
@@ -2028,5 +2051,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-19T11:30:20.443Z"
+  "syncedAt": "2026-12-19T11:45:22.342Z"
 }
