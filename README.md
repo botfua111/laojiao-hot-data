@@ -15,14 +15,14 @@ https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/
 | `data/manifest.json` | 数据清单：各数据集路径、更新时间、条数 | 随其他文件更新 |
 | `data/selected.json` | 最近 3 天精选列表 | 每 15 分钟 |
 | `data/hot.json` | 当前热点榜（Top 10） | 每 15 分钟 |
-| `data/reports/daily/index.json` | 最近 7 天日报索引 | 每天 07:00 |
-| `data/reports/daily/<YYYY-MM-DD>.json` | 单期日报全文（保留最近 7 期） | 每天 07:00 |
-| `data/reports/weekly/index.json` | 最近 7 周周报索引 | 每周一 07:00 |
-| `data/reports/weekly/<YYYY-Www>.json` | 单期周报全文（保留最近 7 期） | 每周一 07:00 |
-| `data/reports/monthly/index.json` | 最近 7 个月月报索引 | 每月 1 号 07:00 |
-| `data/reports/monthly/<YYYY-MM>.json` | 单期月报全文（保留最近 7 期） | 每月 1 号 07:00 |
+| `data/reports/daily/index.json` | 最近 7 天日报索引 | 每天 08:10（日报 08:00 产出后） |
+| `data/reports/daily/<YYYY-MM-DD>.json` | 单期日报全文（保留最近 7 期） | 每天 08:10 |
+| `data/reports/weekly/index.json` | 最近 7 周周报索引 | 每周一 10:20（周报 10:00 产出后） |
+| `data/reports/weekly/<YYYY-Www>.json` | 单期周报全文（保留最近 7 期） | 每周一 10:20 |
+| `data/reports/monthly/index.json` | 最近 7 个月月报索引 | 每月 1 号 10:50（月报 10:30 产出后） |
+| `data/reports/monthly/<YYYY-MM>.json` | 单期月报全文（保留最近 7 期） | 每月 1 号 10:50 |
 
-时间均为北京时间。数据内容没有变化时不会产生新的提交。
+时间均为北京时间。数据内容没有变化时不会产生新的提交。同步失败会自动延迟重试（见下方同步机制）；报表到点尚未产出时会按 5 分钟间隔推迟重试。
 
 ## JSON 结构
 
@@ -122,10 +122,18 @@ jsDelivr 对同一 URL 有缓存。每次同步结束后（无论数据是否有
 脚本：`LaojiaoGO/scripts/hot-data-sync.mjs`（WSL 侧 `~/projects/LaojiaoGO/scripts/hot-data-sync.mjs`）
 
 ```bash
-node scripts/hot-data-sync.mjs <selected|hot|daily|weekly|monthly|init>
+node scripts/hot-data-sync.mjs <selected|hot|daily|weekly|monthly|retry|init>
 ```
 
 - 数据来源：老角Hot 公开 API `http://127.0.0.1:3001`
-- 写入方式：本机克隆 `~/.local/share/laojiao-hot-data`，先重置到远端 `main`，生成文件，仅在有变化时提交并推送；推送后清理 jsDelivr 缓存
+- 写入方式：本机克隆 `~/.local/share/laojiao-hot-data`，先重置到远端 `main`，生成文件，仅在有变化时提交并推送；每次同步后清理 jsDelivr 缓存
 - 鉴权：deploy key `~/.ssh/laojiao_hot_data_deploy`（仅此仓可写）
 - 定时：WSL systemd user timers `laojiao-hot-data-{selected,hot,daily,weekly,monthly}.timer`
+  - 精选 / 热点：每 15 分钟
+  - 日报：每天 08:10（老角Hot 日报每天 08:00 产出）
+  - 周报：每周一 10:20（老角Hot 周报每周一 10:00 产出）
+  - 月报：每月 1 号 10:50（老角Hot 月报每月 1 号 10:30 产出）
+- 失败重试与延迟（退避）：
+  - 同步失败时在 `~/.local/state/laojiao-hot-data/retry/<kind>.json` 登记，由每 5 分钟的 `laojiao-hot-data-retry.timer` 在到期后重跑
+  - 普通失败按 5/10/20/30/60 分钟退避，最多 8 次，成功一次即清除
+  - 报表同步时若当期尚未产出，按 5 分钟间隔推迟重试，最多 12 次；超限后放弃，等待下一次定时同步兜底
