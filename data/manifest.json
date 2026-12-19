@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "56448da6",
-  "updatedAt": "2026-12-19T21:15:16.369Z",
+  "version": "c62be858",
+  "updatedAt": "2026-12-19T21:30:06.337Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-19T21:15:06.325Z",
-      "hash": "86d26420",
-      "file": "data/v/86d26420/hot.json",
+      "syncedAt": "2026-12-19T21:30:06.337Z",
+      "hash": "18bf6d33",
+      "file": "data/v/18bf6d33/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -160,7 +160,7 @@
             "rank": 7,
             "id": "z6h8hstxvdi0564rd4zpxnlrt",
             "storyPublicId": "cb25109e-ad77-494a-bb74-e9ca49941511",
-            "title": "FAA 内部人员致信国会警告 AI 空管系统增加飞机相撞风险",
+            "title": "FAA空管员举报SMART风险",
             "source": {
               "name": "CNET"
             },
@@ -246,7 +246,7 @@
             "latestAt": "2026-12-19T04:06:28.000Z"
           }
         ],
-        "syncedAt": "2026-12-19T21:15:06.325Z"
+        "syncedAt": "2026-12-19T21:30:06.337Z"
       }
     },
     "selected": {
@@ -286,12 +286,12 @@
     }
   },
   "retained": [
-    "data/v/86d26420/hot.json",
+    "data/v/18bf6d33/hot.json",
     "data/v/16813c17/selected.json",
     "data/v/c8daf0e7/catalog.json",
+    "data/v/86d26420/hot.json",
     "data/v/d325c161/selected.json",
     "data/v/8f0ff915/hot.json",
-    "data/v/84bcce17/hot.json",
     "data/v/c2b0f3c1/selected.json"
   ]
 }
