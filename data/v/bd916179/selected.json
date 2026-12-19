@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 85,
+  "count": 82,
   "items": [
     {
       "id": "pesa4o90fbvruxah738ctb1tk",
@@ -1821,29 +1821,6 @@
       }
     },
     {
-      "id": "l65ivfjxywdp1davepoy2w4n6",
-      "title": "谷歌发布 Gemini Live Duplex 1，称其为首款能同时看、听、说的全双工模型",
-      "originalTitle": "谷歌发布 Gemini Live Duplex 1，其首款能同时看、听、说的全双工模型",
-      "summary": "谷歌发布 Gemini Live Duplex 1 和 Gemini Live 1，用以取代当地时间 12 月 2 日发布的 Gemini 4 Live，前者是谷歌首款能同时看、听、说的全双工模型。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/l65ivfjxywdp1davepoy2w4n6",
-        "original": "https://www.ithome.com/1/043/187.htm"
-      },
-      "publishedAt": "2026-12-16T22:51:49.000Z",
-      "discoveredAt": "2026-12-16T23:06:01.343Z",
-      "category": "ai-models",
-      "score": 76,
-      "selected": true,
-      "reason": "原文交代了全双工模型说话时同时看画面、支持对话中途打断的交互方式，并给出新基准 LiveAV-Bench 的评测维度。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/l65ivfjxywdp1davepoy2w4n6"
-      }
-    },
-    {
       "id": "yf3as2agjemmm46s8w3cgep5z",
       "title": "Meta 发布 Muse Video 2 和 Muse Image 2，Muse Video 2 登顶多项视频评测榜单",
       "originalTitle": "新王诞生：Meta 视频生成模型 Muse Video 2 登顶多项评测榜单",
@@ -1864,29 +1841,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/yf3as2agjemmm46s8w3cgep5z"
-      }
-    },
-    {
-      "id": "ubttp7v31t2vyer1isur6g803",
-      "title": "美国四州总检察长起诉 OpenAI、Anthropic、Google、Meta 等公司，主张无需新法即可约束前沿 AI",
-      "originalTitle": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "美国罗德岛、肯塔基、新墨西哥和新罕布什尔四州总检察长周三起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 以及阿里巴巴、DeepSeek、Moonshot AI、Z.ai，主张约束前沿 AI 所需的法律已经存在，不必等待新立法。",
-      "source": {
-        "name": "TechCrunch · AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ubttp7v31t2vyer1isur6g803",
-        "original": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
-      },
-      "publishedAt": "2026-12-16T20:48:54.000Z",
-      "discoveredAt": "2026-12-16T21:38:04.361Z",
-      "category": "industry",
-      "score": 85,
-      "selected": true,
-      "reason": "起诉书把公共妨害、过失等既有法律原则用于前沿模型，并提出算力分配等具体救济请求。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ubttp7v31t2vyer1isur6g803"
       }
     },
     {
@@ -1913,29 +1867,6 @@
       }
     },
     {
-      "id": "jtgnicr3zh73ygtg1baxn6bo1",
-      "title": "如何用 scikit-learn 从 score 到交叉验证判断模型好坏",
-      "originalTitle": "如何用 scikit-learn 判断模型好坏：从score到交叉验证",
-      "summary": "scikit-learn 可通过 score、metrics 指标函数和交叉验证三层工具评估模型，文中用 model_eval.py 的实跑结果说明各指标的适用场景。",
-      "source": {
-        "name": "掘金 AI 分类"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/jtgnicr3zh73ygtg1baxn6bo1",
-        "original": "https://juejin.cn/post/7719531869453713449"
-      },
-      "publishedAt": "2026-12-16T09:09:20.000Z",
-      "discoveredAt": "2026-12-16T21:15:00.751Z",
-      "category": "tip",
-      "score": 76,
-      "selected": true,
-      "reason": "通过同一组脚本实跑结果，对比准确率、PR-AUC、回归指标和交叉验证，并定位数据泄漏对评估结果的影响。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/jtgnicr3zh73ygtg1baxn6bo1"
-      }
-    },
-    {
       "id": "rkylm7w744vv4c9eddk0bv4es",
       "title": "Google Workspace 将于 2027 年 2 月 1 日要求第三方 AI 智能体接入 MCP 服务器",
       "originalTitle": "Google Workspace will force outside AI agents onto its MCP servers on Feb 1,2027",
@@ -1959,5 +1890,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-19T16:45:10.406Z"
+  "syncedAt": "2026-12-19T23:15:16.430Z"
 }
