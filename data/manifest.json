@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "9ba6f9ef",
-  "updatedAt": "2026-12-19T18:30:06.343Z",
+  "version": "0826c22e",
+  "updatedAt": "2026-12-19T21:15:06.325Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-19T18:30:06.343Z",
-      "hash": "8f0ff915",
-      "file": "data/v/8f0ff915/hot.json",
+      "syncedAt": "2026-12-19T21:15:06.325Z",
+      "hash": "86d26420",
+      "file": "data/v/86d26420/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -158,6 +158,28 @@
           },
           {
             "rank": 7,
+            "id": "z6h8hstxvdi0564rd4zpxnlrt",
+            "storyPublicId": "cb25109e-ad77-494a-bb74-e9ca49941511",
+            "title": "FAA 内部人员致信国会警告 AI 空管系统增加飞机相撞风险",
+            "source": {
+              "name": "CNET"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/z6h8hstxvdi0564rd4zpxnlrt",
+              "original": "https://www.cnet.com/tech/services-and-software/faa-whistleblower-ai-air-traffic-control-system-increases-air-crash-risk/",
+              "story": "http://localhost:3000/story/cb25109e-ad77-494a-bb74-e9ca49941511"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "TechCrunch · AI",
+              "CNET"
+            ],
+            "latestAt": "2026-12-19T20:43:28.000Z"
+          },
+          {
+            "rank": 8,
             "id": "uomsps1z2dpuc1cfpnxgo4oq2",
             "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
             "title": "Anthropic宣布下一代Opus屏蔽LLM预训练研究",
@@ -179,7 +201,7 @@
             "latestAt": "2026-12-19T12:04:45.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "zm3x7cztha9efgqi4e8z5ra4m",
             "storyPublicId": "319bfea9-40d6-4ee3-bab9-5f91417628eb",
             "title": "Meta 开放 Muse Realtime Voice：语音交互解耦，性价比领先",
@@ -202,7 +224,7 @@
             "latestAt": "2026-12-19T01:33:27.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "rv4trh4q7f3cs2w41w0n325eo",
             "storyPublicId": "ca583b15-7e26-4778-8d07-dbb04228055b",
             "title": "腾讯WorkBuddy接入阿里Qwen4-Max模型",
@@ -222,31 +244,9 @@
               "微信公众号 L1"
             ],
             "latestAt": "2026-12-19T04:06:28.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "r9o8qwgxm3ysugfqlree4se0z",
-            "storyPublicId": "38718ef3-4780-43be-b3a0-807bfc188024",
-            "title": "OpenAI 报告：Codex 自主决策增多，人类披露不足",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/r9o8qwgxm3ysugfqlree4se0z",
-              "original": "https://www.ithome.com/1/044/347.htm",
-              "story": "http://localhost:3000/story/38718ef3-4780-43be-b3a0-807bfc188024"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "微信公众号 L2",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-19T06:30:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-19T18:30:06.343Z"
+        "syncedAt": "2026-12-19T21:15:06.325Z"
       }
     },
     "selected": {
@@ -286,11 +286,11 @@
     }
   },
   "retained": [
-    "data/v/8f0ff915/hot.json",
+    "data/v/86d26420/hot.json",
     "data/v/d325c161/selected.json",
     "data/v/c8daf0e7/catalog.json",
+    "data/v/8f0ff915/hot.json",
     "data/v/84bcce17/hot.json",
-    "data/v/2714f8e9/hot.json",
     "data/v/c2b0f3c1/selected.json",
     "data/v/7f952c16/selected.json"
   ]
