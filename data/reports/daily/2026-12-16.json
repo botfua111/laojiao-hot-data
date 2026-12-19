@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 1,
+  "report": {
+    "date": "2026-12-16",
+    "generatedAt": "2026-12-16T00:00:19.733Z",
+    "windowStart": "2026-12-15T00:00:00.000Z",
+    "windowEnd": "2026-12-16T00:00:00.000Z",
+    "links": {
+      "laojiao-hot": "http://localhost:3000/daily/2026-12-16"
+    },
+    "attribution": {
+      "name": "老角Hot",
+      "url": "http://localhost:3000/daily/2026-12-16"
+    },
+    "lead": {
+      "title": "Google DeepMind 发布 Lyria 4 音乐生成模型，支持协作式创作",
+      "leadParagraph": "Google DeepMind 发布 Lyria 4 音乐生成模型，支持基于音频参考的创作、分节与分轨编辑以及流派转换。Lyria 4 可先规划带时间戳的歌曲结构再生成，最长 5 分钟、48kHz 输出，支持歌词翻译（英、西、法、意、葡、日）并带 SynthID 水印。"
+    },
+    "sections": [
+      {
+        "label": "模型发布/更新",
+        "items": [
+          {
+            "id": "tovpz4yenwttjxdmicrtsmnq2",
+            "title": "Google DeepMind 发布 Lyria 4 音乐生成模型，支持协作式创作",
+            "summary": "Google DeepMind 发布 Lyria 4 音乐生成模型，支持基于音频参考的创作、分节与分轨编辑以及流派转换。Lyria 4 可先规划带时间戳的歌曲结构再生成，最长 5 分钟、48kHz 输出，支持歌词翻译（英、西、法、意、葡、日）并带 SynthID 水印。",
+            "source": {
+              "id": "rss-google-deepmind",
+              "name": "Google DeepMind"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/tovpz4yenwttjxdmicrtsmnq2",
+              "original": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/tovpz4yenwttjxdmicrtsmnq2"
+            }
+          },
+          {
+            "id": "feft5oj0fxblke31ktvrcto6i",
+            "title": "Nvidia 发布 Nemotron 3.5 Decision 决策模型，为智能体提供快速与精确两种模式",
+            "summary": "Nvidia 发布基于 Mistral 的开源决策模型 Nemotron 3.5 Decision，约 8.5B 参数、128K token 上下文，提供快速与精确两种模式。",
+            "source": {
+              "id": "rss-thenewstack",
+              "name": "The New Stack"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/feft5oj0fxblke31ktvrcto6i",
+              "original": "https://thenewstack.io/nvidia-nemotron-decision-model/"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/feft5oj0fxblke31ktvrcto6i"
+            }
+          }
+        ]
+      },
+      {
+        "label": "产品发布/更新",
+        "items": [
+          {
+            "id": "vt2zp20tjtpplohd56y3mb9v4",
+            "title": "Databricks Lakehouse//RT 全面开放，新增行级权限、空间 SQL 与 HIPAA 合规支持",
+            "summary": "Databricks 为实时数仓 Lakehouse//RT 新增 Unity Catalog 行级过滤与列掩码、空间 SQL、查询结果缓存及 HIPAA 合规支持，并宣布其在各地域和云上全面开放、无需申请。",
+            "source": {
+              "id": "rss-databricks-blog",
+              "name": "Databricks Blog"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/vt2zp20tjtpplohd56y3mb9v4",
+              "original": "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/vt2zp20tjtpplohd56y3mb9v4"
+            }
+          },
+          {
+            "id": "w4cjtzmiyo7koa9mpefcrqn38",
+            "title": "实测国行苹果 AI 正式版：iPhone、Mac 都能用，一半欢喜一半忧",
+            "summary": "苹果随 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 推送国行 Apple 智能正式版，iPhone、iPad 和 Mac 三端同步开放首批功能。",
+            "source": {
+              "id": "rss-ifanr",
+              "name": "爱范儿"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/w4cjtzmiyo7koa9mpefcrqn38",
+              "original": "https://www.ifanr.com/1701630?utm_source=rss&utm_medium=rss&utm_campaign"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/w4cjtzmiyo7koa9mpefcrqn38"
+            }
+          },
+          {
+            "id": "i6u5xwwvw5365mzis3enxiivz",
+            "title": "GitHub Copilot 云端会话支持 computer use",
+            "summary": "GitHub Copilot 的云端会话现已支持 computer use，可在云端沙箱中运行、测试和调试应用，无需在本机配置环境。Copilot 能直接操作桌面应用并使用沙箱内预装的浏览器，还可分享交互截图和视频供用户查看改动效果。该能力覆盖 GitHub Copilot app、Visual Studio Code、github.com 和 GitHub Mobile 等支持云端会话的入口。",
+            "source": {
+              "id": "rss-github-changelog",
+              "name": "GitHub Changelog"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/i6u5xwwvw5365mzis3enxiivz",
+              "original": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/i6u5xwwvw5365mzis3enxiivz"
+            }
+          },
+          {
+            "id": "fez9800ozl9ovldmqzo3znc4o",
+            "title": "Databricks 推出 MLflow Issue Detection，支持智能体生产追踪自动故障检测与修复建议",
+            "summary": "Databricks 推出 MLflow Issue Detection（Beta），自动分析智能体生产追踪、聚类故障并建议修复，形成自我改进闭环。",
+            "source": {
+              "id": "rss-databricks-blog",
+              "name": "Databricks Blog"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/fez9800ozl9ovldmqzo3znc4o",
+              "original": "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/fez9800ozl9ovldmqzo3znc4o"
+            }
+          }
+        ]
+      },
+      {
+        "label": "行业动态",
+        "items": [
+          {
+            "id": "zg05j506zhwu2k0s5009u3tx1",
+            "title": "OpenAI 发布企业 AI 采用基准：前沿企业与典型企业差距扩大至 8.1 倍，智能体成主流",
+            "summary": "OpenAI 发布 2026 年企业 AI 使用基准报告，前沿企业（前 10%）人均日输出 token 达典型企业（中位数）8.1 倍，较 5 月的 4.9 倍扩大近三分之二。",
+            "source": {
+              "id": "rss-openai-news",
+              "name": "OpenAI News"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/zg05j506zhwu2k0s5009u3tx1",
+              "original": "https://openai.com/index/enterprise-ai-in-2027"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/zg05j506zhwu2k0s5009u3tx1"
+            }
+          },
+          {
+            "id": "zw0wz40mlc5d2m66jpr4j7c50",
+            "title": "Nvidia暂停向中国出货逾350亿美元的AI芯片订单",
+            "summary": "Nvidia暂停向中国出货L20、RTX Pro 5000和RTX Pro 6000D等仍获美国出口规则许可的AI芯片，并取消原定12月小规模交付的RTX Pro 5500。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/zw0wz40mlc5d2m66jpr4j7c50",
+              "original": "https://www.the-independent.com/tech/nvidia-suspends-china-ai-chips-b3102859.html"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/zw0wz40mlc5d2m66jpr4j7c50"
+            }
+          },
+          {
+            "id": "x9hq01vonzdlbon89liefr7h2",
+            "title": "苹果无限期推迟 Apple Watch 上的 Siri 回顾与实时倒回功能",
+            "summary": "苹果宣布无限期推迟 Apple Watch 上的两项 AI 功能 Siri 回顾和实时倒回，二者原计划随本周 watchOS 27.3 上线，此前已公开测试一个多月；苹果称需要更多时间完善并回应用户及更广泛社会群体的反馈。",
+            "source": {
+              "id": "rss-ifanr",
+              "name": "爱范儿"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/x9hq01vonzdlbon89liefr7h2",
+              "original": "https://www.ifanr.com/1701566?utm_source=rss&utm_medium=rss&utm_campaign"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/x9hq01vonzdlbon89liefr7h2"
+            }
+          },
+          {
+            "id": "kfi7npb5j3yqyvd5dfmw3kjpe",
+            "title": "AI 驱动网络攻击波及 80 多家美国政府机构，G20 领导人发出警告",
+            "summary": "12 月 9 日至 10 日的 13 小时内，超过 80 家美国联邦、州和地方机构遭 AI 智能体攻击，黑客利用 Microsoft IIS 的漏洞入侵。微软已于 12 月 8 日修补但为时已晚，并称攻击者用 Artex 等自动化 AI 工具加速入侵未打补丁的系统。G20 峰会上多国领导人呼吁 OpenAI、Anthropic、Google 等公司用前沿模型协助政府机构防御。",
+            "source": {
+              "id": "rss-cnet",
+              "name": "CNET"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/kfi7npb5j3yqyvd5dfmw3kjpe",
+              "original": "https://www.cnet.com/tech/ai-driven-cyberattacks-government-agencies-world-leaders-g20-warnings/"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/kfi7npb5j3yqyvd5dfmw3kjpe"
+            }
+          },
+          {
+            "id": "t3qjg2qefuo9c1jmc9gwtsywm",
+            "title": "甲骨文提前交付 OpenAI 星际之门数据中心，预计 2028 财年下半年现金流转正",
+            "summary": "甲骨文在 2027 财年二季度财报会上披露，位于德州阿比林的 OpenAI 星际之门数据中心已全面交付，部署 45.5 万颗 GB200 芯片、IT 负载 832MW，GPU 交付提前六周推动本季资本开支达 310 亿美元。",
+            "source": {
+              "id": "rss-ithome",
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/t3qjg2qefuo9c1jmc9gwtsywm",
+              "original": "https://www.ithome.com/1/042/490.htm"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/t3qjg2qefuo9c1jmc9gwtsywm"
+            }
+          },
+          {
+            "id": "gy6gx6teaaci0d5utj3sqiy6c",
+            "title": "NemesIIS 后续：Wiz 无代理扫描还原攻击者在 6000 台 IIS 服务器上的操作",
+            "summary": "Wiz Research 通过无代理扫描在约 3200 台云 VM 上发现 NemesIIS 编译后的攻击载荷，到 12 月 13 日这一数字超过 6000 台。",
+            "source": {
+              "id": "rss-wiz-research",
+              "name": "Wiz Research"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/gy6gx6teaaci0d5utj3sqiy6c",
+              "original": "https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/gy6gx6teaaci0d5utj3sqiy6c"
+            }
+          }
+        ]
+      }
+    ],
+    "flashes": [
+      {
+        "id": "vj2wx1y3hr6932r0m8pxmg38t",
+        "title": "vLLM 六大 AMD Radeon 注意力后端实测：拆分历史、共享 KV 与 Octave 压缩将 32K 解码从 108ms 降至 38ms",
+        "source": {
+          "id": "rss-vllm-blog",
+          "name": "vLLM Blog"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/vj2wx1y3hr6932r0m8pxmg38t",
+          "original": "https://vllm.ai/blog/2026-12-14-radeon-attention"
+        },
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/vj2wx1y3hr6932r0m8pxmg38t"
+        }
+      },
+      {
+        "id": "bmpac3qk68wh8ecb3hijqjkep",
+        "title": "GitHub Copilot Fusion 如何降低编码智能体任务的能耗",
+        "source": {
+          "id": "rss-github-ai",
+          "name": "GitHub Blog · AI & ML"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/bmpac3qk68wh8ecb3hijqjkep",
+          "original": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+        },
+        "publishedAt": "2026-12-15T16:00:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/bmpac3qk68wh8ecb3hijqjkep"
+        }
+      },
+      {
+        "id": "nun905kznjy20r43ugocsvgc4",
+        "title": "OpenAI 提出动态异常机器编程以提升漏洞利用可靠性",
+        "source": {
+          "id": "rss-openai-news",
+          "name": "OpenAI News"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/nun905kznjy20r43ugocsvgc4",
+          "original": "https://openai.com/index/dynamic-weird-machine-programming"
+        },
+        "publishedAt": "2026-12-15T18:00:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/nun905kznjy20r43ugocsvgc4"
+        }
+      },
+      {
+        "id": "uxwbb3k4bm281m15k4nuompot",
+        "title": "GitHub 为 Pull Request 推出 Artifacts 标签页并进入公开预览",
+        "source": {
+          "id": "rss-github-changelog",
+          "name": "GitHub Changelog"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/uxwbb3k4bm281m15k4nuompot",
+          "original": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/"
+        },
+        "publishedAt": "2026-12-15T15:42:40.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/uxwbb3k4bm281m15k4nuompot"
+        }
+      },
+      {
+        "id": "jml6zaqdusl46ejqu2245bidz",
+        "title": "《时代》年度人物达里奥·阿莫代伊被指批准盗版书下载，Anthropic 面临音乐版权诉讼",
+        "source": {
+          "id": "rss-ifanr",
+          "name": "爱范儿"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/jml6zaqdusl46ejqu2245bidz",
+          "original": "https://www.ifanr.com/1700594?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        "publishedAt": "2026-12-15T01:00:24.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/jml6zaqdusl46ejqu2245bidz"
+        }
+      },
+      {
+        "id": "nq3r1aj7tqxe95qhd9wszsg6q",
+        "title": "OpenAI 整合 ChatGPT 的 Chat 与 Work 功能，简化使用体验",
+        "source": {
+          "id": "rss-ithome",
+          "name": "IT之家·人工智能"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/nq3r1aj7tqxe95qhd9wszsg6q",
+          "original": "https://www.ithome.com/1/041/870.htm"
+        },
+        "publishedAt": "2026-12-15T01:42:26.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/nq3r1aj7tqxe95qhd9wszsg6q"
+        }
+      },
+      {
+        "id": "p9e77ywcb9tm6o0b1oxnvg7gf",
+        "title": "四款模型生成3D浏览器游戏基准测试，质量接近而成本相差52倍",
+        "source": {
+          "id": "rss-hn-ai",
+          "name": "Hacker News AI"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/p9e77ywcb9tm6o0b1oxnvg7gf",
+          "original": "https://gameslop.live/best-ai-model-for-games/"
+        },
+        "publishedAt": "2026-12-15T15:29:25.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/p9e77ywcb9tm6o0b1oxnvg7gf"
+        }
+      },
+      {
+        "id": "v4uqidqwb8kou06vi6mk92qv5",
+        "title": "Anthropic 经济指数报告：AI 高暴露行业生产率加速，失业与薪资未见明显变化",
+        "source": {
+          "id": "web-anthropic-research",
+          "name": "Anthropic：Research"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/v4uqidqwb8kou06vi6mk92qv5",
+          "original": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        },
+        "publishedAt": "2026-12-15T00:00:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/v4uqidqwb8kou06vi6mk92qv5"
+        }
+      },
+      {
+        "id": "dlndioxswxi915wmxo7ck4pyl",
+        "title": "GitHub 云端 Agent Merge 新增评审修复与组织级批量启用",
+        "source": {
+          "id": "rss-github-changelog",
+          "name": "GitHub Changelog"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/dlndioxswxi915wmxo7ck4pyl",
+          "original": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/"
+        },
+        "publishedAt": "2026-12-15T15:42:40.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/dlndioxswxi915wmxo7ck4pyl"
+        }
+      },
+      {
+        "id": "saxawaf4leyqxagas01bjedjf",
+        "title": "GitHub Copilot Automations 支持跨仓库复制分享与 issue/PR 产物读写",
+        "source": {
+          "id": "rss-github-changelog",
+          "name": "GitHub Changelog"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/saxawaf4leyqxagas01bjedjf",
+          "original": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/"
+        },
+        "publishedAt": "2026-12-15T15:42:40.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/saxawaf4leyqxagas01bjedjf"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "id": "zg05j506zhwu2k0s5009u3tx1",
+        "title": "OpenAI 发布企业 AI 采用基准：前沿企业与典型企业差距扩大至 8.1 倍，智能体成主流",
+        "summary": "OpenAI 发布 2026 年企业 AI 使用基准报告，前沿企业（前 10%）人均日输出 token 达典型企业（中位数）8.1 倍，较 5 月的 4.9 倍扩大近三分之二。",
+        "source": {
+          "id": "rss-openai-news",
+          "name": "OpenAI News"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/zg05j506zhwu2k0s5009u3tx1",
+          "original": "https://openai.com/index/enterprise-ai-in-2027"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/zg05j506zhwu2k0s5009u3tx1"
+        }
+      },
+      {
+        "id": "vt2zp20tjtpplohd56y3mb9v4",
+        "title": "Databricks Lakehouse//RT 全面开放，新增行级权限、空间 SQL 与 HIPAA 合规支持",
+        "summary": "Databricks 为实时数仓 Lakehouse//RT 新增 Unity Catalog 行级过滤与列掩码、空间 SQL、查询结果缓存及 HIPAA 合规支持，并宣布其在各地域和云上全面开放、无需申请。",
+        "source": {
+          "id": "rss-databricks-blog",
+          "name": "Databricks Blog"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/vt2zp20tjtpplohd56y3mb9v4",
+          "original": "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/vt2zp20tjtpplohd56y3mb9v4"
+        }
+      },
+      {
+        "id": "zw0wz40mlc5d2m66jpr4j7c50",
+        "title": "Nvidia暂停向中国出货逾350亿美元的AI芯片订单",
+        "summary": "Nvidia暂停向中国出货L20、RTX Pro 5000和RTX Pro 6000D等仍获美国出口规则许可的AI芯片，并取消原定12月小规模交付的RTX Pro 5500。",
+        "source": {
+          "id": "rss-hn-ai",
+          "name": "Hacker News AI"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/zw0wz40mlc5d2m66jpr4j7c50",
+          "original": "https://www.the-independent.com/tech/nvidia-suspends-china-ai-chips-b3102859.html"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/zw0wz40mlc5d2m66jpr4j7c50"
+        }
+      }
+    ]
+  },
+  "syncedAt": "2026-12-19T06:44:52.589Z"
+}

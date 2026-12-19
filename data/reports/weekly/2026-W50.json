@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 1,
+  "report": {
+    "week": "2026-W50",
+    "periodStart": "2026-12-07",
+    "periodEnd": "2026-12-13",
+    "generatedAt": "2026-12-14T02:00:35.495Z",
+    "windowStart": "2026-12-06T00:00:00.000Z",
+    "windowEnd": "2026-12-13T00:00:00.000Z",
+    "links": {
+      "laojiao-hot": "http://localhost:3000/weekly/2026-W50"
+    },
+    "attribution": {
+      "name": "老角Hot",
+      "url": "http://localhost:3000/weekly/2026-W50"
+    },
+    "headline": "OpenAI 发布 GPT-6.3 Astra 旗舰模型",
+    "overview": "OpenAI 发布 GPT-6.3 Astra，谷歌推出 Gemini 4 Live 与 Nano Banana 3，实时语音和图像编辑能力成为本周模型升级重点。Anthropic 开放 Claude Duet 主动式智能体，谷歌也将 Gemini Task 模式扩展至 190 个地区。美国收紧芯片出口管制并起诉相关人员，Anthropic 同期限制用 Claude 研究常用加密标准漏洞。",
+    "sections": [
+      {
+        "label": "模型发布/更新",
+        "summary": "端侧智能体与扩散语言模型同步推进，智源与北大还发布了基于扩散语言的实时流式视频理解模型。",
+        "items": [
+          {
+            "id": "zpkrd1az956vx8t76lhoshqjw",
+            "title": "OpenAI 发布 GPT-6.3 Astra 旗舰模型",
+            "summary": "OpenAI 发布旗舰模型 GPT-6.3 Astra，主打更快速度、更强推理、更低成本和多模态理解，在 Terminal-Bench 4.1、Vals AI Code Migration（89.6%）等基准上刷新纪录。",
+            "source": {
+              "id": "rss-sdtimes",
+              "name": "SD Times"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/zpkrd1az956vx8t76lhoshqjw",
+              "original": "https://sdtimes.com/ai/openai-unveils-gpt-6-3-astra-a-faster-smarter-ai-partner-for-complex-work/"
+            },
+            "publishedAt": "2026-12-11T20:02:21.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/zpkrd1az956vx8t76lhoshqjw"
+            }
+          },
+          {
+            "id": "b1jmc0s17unl97ur14x28a1z5",
+            "title": "谷歌发布 Nano Banana 3 图像模型，支持分层编辑与精准创作控制",
+            "summary": "谷歌发布新一代图像模型 Nano Banana 3，主打更精细的创作控制能力，支持分层编辑、透明背景输出和角色一致性。该模型可自动将图像拆分为图层，并支持通过十六进制色号精确调整颜色或指定字体名称更换样式。Nano Banana 3 已集成至 Adobe、Figma Weave 等工具，支持最高 4K、8K 放大，生成的图像附带 SynthID 水印。",
+            "source": {
+              "id": "rss-ithome",
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/b1jmc0s17unl97ur14x28a1z5",
+              "original": "https://www.ithome.com/1/038/949.htm"
+            },
+            "publishedAt": "2026-12-08T17:16:49.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/b1jmc0s17unl97ur14x28a1z5"
+            }
+          },
+          {
+            "id": "rq2b5xim89w61smrzrh0e16vs",
+            "title": "Google 发布 Gemini 4 Live 和 Live Translate 实时语音模型",
+            "summary": "Google DeepMind 发布 Gemini 4 Live 和 Gemini 4 Live Translate。Gemini 4 Live 首个音频响应延迟低至 0.39 秒，较前代快 3 倍以上；Gemini 4 Live Translate 支持 70 多种语言的语音互译。两者均在 128K 输入、64K 输出的上下文窗口内运行，价格保持不变。",
+            "source": {
+              "id": "rss-marktechpost",
+              "name": "MarkTechPost"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/rq2b5xim89w61smrzrh0e16vs",
+              "original": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/"
+            },
+            "publishedAt": "2026-12-09T11:34:21.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/rq2b5xim89w61smrzrh0e16vs"
+            }
+          },
+          {
+            "id": "uqqvyseyzt82a1ctlj186y7al",
+            "title": "面壁智能发布并开源原生端侧智能体基座 MiniCPM5-15B-A2.5B",
+            "summary": "面壁智能于12月4日发布并开源原生端侧智能体基座 MiniCPM5-15B-A2.5B，采用 MoE 架构，总参数 15B、每次推理激活 2.5B。",
+            "source": {
+              "id": "rss-leiphone",
+              "name": "雷峰网"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/uqqvyseyzt82a1ctlj186y7al",
+              "original": "https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html"
+            },
+            "publishedAt": "2026-12-08T06:29:00.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/uqqvyseyzt82a1ctlj186y7al"
+            }
+          },
+          {
+            "id": "o8pohadbf34dqa9erqriel3zh",
+            "title": "Google DeepMind 发布 Nano Banana 3，主打分层编辑与精确控制",
+            "summary": "Google DeepMind 发布 Nano Banana 3（NB3），定位为编辑与精度模型而非原始生成升级，同日覆盖 Gemini 应用、Search、Workspace 及 Gemini API 等全线产品。",
+            "source": {
+              "id": "rss-latent-space",
+              "name": "Latent Space"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/o8pohadbf34dqa9erqriel3zh",
+              "original": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/"
+            },
+            "publishedAt": "2026-12-09T12:07:44.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/o8pohadbf34dqa9erqriel3zh"
+            }
+          },
+          {
+            "id": "yi1nlohpudzra940jgokn9q1h",
+            "title": "Zyphra 发布自推测扩散语言模型 ZAYA1.5-8B-Diffusion",
+            "summary": "Zyphra Research 发布 ZAYA1.5-8B-Diffusion，一个总参数 8.8B、激活 1.3B 的自推测扩散语言模型，同一组权重在单次前向中用掩码扩散起草 token 块并自回归验证，解码速度最高比自回归快 2.1 倍且输出分布一致。",
+            "source": {
+              "id": "web-zyphra",
+              "name": "Zyphra Research"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/yi1nlohpudzra940jgokn9q1h",
+              "original": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
+            },
+            "publishedAt": "2026-12-09T16:00:00.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/yi1nlohpudzra940jgokn9q1h"
+            }
+          },
+          {
+            "id": "v0jmq5iercb4inubbgtfnip5q",
+            "title": "智源与北大联合发布 StreamDLM：基于扩散语言的实时流式视频理解模型",
+            "summary": "北京智源人工智能研究院联合北京大学发布 StreamDLM（4B/8B），称其为业内首个基于扩散语言的流式视频理解模型。",
+            "source": {
+              "id": "rss-leiphone",
+              "name": "雷峰网"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/v0jmq5iercb4inubbgtfnip5q",
+              "original": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html"
+            },
+            "publishedAt": "2026-12-11T07:24:00.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/v0jmq5iercb4inubbgtfnip5q"
+            }
+          }
+        ]
+      },
+      {
+        "label": "产品发布/更新",
+        "summary": "主动式智能体走向开放使用，云端后台任务也扩大了免费用户的可用范围。",
+        "items": [
+          {
+            "id": "j8klgt632o1kci6x36ltdp0p0",
+            "title": "Anthropic 开放主动式 AI 智能体 Claude Duet，取消等候名单",
+            "summary": "Anthropic 在 X 平台宣布主动式 AI 工作智能体 Claude Duet 结束研究预览并取消等候名单，面向全球 150 多多个国家和地区开放，Claude Pro、Max、Ultra 及 Team 订阅用户无需额外付费即可使用，企业版仍由销售团队私测，欧洲经济区、英国和瑞士暂未开放。",
+            "source": {
+              "id": "rss-ithome",
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/j8klgt632o1kci6x36ltdp0p0",
+              "original": "https://www.ithome.com/1/040/203.htm"
+            },
+            "publishedAt": "2026-12-10T22:42:39.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/j8klgt632o1kci6x36ltdp0p0"
+            }
+          },
+          {
+            "id": "gjl7dcymn3f30abkczvl6qrd9",
+            "title": "Freehand 实测：单 bash 极简 harness 高 5.1 分、成本低 49%，弱模型反而更差",
+            "summary": "作者实测开源 Agent harness Freehand，指出其在前沿模型上平均比 Codex 等工具高 5.1 分且成本低 49%，但对弱模型准确率下降 5 分以上。Freehand 仅含 202 词系统提示词和单 bash 工具，支持模型自设超时，因无 sandbox 需配合容器或 pre_bash hook 划定安全边界。",
+            "source": {
+              "id": "web-cnblogs-ai",
+              "name": "博客园·AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/gjl7dcymn3f30abkczvl6qrd9",
+              "original": "https://www.cnblogs.com/badhope/p/23886983/freehand-one-bash-5-1-points-49-cost"
+            },
+            "publishedAt": "2026-12-06T08:52:00.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/gjl7dcymn3f30abkczvl6qrd9"
+            }
+          },
+          {
+            "id": "w2u18ce9glf01cuqnjco2vwpv",
+            "title": "Gemini Task 模式扩展至 190 个地区，免费用户可用 4 Hydrogen 跑云端后台任务",
+            "summary": "Google 于 12 月 2 日宣布把 Gemini 客户端的 Task 功能从最初的 6 个国家扩展至 190 个国家和地区，免费用户可直接使用 4 Hydrogen 模型跑云端后台任务，最多同时 15 个并发、10 个定时任务。",
+            "source": {
+              "id": "json-juejin-ai",
+              "name": "掘金 AI 分类"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/w2u18ce9glf01cuqnjco2vwpv",
+              "original": "https://juejin.cn/post/7716453038512472090"
+            },
+            "publishedAt": "2026-12-07T07:18:18.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/w2u18ce9glf01cuqnjco2vwpv"
+            }
+          }
+        ]
+      },
+      {
+        "label": "行业动态",
+        "summary": "芯片出口管制与 AI 安全风险并行成为焦点，模型训练数据版权及机器人业务布局也受到关注。",
+        "items": [
+          {
+            "id": "wujhpzoydv0wg5xb7a76vaglp",
+            "title": "美国司法部起诉中国籍CEO，指控其共谋将Nvidia技术转移至中国",
+            "summary": "美国司法部周二宣布，包括一家中国导弹与雷达部件公司负责人在内的三名被告被控共谋将搭载Nvidia GPU的服务器转移至中国。被告Shuwei \"Sam\" Shao据称代表新加坡公司Megaspeed出资采购Nvidia GPU服务器并协调转运至中国，违反美国出口管制法。",
+            "source": {
+              "id": "rss-cnbc-tech",
+              "name": "CNBC Technology"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/wujhpzoydv0wg5xb7a76vaglp",
+              "original": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+            },
+            "publishedAt": "2026-12-08T17:20:05.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/wujhpzoydv0wg5xb7a76vaglp"
+            }
+          },
+          {
+            "id": "v9fqyq1auwv4lxvpncgj6v92e",
+            "title": "Anthropic 禁止用 Claude 研究常用加密标准的漏洞",
+            "summary": "Anthropic 宣布禁止用户使用 Claude 研究常用加密标准的漏洞，新限制已在 Mythos 5.2、Opus 5.5 和 Fable 5.2 中生效并适用于所有用户，包括其 Cyber Verification Program 的安全研究人员。",
+            "source": {
+              "id": "rss-techcrunch-ai",
+              "name": "TechCrunch · AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/v9fqyq1auwv4lxvpncgj6v92e",
+              "original": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+            },
+            "publishedAt": "2026-12-08T19:45:07.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/v9fqyq1auwv4lxvpncgj6v92e"
+            }
+          },
+          {
+            "id": "gyiv04zghdeshwoagul3v53bv",
+            "title": "Black Forest Labs 收购 mimic robotics 并组建机器人部门",
+            "summary": "Black Forest Labs 收购总部位于苏黎世的机器人学习公司 mimic robotics，并将团队组建为 Black Forest Labs Robotics。",
+            "source": {
+              "id": "web-bfl",
+              "name": "Black Forest Labs：Blog"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/gyiv04zghdeshwoagul3v53bv",
+              "original": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+            },
+            "publishedAt": "2026-12-10T08:00:00.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/gyiv04zghdeshwoagul3v53bv"
+            }
+          },
+          {
+            "id": "oslbv4fwx39dfe2a6rins38pr",
+            "title": "TIME 2026 年度人物 Dario Amodei 被指主导大规模盗版训练数据",
+            "summary": "TIME 将 Anthropic CEO Dario Amodei 评为 2026 年度人物，404 Media 援引多起版权诉讼文件指出，他曾在 OpenAI 和 Anthropic 亲自批准从 LibGen 等盗版网站批量下载书籍用于模型训练。",
+            "source": {
+              "id": "rss-404media",
+              "name": "404 Media"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/oslbv4fwx39dfe2a6rins38pr",
+              "original": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/"
+            },
+            "publishedAt": "2026-12-10T18:56:49.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/oslbv4fwx39dfe2a6rins38pr"
+            }
+          },
+          {
+            "id": "pnjoa4r3zu65fta9f2au4cstw",
+            "title": "Infrawatch 称讲中文黑客用 AI 框架 ARTEX 攻破 81 台美国政府服务器",
+            "summary": "Infrawatch 披露，讲中文的攻击者使用基于 AI 的进攻框架 ARTEX，在 2026 年 12 月 9 日至 10 日不到 13 小时内攻破 81 台美国政府服务器，其中 31 台获得 NT AUTHORITY\\SYSTEM 完全控制权。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/pnjoa4r3zu65fta9f2au4cstw",
+              "original": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+            },
+            "publishedAt": "2026-12-12T18:07:17.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/pnjoa4r3zu65fta9f2au4cstw"
+            }
+          },
+          {
+            "id": "plqwy1k5vffdxhdxr3e98cprc",
+            "title": "AI 攻击美国多州失业救济网站致服务中断",
+            "summary": "美国至少 17 个州上周遭 AI 攻击，堪萨斯、马里兰、密苏里、新泽西、得克萨斯等十余州失业救济网站周四上午下线，美国劳工部已确认正展开刑事调查。攻击因大量申领者的邮箱与银行记录被篡改、以及冒用死者名义申领失业金而暴露，劳工部监察长称正与联邦及州级伙伴协调应对。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/plqwy1k5vffdxhdxr3e98cprc",
+              "original": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk"
+            },
+            "publishedAt": "2026-12-10T18:06:15.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/plqwy1k5vffdxhdxr3e98cprc"
+            }
+          },
+          {
+            "id": "dbflqyeq91hk8sa0wy1je5awe",
+            "title": "黄仁勋国会作证后，美国芯片出口管制进一步收紧",
+            "summary": "英伟达CEO黄仁勋就与Alice Huang的婚外情及是否影响公司运营，连续接受众议院情报委员会问询；司法部起诉书指控中国籍高管Shuwei Shao代表Megaspeed将搭载英伟达芯片的服务器转运至中国。",
+            "source": {
+              "id": "web-cnn-tech",
+              "name": "CNN Business Tech"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/dbflqyeq91hk8sa0wy1je5awe",
+              "original": "https://www.cnn.com/2026/12/11/tech/jensen-huang-us-china-tech-intl-hnk-dist"
+            },
+            "publishedAt": "2026-12-11T09:00:21.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/dbflqyeq91hk8sa0wy1je5awe"
+            }
+          }
+        ]
+      },
+      {
+        "label": "论文研究",
+        "summary": null,
+        "items": [
+          {
+            "id": "fr3t5wrpb9meoq0fdc2fb81tt",
+            "title": "AI 攻克量子场论：Yang-Mills 千禧难题获部分解决",
+            "summary": "Quanta Magazine 报道，2026 年 11 月两组数学家借助 OpenAI 和 Anthropic 的内部模型，给出了 Yang-Mills 场的严格构造，但均未解决完整问题，也未触及质量间隙。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/fr3t5wrpb9meoq0fdc2fb81tt",
+              "original": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+            },
+            "publishedAt": "2026-12-09T18:33:41.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/fr3t5wrpb9meoq0fdc2fb81tt"
+            }
+          },
+          {
+            "id": "cyy8vt9iouo391u0f7r7ct1xd",
+            "title": "Quanta Magazine 梳理 12 月初 AI 在数学领域的连串进展",
+            "summary": "Quanta Magazine 回顾了 12 月初 AI 模型在分析、拓扑、代数几何和数论领域解决多个公开问题的经过。12 月 2 日 Anthropic 找到不变子空间问题的反例，12 月 4 日 OpenAI 否证了四维光滑 Poincaré 猜想，12 月 6 日普林斯顿两位数学家宣布收到匿名者提交的 450 万行 Lean 代码，证明广义语境下的奇点消解。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/cyy8vt9iouo391u0f7r7ct1xd",
+              "original": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+            },
+            "publishedAt": "2026-12-11T16:39:19.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/cyy8vt9iouo391u0f7r7ct1xd"
+            }
+          }
+        ]
+      },
+      {
+        "label": "技巧与观点",
+        "summary": null,
+        "items": [
+          {
+            "id": "o6rmdsm49mojtf8yxaihf8ozi",
+            "title": "票据 OCR 上生产：置信度分层与人工兜底设计",
+            "summary": "票据 OCR 上线后，团队没有调整模型，而是通过字段级置信度分层、字段校验规则库和人工队列容量管理提升生产直通率。字段按置信度分为直接入库、待抽检和人工录入三档，并叠加金额自洽等校验规则；规则库两周内从 17 条增至 41 条，最终直通率稳定在九成二。",
+            "source": {
+              "id": "web-cnblogs-ai",
+              "name": "博客园·AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/o6rmdsm49mojtf8yxaihf8ozi",
+              "original": "https://www.cnblogs.com/coderwujian/p/23902080"
+            },
+            "publishedAt": "2026-12-07T21:46:00.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/o6rmdsm49mojtf8yxaihf8ozi"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "syncedAt": "2026-12-19T06:44:52.597Z"
+}

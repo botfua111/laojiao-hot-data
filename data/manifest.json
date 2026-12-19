@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "name": "laojiao-hot-data",
+  "updatedAt": "2026-12-19T06:44:52.599Z",
+  "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
+  "datasets": {
+    "selected": {
+      "file": "data/selected.json",
+      "syncedAt": "2026-12-19T06:44:52.562Z",
+      "windowDays": 3,
+      "count": 83
+    },
+    "hot": {
+      "file": "data/hot.json",
+      "syncedAt": "2026-12-19T06:44:52.567Z",
+      "count": 10
+    },
+    "reports": {
+      "daily": {
+        "indexFile": "data/reports/daily/index.json",
+        "syncedAt": "2026-12-19T06:44:52.588Z",
+        "count": 7,
+        "latest": {
+          "key": "2026-12-19",
+          "file": "data/reports/daily/2026-12-19.json"
+        }
+      },
+      "weekly": {
+        "indexFile": "data/reports/weekly/index.json",
+        "syncedAt": "2026-12-19T06:44:52.596Z",
+        "count": 2,
+        "latest": {
+          "key": "2026-W50",
+          "file": "data/reports/weekly/2026-W50.json"
+        }
+      },
+      "monthly": {
+        "indexFile": "data/reports/monthly/index.json",
+        "syncedAt": "2026-12-19T06:44:52.599Z",
+        "count": 0,
+        "latest": null
+      }
+    }
+  }
+}

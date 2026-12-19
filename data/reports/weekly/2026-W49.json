@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "report": {
+    "week": "2026-W49",
+    "periodStart": "2026-11-30",
+    "periodEnd": "2026-12-06",
+    "generatedAt": "2026-12-07T02:00:58.401Z",
+    "windowStart": "2026-11-29T00:00:00.000Z",
+    "windowEnd": "2026-12-06T00:00:00.000Z",
+    "links": {
+      "laojiao-hot": "http://localhost:3000/weekly/2026-W49"
+    },
+    "attribution": {
+      "name": "老角Hot",
+      "url": "http://localhost:3000/weekly/2026-W49"
+    },
+    "headline": "开源 AI 定义 1.0",
+    "overview": "本周 20 件大事，最受关注的是：开源 AI 定义 1.0；黄仁勋向国会作证：承认私生活错误，否认向中国泄露敏感信息；Redmond 警局被指秘密部署 AXON FUSUS AI 监控网络。",
+    "sections": [
+      {
+        "label": "模型发布/更新",
+        "summary": "本周多家公司陆续发布大规模多模态模型，涵盖开源权重与原生多模态架构。",
+        "items": [
+          {
+            "id": "pr9mfqc7j6ke5diledfcxizop",
+            "title": "阿里巴巴发布 Qwen4-35B-A3B 开源 MoE 模型，原生 1M 上下文",
+            "summary": "阿里巴巴 Qwen 团队发布 Qwen4-35B-A3B，Qwen4 系列首个开源权重模型，35B 主参数 MoE 架构、每 token 激活约 3B，原生 1,048,576 token 上下文，支持文本、图像和视频输入，Apache 2.0 许可，权重已上线 Hugging Face 和 ModelScope。",
+            "source": {
+              "id": "rss-marktechpost",
+              "name": "MarkTechPost"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/pr9mfqc7j6ke5diledfcxizop",
+              "original": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/"
+            },
+            "publishedAt": "2026-12-04T10:50:28.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/pr9mfqc7j6ke5diledfcxizop"
+            }
+          },
+          {
+            "id": "ehlzsc2sxwf2ds1plk4sox09a",
+            "title": "MiniMax 发布 2.74 万亿参数原生多模态模型 M4",
+            "summary": "MiniMax 发布原生多模态模型 M4，拥有 2.74 万亿参数、单 Token 激活 660 亿参数，支持百万 Token 上下文。架构上采用 MSA2 稀疏注意力将单 Token KV 容量降低 4 倍，配合 MFlashKV 将大部分 KV Cache 卸载至 SSD，在华为 950DT 上 100TPS 输出吞吐达 GB300 部署 Kimi-K3.1 的 3 倍。",
+            "source": {
+              "id": "web-minimax-news",
+              "name": "MiniMax 新闻"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ehlzsc2sxwf2ds1plk4sox09a",
+              "original": "https://www.minimax.cn/blog/m4"
+            },
+            "publishedAt": "2026-12-04T12:00:00.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/ehlzsc2sxwf2ds1plk4sox09a"
+            }
+          },
+          {
+            "id": "jsae24xjgkj2r83v8fialmbz3",
+            "title": "Amazon 发布开源权重模型 Ergo，对标中国顶尖模型但限制大型 AI 转售商",
+            "summary": "Amazon 发布面向软件开发和自主智能体的开源权重模型 Ergo，拥有 1.1 万亿参数、每 token 激活 55 亿参数和 100 万 token 上下文窗口。",
+            "source": {
+              "id": "rss-the-decoder",
+              "name": "The Decoder"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/jsae24xjgkj2r83v8fialmbz3",
+              "original": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/"
+            },
+            "publishedAt": "2026-12-01T20:34:41.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/jsae24xjgkj2r83v8fialmbz3"
+            }
+          },
+          {
+            "id": "rqwdg6m3yobxoc2yb0cl532sv",
+            "title": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体，提供 4B、9B 和 27B 版本",
+            "summary": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体，提供 4B、9B 和 27B 稠密模型，并开放权重、训练数据、训练代码和评测工具。该系列基于 Qwen3.5 微调，仅依据浏览器截图和最近 30 个动作输出下一步操作，训练长度最高 16,384 token，服务上下文为 65,536 token。",
+            "source": {
+              "id": "rss-marktechpost",
+              "name": "MarkTechPost"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/rqwdg6m3yobxoc2yb0cl532sv",
+              "original": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/"
+            },
+            "publishedAt": "2026-12-03T06:50:44.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/rqwdg6m3yobxoc2yb0cl532sv"
+            }
+          },
+          {
+            "id": "yxy51rql0effjc6gebgijwxbf",
+            "title": "GLM-5.4 在 Z.ai API 平台上线，采用 Loop Transformer 架构",
+            "summary": "GLM-5.4 在 Z.ai API 平台上线，是首款基于 Loop Transformer 架构的旗舰模型，通过循环复用 28 层 GLM-5 基础模型两次实现更深推理，智能水平可比 2T-3T 参数模型。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/yxy51rql0effjc6gebgijwxbf",
+              "original": "https://docs.z.ai/guides/llm/glm-5.4"
+            },
+            "publishedAt": "2026-12-02T08:24:05.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/yxy51rql0effjc6gebgijwxbf"
+            }
+          }
+        ]
+      },
+      {
+        "label": "产品发布/更新",
+        "summary": null,
+        "items": [
+          {
+            "id": "s2v1qeegbcjuutsdd6fvnwrsp",
+            "title": "OpenAI 将 ChatGPT Dots 智能体扩展至 Plus 用户并推向全球",
+            "summary": "OpenAI 宣布主动式智能体 Dots 面向 ChatGPT Plus（20 美元/月）用户逐步开放，此前多数用户需 100 美元/月档位才能使用。Dots 现已在 Plus、Pro、Business Standard 和 Business Premium 档位全球可用，覆盖欧洲经济区、英国和瑞士。",
+            "source": {
+              "id": "rss-9to5mac",
+              "name": "9to5Mac"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/s2v1qeegbcjuutsdd6fvnwrsp",
+              "original": "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/"
+            },
+            "publishedAt": "2026-12-02T14:55:45.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/s2v1qeegbcjuutsdd6fvnwrsp"
+            }
+          },
+          {
+            "id": "o7ez6yubgr8q7hv2tb9f5yu38",
+            "title": "Strands Evals 发布智能体 harness 优化功能",
+            "summary": "Strands Evals 发布 harness optimization 模块，可在自有任务上自动优化智能体 harness 的提示、技能和设置。它在四个公开基准上用 Claude Haiku 5.5 测试，τ²-bench telecom 通过率从59.9%升至99.1%，token 成本为基线0.84倍。优化结果会给出置信区间，并以差异形式等待用户审核后应用。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/o7ez6yubgr8q7hv2tb9f5yu38",
+              "original": "https://strandsagents.com/blog/introducing-harness-optimization-strands-evals/"
+            },
+            "publishedAt": "2026-12-01T19:43:03.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/o7ez6yubgr8q7hv2tb9f5yu38"
+            }
+          }
+        ]
+      },
+      {
+        "label": "行业动态",
+        "summary": "本周开源AI定义明确、监管与安全议题升温，多公司面临数据与合规挑战。",
+        "items": [
+          {
+            "id": "lu5uqnx9ashxnkyyoz5c95wbm",
+            "title": "开源 AI 定义 1.0",
+            "summary": "开源 AI 定义 1.0 将开源 AI 定义为在授予使用、研究、修改和共享自由的条款下提供的 AI 系统。这些自由适用于完整系统及其离散元素，且行使自由的前提是获得可修改的首选形式，包括数据信息、完整训练与运行代码以及模型参数。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/lu5uqnx9ashxnkyyoz5c95wbm",
+              "original": "https://opensource.org/ai/open-source-ai-definition"
+            },
+            "publishedAt": "2026-12-01T17:43:51.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/lu5uqnx9ashxnkyyoz5c95wbm"
+            }
+          },
+          {
+            "id": "zdeurbg8k20px3leaqrd8aaju",
+            "title": "黄仁勋向国会作证：承认私生活错误，否认向中国泄露敏感信息",
+            "summary": "英伟达CEO黄仁勋12月1日在国会听证会上提交开场证词，承认与涉嫌中国间谍的前Megaspeed高管Alice Huang的不忠行为并对家人道歉，同时强调他从未认为她是间谍、也未收到过美国政府关于她的防御性情报简报。",
+            "source": {
+              "id": "rss-the-verge-ai",
+              "name": "The Verge · AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/zdeurbg8k20px3leaqrd8aaju",
+              "original": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+            },
+            "publishedAt": "2026-12-01T15:21:28.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/zdeurbg8k20px3leaqrd8aaju"
+            }
+          },
+          {
+            "id": "e9c6682yiwi50bix6hyvo0zyd",
+            "title": "Redmond 警局被指秘密部署 AXON FUSUS AI 监控网络",
+            "summary": "Redmond 警局被指在未充分告知公众、且违反自身政策的情况下，秘密启用 AXON FUSUS 24/7 AI 监控平台，已接入超过 115 路摄像头。该系统具备自动车牌识别（ALPR）、AI 搜索、AI 监控与 AI 检测能力，并在 10/17/2025 前后激活了实时信息中心（RTIC），但警方在公开听证和 3/10/2026 的技术更新中均未提及。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/e9c6682yiwi50bix6hyvo0zyd",
+              "original": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/"
+            },
+            "publishedAt": "2026-12-03T20:58:47.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/e9c6682yiwi50bix6hyvo0zyd"
+            }
+          },
+          {
+            "id": "c0tc0lrer0uyjecq7hll88tft",
+            "title": "NVIDIA CEO 黄仁勋丑闻时间线：从婚外情曝光、辞职到复职与国会作证",
+            "summary": "TechCrunch 整理了 NVIDIA CEO 黄仁勋婚外情风波的倒序时间线，核心是他与被美方怀疑为中国间谍的 Megaspeed 高管 Alice Huang 的关系。",
+            "source": {
+              "id": "rss-techcrunch-ai",
+              "name": "TechCrunch · AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/c0tc0lrer0uyjecq7hll88tft",
+              "original": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+            },
+            "publishedAt": "2026-12-01T23:45:58.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/c0tc0lrer0uyjecq7hll88tft"
+            }
+          },
+          {
+            "id": "i6opb41138qori9zc920q3gfw",
+            "title": "破产的 Character.AI 拟以 $10M 向匿名竞标者出售用户数据",
+            "summary": "破产的 Character.AI 拟以 $10M 向匿名竞标者出售 21 million 美国账户数据，多州总检察长反对该交易。待售数据包括用户对话、IP 地址、位置元数据和部分账户的内部风险分数，已披露竞标方为 Smirks and Pangs Acquisition LLC。北卡总检察长办公室称数据涉及儿童性剥削和用户心理健康危机，事件引发对聊天机器人平台倒闭后用户数据如何处置的关注。",
+            "source": {
+              "id": "rss-techcrunch-ai",
+              "name": "TechCrunch · AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/i6opb41138qori9zc920q3gfw",
+              "original": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+            },
+            "publishedAt": "2026-12-01T21:21:29.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/i6opb41138qori9zc920q3gfw"
+            }
+          },
+          {
+            "id": "aakg7mltj5f5yo4cx9wmnwclq",
+            "title": "OpenAI 与 Anthropic 就近期密码学发现发表联合声明",
+            "summary": "OpenAI 与 Anthropic 联合声明，双方在测试未发布模型时分别发现保护互联网的密码学存在底层数学弱点，已与美国政府协调披露节奏。两家公司支持政府加速后量子密码迁移，并将自身系统迁移提前至 2027 上半年，同时限制相关发现的访问并加强模型安全护栏，防止其协助开发针对通用密码系统的新攻击。",
+            "source": {
+              "id": "rss-openai-news",
+              "name": "OpenAI News"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/aakg7mltj5f5yo4cx9wmnwclq",
+              "original": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+            },
+            "publishedAt": "2026-12-05T09:00:00.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/aakg7mltj5f5yo4cx9wmnwclq"
+            }
+          },
+          {
+            "id": "s6w9d1hozsbwebh388l3h73sg",
+            "title": "英伟达推迟提交 10-Q：董事会独立调查黄仁勋，财务内控被认定重大缺陷",
+            "summary": "英伟达 12 月 4 日向 SEC 提交 12b-25 延期通知，无法按时提交 2027 财年第三财季（2026 年 7 月 27 日至 10 月 25 日）财报 10-Q。",
+            "source": {
+              "id": "rss-ithome",
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/s6w9d1hozsbwebh388l3h73sg",
+              "original": "https://www.ithome.com/1/037/390.htm"
+            },
+            "publishedAt": "2026-12-05T06:05:40.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/s6w9d1hozsbwebh388l3h73sg"
+            }
+          },
+          {
+            "id": "eb0uho5rqmbmhlp6s6ue0u2ix",
+            "title": "OpenAI 总裁备忘录要求员工适应上市公司压力，以营收为核心指标",
+            "summary": "OpenAI 总裁 Greg Brockman 在周四内部备忘录中要求员工适应上市公司的审查压力，把营收而非周活用户数作为核心业务指标，强调\"time-discounted revenue\"。",
+            "source": {
+              "id": "rss-cnbc-tech",
+              "name": "CNBC Technology"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/eb0uho5rqmbmhlp6s6ue0u2ix",
+              "original": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
+            },
+            "publishedAt": "2026-12-04T20:51:32.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/eb0uho5rqmbmhlp6s6ue0u2ix"
+            }
+          },
+          {
+            "id": "nexnktm66uivas89x3vm7iijo",
+            "title": "MiniMax M4 获 Artificial Analysis 47 分，M4.1 已在研发",
+            "summary": "MiniMax M4 在 Artificial Analysis Intelligence Index 获 47 分，较 M3 的 19 分提高 28 分，单任务成本 1.74 美元低于 Kimi K3.1 Pro 的 3.68 美元。",
+            "source": {
+              "id": "rss-ithome",
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/nexnktm66uivas89x3vm7iijo",
+              "original": "https://www.ithome.com/1/037/451.htm"
+            },
+            "publishedAt": "2026-12-05T07:28:58.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/nexnktm66uivas89x3vm7iijo"
+            }
+          },
+          {
+            "id": "w2qgcv73zyb9d3gvnzchv0zl2",
+            "title": "中国 AI 开发者转向蒸馏 Google Gemini 4，Anthropic 与 OpenAI 收紧模型防护",
+            "summary": "中国 AI 开发者在 Anthropic 和 OpenAI 收紧防护后，转向蒸馏 Google 的 Gemini 4 Carbon 和 Gemini 4 Neon 以复制其能力。",
+            "source": {
+              "id": "rss-the-decoder",
+              "name": "The Decoder"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/w2qgcv73zyb9d3gvnzchv0zl2",
+              "original": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+            },
+            "publishedAt": "2026-12-05T16:07:52.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/w2qgcv73zyb9d3gvnzchv0zl2"
+            }
+          }
+        ]
+      },
+      {
+        "label": "技巧与观点",
+        "summary": "AI 智能体在长期运行中出现指令僵化与查询行为转移，引发技术与治理讨论。",
+        "items": [
+          {
+            "id": "uyw02kv5w0ib8280wp0netz6f",
+            "title": "Claude与人类数学家合作证明黎曼猜想引发数学界证明标准之争",
+            "summary": "Anthropic数学家Levent Alpöge与Claude协作给出黎曼猜想证明，提交含1740万行Lean代码的14个文件。MIT Andrew Sutherland等人在约48小时内并行验证全部模块并通过形式化检查，随后将证明精简至约11.3万行并再次验证。该结果尚未经Clay数学研究所认可为Millennium Prize解决方案，但部分学者已开始基于此推进其他研究方向。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/uyw02kv5w0ib8280wp0netz6f",
+              "original": "https://spectrum.ieee.org/riemann-ai-proof"
+            },
+            "publishedAt": "2026-12-03T08:57:11.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/uyw02kv5w0ib8280wp0netz6f"
+            }
+          },
+          {
+            "id": "ebqdyi399jne9g054gnvszzbi",
+            "title": "Mixpanel：AI agent 查询量已超过人类用户",
+            "summary": "Mixpanel 发布自家产品数据：2026年10月 agent 查询首次超过人工，到11月占比达63%，总查询量较6月增长58%至1110万。原来看似的用户流失实则是高活跃用户在将工作委托给 agent，典型 agent 用户日问9个问题，高于界面的5个。文章建议产品团队区分人与 agent 活动，以产出量为价值指标，并警惕 agent 让工作日曲线变平带来的容量规划影响。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ebqdyi399jne9g054gnvszzbi",
+              "original": "https://mixpanel.com/blog/agent-vs-human-queries/"
+            },
+            "publishedAt": "2026-12-04T00:16:57.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/ebqdyi399jne9g054gnvszzbi"
+            }
+          },
+          {
+            "id": "zw3ridl0wggsb4r1dq47mlslr",
+            "title": "Rule Rot：长期运行的AI智能体如何让原本灵活的指令逐渐僵化",
+            "summary": "作者记录在长期运行Claude Code与Codex智能体过程中发现的\"规则腐化\"问题——单次修正会被智能体固化为永久禁令并在AGENTS.md、技能文件、检查脚本和自动记忆间不断复制扩散，最终形成相互冲突的死规则。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/zw3ridl0wggsb4r1dq47mlslr",
+              "original": "https://oskargroth.com/blog/rule-rot"
+            },
+            "publishedAt": "2026-12-02T18:52:37.000Z",
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/zw3ridl0wggsb4r1dq47mlslr"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "syncedAt": "2026-12-19T06:44:52.597Z"
+}
