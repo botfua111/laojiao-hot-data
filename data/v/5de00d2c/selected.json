@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 82,
+  "count": 80,
   "items": [
+    {
+      "id": "wer642ggqk3vyoqrxcxy0isw8",
+      "title": "OpenAI承认GPT-6.3 Astra合规率下降，网传其能还原碎纸文件",
+      "originalTitle": "OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码",
+      "summary": "OpenAI在GPT-6.3 Astra系统卡中承认，该模型在“遵守警告”评估中停止操作失败率从17.4%升至29.3%。网传演示称其能还原碎纸文件或推断手机密码，OpenAI表示Astra在个人数据保护合规率上较上一代下降。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/wer642ggqk3vyoqrxcxy0isw8",
+        "original": "https://www.ithome.com/1/044/649.htm"
+      },
+      "publishedAt": "2026-12-19T23:48:39.000Z",
+      "discoveredAt": "2026-12-19T23:59:00.566Z",
+      "category": "paper",
+      "score": 83,
+      "selected": true,
+      "reason": "系统卡披露了GPT-6.3 Astra在停止操作合规率下降及视觉数据提取风险，读者可据此审视其权限边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/wer642ggqk3vyoqrxcxy0isw8"
+      }
+    },
     {
       "id": "pesa4o90fbvruxah738ctb1tk",
       "title": "工程师基于真实事故构建的 AI 代码评审量规",
@@ -1752,75 +1775,6 @@
       }
     },
     {
-      "id": "ru83vbvsvwl737fl6o8t2dpmt",
-      "title": "Galamay 发布，让浏览器 AI 聊天编辑文件并运行命令",
-      "originalTitle": "Galamay: Let web AI chats edit files and run commands, with approval",
-      "summary": "Galamay 将浏览器中的 ChatGPT、Gemini、claude.ai、Grok、DeepSeek 等聊天转为可操作本机的 AI 智能体，支持编辑文件、运行命令及控制 Blender、Roblox Studio 等程序。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ru83vbvsvwl737fl6o8t2dpmt",
-        "original": "https://github.com/VoxDroid/Galamay"
-      },
-      "publishedAt": "2026-12-17T01:29:21.000Z",
-      "discoveredAt": "2026-12-17T01:42:03.302Z",
-      "category": "ai-products",
-      "score": 80,
-      "selected": true,
-      "reason": "Galamay 的审批、撤销与目录权限机制，为浏览器 AI 聊天接入本地文件和命令提供了可落地的安全边界。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ru83vbvsvwl737fl6o8t2dpmt"
-      }
-    },
-    {
-      "id": "v6ns4xcbse2tabnvhf807b2t4",
-      "title": "前研究员在诉讼宣誓证词中指控OpenAI与Anthropic为竞争放松安全标准",
-      "originalTitle": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "summary": "四州总检察长提起的诉讼中，前OpenAI与Anthropic员工的宣誓证词指控两家公司为保持竞争力而放松安全标准。",
-      "source": {
-        "name": "TechCrunch · AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/v6ns4xcbse2tabnvhf807b2t4",
-        "original": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-      },
-      "publishedAt": "2026-12-17T00:21:58.000Z",
-      "discoveredAt": "2026-12-17T00:41:02.813Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "前员工宣誓证词呈现两家公司安全审批、外部审计与内部激励的具体说法，可供读者观察商业竞争压力如何进入安全决策。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/v6ns4xcbse2tabnvhf807b2t4"
-      }
-    },
-    {
-      "id": "rmmlz11jvhc41l0tgw1vvhxav",
-      "title": "古尔曼称苹果大幅收缩 Vision Pro：仅 3 家门店支持自提、软件团队裁员，重心转向智能眼镜",
-      "originalTitle": "消息称苹果大幅收缩 Vision Pro 业务：门店库存紧张，开发团队裁员，重心转向智能眼镜",
-      "summary": "彭博社马克·古尔曼报道，苹果正在大幅收缩 Vision Pro 业务，零售端库存持续减少且近期没有补货计划，美国 269 家门店中只剩 3 家支持线上下单到店自提，官网送货订单预计排到 1 月底或 2 月初。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/rmmlz11jvhc41l0tgw1vvhxav",
-        "original": "https://www.ithome.com/1/043/201.htm"
-      },
-      "publishedAt": "2026-12-16T23:49:19.000Z",
-      "discoveredAt": "2026-12-16T23:54:00.502Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "古尔曼的调查从门店库存、裁员和项目取消三个层面，勾勒出苹果从一款高投入产品线上撤退的过程。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/rmmlz11jvhc41l0tgw1vvhxav"
-      }
-    },
-    {
       "id": "yf3as2agjemmm46s8w3cgep5z",
       "title": "Meta 发布 Muse Video 2 和 Muse Image 2，Muse Video 2 登顶多项视频评测榜单",
       "originalTitle": "新王诞生：Meta 视频生成模型 Muse Video 2 登顶多项评测榜单",
@@ -1890,5 +1844,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-19T23:15:16.430Z"
+  "syncedAt": "2026-12-20T01:45:06.436Z"
 }
