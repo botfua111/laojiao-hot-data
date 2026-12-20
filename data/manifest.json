@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "3e09a110",
-  "updatedAt": "2026-12-20T00:45:10.387Z",
+  "version": "91cb0cec",
+  "updatedAt": "2026-12-20T01:00:06.450Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-20T00:15:06.382Z",
-      "hash": "50f95cfd",
-      "file": "data/v/50f95cfd/hot.json",
+      "syncedAt": "2026-12-20T01:00:06.450Z",
+      "hash": "2d009544",
+      "file": "data/v/2d009544/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -179,6 +179,28 @@
           },
           {
             "rank": 8,
+            "id": "r9o8qwgxm3ysugfqlree4se0z",
+            "storyPublicId": "38718ef3-4780-43be-b3a0-807bfc188024",
+            "title": "OpenAI 报告：Codex 自主决策增多，人类披露不足",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/r9o8qwgxm3ysugfqlree4se0z",
+              "original": "https://www.ithome.com/1/044/347.htm",
+              "story": "http://localhost:3000/story/38718ef3-4780-43be-b3a0-807bfc188024"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "微信公众号 L2"
+            ],
+            "latestAt": "2026-12-20T00:33:24.000Z"
+          },
+          {
+            "rank": 9,
             "id": "uaow7tmwt7n0he1n3qvd8io42",
             "storyPublicId": "cf9adf9e-73ff-4b55-a5fa-6db5b86eb309",
             "title": "Mistral发布开源模型5 Nano与5 Flash",
@@ -203,7 +225,7 @@
             "latestAt": "2026-12-18T11:49:29.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "qcjgvoht4mun18ll5tco57pja",
             "storyPublicId": "71c36f46-ba36-4a0a-b225-d24e23a26ccf",
             "title": "OpenAI发布GPT-Live-1.2实时视频语音模型",
@@ -223,32 +245,9 @@
               "爱范儿"
             ],
             "latestAt": "2026-12-19T16:22:17.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "zm3x7cztha9efgqi4e8z5ra4m",
-            "storyPublicId": "319bfea9-40d6-4ee3-bab9-5f91417628eb",
-            "title": "Meta 开放 Muse Realtime Voice：语音交互解耦，性价比领先",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/zm3x7cztha9efgqi4e8z5ra4m",
-              "original": "https://www.ithome.com/1/043/840.htm",
-              "story": "http://localhost:3000/story/319bfea9-40d6-4ee3-bab9-5f91417628eb"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "MarkTechPost",
-              "The Decoder",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-19T01:33:27.000Z"
           }
         ],
-        "syncedAt": "2026-12-20T00:15:06.382Z"
+        "syncedAt": "2026-12-20T01:00:06.450Z"
       }
     },
     "selected": {
@@ -288,13 +287,13 @@
     }
   },
   "retained": [
-    "data/v/50f95cfd/hot.json",
+    "data/v/2d009544/hot.json",
     "data/v/cb300586/selected.json",
     "data/v/4c06508b/catalog.json",
+    "data/v/50f95cfd/hot.json",
     "data/v/e08a19d3/selected.json",
     "data/v/7834f449/hot.json",
     "data/v/c8daf0e7/catalog.json",
-    "data/v/bd916179/selected.json",
-    "data/v/7a138204/hot.json"
+    "data/v/bd916179/selected.json"
   ]
 }
