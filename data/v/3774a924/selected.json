@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 78,
+  "count": 80,
   "items": [
+    {
+      "id": "ovu23a2xt50kxlwe6mqjyhzq4",
+      "title": "OpenAI 宣布 BSD 秩猜想证明，攻克千禧年难题",
+      "originalTitle": "突发｜OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+      "summary": "OpenAI 发布一篇长达 896 页的数学论文，证明有理数域上所有椭圆曲线的 BSD 秩猜想。该工作利用 AI Agent 协同探索，涵盖千禧年大奖难题中的五道，并引用 Tunnell 判定标准，为解析数论提供新理论基础。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ovu23a2xt50kxlwe6mqjyhzq4",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122534&idx=1&sn=ec1315f8275106d8268092a1ca53b6e2&chksm=bc48b9f5cab35c63b3dc178896f514723b654601852b31a23a72c1e2b96236ff14ec342dbb61&xtrack=1"
+      },
+      "publishedAt": "2026-12-20T02:44:00.000Z",
+      "discoveredAt": "2026-12-20T03:10:00.952Z",
+      "category": "paper",
+      "score": 80,
+      "selected": true,
+      "reason": "OpenAI 证明 BSD 秩猜想并补充 Tunnell 判定标准，展示 AI 智能体协同解数学难题，为解析数论提供新基础。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ovu23a2xt50kxlwe6mqjyhzq4"
+      }
+    },
+    {
+      "id": "ur57sul79k2t8pygfjui6tevj",
+      "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
+      "originalTitle": null,
+      "summary": "据英国《金融时报》报道，能证明自己用 Anthropic 的 Claude Code 或 OpenAI 的 Codex 等 AI 智能体提高效率、开发新产品的开发人员，正获得远高于同行的薪酬。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ur57sul79k2t8pygfjui6tevj",
+        "original": "https://www.ithome.com/1/044/675.htm"
+      },
+      "publishedAt": "2026-12-20T02:03:00.000Z",
+      "discoveredAt": "2026-12-20T02:23:00.960Z",
+      "category": "industry",
+      "score": 80,
+      "selected": true,
+      "reason": "文中 Indeed 的薪资数据量化了智能体技能溢价，并与云计算时代的人才争夺形成对照。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ur57sul79k2t8pygfjui6tevj"
+      }
+    },
     {
       "id": "wer642ggqk3vyoqrxcxy0isw8",
       "title": "OpenAI承认GPT-6.3 Astra合规率下降，网传其能还原碎纸文件",
@@ -280,26 +326,26 @@
       }
     },
     {
-      "id": "uomsps1z2dpuc1cfpnxgo4oq2",
-      "title": "Anthropic 宣布下一代 Opus 模型屏蔽 LLM 预训练研究",
-      "originalTitle": "拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练",
-      "summary": "Anthropic 宣布从下一代 Opus 模型起屏蔽 LLM 预训练数据、分词器、模型架构、优化器及扩展规律等方向的研究，覆盖所有模型规模。被拦截的任务会自动回退到较早的 Claude 模型，API 开发者可自行选择启用。公司还将下一次主要预训练推迟至少六周，并测试 14 天等待期。",
+      "id": "gavc5qhmqhrtsde3ryl7nkn1a",
+      "title": "Anthropic 宣布扩展 Claude 安全防护措施，禁止其协助大模型预训练研究",
+      "originalTitle": "全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能",
+      "summary": "Anthropic 宣布从下一代 Opus 模型起，Claude 将拒绝协助 LLM 预训练相关研究，但内部研究模型不受此限。该决策引发全网强烈反弹，AI 工程师统计显示 374 条相关回应中 291 条反对，Yann LeCun 公开呼吁反对 Claude，Epic Games CEO Tim Sweeney 称该决定并非安全功能。",
       "source": {
-        "name": "IT之家·人工智能"
+        "name": "微信公众号 L2"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/uomsps1z2dpuc1cfpnxgo4oq2",
-        "original": "https://www.ithome.com/1/044/408.htm"
+        "laojiao-hot": "http://localhost:3000/items/gavc5qhmqhrtsde3ryl7nkn1a",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=3&sn=bc5abf9093a0c25a9940330c7b2814e8&chksm=856b26152b5a00645d855775ed262b7285895fb4c3635b165f98f39683684178833c4169178e&xtrack=1"
       },
-      "publishedAt": "2026-12-19T03:20:13.000Z",
-      "discoveredAt": "2026-12-19T03:27:00.671Z",
+      "publishedAt": "2026-12-20T03:05:00.000Z",
+      "discoveredAt": "2026-12-20T03:31:01.137Z",
       "category": "industry",
-      "score": 76,
+      "score": 83,
       "selected": true,
-      "reason": "Anthropic 把预训练研究列入屏蔽范围，并解释算力倍增器扩散的风险链条，可作为观察前沿实验室自我约束边界的样本。",
+      "reason": "详细拆解了 Anthropic 限制 Claude 用于大模型研发的两项具体机制及内部例外条款，为理解前沿 AI 实验室的安全博弈提供关键信源。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/uomsps1z2dpuc1cfpnxgo4oq2"
+        "url": "http://localhost:3000/items/gavc5qhmqhrtsde3ryl7nkn1a"
       }
     },
     {
@@ -1798,5 +1844,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-20T02:00:10.407Z"
+  "syncedAt": "2026-12-20T03:45:16.414Z"
 }
