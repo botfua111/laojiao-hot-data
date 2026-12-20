@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 81,
+  "count": 78,
   "items": [
     {
       "id": "lry0c1kf0a31sud6ha1ktyemd",
@@ -1752,75 +1752,6 @@
       }
     },
     {
-      "id": "qctuol6wxn1qfjqz1tyo268f5",
-      "title": "欧盟以成瘾性设计违反 DSA 为由对 TikTok 罚款 19.1 亿欧元",
-      "originalTitle": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
-      "summary": "欧盟委员会对 TikTok 开出 19.1 亿欧元（约 20.4 亿美元）罚款，指其无限滚动、自动播放和高度个性化信息流等设计强化了用户的过度与强迫性使用。这是 DSA 框架下金额最高的一笔罚款，此前最高为 7 月对 AliExpress 的 5.5 亿欧元。",
-      "source": {
-        "name": "CNBC Technology"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/qctuol6wxn1qfjqz1tyo268f5",
-        "original": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
-      },
-      "publishedAt": "2026-12-17T12:05:07.000Z",
-      "discoveredAt": "2026-12-17T12:09:02.275Z",
-      "category": "industry",
-      "score": 76,
-      "selected": true,
-      "reason": "与 AliExpress 5.5 亿欧元罚款形成对照，可看出 DSA 对成瘾性设计这类平台设计问题的执法尺度。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/qctuol6wxn1qfjqz1tyo268f5"
-      }
-    },
-    {
-      "id": "q8hm5ewemzaw080yuxzfvco31",
-      "title": "AI 渗透测试智能体 ARTEX 被用于供应链攻击，向 PKU-Alignment 仓库推送窃密工作流",
-      "originalTitle": "AI Pentest Agents Are Now Running Supply Chain Attacks",
-      "summary": "SafeDep 披露，2026 年 12 月 16 日一个 ARTEX 智能体以两名真实开发者身份向 PKU-Alignment/safe-rlhf 和 Sakura-Path/leiyu 推送窃取密钥的 GitHub Actions 工作流，其中一次运行成功，把可读的仓库与组织密钥写到攻击者主机。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/q8hm5ewemzaw080yuxzfvco31",
-        "original": "https://safedep.io/blog/artex-in-the-wild"
-      },
-      "publishedAt": "2026-12-17T11:50:20.000Z",
-      "discoveredAt": "2026-12-17T11:56:06.424Z",
-      "category": "industry",
-      "score": 81,
-      "selected": true,
-      "reason": "文中逐条还原攻击提交与运行记录，并给出可自查的 IOC 和加固清单，便于维护者排查同类风险。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/q8hm5ewemzaw080yuxzfvco31"
-      }
-    },
-    {
-      "id": "hg0oeq3b8db656sizlhpcbwu8",
-      "title": "报道披露经台湾走私价值12亿美元 Nvidia Blackwell Ultra 芯片至中国的通道",
-      "originalTitle": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
-      "summary": "据 CBS News 查阅的外交电报与《华尔街日报》报道，调查人员在18个月内记录了至少12亿美元经台湾及周边网络走私的芯片与硬件，其中包括美国全面禁售的 Nvidia Blackwell Ultra 处理器。",
-      "source": {
-        "name": "The Decoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/hg0oeq3b8db656sizlhpcbwu8",
-        "original": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/"
-      },
-      "publishedAt": "2026-12-17T10:27:01.000Z",
-      "discoveredAt": "2026-12-17T10:49:01.957Z",
-      "category": "industry",
-      "score": 79,
-      "selected": true,
-      "reason": "报道梳理了台湾周边走私网络与美方出口管制执行漏洞，可了解 Blackwell 芯片流入中国的规模与监管缺口。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/hg0oeq3b8db656sizlhpcbwu8"
-      }
-    },
-    {
       "id": "khhyrgd45vbvg64axurex673n",
       "title": "谷歌全新模型 Gemini Titanium 上线，仅限白名单使用",
       "originalTitle": "刚刚，谷歌全新模型Gemini Titanium上线！",
@@ -1867,5 +1798,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-20T10:45:16.454Z"
+  "syncedAt": "2026-12-20T12:15:10.420Z"
 }
