@@ -4,6 +4,52 @@
   "count": 80,
   "items": [
     {
+      "id": "ovu23a2xt50kxlwe6mqjyhzq4",
+      "title": "OpenAI 宣布 BSD 秩猜想证明，攻克千禧年难题",
+      "originalTitle": "突发｜OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+      "summary": "OpenAI 发布一篇长达 896 页的数学论文，证明有理数域上所有椭圆曲线的 BSD 秩猜想。该工作利用 AI Agent 协同探索，涵盖千禧年大奖难题中的五道，并引用 Tunnell 判定标准，为解析数论提供新理论基础。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ovu23a2xt50kxlwe6mqjyhzq4",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122534&idx=1&sn=ec1315f8275106d8268092a1ca53b6e2&chksm=bc48b9f5cab35c63b3dc178896f514723b654601852b31a23a72c1e2b96236ff14ec342dbb61&xtrack=1"
+      },
+      "publishedAt": "2026-12-20T02:44:00.000Z",
+      "discoveredAt": "2026-12-20T03:10:00.952Z",
+      "category": "paper",
+      "score": 80,
+      "selected": true,
+      "reason": "OpenAI 证明 BSD 秩猜想并补充 Tunnell 判定标准，展示 AI 智能体协同解数学难题，为解析数论提供新基础。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ovu23a2xt50kxlwe6mqjyhzq4"
+      }
+    },
+    {
+      "id": "ur57sul79k2t8pygfjui6tevj",
+      "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
+      "originalTitle": null,
+      "summary": "据英国《金融时报》报道，能证明自己用 Anthropic 的 Claude Code 或 OpenAI 的 Codex 等 AI 智能体提高效率、开发新产品的开发人员，正获得远高于同行的薪酬。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ur57sul79k2t8pygfjui6tevj",
+        "original": "https://www.ithome.com/1/044/675.htm"
+      },
+      "publishedAt": "2026-12-20T02:03:00.000Z",
+      "discoveredAt": "2026-12-20T02:23:00.960Z",
+      "category": "industry",
+      "score": 80,
+      "selected": true,
+      "reason": "文中 Indeed 的薪资数据量化了智能体技能溢价，并与云计算时代的人才争夺形成对照。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ur57sul79k2t8pygfjui6tevj"
+      }
+    },
+    {
       "id": "wer642ggqk3vyoqrxcxy0isw8",
       "title": "OpenAI承认GPT-6.3 Astra合规率下降，网传其能还原碎纸文件",
       "originalTitle": "OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码",
@@ -1729,52 +1775,6 @@
       }
     },
     {
-      "id": "gki8at52ih19650569u53mntj",
-      "title": "Agentic 机器人：通用模型如何接管物理世界及其实测边界",
-      "originalTitle": "机器人一直躲在这条曲线之外：现在有早期证据了",
-      "summary": "Jack Pearson 提出 agentic 机器人正成为物理 AI 的下一站，通用模型（GPT、Claude、Gemini）开始通过四种方式接管机器人：作为操作者（直接控制或编排）、作为工程师（写程序或训练策略）。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/gki8at52ih19650569u53mntj",
-        "original": "https://www.cnblogs.com/tiaforge/p/23997444"
-      },
-      "publishedAt": "2026-12-17T00:52:00.000Z",
-      "discoveredAt": "2026-12-17T01:50:02.003Z",
-      "category": "opinion",
-      "score": 78,
-      "selected": true,
-      "reason": "作者将机器人领域拆分为四种可测量的智能体运行方式，并给出了各自的性能分数与时间成本代价。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/gki8at52ih19650569u53mntj"
-      }
-    },
-    {
-      "id": "k6yk6iji7n864r8ra1b61xpb5",
-      "title": "OpenAI Skydive 刚发布就被逆向，社区 30 分钟做出开源平替 Freefall",
-      "originalTitle": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
-      "summary": "OpenAI 发布电脑操作 Agent Skydive 不到 24 小时，社区开发者用 Skydive 自身配合抓包工具逆向，30 分钟做出全开源平替 Freefall，其 GitHub Star 已从 6.3k 涨到 18.6k。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/k6yk6iji7n864r8ra1b61xpb5",
-        "original": "https://www.ithome.com/1/043/225.htm"
-      },
-      "publishedAt": "2026-12-17T01:28:39.000Z",
-      "discoveredAt": "2026-12-17T01:46:01.799Z",
-      "category": "ai-products",
-      "score": 83,
-      "selected": true,
-      "reason": "文章对比了开源平替与 Skydive 在帧率、延迟和成本上的差距，可看清实时多模态视频流仍是云端壁垒。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/k6yk6iji7n864r8ra1b61xpb5"
-      }
-    },
-    {
       "id": "yf3as2agjemmm46s8w3cgep5z",
       "title": "Meta 发布 Muse Video 2 和 Muse Image 2，Muse Video 2 登顶多项视频评测榜单",
       "originalTitle": "新王诞生：Meta 视频生成模型 Muse Video 2 登顶多项评测榜单",
@@ -1844,5 +1844,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-20T01:45:06.436Z"
+  "syncedAt": "2026-12-20T03:15:06.478Z"
 }
