@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "c3ecb74d",
-  "updatedAt": "2026-12-20T04:15:06.361Z",
+  "version": "a1e1be68",
+  "updatedAt": "2026-12-20T04:30:06.346Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-20T04:15:06.361Z",
-      "hash": "bb15967a",
-      "file": "data/v/bb15967a/hot.json",
+      "syncedAt": "2026-12-20T04:30:06.346Z",
+      "hash": "80f1f348",
+      "file": "data/v/80f1f348/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -41,7 +41,7 @@
             "rank": 2,
             "id": "gq8h5bkq081nzy4wjjb30bjat",
             "storyPublicId": "1c78ab7d-51d8-4596-8334-7c5dac1fe580",
-            "title": "谷歌发布Gemini Helium取代Hydrogen",
+            "title": "谷歌发布Gemini Helium接替Hydrogen",
             "source": {
               "name": "微信公众号 L2"
             },
@@ -244,7 +244,7 @@
             "latestAt": "2026-12-19T21:53:24.000Z"
           }
         ],
-        "syncedAt": "2026-12-20T04:15:06.361Z"
+        "syncedAt": "2026-12-20T04:30:06.346Z"
       }
     },
     "selected": {
@@ -284,12 +284,12 @@
     }
   },
   "retained": [
-    "data/v/bb15967a/hot.json",
+    "data/v/80f1f348/hot.json",
     "data/v/3774a924/selected.json",
     "data/v/4c06508b/catalog.json",
+    "data/v/bb15967a/hot.json",
     "data/v/a63c0039/hot.json",
     "data/v/657f55f4/selected.json",
-    "data/v/54b386f4/hot.json",
     "data/v/93d34612/selected.json",
     "data/v/c8daf0e7/catalog.json"
   ]
