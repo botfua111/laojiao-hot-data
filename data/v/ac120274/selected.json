@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 82,
+  "count": 78,
   "items": [
     {
       "id": "wer642ggqk3vyoqrxcxy0isw8",
@@ -1729,98 +1729,6 @@
       }
     },
     {
-      "id": "gki8at52ih19650569u53mntj",
-      "title": "Agentic 机器人：通用模型如何接管物理世界及其实测边界",
-      "originalTitle": "机器人一直躲在这条曲线之外：现在有早期证据了",
-      "summary": "Jack Pearson 提出 agentic 机器人正成为物理 AI 的下一站，通用模型（GPT、Claude、Gemini）开始通过四种方式接管机器人：作为操作者（直接控制或编排）、作为工程师（写程序或训练策略）。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/gki8at52ih19650569u53mntj",
-        "original": "https://www.cnblogs.com/tiaforge/p/23997444"
-      },
-      "publishedAt": "2026-12-17T00:52:00.000Z",
-      "discoveredAt": "2026-12-17T01:50:02.003Z",
-      "category": "opinion",
-      "score": 78,
-      "selected": true,
-      "reason": "作者将机器人领域拆分为四种可测量的智能体运行方式，并给出了各自的性能分数与时间成本代价。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/gki8at52ih19650569u53mntj"
-      }
-    },
-    {
-      "id": "k6yk6iji7n864r8ra1b61xpb5",
-      "title": "OpenAI Skydive 刚发布就被逆向，社区 30 分钟做出开源平替 Freefall",
-      "originalTitle": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
-      "summary": "OpenAI 发布电脑操作 Agent Skydive 不到 24 小时，社区开发者用 Skydive 自身配合抓包工具逆向，30 分钟做出全开源平替 Freefall，其 GitHub Star 已从 6.3k 涨到 18.6k。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/k6yk6iji7n864r8ra1b61xpb5",
-        "original": "https://www.ithome.com/1/043/225.htm"
-      },
-      "publishedAt": "2026-12-17T01:28:39.000Z",
-      "discoveredAt": "2026-12-17T01:46:01.799Z",
-      "category": "ai-products",
-      "score": 83,
-      "selected": true,
-      "reason": "文章对比了开源平替与 Skydive 在帧率、延迟和成本上的差距，可看清实时多模态视频流仍是云端壁垒。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/k6yk6iji7n864r8ra1b61xpb5"
-      }
-    },
-    {
-      "id": "ru83vbvsvwl737fl6o8t2dpmt",
-      "title": "Galamay 发布，让浏览器 AI 聊天编辑文件并运行命令",
-      "originalTitle": "Galamay: Let web AI chats edit files and run commands, with approval",
-      "summary": "Galamay 将浏览器中的 ChatGPT、Gemini、claude.ai、Grok、DeepSeek 等聊天转为可操作本机的 AI 智能体，支持编辑文件、运行命令及控制 Blender、Roblox Studio 等程序。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ru83vbvsvwl737fl6o8t2dpmt",
-        "original": "https://github.com/VoxDroid/Galamay"
-      },
-      "publishedAt": "2026-12-17T01:29:21.000Z",
-      "discoveredAt": "2026-12-17T01:42:03.302Z",
-      "category": "ai-products",
-      "score": 80,
-      "selected": true,
-      "reason": "Galamay 的审批、撤销与目录权限机制，为浏览器 AI 聊天接入本地文件和命令提供了可落地的安全边界。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ru83vbvsvwl737fl6o8t2dpmt"
-      }
-    },
-    {
-      "id": "v6ns4xcbse2tabnvhf807b2t4",
-      "title": "前研究员在诉讼宣誓证词中指控OpenAI与Anthropic为竞争放松安全标准",
-      "originalTitle": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "summary": "四州总检察长提起的诉讼中，前OpenAI与Anthropic员工的宣誓证词指控两家公司为保持竞争力而放松安全标准。",
-      "source": {
-        "name": "TechCrunch · AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/v6ns4xcbse2tabnvhf807b2t4",
-        "original": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-      },
-      "publishedAt": "2026-12-17T00:21:58.000Z",
-      "discoveredAt": "2026-12-17T00:41:02.813Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "前员工宣誓证词呈现两家公司安全审批、外部审计与内部激励的具体说法，可供读者观察商业竞争压力如何进入安全决策。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/v6ns4xcbse2tabnvhf807b2t4"
-      }
-    },
-    {
       "id": "yf3as2agjemmm46s8w3cgep5z",
       "title": "Meta 发布 Muse Video 2 和 Muse Image 2，Muse Video 2 登顶多项视频评测榜单",
       "originalTitle": "新王诞生：Meta 视频生成模型 Muse Video 2 登顶多项评测榜单",
@@ -1890,5 +1798,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-20T00:00:16.428Z"
+  "syncedAt": "2026-12-20T02:00:10.407Z"
 }
