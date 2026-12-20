@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "7628f494",
-  "updatedAt": "2026-12-20T16:30:06.388Z",
+  "version": "e69c42a1",
+  "updatedAt": "2026-12-20T16:45:06.369Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-20T14:00:10.388Z",
-      "hash": "07e973ca",
-      "file": "data/v/07e973ca/hot.json",
+      "syncedAt": "2026-12-20T16:45:06.369Z",
+      "hash": "92e25be4",
+      "file": "data/v/92e25be4/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -85,31 +85,6 @@
           },
           {
             "rank": 4,
-            "id": "gq8h5bkq081nzy4wjjb30bjat",
-            "storyPublicId": "1c78ab7d-51d8-4596-8334-7c5dac1fe580",
-            "title": "谷歌发布Gemini Helium接替Hydrogen",
-            "source": {
-              "name": "微信公众号 L2"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/gq8h5bkq081nzy4wjjb30bjat",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971227&idx=1&sn=6ef846d2fbdeb0a43cfeb81634e82a5c&chksm=e9437581052944137749f5430ee9e66d752a2d83b4c1da6621d959521759c8b0d0af4eaf2421&xtrack=1",
-              "story": "http://localhost:3000/story/1c78ab7d-51d8-4596-8334-7c5dac1fe580"
-            },
-            "sourceCount": 5,
-            "signalCount": 0,
-            "participantCount": 5,
-            "sourceNames": [
-              "蓝点网",
-              "IT之家·人工智能",
-              "爱范儿",
-              "微信公众号 L2",
-              "Ars Technica · AI"
-            ],
-            "latestAt": "2026-12-20T03:30:00.000Z"
-          },
-          {
-            "rank": 5,
             "id": "z62wob2hggr429mzvfp22th0h",
             "storyPublicId": "f59fbaa0-548c-44f6-8f6f-8cd983141868",
             "title": "Meta为Muse智能体推出兴趣连接器",
@@ -131,7 +106,7 @@
             "latestAt": "2026-12-20T13:38:00.000Z"
           },
           {
-            "rank": 6,
+            "rank": 5,
             "id": "zcz2vlxlm3uohmh393e97x5jy",
             "storyPublicId": "eefeed6d-dd3f-4921-9b0c-2d2963545ca7",
             "title": "OpenAI 称内部 AI 模型证明千禧年难题 BSD 猜想",
@@ -153,7 +128,7 @@
             "latestAt": "2026-12-20T11:59:15.000Z"
           },
           {
-            "rank": 7,
+            "rank": 6,
             "id": "op8v5huiqfvd1r2aakfnaasrn",
             "storyPublicId": "a1747441-712b-4757-9229-494e0565ef59",
             "title": "Anthropic开源语言Rattle，验证覆盖至机器码",
@@ -175,6 +150,30 @@
               "微信公众号 L2"
             ],
             "latestAt": "2026-12-19T14:50:23.000Z"
+          },
+          {
+            "rank": 7,
+            "id": "gq8h5bkq081nzy4wjjb30bjat",
+            "storyPublicId": "1c78ab7d-51d8-4596-8334-7c5dac1fe580",
+            "title": "谷歌发布Gemini Helium接替Hydrogen",
+            "source": {
+              "name": "微信公众号 L2"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/gq8h5bkq081nzy4wjjb30bjat",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971227&idx=1&sn=6ef846d2fbdeb0a43cfeb81634e82a5c&chksm=e9437581052944137749f5430ee9e66d752a2d83b4c1da6621d959521759c8b0d0af4eaf2421&xtrack=1",
+              "story": "http://localhost:3000/story/1c78ab7d-51d8-4596-8334-7c5dac1fe580"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "蓝点网",
+              "IT之家·人工智能",
+              "爱范儿",
+              "微信公众号 L2"
+            ],
+            "latestAt": "2026-12-20T03:30:00.000Z"
           },
           {
             "rank": 8,
@@ -244,7 +243,7 @@
             "latestAt": "2026-12-19T23:11:04.000Z"
           }
         ],
-        "syncedAt": "2026-12-20T14:00:10.388Z"
+        "syncedAt": "2026-12-20T16:45:06.369Z"
       }
     },
     "selected": {
@@ -284,13 +283,13 @@
     }
   },
   "retained": [
-    "data/v/07e973ca/hot.json",
+    "data/v/92e25be4/hot.json",
     "data/v/0cff2e0a/selected.json",
     "data/v/4c06508b/catalog.json",
+    "data/v/07e973ca/hot.json",
     "data/v/c305e510/selected.json",
     "data/v/96a97163/selected.json",
     "data/v/7fcf009b/hot.json",
-    "data/v/138be28b/hot.json",
     "data/v/c8daf0e7/catalog.json"
   ]
 }
