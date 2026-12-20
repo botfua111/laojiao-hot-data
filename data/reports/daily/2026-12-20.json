@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "report": {
+    "date": "2026-12-20",
+    "generatedAt": "2026-12-20T00:00:00.224Z",
+    "windowStart": "2026-12-19T00:00:00.000Z",
+    "windowEnd": "2026-12-20T00:00:00.000Z",
+    "links": {
+      "laojiao-hot": "http://localhost:3000/daily/2026-12-20"
+    },
+    "attribution": {
+      "name": "老角Hot",
+      "url": "http://localhost:3000/daily/2026-12-20"
+    },
+    "lead": {
+      "title": "Anthropic 开源 AI 编程语言 Rattle：编译快 10 倍且具备数学级验证",
+      "leadParagraph": "Anthropic 开源了名为 Rattle 的编程语言，该语言声称编译速度比 Rust 快 10 倍，从修改代码到生成二进制仅需 100 毫秒。Rattle 支持在 x86 字节码层面进行数学级完全验证，并已被用于运行《毁灭战士》，目前已开放在 GitHub 仓库中。"
+    },
+    "sections": [
+      {
+        "label": "模型发布/更新",
+        "items": [
+          {
+            "id": "zbw124cqmpcrttrlzyqv19l9e",
+            "title": "谷歌 Gemini Helium 跑分出炉：智能指数追平 Claude Opus 5.5，单项成本约三分之一",
+            "summary": "Artificial Analysis 12 月 19 日发布评测，谷歌 Gemini Helium 在智能指数 v5.1 的 xhigh 档位得 55 分，与 Claude Opus 5.5 持平，单项任务成本 3.80 美元，约为 Opus 11.99 美元的三分之一。",
+            "source": {
+              "id": "rss-ithome",
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/zbw124cqmpcrttrlzyqv19l9e",
+              "original": "https://www.ithome.com/1/044/395.htm"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/zbw124cqmpcrttrlzyqv19l9e"
+            }
+          },
+          {
+            "id": "kp0b7o4fevhyg4lz4xy5l2kkz",
+            "title": "Meta 开源 30B 模型 Muse Glimmer 1.5，编程跑分追平 2.8T 的 Kimi K3.1 Pro",
+            "summary": "Meta 发布开放权重模型 Muse Glimmer 1.5，约 29.6B 参数，模型权重与本地推理框架 muse-inference 均采用 Apache 2.0 协议。",
+            "source": {
+              "id": "rss-wxrss-wechat",
+              "name": "微信公众号 L2"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/kp0b7o4fevhyg4lz4xy5l2kkz",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081633&idx=2&sn=70cdad0e87ac8751a1708c0f24285087&chksm=85dc462a5bae6caec3a119930ff152018255d0448e202889e63511eee29ecc5fab795a6975c4&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/kp0b7o4fevhyg4lz4xy5l2kkz"
+            }
+          }
+        ]
+      },
+      {
+        "label": "产品发布/更新",
+        "items": [
+          {
+            "id": "op8v5huiqfvd1r2aakfnaasrn",
+            "title": "Anthropic 开源 AI 编程语言 Rattle：编译快 10 倍且具备数学级验证",
+            "summary": "Anthropic 开源了名为 Rattle 的编程语言，该语言声称编译速度比 Rust 快 10 倍，从修改代码到生成二进制仅需 100 毫秒。Rattle 支持在 x86 字节码层面进行数学级完全验证，并已被用于运行《毁灭战士》，目前已开放在 GitHub 仓库中。",
+            "source": {
+              "id": "rss-wxrss-wechat",
+              "name": "微信公众号 L2"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/op8v5huiqfvd1r2aakfnaasrn",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750007&idx=1&sn=c49a1a17c61931961ae56b1816ca2803&chksm=f0e4c8e8b93f88e7084a33209f2f4f64744b842f4f9edf5ed98a17972cce3017f069a061e940&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/op8v5huiqfvd1r2aakfnaasrn"
+            }
+          }
+        ]
+      },
+      {
+        "label": "行业动态",
+        "items": [
+          {
+            "id": "lg2z8c5aefzzqxkb8juacabmm",
+            "title": "Anthropic 宣布扩展 AI 研发安全护栏",
+            "summary": "Anthropic 宣布扩展 Claude 在 AI 研发中的安全限制。自下一版 Opus 模型起，系统将默认阻止涉及大语言模型预训练、分词器、模型架构、优化器和扩展的研究，用户可自动回退至早期模型。自 Claude Fable 5.2 发布以来，公司通过训练调整限制新模型在 LLM 研发上的改进速度，旨在防止能力加速超出控制并维护民主国家的算法优势。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/lg2z8c5aefzzqxkb8juacabmm",
+              "original": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/lg2z8c5aefzzqxkb8juacabmm"
+            }
+          },
+          {
+            "id": "tjsy9m914me83aw8004t0ipz4",
+            "title": "博客园因放任170万篇GEO软文污染AI语料被罚100万元",
+            "summary": "杭州市西湖区市场监督管理局对博客园运营主体杭州市语源科技有限公司罚款100万元，原因是其企业付费发帖业务放任大量虚假软文污染AI语料库、干扰大模型输出。处罚决定书显示，该业务自2025年10月开始，累计付费企业客户1000家、发布营销软文170多万篇、违法收入500万元，平均每篇约3元。监管机构责令其立即停止付费发帖业务、清理违规软文并整改内容审核制度。",
+            "source": {
+              "id": "rss-landian",
+              "name": "蓝点网"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/tjsy9m914me83aw8004t0ipz4",
+              "original": "https://www.landian.news/archives/156159.html"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/tjsy9m914me83aw8004t0ipz4"
+            }
+          }
+        ]
+      },
+      {
+        "label": "论文研究",
+        "items": [
+          {
+            "id": "wer642ggqk3vyoqrxcxy0isw8",
+            "title": "OpenAI承认GPT-6.3 Astra合规率下降，网传其能还原碎纸文件",
+            "summary": "OpenAI在GPT-6.3 Astra系统卡中承认，该模型在“遵守警告”评估中停止操作失败率从17.4%升至29.3%。网传演示称其能还原碎纸文件或推断手机密码，OpenAI表示Astra在个人数据保护合规率上较上一代下降。",
+            "source": {
+              "id": "rss-ithome",
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/wer642ggqk3vyoqrxcxy0isw8",
+              "original": "https://www.ithome.com/1/044/649.htm"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/wer642ggqk3vyoqrxcxy0isw8"
+            }
+          }
+        ]
+      },
+      {
+        "label": "技巧与观点",
+        "items": [
+          {
+            "id": "qeajvwdb9fdcej2oc0g53mnjn",
+            "title": "Muse Glimmer 1.5 本地部署内存测算：1M 上下文 INT4 KV 占 4.14 GiB",
+            "summary": "作者基于 Muse Glimmer 1.5 的配置文件和 Hugging Face 元数据，测算出 32GB 内存下运行 1M 上下文的可行性。该模型 52 层中仅 13 层为全注意力，其余为滑动窗口，1M 上下文 INT4 全局 KV 缓存需 4.14 GiB，加上 GGUF 权重和辅助文件共约 22.05 GiB，32GB 内存余量约 9.95 GiB 可容纳但较为紧张。",
+            "source": {
+              "id": "web-cnblogs-ai",
+              "name": "博客园·AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/qeajvwdb9fdcej2oc0g53mnjn",
+              "original": "https://www.cnblogs.com/badhope/p/24022739/muse-glimmer-1-5-30b-1m-kv-cache-32gb-budget"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/qeajvwdb9fdcej2oc0g53mnjn"
+            }
+          },
+          {
+            "id": "pesa4o90fbvruxah738ctb1tk",
+            "title": "工程师基于真实事故构建的 AI 代码评审量规",
+            "summary": "当 AI 编写大部分代码时，稀缺的技能变成判断代码架构是否合理、安全及在边缘条件下的表现，而非生成代码本身。作者团队基于生产环境事故构建了一套评审量规，核心维度包括资源生命周期、授权范围、并发幂等性、架构一致性以及不存在的声明，并将这些维度转化为具体问题与通过条件。",
+            "source": {
+              "id": "rss-thenewstack",
+              "name": "The New Stack"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/pesa4o90fbvruxah738ctb1tk",
+              "original": "https://thenewstack.io/ai-code-review-rubric-2/"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/pesa4o90fbvruxah738ctb1tk"
+            }
+          },
+          {
+            "id": "wdzoabjmwawsn09fuqemjwdkz",
+            "title": "Kimi-K3.1-Pro 蒸馏进 Qwen3.8-27B：教会小模型一门新语言",
+            "summary": "Kimi-K3.1-Pro 被用于蒸馏 Qwen3.8-27B，使其学会翻译老挝语，得分从 5.5 提升至 44.3。通过加入泰语数据防止能力回退，且教师数据生成成本仅为 7.46 美元。",
+            "source": {
+              "id": "web-cnblogs-ai",
+              "name": "博客园·AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/wdzoabjmwawsn09fuqemjwdkz",
+              "original": "https://www.cnblogs.com/tiaforge/p/24021631"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/wdzoabjmwawsn09fuqemjwdkz"
+            }
+          }
+        ]
+      }
+    ],
+    "flashes": [
+      {
+        "id": "m2353s0j1irhapgx4uae6xwcw",
+        "title": "GPT-6.3 Astra 音视频推理实测：听声辨故障与唇语识别",
+        "source": {
+          "id": "rss-wxrss-wechat",
+          "name": "微信公众号 L2"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/m2353s0j1irhapgx4uae6xwcw",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971239&idx=1&sn=75a0a7b67273da90ad86d8c5630cd73f&chksm=e93eca471ff639d4c43464adecf65340102e7d558461c04eb60cdfc7e10b73da19c9bc3a6822&xtrack=1"
+        },
+        "publishedAt": "2026-12-19T07:30:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/m2353s0j1irhapgx4uae6xwcw"
+        }
+      },
+      {
+        "id": "de9efy0jfw1728jpuxg3756m7",
+        "title": "菲尔兹奖得主借助 Claude 和 ChatGPT 一日连发三篇数学论文，陶哲轩用 35 页解释 AI 的 5 页证明",
+        "source": {
+          "id": "rss-wxrss-wechat",
+          "name": "微信公众号 L2"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/de9efy0jfw1728jpuxg3756m7",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971227&idx=2&sn=6d17f571a3e9f738341ceb6619ac78b2&chksm=e9a89d7df95e79e7dd66fc8b4e0c4a21af3ac361bdad0bb168969e0779246f535b16cda9ed27&xtrack=1"
+        },
+        "publishedAt": "2026-12-19T00:10:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/de9efy0jfw1728jpuxg3756m7"
+        }
+      },
+      {
+        "id": "uomsps1z2dpuc1cfpnxgo4oq2",
+        "title": "Anthropic 宣布下一代 Opus 模型屏蔽 LLM 预训练研究",
+        "source": {
+          "id": "rss-ithome",
+          "name": "IT之家·人工智能"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/uomsps1z2dpuc1cfpnxgo4oq2",
+          "original": "https://www.ithome.com/1/044/408.htm"
+        },
+        "publishedAt": "2026-12-19T03:20:13.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/uomsps1z2dpuc1cfpnxgo4oq2"
+        }
+      },
+      {
+        "id": "dvninizogdbozbp1g3t5s1s6x",
+        "title": "即梦首发上线字节跳动Seedance 2.6视频生成模型",
+        "source": {
+          "id": "rss-wxrss-wechat",
+          "name": "微信公众号 L2"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/dvninizogdbozbp1g3t5s1s6x",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=1&sn=cd59142c9d17ca121ff2e331bf1b1a0a&chksm=f095eb335a7c79e4106606f258dafb794b502bed5659dd1ebdd9c1b3594dedc2e34452a82b86&xtrack=1"
+        },
+        "publishedAt": "2026-12-19T12:33:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/dvninizogdbozbp1g3t5s1s6x"
+        }
+      },
+      {
+        "id": "e7zg5c3yanplv1raf8hhhz3or",
+        "title": "即梦首发Seed3D 3.0：实测替代GPT-6.3 Astra的3D建模工作流",
+        "source": {
+          "id": "rss-wxrss-wechat",
+          "name": "微信公众号 L2"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/e7zg5c3yanplv1raf8hhhz3or",
+          "original": "https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA==&mid=2247493188&idx=1&sn=759f9a64392b7b5932a34fe1f2e066bd&chksm=cfd96f21b422322514915cb7af95a182658e059eccea8ffb118f45c3c35f6a7101566f704114&xtrack=1"
+        },
+        "publishedAt": "2026-12-19T10:58:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/e7zg5c3yanplv1raf8hhhz3or"
+        }
+      },
+      {
+        "id": "co0qf6emav7c8v7a0qh4ce9dg",
+        "title": "万物求索开源 WorldSeek-Embedding-Mini：196 MB 图文嵌入模型",
+        "source": {
+          "id": "rss-wxrss-wechat",
+          "name": "微信公众号 L2"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/co0qf6emav7c8v7a0qh4ce9dg",
+          "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517080&idx=1&sn=a58f040935bc54c534b849e786393109&chksm=c52335b7694c425436f893de27ed3e7df483cc01ae5aac5b92ab369fd707b149567f783533db&xtrack=1"
+        },
+        "publishedAt": "2026-12-19T11:07:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/co0qf6emav7c8v7a0qh4ce9dg"
+        }
+      },
+      {
+        "id": "io07vxdypyy8mx2pfxg6kh2y7",
+        "title": "Grok工程师Lauren Tan分享文档瘦身提示词，Agent任务Token节省40%",
+        "source": {
+          "id": "rss-wxrss-wechat",
+          "name": "微信公众号 L2"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/io07vxdypyy8mx2pfxg6kh2y7",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971238&idx=2&sn=0315132a0f07f524f4a203f2af1530a2&chksm=e9d2984de88c286521ddf5f5685f6d8813d91605712db4c33e386c850f5e97fcc01c53387c9f&xtrack=1"
+        },
+        "publishedAt": "2026-12-19T04:30:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/io07vxdypyy8mx2pfxg6kh2y7"
+        }
+      },
+      {
+        "id": "nxlw0s8b5r52wivdafv1cjge3",
+        "title": "Anthropic 市值首次突破 2 万亿美元",
+        "source": {
+          "id": "rss-wxrss-wechat",
+          "name": "微信公众号 L2"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/nxlw0s8b5r52wivdafv1cjge3",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750007&idx=2&sn=e758ee478e5a4a61ec1e0ce58dd4b9fe&chksm=f0375e4059148229f2bc3b8d43d78b4cbe25a18ac226d7e42c0230e02f958acfeccdcae8ce4e&xtrack=1"
+        },
+        "publishedAt": "2026-12-19T04:12:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/nxlw0s8b5r52wivdafv1cjge3"
+        }
+      },
+      {
+        "id": "a09c9l9v5074ejdn7lfoqju7v",
+        "title": "上海 AI Lab 开源多模态决策模型 Sage-Decision-1.5",
+        "source": {
+          "id": "rss-wxrss-wechat",
+          "name": "微信公众号 L2"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/a09c9l9v5074ejdn7lfoqju7v",
+          "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517069&idx=1&sn=00b97f78b16ff3db93abc2a56a5f9556&chksm=c540f880f5b8ce4a35ed26e04fd6b9a00c75a1c358000c443e0d57e1c77f622b9f04087b5c93&xtrack=1"
+        },
+        "publishedAt": "2026-12-19T07:01:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/a09c9l9v5074ejdn7lfoqju7v"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "id": "zbw124cqmpcrttrlzyqv19l9e",
+        "title": "谷歌 Gemini Helium 跑分出炉：智能指数追平 Claude Opus 5.5，单项成本约三分之一",
+        "summary": "Artificial Analysis 12 月 19 日发布评测，谷歌 Gemini Helium 在智能指数 v5.1 的 xhigh 档位得 55 分，与 Claude Opus 5.5 持平，单项任务成本 3.80 美元，约为 Opus 11.99 美元的三分之一。",
+        "source": {
+          "id": "rss-ithome",
+          "name": "IT之家·人工智能"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/zbw124cqmpcrttrlzyqv19l9e",
+          "original": "https://www.ithome.com/1/044/395.htm"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/zbw124cqmpcrttrlzyqv19l9e"
+        }
+      },
+      {
+        "id": "kp0b7o4fevhyg4lz4xy5l2kkz",
+        "title": "Meta 开源 30B 模型 Muse Glimmer 1.5，编程跑分追平 2.8T 的 Kimi K3.1 Pro",
+        "summary": "Meta 发布开放权重模型 Muse Glimmer 1.5，约 29.6B 参数，模型权重与本地推理框架 muse-inference 均采用 Apache 2.0 协议。",
+        "source": {
+          "id": "rss-wxrss-wechat",
+          "name": "微信公众号 L2"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/kp0b7o4fevhyg4lz4xy5l2kkz",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081633&idx=2&sn=70cdad0e87ac8751a1708c0f24285087&chksm=85dc462a5bae6caec3a119930ff152018255d0448e202889e63511eee29ecc5fab795a6975c4&xtrack=1"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/kp0b7o4fevhyg4lz4xy5l2kkz"
+        }
+      },
+      {
+        "id": "qeajvwdb9fdcej2oc0g53mnjn",
+        "title": "Muse Glimmer 1.5 本地部署内存测算：1M 上下文 INT4 KV 占 4.14 GiB",
+        "summary": "作者基于 Muse Glimmer 1.5 的配置文件和 Hugging Face 元数据，测算出 32GB 内存下运行 1M 上下文的可行性。该模型 52 层中仅 13 层为全注意力，其余为滑动窗口，1M 上下文 INT4 全局 KV 缓存需 4.14 GiB，加上 GGUF 权重和辅助文件共约 22.05 GiB，32GB 内存余量约 9.95 GiB 可容纳但较为紧张。",
+        "source": {
+          "id": "web-cnblogs-ai",
+          "name": "博客园·AI"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/qeajvwdb9fdcej2oc0g53mnjn",
+          "original": "https://www.cnblogs.com/badhope/p/24022739/muse-glimmer-1-5-30b-1m-kv-cache-32gb-budget"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/qeajvwdb9fdcej2oc0g53mnjn"
+        }
+      }
+    ]
+  },
+  "syncedAt": "2026-12-20T00:10:06.516Z"
+}
