@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 70,
+  "count": 69,
   "items": [
+    {
+      "id": "ug7s1gwln2osudeglqq3sr1ta",
+      "title": "Anthropic 限制 Claude 用于 AI 研究，开源社区以 MIT+NO CLAUDE 许可证反制",
+      "originalTitle": "Anthropic惹毛AI圈！网友：Claude究竟站在了多少人的肩膀上？",
+      "summary": "Anthropic 于 12 月 18 日宣布进一步限制用户使用 Claude 开展 AI 研究，下一代 Opus 将拦截涉及大语言模型预训练数据、分词器、模型架构、优化器和 Scaling 等方面的研究，且不区分模型规模。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ug7s1gwln2osudeglqq3sr1ta",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081788&idx=1&sn=4c2d6d9baa61bc1777ea9e10f601ca8e&chksm=85ddb12d3a0e1677513f0ed46533ab54d31be5ebed2ce314a8af3716315999c0f2ff0a1302e9&xtrack=1"
+      },
+      "publishedAt": "2026-12-20T22:46:00.000Z",
+      "discoveredAt": "2026-12-20T22:57:00.955Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "梳理了 Anthropic 限制研究用途引发的争议，以及开源社区用许可证反制的具体做法，可看清这场冲突的来龙去脉。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ug7s1gwln2osudeglqq3sr1ta"
+      }
+    },
     {
       "id": "hzp4diup95ixld4s466amitkl",
       "title": "OpenAI 面临贷款方缩短贷款期限和加强条款的要求",
@@ -1499,29 +1522,6 @@
       }
     },
     {
-      "id": "ja9sjow21ngc2skgtrfzpecno",
-      "title": "Thinking Machines Lab 发布 Inkling Interaction 实时交互模型",
-      "originalTitle": "Introducing Inkling InteractionDec 17, 2026",
-      "summary": "Thinking Machines Lab 发布 Inkling Interaction 实时交互模型，playground 即日起在美国向 18 岁以上用户免费开放，Interaction API 已向设计伙伴开放预览并计划未来几个月向所有人开放。",
-      "source": {
-        "name": "Thinking Machines Lab"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ja9sjow21ngc2skgtrfzpecno",
-        "original": "https://thinkingmachines.ai/news/inkling-interaction/"
-      },
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "discoveredAt": "2026-12-17T20:17:02.930Z",
-      "category": "ai-models",
-      "score": 80,
-      "selected": true,
-      "reason": "原文同时给出模型规格、训练改动和免费试用入口，读者可以据此了解实时全双工交互模型的实现思路并上手体验。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ja9sjow21ngc2skgtrfzpecno"
-      }
-    },
-    {
       "id": "uaow7tmwt7n0he1n3qvd8io42",
       "title": "Mistral 联手英伟达发布 Mistral 5 Nano 与 Mistral 5 Flash 两款开放权重模型",
       "originalTitle": "开放权重模型前五！Mistral联手英伟达连发两款新模型",
@@ -1589,30 +1589,7 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/khhyrgd45vbvg64axurex673n"
       }
-    },
-    {
-      "id": "rkylm7w744vv4c9eddk0bv4es",
-      "title": "Google Workspace 将于 2027 年 2 月 1 日要求第三方 AI 智能体接入 MCP 服务器",
-      "originalTitle": "Google Workspace will force outside AI agents onto its MCP servers on Feb 1,2027",
-      "summary": "Google Workspace 将从 2027 年 2 月 1 日起要求第三方 AI 智能体通过其 MCP 服务器或 Workspace CLI 访问 Gmail、Drive、Calendar 等数据，而非直接调用 REST API。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/rkylm7w744vv4c9eddk0bv4es",
-        "original": "https://opentools.ai/news/google-workspace-mcp-requirement-february-2027-ai-agents-gmail-drive-30-day-rule-guide"
-      },
-      "publishedAt": "2026-12-17T22:12:06.000Z",
-      "discoveredAt": "2026-12-17T22:21:05.641Z",
-      "category": "industry",
-      "score": 79,
-      "selected": true,
-      "reason": "文章梳理了 Google Workspace 对第三方 AI 智能体的接入限制、数据保留期限和计费时间线，便于开发者评估现有连接方案。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/rkylm7w744vv4c9eddk0bv4es"
-      }
     }
   ],
-  "syncedAt": "2026-12-20T18:15:10.440Z"
+  "syncedAt": "2026-12-20T23:00:10.485Z"
 }
