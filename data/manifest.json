@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "0f3f0e20",
-  "updatedAt": "2026-12-20T01:45:06.436Z",
+  "version": "d59c6649",
+  "updatedAt": "2026-12-20T01:45:16.508Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-20T01:30:06.394Z",
-      "hash": "db2db88f",
-      "file": "data/v/db2db88f/hot.json",
+      "syncedAt": "2026-12-20T01:45:16.508Z",
+      "hash": "9bab2a0d",
+      "file": "data/v/9bab2a0d/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -112,7 +112,7 @@
             "rank": 5,
             "id": "m6s8tv9w9xqgamahuixj60fz6",
             "storyPublicId": "109c5bb6-3fc5-4e8a-8aea-732055c0f41c",
-            "title": "Perplexity Mac 应用支持导入 Codex 和 Claude Code 配置",
+            "title": "Perplexity Mac 版上线编程智能体并支持导入 Codex、Claude Code 配置",
             "source": {
               "name": "IT之家·人工智能"
             },
@@ -247,7 +247,7 @@
             "latestAt": "2026-12-18T11:49:29.000Z"
           }
         ],
-        "syncedAt": "2026-12-20T01:30:06.394Z"
+        "syncedAt": "2026-12-20T01:45:16.508Z"
       }
     },
     "selected": {
@@ -287,12 +287,12 @@
     }
   },
   "retained": [
-    "data/v/db2db88f/hot.json",
+    "data/v/9bab2a0d/hot.json",
     "data/v/5de00d2c/selected.json",
     "data/v/4c06508b/catalog.json",
+    "data/v/db2db88f/hot.json",
     "data/v/cb300586/selected.json",
     "data/v/2d009544/hot.json",
-    "data/v/50f95cfd/hot.json",
     "data/v/e08a19d3/selected.json",
     "data/v/c8daf0e7/catalog.json"
   ]
