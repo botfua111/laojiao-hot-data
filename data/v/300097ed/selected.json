@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 83,
+  "count": 82,
   "items": [
     {
       "id": "u0s7qv4gasahhy6eis4wz15ir",
@@ -24,6 +24,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/u0s7qv4gasahhy6eis4wz15ir"
+      }
+    },
+    {
+      "id": "n6d5tuvr560eevggg8srcr3i5",
+      "title": "开源社区推出 MIT+NO CLAUDE 许可证，800+ 仓库已采用",
+      "originalTitle": "开源社区反击Anthropic!「MIT+No Claude」许可证爆火，800+仓库已采用",
+      "summary": "开源社区于 12 月 19 日在 GitHub 发布 MIT+NO CLAUDE（MITNC）许可证，保留 MIT 的宽松授权，但把 Anthropic 及其关联方、Claude 系列产品和爬虫排除在外，不到一天获得近 5k Stars。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/n6d5tuvr560eevggg8srcr3i5",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081774&idx=1&sn=d0bb97f7dfed1cb73419d20dab70a830&chksm=8505cdca16627f763047f15682ce5a2a0cdb149d5d90554f5e58854f84ad19fedf60ae86ba2e&xtrack=1"
+      },
+      "publishedAt": "2026-12-20T08:27:00.000Z",
+      "discoveredAt": "2026-12-20T08:47:01.022Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "从许可证条款到 800+ 仓库的采用数据，这篇报道呈现了开发者对模型厂商研究限制的一次具体反制。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/n6d5tuvr560eevggg8srcr3i5"
       }
     },
     {
@@ -1821,52 +1844,6 @@
       }
     },
     {
-      "id": "abrkou2u1d3weyuaruunbh36t",
-      "title": "数学家联名谴责 Anthropic 故意混淆证明代码，41 个猜想全部通过 Lean 验证",
-      "originalTitle": "数学家联名谴责：Anthropic 故意混淆证明代码，但 41 个猜想全部通过验证",
-      "summary": "数学与人工智能咨询小组（AGMAI）联名谴责 Anthropic 故意混淆证明代码，但 Levent Alpöge 公布的 41 个数学命题证明已全部通过 Lean 内核验证。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/abrkou2u1d3weyuaruunbh36t",
-        "original": "https://www.ithome.com/1/043/583.htm"
-      },
-      "publishedAt": "2026-12-17T09:29:15.000Z",
-      "discoveredAt": "2026-12-17T09:40:00.429Z",
-      "category": "paper",
-      "score": 84,
-      "selected": true,
-      "reason": "原文并列呈现41项Lean验证结果与数学界对证明代码混淆的批评，读者可据此了解AI参与数学证明的进展与争议。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/abrkou2u1d3weyuaruunbh36t"
-      }
-    },
-    {
-      "id": "yf3as2agjemmm46s8w3cgep5z",
-      "title": "Meta 发布 Muse Video 2 和 Muse Image 2，Muse Video 2 登顶多项视频评测榜单",
-      "originalTitle": "新王诞生：Meta 视频生成模型 Muse Video 2 登顶多项评测榜单",
-      "summary": "Meta 当地时间 16 日发布 Muse Video 2 和 Muse Image 2 两款模型，图像与视频生成及编辑能力均有增强。Muse Video 2 支持生成 4 至 30 秒的 720p 视频并同步生成对白、音效等音频，在 Arena 全部三项视频排行榜和 Artificial Analysis 六项中的五项居首。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/yf3as2agjemmm46s8w3cgep5z",
-        "original": "https://www.ithome.com/1/043/500.htm"
-      },
-      "publishedAt": "2026-12-17T07:37:41.000Z",
-      "discoveredAt": "2026-12-17T07:46:01.599Z",
-      "category": "ai-models",
-      "score": 88,
-      "selected": true,
-      "reason": "Meta 同时公布 30 秒音画同步能力、多项排名与每秒 0.08 美元定价，可与谷歌同类模型直接对照。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/yf3as2agjemmm46s8w3cgep5z"
-      }
-    },
-    {
       "id": "khhyrgd45vbvg64axurex673n",
       "title": "谷歌全新模型 Gemini Titanium 上线，仅限白名单使用",
       "originalTitle": "刚刚，谷歌全新模型Gemini Titanium上线！",
@@ -1913,5 +1890,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-20T07:45:16.378Z"
+  "syncedAt": "2026-12-20T09:45:10.387Z"
 }
