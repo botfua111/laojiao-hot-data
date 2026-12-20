@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "b04f1277",
-  "updatedAt": "2026-12-20T03:45:16.414Z",
+  "version": "c3ecb74d",
+  "updatedAt": "2026-12-20T04:15:06.361Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-20T03:45:06.448Z",
-      "hash": "a63c0039",
-      "file": "data/v/a63c0039/hot.json",
+      "syncedAt": "2026-12-20T04:15:06.361Z",
+      "hash": "bb15967a",
+      "file": "data/v/bb15967a/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -39,6 +39,31 @@
           },
           {
             "rank": 2,
+            "id": "gq8h5bkq081nzy4wjjb30bjat",
+            "storyPublicId": "1c78ab7d-51d8-4596-8334-7c5dac1fe580",
+            "title": "谷歌发布Gemini Helium取代Hydrogen",
+            "source": {
+              "name": "微信公众号 L2"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/gq8h5bkq081nzy4wjjb30bjat",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971227&idx=1&sn=6ef846d2fbdeb0a43cfeb81634e82a5c&chksm=e9437581052944137749f5430ee9e66d752a2d83b4c1da6621d959521759c8b0d0af4eaf2421&xtrack=1",
+              "story": "http://localhost:3000/story/1c78ab7d-51d8-4596-8334-7c5dac1fe580"
+            },
+            "sourceCount": 5,
+            "signalCount": 0,
+            "participantCount": 5,
+            "sourceNames": [
+              "蓝点网",
+              "IT之家·人工智能",
+              "爱范儿",
+              "微信公众号 L2",
+              "Ars Technica · AI"
+            ],
+            "latestAt": "2026-12-20T03:30:00.000Z"
+          },
+          {
+            "rank": 3,
             "id": "op8v5huiqfvd1r2aakfnaasrn",
             "storyPublicId": "a1747441-712b-4757-9229-494e0565ef59",
             "title": "Anthropic开源语言Rattle，验证覆盖至机器码",
@@ -62,7 +87,7 @@
             "latestAt": "2026-12-19T14:50:23.000Z"
           },
           {
-            "rank": 3,
+            "rank": 4,
             "id": "gavc5qhmqhrtsde3ryl7nkn1a",
             "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
             "title": "Anthropic 宣布下一代 Opus 屏蔽 LLM 预训练研究",
@@ -85,7 +110,7 @@
             "latestAt": "2026-12-20T03:05:00.000Z"
           },
           {
-            "rank": 4,
+            "rank": 5,
             "id": "z6h8hstxvdi0564rd4zpxnlrt",
             "storyPublicId": "cb25109e-ad77-494a-bb74-e9ca49941511",
             "title": "FAA空管员举报SMART风险",
@@ -108,7 +133,7 @@
             "latestAt": "2026-12-19T23:11:04.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "id": "wrl8r19o542xbgxi24g9ydpxd",
             "storyPublicId": "750e9f38-3fa9-486d-8e3c-05c033cdc625",
             "title": "Elad Gil 预言 2027 年 AI 十倍加速，引发热议",
@@ -128,30 +153,6 @@
               "微信公众号 L2"
             ],
             "latestAt": "2026-12-19T23:56:40.000Z"
-          },
-          {
-            "rank": 6,
-            "id": "gq8h5bkq081nzy4wjjb30bjat",
-            "storyPublicId": "1c78ab7d-51d8-4596-8334-7c5dac1fe580",
-            "title": "谷歌发布Gemini Helium取代Hydrogen",
-            "source": {
-              "name": "微信公众号 L2"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/gq8h5bkq081nzy4wjjb30bjat",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971227&idx=1&sn=6ef846d2fbdeb0a43cfeb81634e82a5c&chksm=e9437581052944137749f5430ee9e66d752a2d83b4c1da6621d959521759c8b0d0af4eaf2421&xtrack=1",
-              "story": "http://localhost:3000/story/1c78ab7d-51d8-4596-8334-7c5dac1fe580"
-            },
-            "sourceCount": 4,
-            "signalCount": 0,
-            "participantCount": 4,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "爱范儿",
-              "微信公众号 L2",
-              "Ars Technica · AI"
-            ],
-            "latestAt": "2026-12-19T02:15:56.000Z"
           },
           {
             "rank": 7,
@@ -243,7 +244,7 @@
             "latestAt": "2026-12-19T21:53:24.000Z"
           }
         ],
-        "syncedAt": "2026-12-20T03:45:06.448Z"
+        "syncedAt": "2026-12-20T04:15:06.361Z"
       }
     },
     "selected": {
@@ -283,13 +284,13 @@
     }
   },
   "retained": [
-    "data/v/a63c0039/hot.json",
+    "data/v/bb15967a/hot.json",
     "data/v/3774a924/selected.json",
     "data/v/4c06508b/catalog.json",
+    "data/v/a63c0039/hot.json",
     "data/v/657f55f4/selected.json",
     "data/v/54b386f4/hot.json",
     "data/v/93d34612/selected.json",
-    "data/v/9bab2a0d/hot.json",
     "data/v/c8daf0e7/catalog.json"
   ]
 }
