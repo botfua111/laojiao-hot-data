@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "61807b98",
-  "updatedAt": "2026-12-20T17:30:06.384Z",
+  "version": "1a226ac9",
+  "updatedAt": "2026-12-20T17:45:06.343Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-20T17:30:06.384Z",
-      "hash": "55842fa2",
-      "file": "data/v/55842fa2/hot.json",
+      "syncedAt": "2026-12-20T17:45:06.343Z",
+      "hash": "ddcd8333",
+      "file": "data/v/ddcd8333/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -41,7 +41,7 @@
             "rank": 2,
             "id": "d1a6h3twvne0jdoo8g5ntsry3",
             "storyPublicId": "f191b40e-f146-4c2e-b905-62c87483a962",
-            "title": "Chalamet在SNL呼吁AI护栏",
+            "title": "Chalamet在SNL呼吁为AI设置护栏",
             "source": {
               "name": "TechCrunch · AI"
             },
@@ -242,7 +242,7 @@
             "latestAt": "2026-12-20T10:26:03.000Z"
           }
         ],
-        "syncedAt": "2026-12-20T17:30:06.384Z"
+        "syncedAt": "2026-12-20T17:45:06.343Z"
       }
     },
     "selected": {
@@ -282,12 +282,12 @@
     }
   },
   "retained": [
-    "data/v/55842fa2/hot.json",
+    "data/v/ddcd8333/hot.json",
     "data/v/588dcfcb/selected.json",
     "data/v/4c06508b/catalog.json",
+    "data/v/55842fa2/hot.json",
     "data/v/92e25be4/hot.json",
     "data/v/0cff2e0a/selected.json",
-    "data/v/07e973ca/hot.json",
     "data/v/c305e510/selected.json",
     "data/v/c8daf0e7/catalog.json"
   ]
