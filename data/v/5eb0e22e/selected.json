@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 71,
+  "count": 68,
   "items": [
     {
       "id": "hzp4diup95ixld4s466amitkl",
@@ -1499,29 +1499,6 @@
       }
     },
     {
-      "id": "ja9sjow21ngc2skgtrfzpecno",
-      "title": "Thinking Machines Lab 发布 Inkling Interaction 实时交互模型",
-      "originalTitle": "Introducing Inkling InteractionDec 17, 2026",
-      "summary": "Thinking Machines Lab 发布 Inkling Interaction 实时交互模型，playground 即日起在美国向 18 岁以上用户免费开放，Interaction API 已向设计伙伴开放预览并计划未来几个月向所有人开放。",
-      "source": {
-        "name": "Thinking Machines Lab"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ja9sjow21ngc2skgtrfzpecno",
-        "original": "https://thinkingmachines.ai/news/inkling-interaction/"
-      },
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "discoveredAt": "2026-12-17T20:17:02.930Z",
-      "category": "ai-models",
-      "score": 80,
-      "selected": true,
-      "reason": "原文同时给出模型规格、训练改动和免费试用入口，读者可以据此了解实时全双工交互模型的实现思路并上手体验。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ja9sjow21ngc2skgtrfzpecno"
-      }
-    },
-    {
       "id": "uaow7tmwt7n0he1n3qvd8io42",
       "title": "Mistral 联手英伟达发布 Mistral 5 Nano 与 Mistral 5 Flash 两款开放权重模型",
       "originalTitle": "开放权重模型前五！Mistral联手英伟达连发两款新模型",
@@ -1568,29 +1545,6 @@
       }
     },
     {
-      "id": "b53mzs67d2nzl7ao6jzmgaz0f",
-      "title": "GitHub Copilot 支持通过 dotfiles 同步云端自定义配置",
-      "originalTitle": "Customize GitHub Copilot in the cloud with dotfiles",
-      "summary": "GitHub Copilot 现在支持通过 dotfiles 仓库把个人技能、自定义智能体和自定义指令同步到云端会话，并在 github.com 和 GitHub Mobile 等客户端跨项目使用。",
-      "source": {
-        "name": "GitHub Changelog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/b53mzs67d2nzl7ao6jzmgaz0f",
-        "original": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"
-      },
-      "publishedAt": "2026-12-17T17:45:23.000Z",
-      "discoveredAt": "2026-12-17T18:02:00.979Z",
-      "category": "ai-products",
-      "score": 60,
-      "selected": true,
-      "reason": "Copilot 云端会话可通过 dotfiles 仓库同步个人技能、自定义智能体和自定义指令，跨项目与客户端复用。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/b53mzs67d2nzl7ao6jzmgaz0f"
-      }
-    },
-    {
       "id": "khhyrgd45vbvg64axurex673n",
       "title": "谷歌全新模型 Gemini Titanium 上线，仅限白名单使用",
       "originalTitle": "刚刚，谷歌全新模型Gemini Titanium上线！",
@@ -1612,30 +1566,7 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/khhyrgd45vbvg64axurex673n"
       }
-    },
-    {
-      "id": "rkylm7w744vv4c9eddk0bv4es",
-      "title": "Google Workspace 将于 2027 年 2 月 1 日要求第三方 AI 智能体接入 MCP 服务器",
-      "originalTitle": "Google Workspace will force outside AI agents onto its MCP servers on Feb 1,2027",
-      "summary": "Google Workspace 将从 2027 年 2 月 1 日起要求第三方 AI 智能体通过其 MCP 服务器或 Workspace CLI 访问 Gmail、Drive、Calendar 等数据，而非直接调用 REST API。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/rkylm7w744vv4c9eddk0bv4es",
-        "original": "https://opentools.ai/news/google-workspace-mcp-requirement-february-2027-ai-agents-gmail-drive-30-day-rule-guide"
-      },
-      "publishedAt": "2026-12-17T22:12:06.000Z",
-      "discoveredAt": "2026-12-17T22:21:05.641Z",
-      "category": "industry",
-      "score": 79,
-      "selected": true,
-      "reason": "文章梳理了 Google Workspace 对第三方 AI 智能体的接入限制、数据保留期限和计费时间线，便于开发者评估现有连接方案。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/rkylm7w744vv4c9eddk0bv4es"
-      }
     }
   ],
-  "syncedAt": "2026-12-20T17:15:06.384Z"
+  "syncedAt": "2026-12-20T22:30:10.404Z"
 }
