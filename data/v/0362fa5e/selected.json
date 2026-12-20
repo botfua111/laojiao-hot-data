@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 81,
+  "count": 82,
   "items": [
+    {
+      "id": "u0s7qv4gasahhy6eis4wz15ir",
+      "title": "Magnitude v0.3.43 本地推理架构与性能实测",
+      "originalTitle": "Magnitude v0.3.43 静态审计与三层流式架构拆解：GPU+内存+SSD 本地跑 552B 大模型",
+      "summary": "博主实测 Magnitude v0.3.43 的 Windows CLI 包与源码，分析其 GPU、内存与 SSD 三层调度机制。官方数据显示，RTX 3090 搭配 64GB 内存运行 180B 模型解码速度为 79 tok/s，RTX 5090 运行 552B 模型可达 31 tok/s。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/u0s7qv4gasahhy6eis4wz15ir",
+        "original": "https://www.cnblogs.com/Sereneoned/p/24027932/magnitude-v0343-local-llm-audit"
+      },
+      "publishedAt": "2026-12-20T07:01:00.000Z",
+      "discoveredAt": "2026-12-20T07:38:00.787Z",
+      "category": "tip",
+      "score": 83,
+      "selected": true,
+      "reason": "拆解了三层架构工程细节与多硬件实测数据，供读者评估本地部署可行性。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/u0s7qv4gasahhy6eis4wz15ir"
+      }
+    },
+    {
+      "id": "iuw2owv8yo1wqj7m731sk239h",
+      "title": "7AI 发布 ARTEX 自主 AI 攻击防御研究，展示 AI 驱动的检测与响应",
+      "originalTitle": "Preparing for Autonomous AI Attacks: Lessons from Artex",
+      "summary": "7AI 发布研究《Preparing for Autonomous AI Attacks: Lessons from Artex》，分析开源 AI 渗透测试框架 ARTEX 被用于真实入侵的现状，指出自主 AI 攻击已从演示转向实战，月均公开报告事件在 2026 年末升至数十起。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/iuw2owv8yo1wqj7m731sk239h",
+        "original": "https://7ai.com/research/artex"
+      },
+      "publishedAt": "2026-12-20T05:41:31.000Z",
+      "discoveredAt": "2026-12-20T06:02:08.918Z",
+      "category": "tip",
+      "score": 80,
+      "selected": true,
+      "reason": "7AI 以 ARTEX 为案例拆解了自主 AI 攻击的运作逻辑，为防守方提供了从告警分诊到全环境狩猎的 AI 驱动防御视角。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/iuw2owv8yo1wqj7m731sk239h"
+      }
+    },
     {
       "id": "zrwk5f6ufqralufiwm7rj8r4s",
       "title": "谷歌AI核心层人事变动：布林直接掌管TPU分配，Shazeer、Jumper、Jeff Dean相继离职",
@@ -1798,29 +1844,6 @@
       }
     },
     {
-      "id": "yf3as2agjemmm46s8w3cgep5z",
-      "title": "Meta 发布 Muse Video 2 和 Muse Image 2，Muse Video 2 登顶多项视频评测榜单",
-      "originalTitle": "新王诞生：Meta 视频生成模型 Muse Video 2 登顶多项评测榜单",
-      "summary": "Meta 当地时间 16 日发布 Muse Video 2 和 Muse Image 2 两款模型，图像与视频生成及编辑能力均有增强。Muse Video 2 支持生成 4 至 30 秒的 720p 视频并同步生成对白、音效等音频，在 Arena 全部三项视频排行榜和 Artificial Analysis 六项中的五项居首。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/yf3as2agjemmm46s8w3cgep5z",
-        "original": "https://www.ithome.com/1/043/500.htm"
-      },
-      "publishedAt": "2026-12-17T07:37:41.000Z",
-      "discoveredAt": "2026-12-17T07:46:01.599Z",
-      "category": "ai-models",
-      "score": 88,
-      "selected": true,
-      "reason": "Meta 同时公布 30 秒音画同步能力、多项排名与每秒 0.08 美元定价，可与谷歌同类模型直接对照。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/yf3as2agjemmm46s8w3cgep5z"
-      }
-    },
-    {
       "id": "khhyrgd45vbvg64axurex673n",
       "title": "谷歌全新模型 Gemini Titanium 上线，仅限白名单使用",
       "originalTitle": "刚刚，谷歌全新模型Gemini Titanium上线！",
@@ -1867,5 +1890,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-20T04:45:10.385Z"
+  "syncedAt": "2026-12-20T08:00:10.411Z"
 }
