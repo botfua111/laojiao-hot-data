@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "6aaf44e2",
-  "updatedAt": "2026-12-20T13:15:06.439Z",
+  "version": "ebc273dc",
+  "updatedAt": "2026-12-20T13:30:06.374Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-20T13:15:06.439Z",
-      "hash": "138be28b",
-      "file": "data/v/138be28b/hot.json",
+      "syncedAt": "2026-12-20T13:30:06.374Z",
+      "hash": "7fcf009b",
+      "file": "data/v/7fcf009b/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -112,7 +112,7 @@
             "rank": 5,
             "id": "zcz2vlxlm3uohmh393e97x5jy",
             "storyPublicId": "eefeed6d-dd3f-4921-9b0c-2d2963545ca7",
-            "title": "OpenAI 称内部模型破解千禧年难题",
+            "title": "OpenAI 称内部 AI 模型证明千禧年难题 BSD 猜想",
             "source": {
               "name": "The Decoder"
             },
@@ -244,7 +244,7 @@
             "latestAt": "2026-12-20T01:06:51.000Z"
           }
         ],
-        "syncedAt": "2026-12-20T13:15:06.439Z"
+        "syncedAt": "2026-12-20T13:30:06.374Z"
       }
     },
     "selected": {
@@ -284,13 +284,13 @@
     }
   },
   "retained": [
-    "data/v/138be28b/hot.json",
+    "data/v/7fcf009b/hot.json",
     "data/v/d0bb4e51/selected.json",
     "data/v/4c06508b/catalog.json",
+    "data/v/138be28b/hot.json",
     "data/v/71cac7fa/hot.json",
     "data/v/8f1e98ee/selected.json",
     "data/v/bf3f55d7/selected.json",
-    "data/v/df15e1ee/hot.json",
     "data/v/c8daf0e7/catalog.json"
   ]
 }
