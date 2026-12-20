@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "ebc273dc",
-  "updatedAt": "2026-12-20T13:30:06.374Z",
+  "version": "34a08f6b",
+  "updatedAt": "2026-12-20T14:00:10.388Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-20T13:30:06.374Z",
-      "hash": "7fcf009b",
-      "file": "data/v/7fcf009b/hot.json",
+      "syncedAt": "2026-12-20T14:00:10.388Z",
+      "hash": "07e973ca",
+      "file": "data/v/07e973ca/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -110,6 +110,28 @@
           },
           {
             "rank": 5,
+            "id": "z62wob2hggr429mzvfp22th0h",
+            "storyPublicId": "f59fbaa0-548c-44f6-8f6f-8cd983141868",
+            "title": "Meta为Muse智能体推出兴趣连接器",
+            "source": {
+              "name": "The Decoder"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/z62wob2hggr429mzvfp22th0h",
+              "original": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+              "story": "http://localhost:3000/story/f59fbaa0-548c-44f6-8f6f-8cd983141868"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "The Decoder",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-20T13:38:00.000Z"
+          },
+          {
+            "rank": 6,
             "id": "zcz2vlxlm3uohmh393e97x5jy",
             "storyPublicId": "eefeed6d-dd3f-4921-9b0c-2d2963545ca7",
             "title": "OpenAI 称内部 AI 模型证明千禧年难题 BSD 猜想",
@@ -131,7 +153,7 @@
             "latestAt": "2026-12-20T11:59:15.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "op8v5huiqfvd1r2aakfnaasrn",
             "storyPublicId": "a1747441-712b-4757-9229-494e0565ef59",
             "title": "Anthropic开源语言Rattle，验证覆盖至机器码",
@@ -155,7 +177,7 @@
             "latestAt": "2026-12-19T14:50:23.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "miakhetnjt48nj8hly0ogz0o4",
             "storyPublicId": "99d016a5-2e80-4fdf-9fc4-9c7366962e03",
             "title": "比亚迪杨冬生预判L3自动驾驶2028年全面上路",
@@ -177,7 +199,7 @@
             "latestAt": "2026-12-20T12:57:32.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "wrl8r19o542xbgxi24g9ydpxd",
             "storyPublicId": "750e9f38-3fa9-486d-8e3c-05c033cdc625",
             "title": "Elad Gil 长文预言 2027 年 AI 十倍加速引热议",
@@ -199,7 +221,7 @@
             "latestAt": "2026-12-20T10:26:03.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "z6h8hstxvdi0564rd4zpxnlrt",
             "storyPublicId": "cb25109e-ad77-494a-bb74-e9ca49941511",
             "title": "FAA空管员举报SMART风险",
@@ -220,31 +242,9 @@
               "CNET"
             ],
             "latestAt": "2026-12-19T23:11:04.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "m6s8tv9w9xqgamahuixj60fz6",
-            "storyPublicId": "109c5bb6-3fc5-4e8a-8aea-732055c0f41c",
-            "title": "Perplexity Mac 版上线编程智能体并支持导入 Codex、Claude Code 配置",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/m6s8tv9w9xqgamahuixj60fz6",
-              "original": "https://www.ithome.com/1/044/664.htm",
-              "story": "http://localhost:3000/story/109c5bb6-3fc5-4e8a-8aea-732055c0f41c"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "9to5Mac"
-            ],
-            "latestAt": "2026-12-20T01:06:51.000Z"
           }
         ],
-        "syncedAt": "2026-12-20T13:30:06.374Z"
+        "syncedAt": "2026-12-20T14:00:10.388Z"
       }
     },
     "selected": {
@@ -284,11 +284,11 @@
     }
   },
   "retained": [
-    "data/v/7fcf009b/hot.json",
+    "data/v/07e973ca/hot.json",
     "data/v/d0bb4e51/selected.json",
     "data/v/4c06508b/catalog.json",
+    "data/v/7fcf009b/hot.json",
     "data/v/138be28b/hot.json",
-    "data/v/71cac7fa/hot.json",
     "data/v/8f1e98ee/selected.json",
     "data/v/bf3f55d7/selected.json",
     "data/v/c8daf0e7/catalog.json"
