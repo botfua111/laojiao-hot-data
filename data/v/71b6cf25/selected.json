@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 82,
+  "count": 80,
   "items": [
+    {
+      "id": "lry0c1kf0a31sud6ha1ktyemd",
+      "title": "Anthropic 内部研究：简单 AI 智能体在检测软件逻辑漏洞上胜过复杂分析工具",
+      "originalTitle": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+      "summary": "Anthropic 安全研究人员在一项内部研究中发现，简单的 AI 智能体在找出软件中的逻辑漏洞方面明显优于复杂的分析工具。团队采用这一方法，在 macOS、Linux、Rust 编译器和芯片开源安全组件 Caliptra 中发现了多个此前未知的漏洞，但并非全部属于安全漏洞。",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/lry0c1kf0a31sud6ha1ktyemd",
+        "original": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/"
+      },
+      "publishedAt": "2026-12-20T10:00:20.000Z",
+      "discoveredAt": "2026-12-20T10:28:01.263Z",
+      "category": "paper",
+      "score": 78,
+      "selected": true,
+      "reason": "逻辑漏洞很少引发崩溃、以往依赖人工审查，这份内部研究给出了简单智能体在 macOS、Linux 和 Rust 编译器等代码中找出未知漏洞的案例。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/lry0c1kf0a31sud6ha1ktyemd"
+      }
+    },
     {
       "id": "u0s7qv4gasahhy6eis4wz15ir",
       "title": "Magnitude v0.3.43 本地推理架构与性能实测",
@@ -1775,75 +1798,6 @@
       }
     },
     {
-      "id": "hg0oeq3b8db656sizlhpcbwu8",
-      "title": "报道披露经台湾走私价值12亿美元 Nvidia Blackwell Ultra 芯片至中国的通道",
-      "originalTitle": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
-      "summary": "据 CBS News 查阅的外交电报与《华尔街日报》报道，调查人员在18个月内记录了至少12亿美元经台湾及周边网络走私的芯片与硬件，其中包括美国全面禁售的 Nvidia Blackwell Ultra 处理器。",
-      "source": {
-        "name": "The Decoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/hg0oeq3b8db656sizlhpcbwu8",
-        "original": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/"
-      },
-      "publishedAt": "2026-12-17T10:27:01.000Z",
-      "discoveredAt": "2026-12-17T10:49:01.957Z",
-      "category": "industry",
-      "score": 79,
-      "selected": true,
-      "reason": "报道梳理了台湾周边走私网络与美方出口管制执行漏洞，可了解 Blackwell 芯片流入中国的规模与监管缺口。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/hg0oeq3b8db656sizlhpcbwu8"
-      }
-    },
-    {
-      "id": "va0p3erecp03dt6f0sbt926j8",
-      "title": "中科曙光发布scaleX192超节点，单柜装192颗海光DCU-4G，十万卡集群却选96卡方案",
-      "originalTitle": "单柜能装192颗海光DCU-4G，建十万卡集群为何偏选96卡？",
-      "summary": "中科曙光在HAIC 2026发布scaleX192超节点，单柜集成192颗海光深算四号DCU，满配功耗超1兆瓦、整机重逾4吨。其十万卡集群方案反而选用单柜96卡的scaleX96、共1056套，官方称scaleX96凭27.65TB显存即可在单柜内完成万亿参数模型的PD分离部署，192卡方案面向特定高密度计算场景。",
-      "source": {
-        "name": "雷峰网"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/va0p3erecp03dt6f0sbt926j8",
-        "original": "https://www.leiphone.com/category/chips/uJCt4fwRKl49sBid.html"
-      },
-      "publishedAt": "2026-12-17T07:19:00.000Z",
-      "discoveredAt": "2026-12-17T10:40:03.213Z",
-      "category": "ai-products",
-      "score": 76,
-      "selected": true,
-      "reason": "文章把超节点从192卡退回96卡的取舍拆开讲，读者能看清国产算力用系统工程换性能时在供电散热与机房成本上的账。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/va0p3erecp03dt6f0sbt926j8"
-      }
-    },
-    {
-      "id": "ravdnvad9spqr8ay7x1ujqlrw",
-      "title": "Pluralis 跨 7 国公网部署 DeepSeek V4 Pro，中位 17.8 Token/s 并开源 Lampas 引擎",
-      "originalTitle": "化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s",
-      "summary": "Pluralis Research 通过普通公网连接分布欧洲 7 国的 11 张 NVIDIA RTX PRO 6000 显卡，以流水线并行方式运行 1.6 万亿参数的 DeepSeek V4 Pro，单路生成速度中位数 17.8 Token/s。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ravdnvad9spqr8ay7x1ujqlrw",
-        "original": "https://www.ithome.com/1/043/642.htm"
-      },
-      "publishedAt": "2026-12-17T10:13:02.000Z",
-      "discoveredAt": "2026-12-17T10:29:00.550Z",
-      "category": "ai-products",
-      "score": 77,
-      "selected": true,
-      "reason": "开源引擎与实测数据一并给出，读者可了解跨国公网跑万亿参数模型时的带宽瓶颈与工程取舍。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ravdnvad9spqr8ay7x1ujqlrw"
-      }
-    },
-    {
       "id": "khhyrgd45vbvg64axurex673n",
       "title": "谷歌全新模型 Gemini Titanium 上线，仅限白名单使用",
       "originalTitle": "刚刚，谷歌全新模型Gemini Titanium上线！",
@@ -1890,5 +1844,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-20T09:45:10.387Z"
+  "syncedAt": "2026-12-20T11:00:16.399Z"
 }
