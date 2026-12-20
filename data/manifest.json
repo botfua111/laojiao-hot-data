@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "89016807",
-  "updatedAt": "2026-12-20T06:15:10.458Z",
+  "version": "b7244db0",
+  "updatedAt": "2026-12-20T07:30:06.373Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-20T04:30:06.346Z",
-      "hash": "80f1f348",
-      "file": "data/v/80f1f348/hot.json",
+      "syncedAt": "2026-12-20T07:30:06.373Z",
+      "hash": "7511fce0",
+      "file": "data/v/7511fce0/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -64,6 +64,29 @@
           },
           {
             "rank": 3,
+            "id": "gavc5qhmqhrtsde3ryl7nkn1a",
+            "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
+            "title": "Anthropic 宣布下一代 Opus 屏蔽 LLM 预训练研究",
+            "source": {
+              "name": "微信公众号 L2"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/gavc5qhmqhrtsde3ryl7nkn1a",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=3&sn=bc5abf9093a0c25a9940330c7b2814e8&chksm=856b26152b5a00645d855775ed262b7285895fb4c3635b165f98f39683684178833c4169178e&xtrack=1",
+              "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "微信公众号 L2",
+              "The Decoder"
+            ],
+            "latestAt": "2026-12-20T07:09:23.000Z"
+          },
+          {
+            "rank": 4,
             "id": "op8v5huiqfvd1r2aakfnaasrn",
             "storyPublicId": "a1747441-712b-4757-9229-494e0565ef59",
             "title": "Anthropic开源语言Rattle，验证覆盖至机器码",
@@ -85,29 +108,6 @@
               "微信公众号 L2"
             ],
             "latestAt": "2026-12-19T14:50:23.000Z"
-          },
-          {
-            "rank": 4,
-            "id": "gavc5qhmqhrtsde3ryl7nkn1a",
-            "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
-            "title": "Anthropic 宣布下一代 Opus 屏蔽 LLM 预训练研究",
-            "source": {
-              "name": "微信公众号 L2"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/gavc5qhmqhrtsde3ryl7nkn1a",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=3&sn=bc5abf9093a0c25a9940330c7b2814e8&chksm=856b26152b5a00645d855775ed262b7285895fb4c3635b165f98f39683684178833c4169178e&xtrack=1",
-              "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "微信公众号 L2",
-              "The Decoder",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-20T03:05:00.000Z"
           },
           {
             "rank": 5,
@@ -244,7 +244,7 @@
             "latestAt": "2026-12-19T21:53:24.000Z"
           }
         ],
-        "syncedAt": "2026-12-20T04:30:06.346Z"
+        "syncedAt": "2026-12-20T07:30:06.373Z"
       }
     },
     "selected": {
@@ -284,13 +284,13 @@
     }
   },
   "retained": [
-    "data/v/80f1f348/hot.json",
+    "data/v/7511fce0/hot.json",
     "data/v/75dc231e/selected.json",
     "data/v/4c06508b/catalog.json",
+    "data/v/80f1f348/hot.json",
     "data/v/765169f4/selected.json",
     "data/v/3774a924/selected.json",
     "data/v/bb15967a/hot.json",
-    "data/v/a63c0039/hot.json",
     "data/v/c8daf0e7/catalog.json"
   ]
 }
