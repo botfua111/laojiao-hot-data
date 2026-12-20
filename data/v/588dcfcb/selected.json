@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 74,
+  "count": 71,
   "items": [
+    {
+      "id": "hzp4diup95ixld4s466amitkl",
+      "title": "OpenAI 面临贷款方缩短贷款期限和加强条款的要求",
+      "originalTitle": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "summary": "据报道，OpenAI 的贷款方在谈判中要求将贷款期限从五年缩短至三年，并要求在租约到期前全额偿还债务，这反映了外界对其偿债能力的疑虑。由于缺乏主要评级机构的信用评级，OpenAI 无法发行企业债券，只能依赖成本更高的贷款。",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hzp4diup95ixld4s466amitkl",
+        "original": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/"
+      },
+      "publishedAt": "2026-12-20T16:03:37.000Z",
+      "discoveredAt": "2026-12-20T16:18:03.623Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "原文梳理了贷款期限、债务偿付、资本烧钱及IPO等资金面压力，读者可借此理解OpenAI当前的融资约束与竞争劣势。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hzp4diup95ixld4s466amitkl"
+      }
+    },
     {
       "id": "lry0c1kf0a31sud6ha1ktyemd",
       "title": "Anthropic 内部研究：简单 AI 智能体在检测软件逻辑漏洞上胜过复杂分析工具",
@@ -1568,98 +1591,6 @@
       }
     },
     {
-      "id": "hz0vpv19yni9ulbz8olx6xq3c",
-      "title": "Databricks 通过 Omnigent 运行 700 多个软件工厂",
-      "originalTitle": "How Databricks runs 700+ software factories on Omnigent",
-      "summary": "Databricks 依托开源 meta-harness Omnigent 构建了 700 多个软件工厂，上月合并了 46000 个 PR。新版本的五大功能包括 Automations、Workflows、Kanban boards、跨 harness memory 和编排工具，支持基于 Jira、Slack 或 PagerDuty 事件触发智能体工作流。",
-      "source": {
-        "name": "Databricks Blog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/hz0vpv19yni9ulbz8olx6xq3c",
-        "original": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent"
-      },
-      "publishedAt": "2026-12-17T06:25:14.000Z",
-      "discoveredAt": "2026-12-17T17:12:08.682Z",
-      "category": "ai-products",
-      "score": 84,
-      "selected": true,
-      "reason": "原文揭示了 Omnigent 的五大核心功能及 700 多座软件工厂的实测效率数据，为团队落地多智能体自动化提供了直接参考。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/hz0vpv19yni9ulbz8olx6xq3c"
-      }
-    },
-    {
-      "id": "gpjr2nrudyprqt14akw9kl7ya",
-      "title": "AI攻击农场利用MiCollab电话系统漏洞入侵美国执法部门域",
-      "originalTitle": "An AI attack farm took a US police domain through its phone system",
-      "summary": "Lupovis披露一个俄语AI攻击农场通过批量扫描Mitel MiCollab服务器发起第二轮攻击，覆盖22个国家的116台设备。该农场利用CVE-2024-41713等漏洞及弱密码PPTP账号进入内网，最终通过DCSync接管了一个美国小型城镇警局的Active Directory域，目标包含数百个账号和48台在线内网主机。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/gpjr2nrudyprqt14akw9kl7ya",
-        "original": "https://www.lupovis.io/blog/ai-cve-farm-handover-micollab-pptp-police-domain-admin"
-      },
-      "publishedAt": "2026-12-17T16:02:03.000Z",
-      "discoveredAt": "2026-12-17T16:28:10.927Z",
-      "category": "paper",
-      "score": 80,
-      "selected": true,
-      "reason": "展示了AI攻击农场如何批量利用电话系统漏洞并接管执法机构域，为防御者提供了可核查的攻击路径。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/gpjr2nrudyprqt14akw9kl7ya"
-      }
-    },
-    {
-      "id": "nfhtmpy6y2jbk9kq8531an9ad",
-      "title": "GPT-6.3 Astra 可读唇语与笔迹，AI 掌控过去与未来意味着什么",
-      "originalTitle": "GPT-6.3 Reads Lips and Pens: What Happens When AI Owns the Past and Future?",
-      "summary": "Vladislav Zhirnov 发文分析 OpenAI 于 2026 年 12 月 11 日发布的 GPT-6.3 Astra 的多模态视频感知能力，指出其能从静音视频读唇语、从笔杆运动还原隐藏笔迹、从拇指动作猜测手机 PIN，并引发隐私与虚假指控的双重风险。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/nfhtmpy6y2jbk9kq8531an9ad",
-        "original": "https://www.vladz.ai/buzz/gpt-6-3-lip-reading-pen-tracking-end-of-truth"
-      },
-      "publishedAt": "2026-12-17T16:04:19.000Z",
-      "discoveredAt": "2026-12-17T16:28:10.910Z",
-      "category": "opinion",
-      "score": 76,
-      "selected": true,
-      "reason": "文章结合 GPT-6.3 Astra 的实测案例与系统卡数据，分析多模态感知对隐私和共享真相的冲击，适合关注 AI 社会影响的读者。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/nfhtmpy6y2jbk9kq8531an9ad"
-      }
-    },
-    {
-      "id": "ez9tsj6powgqovhhbnsmkpf79",
-      "title": "多节点 GPU 推理时大模型如何跨节点拆分",
-      "originalTitle": "Where to split large models across GPU nodes, Part 2: Inference",
-      "summary": "AWS 发布多节点推理部署教程，基于 p5en.48xlarge 节点与 EFA 给出五条拆分规则。在测试中，单节点运行 DeepSeek-V3 的吞吐量达到双节点最优布局的 98%；当模型过大时，跨节点使用流水线并行比使用张量并行在低负载下每 token 耗时减少 39%。",
-      "source": {
-        "name": "AWS Machine Learning Blog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ez9tsj6powgqovhhbnsmkpf79",
-        "original": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/"
-      },
-      "publishedAt": "2026-12-17T16:07:06.000Z",
-      "discoveredAt": "2026-12-17T16:15:01.454Z",
-      "category": "tip",
-      "score": 67,
-      "selected": true,
-      "reason": "结合EFA特性，将模型拆分策略细化为五条可落地的服务规则，为多节点推理部署提供明确决策路径。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ez9tsj6powgqovhhbnsmkpf79"
-      }
-    },
-    {
       "id": "khhyrgd45vbvg64axurex673n",
       "title": "谷歌全新模型 Gemini Titanium 上线，仅限白名单使用",
       "originalTitle": "刚刚，谷歌全新模型Gemini Titanium上线！",
@@ -1706,5 +1637,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-20T15:00:10.473Z"
+  "syncedAt": "2026-12-20T17:15:06.384Z"
 }
