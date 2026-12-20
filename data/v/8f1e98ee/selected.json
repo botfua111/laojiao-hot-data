@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 80,
+  "count": 77,
   "items": [
     {
       "id": "lry0c1kf0a31sud6ha1ktyemd",
@@ -1729,75 +1729,6 @@
       }
     },
     {
-      "id": "ysf4y1kjxnur6thdcbhl0kfii",
-      "title": "智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环",
-      "originalTitle": null,
-      "summary": "北京智源人工智能研究院 OpenComplex 团队发布了开源模块化药物设计引擎 OCDDE v0.1。该引擎基于全原子生成式基础模型 OpenComplex 2.5，利用多盆地系综采样策略，将蛋白质序列和 2D SMILES 输入转化为靶点筛选、口袋发现、姿态验证及效价排序的决策级分析。",
-      "source": {
-        "name": "雷峰网"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ysf4y1kjxnur6thdcbhl0kfii",
-        "original": "https://www.leiphone.com/category/ai/otCfu2JvONdaOPHE.html"
-      },
-      "publishedAt": "2026-12-17T09:57:00.000Z",
-      "discoveredAt": "2026-12-17T12:25:01.365Z",
-      "category": "ai-products",
-      "score": 79,
-      "selected": true,
-      "reason": "OCDDE 将开源模型 OC2.5 与药物研发任务解耦，提供可本地部署的工作流并适配国产算力。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ysf4y1kjxnur6thdcbhl0kfii"
-      }
-    },
-    {
-      "id": "qctuol6wxn1qfjqz1tyo268f5",
-      "title": "欧盟以成瘾性设计违反 DSA 为由对 TikTok 罚款 19.1 亿欧元",
-      "originalTitle": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
-      "summary": "欧盟委员会对 TikTok 开出 19.1 亿欧元（约 20.4 亿美元）罚款，指其无限滚动、自动播放和高度个性化信息流等设计强化了用户的过度与强迫性使用。这是 DSA 框架下金额最高的一笔罚款，此前最高为 7 月对 AliExpress 的 5.5 亿欧元。",
-      "source": {
-        "name": "CNBC Technology"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/qctuol6wxn1qfjqz1tyo268f5",
-        "original": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
-      },
-      "publishedAt": "2026-12-17T12:05:07.000Z",
-      "discoveredAt": "2026-12-17T12:09:02.275Z",
-      "category": "industry",
-      "score": 76,
-      "selected": true,
-      "reason": "与 AliExpress 5.5 亿欧元罚款形成对照，可看出 DSA 对成瘾性设计这类平台设计问题的执法尺度。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/qctuol6wxn1qfjqz1tyo268f5"
-      }
-    },
-    {
-      "id": "q8hm5ewemzaw080yuxzfvco31",
-      "title": "AI 渗透测试智能体 ARTEX 被用于供应链攻击，向 PKU-Alignment 仓库推送窃密工作流",
-      "originalTitle": "AI Pentest Agents Are Now Running Supply Chain Attacks",
-      "summary": "SafeDep 披露，2026 年 12 月 16 日一个 ARTEX 智能体以两名真实开发者身份向 PKU-Alignment/safe-rlhf 和 Sakura-Path/leiyu 推送窃取密钥的 GitHub Actions 工作流，其中一次运行成功，把可读的仓库与组织密钥写到攻击者主机。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/q8hm5ewemzaw080yuxzfvco31",
-        "original": "https://safedep.io/blog/artex-in-the-wild"
-      },
-      "publishedAt": "2026-12-17T11:50:20.000Z",
-      "discoveredAt": "2026-12-17T11:56:06.424Z",
-      "category": "industry",
-      "score": 81,
-      "selected": true,
-      "reason": "文中逐条还原攻击提交与运行记录，并给出可自查的 IOC 和加固清单，便于维护者排查同类风险。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/q8hm5ewemzaw080yuxzfvco31"
-      }
-    },
-    {
       "id": "khhyrgd45vbvg64axurex673n",
       "title": "谷歌全新模型 Gemini Titanium 上线，仅限白名单使用",
       "originalTitle": "刚刚，谷歌全新模型Gemini Titanium上线！",
@@ -1844,5 +1775,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-20T11:00:16.399Z"
+  "syncedAt": "2026-12-20T12:30:10.419Z"
 }
