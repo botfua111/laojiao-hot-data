@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "52d10805",
-  "updatedAt": "2026-12-20T00:10:06.516Z",
+  "version": "956ecdcb",
+  "updatedAt": "2026-12-20T00:15:06.382Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-20T00:00:06.484Z",
-      "hash": "7834f449",
-      "file": "data/v/7834f449/hot.json",
+      "syncedAt": "2026-12-20T00:15:06.382Z",
+      "hash": "50f95cfd",
+      "file": "data/v/50f95cfd/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -65,7 +65,7 @@
             "rank": 3,
             "id": "uomsps1z2dpuc1cfpnxgo4oq2",
             "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
-            "title": "Anthropic宣布下一代Opus屏蔽LLM预训练研究",
+            "title": "Anthropic 宣布下一代 Opus 屏蔽 LLM 预训练研究",
             "source": {
               "name": "IT之家·人工智能"
             },
@@ -248,7 +248,7 @@
             "latestAt": "2026-12-19T01:33:27.000Z"
           }
         ],
-        "syncedAt": "2026-12-20T00:00:06.484Z"
+        "syncedAt": "2026-12-20T00:15:06.382Z"
       }
     },
     "selected": {
@@ -288,13 +288,13 @@
     }
   },
   "retained": [
-    "data/v/7834f449/hot.json",
+    "data/v/50f95cfd/hot.json",
     "data/v/e08a19d3/selected.json",
     "data/v/4c06508b/catalog.json",
+    "data/v/7834f449/hot.json",
     "data/v/c8daf0e7/catalog.json",
     "data/v/bd916179/selected.json",
     "data/v/7a138204/hot.json",
-    "data/v/81612963/hot.json",
     "data/v/1d52f5dd/selected.json"
   ]
 }
