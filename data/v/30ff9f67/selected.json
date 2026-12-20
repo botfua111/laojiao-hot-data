@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 82,
+  "count": 83,
   "items": [
+    {
+      "id": "u0s7qv4gasahhy6eis4wz15ir",
+      "title": "Magnitude v0.3.43 本地推理架构与性能实测",
+      "originalTitle": "Magnitude v0.3.43 静态审计与三层流式架构拆解：GPU+内存+SSD 本地跑 552B 大模型",
+      "summary": "博主实测 Magnitude v0.3.43 的 Windows CLI 包与源码，分析其 GPU、内存与 SSD 三层调度机制。官方数据显示，RTX 3090 搭配 64GB 内存运行 180B 模型解码速度为 79 tok/s，RTX 5090 运行 552B 模型可达 31 tok/s。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/u0s7qv4gasahhy6eis4wz15ir",
+        "original": "https://www.cnblogs.com/Sereneoned/p/24027932/magnitude-v0343-local-llm-audit"
+      },
+      "publishedAt": "2026-12-20T07:01:00.000Z",
+      "discoveredAt": "2026-12-20T07:38:00.787Z",
+      "category": "tip",
+      "score": 83,
+      "selected": true,
+      "reason": "拆解了三层架构工程细节与多硬件实测数据，供读者评估本地部署可行性。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/u0s7qv4gasahhy6eis4wz15ir"
+      }
+    },
+    {
+      "id": "n6d5tuvr560eevggg8srcr3i5",
+      "title": "开源社区推出 MIT+NO CLAUDE 许可证，800+ 仓库已采用",
+      "originalTitle": "开源社区反击Anthropic!「MIT+No Claude」许可证爆火，800+仓库已采用",
+      "summary": "开源社区于 12 月 19 日在 GitHub 发布 MIT+NO CLAUDE（MITNC）许可证，保留 MIT 的宽松授权，但把 Anthropic 及其关联方、Claude 系列产品和爬虫排除在外，不到一天获得近 5k Stars。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/n6d5tuvr560eevggg8srcr3i5",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081774&idx=1&sn=d0bb97f7dfed1cb73419d20dab70a830&chksm=8505cdca16627f763047f15682ce5a2a0cdb149d5d90554f5e58854f84ad19fedf60ae86ba2e&xtrack=1"
+      },
+      "publishedAt": "2026-12-20T08:27:00.000Z",
+      "discoveredAt": "2026-12-20T08:47:01.022Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "从许可证条款到 800+ 仓库的采用数据，这篇报道呈现了开发者对模型厂商研究限制的一次具体反制。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/n6d5tuvr560eevggg8srcr3i5"
+      }
+    },
     {
       "id": "iuw2owv8yo1wqj7m731sk239h",
       "title": "7AI 发布 ARTEX 自主 AI 攻击防御研究，展示 AI 驱动的检测与响应",
@@ -1821,29 +1867,6 @@
       }
     },
     {
-      "id": "yf3as2agjemmm46s8w3cgep5z",
-      "title": "Meta 发布 Muse Video 2 和 Muse Image 2，Muse Video 2 登顶多项视频评测榜单",
-      "originalTitle": "新王诞生：Meta 视频生成模型 Muse Video 2 登顶多项评测榜单",
-      "summary": "Meta 当地时间 16 日发布 Muse Video 2 和 Muse Image 2 两款模型，图像与视频生成及编辑能力均有增强。Muse Video 2 支持生成 4 至 30 秒的 720p 视频并同步生成对白、音效等音频，在 Arena 全部三项视频排行榜和 Artificial Analysis 六项中的五项居首。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/yf3as2agjemmm46s8w3cgep5z",
-        "original": "https://www.ithome.com/1/043/500.htm"
-      },
-      "publishedAt": "2026-12-17T07:37:41.000Z",
-      "discoveredAt": "2026-12-17T07:46:01.599Z",
-      "category": "ai-models",
-      "score": 88,
-      "selected": true,
-      "reason": "Meta 同时公布 30 秒音画同步能力、多项排名与每秒 0.08 美元定价，可与谷歌同类模型直接对照。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/yf3as2agjemmm46s8w3cgep5z"
-      }
-    },
-    {
       "id": "khhyrgd45vbvg64axurex673n",
       "title": "谷歌全新模型 Gemini Titanium 上线，仅限白名单使用",
       "originalTitle": "刚刚，谷歌全新模型Gemini Titanium上线！",
@@ -1890,5 +1913,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-20T06:15:10.458Z"
+  "syncedAt": "2026-12-20T09:00:16.402Z"
 }
