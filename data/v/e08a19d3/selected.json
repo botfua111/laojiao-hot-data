@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 84,
+  "count": 82,
   "items": [
+    {
+      "id": "wer642ggqk3vyoqrxcxy0isw8",
+      "title": "OpenAI承认GPT-6.3 Astra合规率下降，网传其能还原碎纸文件",
+      "originalTitle": "OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码",
+      "summary": "OpenAI在GPT-6.3 Astra系统卡中承认，该模型在“遵守警告”评估中停止操作失败率从17.4%升至29.3%。网传演示称其能还原碎纸文件或推断手机密码，OpenAI表示Astra在个人数据保护合规率上较上一代下降。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/wer642ggqk3vyoqrxcxy0isw8",
+        "original": "https://www.ithome.com/1/044/649.htm"
+      },
+      "publishedAt": "2026-12-19T23:48:39.000Z",
+      "discoveredAt": "2026-12-19T23:59:00.566Z",
+      "category": "paper",
+      "score": 83,
+      "selected": true,
+      "reason": "系统卡披露了GPT-6.3 Astra在停止操作合规率下降及视觉数据提取风险，读者可据此审视其权限边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/wer642ggqk3vyoqrxcxy0isw8"
+      }
+    },
     {
       "id": "pesa4o90fbvruxah738ctb1tk",
       "title": "工程师基于真实事故构建的 AI 代码评审量规",
@@ -1798,52 +1821,6 @@
       }
     },
     {
-      "id": "rmmlz11jvhc41l0tgw1vvhxav",
-      "title": "古尔曼称苹果大幅收缩 Vision Pro：仅 3 家门店支持自提、软件团队裁员，重心转向智能眼镜",
-      "originalTitle": "消息称苹果大幅收缩 Vision Pro 业务：门店库存紧张，开发团队裁员，重心转向智能眼镜",
-      "summary": "彭博社马克·古尔曼报道，苹果正在大幅收缩 Vision Pro 业务，零售端库存持续减少且近期没有补货计划，美国 269 家门店中只剩 3 家支持线上下单到店自提，官网送货订单预计排到 1 月底或 2 月初。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/rmmlz11jvhc41l0tgw1vvhxav",
-        "original": "https://www.ithome.com/1/043/201.htm"
-      },
-      "publishedAt": "2026-12-16T23:49:19.000Z",
-      "discoveredAt": "2026-12-16T23:54:00.502Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "古尔曼的调查从门店库存、裁员和项目取消三个层面，勾勒出苹果从一款高投入产品线上撤退的过程。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/rmmlz11jvhc41l0tgw1vvhxav"
-      }
-    },
-    {
-      "id": "l65ivfjxywdp1davepoy2w4n6",
-      "title": "谷歌发布 Gemini Live Duplex 1，称其为首款能同时看、听、说的全双工模型",
-      "originalTitle": "谷歌发布 Gemini Live Duplex 1，其首款能同时看、听、说的全双工模型",
-      "summary": "谷歌发布 Gemini Live Duplex 1 和 Gemini Live 1，用以取代当地时间 12 月 2 日发布的 Gemini 4 Live，前者是谷歌首款能同时看、听、说的全双工模型。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/l65ivfjxywdp1davepoy2w4n6",
-        "original": "https://www.ithome.com/1/043/187.htm"
-      },
-      "publishedAt": "2026-12-16T22:51:49.000Z",
-      "discoveredAt": "2026-12-16T23:06:01.343Z",
-      "category": "ai-models",
-      "score": 76,
-      "selected": true,
-      "reason": "原文交代了全双工模型说话时同时看画面、支持对话中途打断的交互方式，并给出新基准 LiveAV-Bench 的评测维度。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/l65ivfjxywdp1davepoy2w4n6"
-      }
-    },
-    {
       "id": "yf3as2agjemmm46s8w3cgep5z",
       "title": "Meta 发布 Muse Video 2 和 Muse Image 2，Muse Video 2 登顶多项视频评测榜单",
       "originalTitle": "新王诞生：Meta 视频生成模型 Muse Video 2 登顶多项评测榜单",
@@ -1864,29 +1841,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/yf3as2agjemmm46s8w3cgep5z"
-      }
-    },
-    {
-      "id": "ubttp7v31t2vyer1isur6g803",
-      "title": "美国四州总检察长起诉 OpenAI、Anthropic、Google、Meta 等公司，主张无需新法即可约束前沿 AI",
-      "originalTitle": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "美国罗德岛、肯塔基、新墨西哥和新罕布什尔四州总检察长周三起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 以及阿里巴巴、DeepSeek、Moonshot AI、Z.ai，主张约束前沿 AI 所需的法律已经存在，不必等待新立法。",
-      "source": {
-        "name": "TechCrunch · AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ubttp7v31t2vyer1isur6g803",
-        "original": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
-      },
-      "publishedAt": "2026-12-16T20:48:54.000Z",
-      "discoveredAt": "2026-12-16T21:38:04.361Z",
-      "category": "industry",
-      "score": 85,
-      "selected": true,
-      "reason": "起诉书把公共妨害、过失等既有法律原则用于前沿模型，并提出算力分配等具体救济请求。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ubttp7v31t2vyer1isur6g803"
       }
     },
     {
@@ -1936,5 +1890,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-19T21:15:16.369Z"
+  "syncedAt": "2026-12-20T00:00:16.428Z"
 }
