@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 72,
+  "count": 69,
   "items": [
     {
       "id": "hzp4diup95ixld4s466amitkl",
@@ -1499,29 +1499,6 @@
       }
     },
     {
-      "id": "ja9sjow21ngc2skgtrfzpecno",
-      "title": "Thinking Machines Lab 发布 Inkling Interaction 实时交互模型",
-      "originalTitle": "Introducing Inkling InteractionDec 17, 2026",
-      "summary": "Thinking Machines Lab 发布 Inkling Interaction 实时交互模型，playground 即日起在美国向 18 岁以上用户免费开放，Interaction API 已向设计伙伴开放预览并计划未来几个月向所有人开放。",
-      "source": {
-        "name": "Thinking Machines Lab"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ja9sjow21ngc2skgtrfzpecno",
-        "original": "https://thinkingmachines.ai/news/inkling-interaction/"
-      },
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "discoveredAt": "2026-12-17T20:17:02.930Z",
-      "category": "ai-models",
-      "score": 80,
-      "selected": true,
-      "reason": "原文同时给出模型规格、训练改动和免费试用入口，读者可以据此了解实时全双工交互模型的实现思路并上手体验。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ja9sjow21ngc2skgtrfzpecno"
-      }
-    },
-    {
       "id": "uaow7tmwt7n0he1n3qvd8io42",
       "title": "Mistral 联手英伟达发布 Mistral 5 Nano 与 Mistral 5 Flash 两款开放权重模型",
       "originalTitle": "开放权重模型前五！Mistral联手英伟达连发两款新模型",
@@ -1565,52 +1542,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/zm3x7cztha9efgqi4e8z5ra4m"
-      }
-    },
-    {
-      "id": "b53mzs67d2nzl7ao6jzmgaz0f",
-      "title": "GitHub Copilot 支持通过 dotfiles 同步云端自定义配置",
-      "originalTitle": "Customize GitHub Copilot in the cloud with dotfiles",
-      "summary": "GitHub Copilot 现在支持通过 dotfiles 仓库把个人技能、自定义智能体和自定义指令同步到云端会话，并在 github.com 和 GitHub Mobile 等客户端跨项目使用。",
-      "source": {
-        "name": "GitHub Changelog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/b53mzs67d2nzl7ao6jzmgaz0f",
-        "original": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"
-      },
-      "publishedAt": "2026-12-17T17:45:23.000Z",
-      "discoveredAt": "2026-12-17T18:02:00.979Z",
-      "category": "ai-products",
-      "score": 60,
-      "selected": true,
-      "reason": "Copilot 云端会话可通过 dotfiles 仓库同步个人技能、自定义智能体和自定义指令，跨项目与客户端复用。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/b53mzs67d2nzl7ao6jzmgaz0f"
-      }
-    },
-    {
-      "id": "hz0vpv19yni9ulbz8olx6xq3c",
-      "title": "Databricks 通过 Omnigent 运行 700 多个软件工厂",
-      "originalTitle": "How Databricks runs 700+ software factories on Omnigent",
-      "summary": "Databricks 依托开源 meta-harness Omnigent 构建了 700 多个软件工厂，上月合并了 46000 个 PR。新版本的五大功能包括 Automations、Workflows、Kanban boards、跨 harness memory 和编排工具，支持基于 Jira、Slack 或 PagerDuty 事件触发智能体工作流。",
-      "source": {
-        "name": "Databricks Blog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/hz0vpv19yni9ulbz8olx6xq3c",
-        "original": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent"
-      },
-      "publishedAt": "2026-12-17T06:25:14.000Z",
-      "discoveredAt": "2026-12-17T17:12:08.682Z",
-      "category": "ai-products",
-      "score": 84,
-      "selected": true,
-      "reason": "原文揭示了 Omnigent 的五大核心功能及 700 多座软件工厂的实测效率数据，为团队落地多智能体自动化提供了直接参考。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/hz0vpv19yni9ulbz8olx6xq3c"
       }
     },
     {
@@ -1660,5 +1591,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-20T16:30:06.388Z"
+  "syncedAt": "2026-12-20T20:30:10.396Z"
 }
