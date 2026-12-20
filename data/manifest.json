@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "f6218f1b",
-  "updatedAt": "2026-12-20T17:15:06.384Z",
+  "version": "61807b98",
+  "updatedAt": "2026-12-20T17:30:06.384Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-20T16:45:06.369Z",
-      "hash": "92e25be4",
-      "file": "data/v/92e25be4/hot.json",
+      "syncedAt": "2026-12-20T17:30:06.384Z",
+      "hash": "55842fa2",
+      "file": "data/v/55842fa2/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -39,6 +39,28 @@
           },
           {
             "rank": 2,
+            "id": "d1a6h3twvne0jdoo8g5ntsry3",
+            "storyPublicId": "f191b40e-f146-4c2e-b905-62c87483a962",
+            "title": "Chalamet在SNL呼吁AI护栏",
+            "source": {
+              "name": "TechCrunch · AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/d1a6h3twvne0jdoo8g5ntsry3",
+              "original": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+              "story": "http://localhost:3000/story/f191b40e-f146-4c2e-b905-62c87483a962"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "TechCrunch · AI",
+              "CNN Business Tech"
+            ],
+            "latestAt": "2026-12-20T17:26:34.000Z"
+          },
+          {
+            "rank": 3,
             "id": "gavc5qhmqhrtsde3ryl7nkn1a",
             "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
             "title": "Anthropic 限制 Claude 预训练研究，引发反弹与 MITNC 反制",
@@ -61,7 +83,7 @@
             "latestAt": "2026-12-20T08:27:00.000Z"
           },
           {
-            "rank": 3,
+            "rank": 4,
             "id": "bz5aklwq0cn4t9szkb5gl5769",
             "storyPublicId": "22d0d449-3f1a-414d-b77f-14f82850b3d9",
             "title": "Grok Build 云端智能体支持 macOS 虚拟 Mac",
@@ -84,7 +106,7 @@
             "latestAt": "2026-12-20T08:40:54.000Z"
           },
           {
-            "rank": 4,
+            "rank": 5,
             "id": "z62wob2hggr429mzvfp22th0h",
             "storyPublicId": "f59fbaa0-548c-44f6-8f6f-8cd983141868",
             "title": "Meta为Muse智能体推出兴趣连接器",
@@ -106,7 +128,7 @@
             "latestAt": "2026-12-20T13:38:00.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "id": "zcz2vlxlm3uohmh393e97x5jy",
             "storyPublicId": "eefeed6d-dd3f-4921-9b0c-2d2963545ca7",
             "title": "OpenAI 称内部 AI 模型证明千禧年难题 BSD 猜想",
@@ -128,7 +150,7 @@
             "latestAt": "2026-12-20T11:59:15.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "op8v5huiqfvd1r2aakfnaasrn",
             "storyPublicId": "a1747441-712b-4757-9229-494e0565ef59",
             "title": "Anthropic开源语言Rattle，验证覆盖至机器码",
@@ -152,7 +174,7 @@
             "latestAt": "2026-12-19T14:50:23.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "gq8h5bkq081nzy4wjjb30bjat",
             "storyPublicId": "1c78ab7d-51d8-4596-8334-7c5dac1fe580",
             "title": "谷歌发布Gemini Helium接替Hydrogen",
@@ -176,7 +198,7 @@
             "latestAt": "2026-12-20T03:30:00.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "miakhetnjt48nj8hly0ogz0o4",
             "storyPublicId": "99d016a5-2e80-4fdf-9fc4-9c7366962e03",
             "title": "比亚迪杨冬生预判L3自动驾驶2028年全面上路",
@@ -198,7 +220,7 @@
             "latestAt": "2026-12-20T12:57:32.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "wrl8r19o542xbgxi24g9ydpxd",
             "storyPublicId": "750e9f38-3fa9-486d-8e3c-05c033cdc625",
             "title": "Elad Gil 长文预言 2027 年 AI 十倍加速引热议",
@@ -218,32 +240,9 @@
               "微信公众号 L2"
             ],
             "latestAt": "2026-12-20T10:26:03.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "z6h8hstxvdi0564rd4zpxnlrt",
-            "storyPublicId": "cb25109e-ad77-494a-bb74-e9ca49941511",
-            "title": "FAA空管员举报SMART风险",
-            "source": {
-              "name": "CNET"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/z6h8hstxvdi0564rd4zpxnlrt",
-              "original": "https://www.cnet.com/tech/services-and-software/faa-whistleblower-ai-air-traffic-control-system-increases-air-crash-risk/",
-              "story": "http://localhost:3000/story/cb25109e-ad77-494a-bb74-e9ca49941511"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "TechCrunch · AI",
-              "CNET"
-            ],
-            "latestAt": "2026-12-19T23:11:04.000Z"
           }
         ],
-        "syncedAt": "2026-12-20T16:45:06.369Z"
+        "syncedAt": "2026-12-20T17:30:06.384Z"
       }
     },
     "selected": {
@@ -283,13 +282,13 @@
     }
   },
   "retained": [
-    "data/v/92e25be4/hot.json",
+    "data/v/55842fa2/hot.json",
     "data/v/588dcfcb/selected.json",
     "data/v/4c06508b/catalog.json",
+    "data/v/92e25be4/hot.json",
     "data/v/0cff2e0a/selected.json",
     "data/v/07e973ca/hot.json",
     "data/v/c305e510/selected.json",
-    "data/v/7fcf009b/hot.json",
     "data/v/c8daf0e7/catalog.json"
   ]
 }
