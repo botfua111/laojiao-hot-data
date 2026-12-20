@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 77,
+  "count": 74,
   "items": [
     {
       "id": "lry0c1kf0a31sud6ha1ktyemd",
@@ -1660,75 +1660,6 @@
       }
     },
     {
-      "id": "eh25ctbgi0en1iaogcdy66fop",
-      "title": "Perplexity 发布 321B 开源权重研究模型 Hydra 1 Flash",
-      "originalTitle": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
-      "summary": "Perplexity 发布 321B 开源权重模型 Hydra 1 Flash，基于 Z.ai 的 GLM-5.3-Flash，采用 288 个专家混合架构。该模型支持多智能体协作，在 Legal Research Bench v2 上得分为 55.77%，单任务成本仅为 0.09 美元。",
-      "source": {
-        "name": "MarkTechPost"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/eh25ctbgi0en1iaogcdy66fop",
-        "original": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/"
-      },
-      "publishedAt": "2026-12-17T14:14:33.000Z",
-      "discoveredAt": "2026-12-17T14:54:01.443Z",
-      "category": "ai-models",
-      "score": 83,
-      "selected": true,
-      "reason": "对比了 Hydra 1 Flash 与同系及闭源模型的成本和性能，帮助评估多智能体在 Web 研究任务中的部署性价比。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/eh25ctbgi0en1iaogcdy66fop"
-      }
-    },
-    {
-      "id": "xdi2jab2fboaexo3m2prlwg2v",
-      "title": "Character.AI 破产拍卖落定：因数据合规与审查限制拒售给孙宇晨关联公司",
-      "originalTitle": "多拿 1530 万不要，Character.AI 为什么不卖给孙割？",
-      "summary": "Character.AI 破产拍卖尘埃落定，因涉及 2100 万美国用户数据及 210 万未成年人账号，美国 42 位州总检察长联名反对数据跨境转移。受限于外国投资审查（CFIUS）及数据合规红线，孙宇晨支持的 Blackrand 尽管报出 4000 万美元最高价仍被取消资格，最终资产被拆分，由美国本土风投 Octave 旗下新公司以 2470 万美元收购用户业务。",
-      "source": {
-        "name": "雷峰网"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/xdi2jab2fboaexo3m2prlwg2v",
-        "original": "https://www.leiphone.com/category/yanxishe/d0yVULkXQiJP3A2N.html"
-      },
-      "publishedAt": "2026-12-17T11:38:00.000Z",
-      "discoveredAt": "2026-12-17T14:10:01.585Z",
-      "category": "industry",
-      "score": 83,
-      "selected": true,
-      "reason": "通过拆解交易细节与合规审查过程，揭示了大模型时代用户数据隐私在破产处置中的全新技术边界。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/xdi2jab2fboaexo3m2prlwg2v"
-      }
-    },
-    {
-      "id": "ltdl7252mwj4pl7zz8wm7jmsw",
-      "title": "清华研究员利用 GPT-6.3 Astra 构建椭圆曲线密码理论攻击",
-      "originalTitle": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
-      "summary": "清华大学数学家 Kaiyi Zhang 利用 OpenAI 的 GPT-6.3 Astra 在 Codex 中构建了一种求解椭圆曲线离散对数问题的经典算法，形成对椭圆曲线密码学的理论攻击。",
-      "source": {
-        "name": "The Decoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ltdl7252mwj4pl7zz8wm7jmsw",
-        "original": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/"
-      },
-      "publishedAt": "2026-12-17T12:47:00.000Z",
-      "discoveredAt": "2026-12-17T12:51:01.433Z",
-      "category": "industry",
-      "score": 82,
-      "selected": true,
-      "reason": "清华学者利用 GPT-6.3 Astra 提出椭圆曲线密码理论攻击，为 AI 加速密码破解研究提供新视角。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ltdl7252mwj4pl7zz8wm7jmsw"
-      }
-    },
-    {
       "id": "khhyrgd45vbvg64axurex673n",
       "title": "谷歌全新模型 Gemini Titanium 上线，仅限白名单使用",
       "originalTitle": "刚刚，谷歌全新模型Gemini Titanium上线！",
@@ -1775,5 +1706,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-20T12:30:10.419Z"
+  "syncedAt": "2026-12-20T15:00:10.473Z"
 }
