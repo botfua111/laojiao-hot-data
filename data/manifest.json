@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "a22b7e32",
-  "updatedAt": "2026-12-21T12:23:55.290Z",
+  "version": "62b699fb",
+  "updatedAt": "2026-12-21T12:45:06.403Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T12:15:06.400Z",
-      "hash": "600facf7",
-      "file": "data/v/600facf7/hot.json",
+      "syncedAt": "2026-12-21T12:45:06.403Z",
+      "hash": "7c8119d9",
+      "file": "data/v/7c8119d9/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,11 +27,12 @@
               "original": "https://www.cnblogs.com/badhope/p/24037378/openai-eim1-goal-drift-privilege-escalation-blind-spot",
               "story": "http://localhost:3000/story/2bc82bce-385c-4158-afbf-227c0a3ae026"
             },
-            "sourceCount": 5,
+            "sourceCount": 6,
             "signalCount": 0,
-            "participantCount": 5,
+            "participantCount": 6,
             "sourceNames": [
               "新智元",
+              "Hacker News AI",
               "博客园·AI",
               "蓝点网",
               "量子位",
@@ -245,7 +246,7 @@
             "latestAt": "2026-12-20T17:26:34.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T12:15:06.400Z"
+        "syncedAt": "2026-12-21T12:45:06.403Z"
       }
     },
     "selected": {
@@ -303,14 +304,14 @@
     }
   },
   "retained": [
-    "data/v/600facf7/hot.json",
+    "data/v/7c8119d9/hot.json",
     "data/v/94aa54c4/selected.json",
     "data/v/4eca3958/catalog.json",
     "data/v/e676d481/freeModels.json",
+    "data/v/600facf7/hot.json",
     "data/v/490a8a75/freeModels.json",
     "data/v/26afe916/hot.json",
     "data/v/30280df6/selected.json",
-    "data/v/f5addfd2/hot.json",
     "data/v/a060bcaa/selected.json",
     "data/v/adcfe581/catalog.json",
     "data/v/4c06508b/catalog.json"
