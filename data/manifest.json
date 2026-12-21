@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "fc445fbe",
-  "updatedAt": "2026-12-21T22:45:16.457Z",
+  "version": "49b082c8",
+  "updatedAt": "2026-12-21T23:00:06.371Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T22:45:06.335Z",
-      "hash": "40d2d7b5",
-      "file": "data/v/40d2d7b5/hot.json",
+      "syncedAt": "2026-12-21T23:00:06.371Z",
+      "hash": "f5bf4a97",
+      "file": "data/v/f5bf4a97/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -131,19 +131,43 @@
               "original": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
               "story": "http://localhost:3000/story/a4b76717-ac4c-489c-8cd7-fe3c69f56e8b"
             },
-            "sourceCount": 4,
+            "sourceCount": 5,
             "signalCount": 0,
-            "participantCount": 4,
+            "participantCount": 5,
             "sourceNames": [
+              "TechCrunch · AI",
               "Hacker News AI",
               "CNBC Technology",
               "IT之家·人工智能",
               "The Decoder"
             ],
-            "latestAt": "2026-12-21T16:03:20.000Z"
+            "latestAt": "2026-12-21T21:55:48.000Z"
           },
           {
             "rank": 6,
+            "id": "lafod9co21teajx5le8s01knx",
+            "storyPublicId": "b52c83ca-e74a-473b-bc81-a5ba32734f41",
+            "title": "OpenAI 通过 Voyager 计划向部分机构开放 GPT-Ada",
+            "source": {
+              "name": "数字生命卡兹克"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/lafod9co21teajx5le8s01knx",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689689&idx=1&sn=27749658d8d1b7e2e8342c26106ac659&chksm=f1e36983408136b83c6cd7208306fc6ffd9a35c9d99437b2bc0d1847692c2e833bea3b166017&xtrack=1",
+              "story": "http://localhost:3000/story/b52c83ca-e74a-473b-bc81-a5ba32734f41"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "cxuanAI",
+              "数字生命卡兹克",
+              "CNBC Technology"
+            ],
+            "latestAt": "2026-12-21T22:47:04.000Z"
+          },
+          {
+            "rank": 7,
             "id": "h61dxc63vwfccon021odiu68p",
             "storyPublicId": "87044c5d-4f68-46fd-bd88-70c5fb99b022",
             "title": "OpenAI 发布 GPT-6.2 Cyber 模型",
@@ -165,7 +189,7 @@
             "latestAt": "2026-12-21T21:35:40.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "s0okl0547x8ps6oblzlvkr0wn",
             "storyPublicId": "a7033aa7-fc2c-4b0c-90a3-a2bb90cede64",
             "title": "Anthropic发布3D Builds及5.6模型",
@@ -187,7 +211,7 @@
             "latestAt": "2026-12-21T22:00:36.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "jd7xtj2mddfjxncwuyd84k4kh",
             "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
             "title": "Meta 推出 Muse Network 与 Shared Spaces",
@@ -207,28 +231,6 @@
               "Meta Newsroom"
             ],
             "latestAt": "2026-12-21T20:27:18.000Z"
-          },
-          {
-            "rank": 9,
-            "id": "lafod9co21teajx5le8s01knx",
-            "storyPublicId": "b52c83ca-e74a-473b-bc81-a5ba32734f41",
-            "title": "OpenAI 通过 Voyager 计划向部分机构开放 GPT-Ada",
-            "source": {
-              "name": "数字生命卡兹克"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/lafod9co21teajx5le8s01knx",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689689&idx=1&sn=27749658d8d1b7e2e8342c26106ac659&chksm=f1e36983408136b83c6cd7208306fc6ffd9a35c9d99437b2bc0d1847692c2e833bea3b166017&xtrack=1",
-              "story": "http://localhost:3000/story/b52c83ca-e74a-473b-bc81-a5ba32734f41"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "数字生命卡兹克",
-              "CNBC Technology"
-            ],
-            "latestAt": "2026-12-21T22:25:12.000Z"
           },
           {
             "rank": 10,
@@ -254,7 +256,7 @@
             "latestAt": "2026-12-21T17:46:05.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T22:45:06.335Z"
+        "syncedAt": "2026-12-21T23:00:06.371Z"
       }
     },
     "selected": {
@@ -312,14 +314,14 @@
     }
   },
   "retained": [
-    "data/v/40d2d7b5/hot.json",
+    "data/v/f5bf4a97/hot.json",
     "data/v/7aa59878/selected.json",
     "data/v/4eca3958/catalog.json",
     "data/v/93bd72f5/freeModels.json",
+    "data/v/40d2d7b5/hot.json",
     "data/v/197cea31/selected.json",
     "data/v/e47d0b3b/hot.json",
     "data/v/84f40dfb/selected.json",
-    "data/v/0e4c9ce4/hot.json",
     "data/v/e676d481/freeModels.json",
     "data/v/490a8a75/freeModels.json",
     "data/v/adcfe581/catalog.json",
