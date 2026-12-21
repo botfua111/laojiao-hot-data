@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 66,
+  "count": 65,
   "items": [
+    {
+      "id": "akzd0gs3n485ab4z7pqths8sg",
+      "title": "Comfy 团队五场直播用 Claude Code 和 Comfy Router 做出开源联机 3D 办公室游戏",
+      "originalTitle": "We built a multiplayer 3D game in five livestreams with Comfy without opening a Node Graph",
+      "summary": "Comfy 团队在五场直播共约 5 小时 23 分钟里，用 Claude Code 会话配合 Comfy Router 生成资产，做出一个开源联机 3D 办公室游戏，全程没有打开 ComfyUI 节点图。",
+      "source": {
+        "name": "Comfy Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/akzd0gs3n485ab4z7pqths8sg",
+        "original": "https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in"
+      },
+      "publishedAt": "2026-12-21T17:40:44.000Z",
+      "discoveredAt": "2026-12-21T17:49:04.067Z",
+      "category": "tip",
+      "score": 81,
+      "selected": true,
+      "reason": "原文完整记录了非游戏开发者用编码智能体加生成模型做出可玩 3D 联机游戏的流程与踩坑，方法可迁移到其他资产生产场景。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/akzd0gs3n485ab4z7pqths8sg"
+      }
+    },
     {
       "id": "rp605j8tpirf5n14w0582xcpk",
       "title": "OpenAI 发布 GPT-Ada 与 Voyager 计划，限制普通用户访问前沿模型",
@@ -185,6 +208,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/i2z9zc7fzsvkedy75cf2j9fjw"
+      }
+    },
+    {
+      "id": "j375glk7qy70mzzif5118fotg",
+      "title": "OpenAI 将新研究模型 GPT-Ada 限制向部分 Voyager 合作伙伴开放",
+      "originalTitle": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+      "summary": "OpenAI 将其处于开发阶段的新模型 GPT-Ada 仅向部分 Voyager 合作伙伴开放。OpenAI 表示 GPT-Ada 在芯片设计和推理内核优化方面显著降低了计算成本，在内部测试中的性能甚至超过了新一代硬件带来的提升。",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/j375glk7qy70mzzif5118fotg",
+        "original": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/"
+      },
+      "publishedAt": "2026-12-21T17:38:31.000Z",
+      "discoveredAt": "2026-12-21T18:06:01.705Z",
+      "category": "ai-models",
+      "score": 78,
+      "selected": true,
+      "reason": "原文揭示了 GPT-Ada 因触及网络安全最高警戒线而仅限少数合作伙伴使用，并附带了具体的算力优化与机器人性能数据。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/j375glk7qy70mzzif5118fotg"
       }
     },
     {
@@ -1407,75 +1453,6 @@
       }
     },
     {
-      "id": "cs7yar3zre7zmsj94yqq3j80p",
-      "title": "Amazon Bedrock AgentCore 智能体成本可见性实践",
-      "originalTitle": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-      "summary": "Amazon Bedrock AgentCore 演示如何按智能体、会话、追踪和执行步骤查看估算成本，并结合任务成功率定位优化空间。示例由四个 Strands 智能体协作生成投资备忘录，推理成本占比从单轮会话的 61.8% 到四轮会话的 94.6% 不等。",
-      "source": {
-        "name": "AWS Machine Learning Blog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/cs7yar3zre7zmsj94yqq3j80p",
-        "original": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/"
-      },
-      "publishedAt": "2026-12-18T18:17:12.000Z",
-      "discoveredAt": "2026-12-18T18:23:01.571Z",
-      "category": "tip",
-      "score": 63,
-      "selected": true,
-      "reason": "文章用四智能体示例拆解成本归因路径，并说明如何结合任务成功率寻找优化空间。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/cs7yar3zre7zmsj94yqq3j80p"
-      }
-    },
-    {
-      "id": "irsnjxxpcldwcmm8tvglebn7x",
-      "title": "Freefall 开源项目实测：跨平台 AI 桌面操控工具评测",
-      "originalTitle": "不用月付百美元买 Pro！4 天暴涨 2.9 万星的 Freefall 实测：开源跨平台平替 OpenAI Skydive，动嘴让 AI 看屏操控电脑",
-      "summary": "开发者 Walid Boulanouar 推出 MIT 协议开源项目 Freefall，作为 OpenAI Skydive 的跨平台替代方案，支持 macOS、Windows 及 Linux。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/irsnjxxpcldwcmm8tvglebn7x",
-        "original": "https://www.cnblogs.com/Sereneoned/p/24018629/freefall-ai-agent"
-      },
-      "publishedAt": "2026-12-18T17:53:00.000Z",
-      "discoveredAt": "2026-12-18T18:13:00.866Z",
-      "category": "ai-products",
-      "score": 82,
-      "selected": true,
-      "reason": "原文提供了 Windows 本机实测数据与安全闸门源码拆解，读者可据此评估其跨平台可用性。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/irsnjxxpcldwcmm8tvglebn7x"
-      }
-    },
-    {
-      "id": "as4v3ugrwzmvblsnq901mekgx",
-      "title": "OpenAI 发布 GPT-Live-1.2，ChatGPT 可同时看、听、说",
-      "originalTitle": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
-      "summary": "OpenAI 发布语音模型 GPT-Live-1.2，在原有实时听说能力上加入原生实时视频处理，取代已停用的 Advanced Voice Mode。",
-      "source": {
-        "name": "The Decoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/as4v3ugrwzmvblsnq901mekgx",
-        "original": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/"
-      },
-      "publishedAt": "2026-12-18T17:43:37.000Z",
-      "discoveredAt": "2026-12-18T18:06:01.399Z",
-      "category": "ai-models",
-      "score": 79,
-      "selected": true,
-      "reason": "原文列出与 Gemini Live 等模型的视频与语音基准对比，并说明 API 接入方式，便于判断实时视频语音交互的可用边界。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/as4v3ugrwzmvblsnq901mekgx"
-      }
-    },
-    {
       "id": "be8e53pecnkfgprcw35gnun9i",
       "title": "Google DeepMind 发布 Gemini Helium，主打速度与效率",
       "originalTitle": "刚刚，Gemini Helium来了！",
@@ -1522,5 +1499,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-21T17:45:10.388Z"
+  "syncedAt": "2026-12-21T18:30:06.387Z"
 }
