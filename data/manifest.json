@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "c4537fa3",
-  "updatedAt": "2026-12-20T23:45:06.396Z",
+  "version": "3e86bf02",
+  "updatedAt": "2026-12-21T00:00:06.397Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-20T23:45:06.396Z",
-      "hash": "f4a38cb3",
-      "file": "data/v/f4a38cb3/hot.json",
+      "syncedAt": "2026-12-21T00:00:06.397Z",
+      "hash": "a88287ef",
+      "file": "data/v/a88287ef/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -64,7 +64,7 @@
             "rank": 3,
             "id": "n6bdrv40yjuski99v4vyf903e",
             "storyPublicId": "a4b76717-ac4c-489c-8cd7-fe3c69f56e8b",
-            "title": "Nadella 警告 AI 让网络攻击者占优",
+            "title": "纳德拉警告AI助长攻击，呼吁防御优先",
             "source": {
               "name": "The Decoder"
             },
@@ -243,7 +243,7 @@
             "latestAt": "2026-12-20T12:57:32.000Z"
           }
         ],
-        "syncedAt": "2026-12-20T23:45:06.396Z"
+        "syncedAt": "2026-12-21T00:00:06.397Z"
       }
     },
     "selected": {
@@ -283,13 +283,13 @@
     }
   },
   "retained": [
-    "data/v/f4a38cb3/hot.json",
+    "data/v/a88287ef/hot.json",
     "data/v/05cdf5f0/selected.json",
     "data/v/4c06508b/catalog.json",
+    "data/v/f4a38cb3/hot.json",
     "data/v/430eec3a/hot.json",
     "data/v/cb778651/selected.json",
     "data/v/5eb0e22e/selected.json",
-    "data/v/ddcd8333/hot.json",
     "data/v/c8daf0e7/catalog.json"
   ]
 }
