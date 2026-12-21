@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "87b35a9c",
-  "updatedAt": "2026-12-21T13:30:06.499Z",
+  "version": "a534d9fc",
+  "updatedAt": "2026-12-21T14:00:06.634Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T12:45:06.403Z",
-      "hash": "7c8119d9",
-      "file": "data/v/7c8119d9/hot.json",
+      "syncedAt": "2026-12-21T14:00:06.634Z",
+      "hash": "e3c8ba0f",
+      "file": "data/v/e3c8ba0f/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -90,6 +90,28 @@
           },
           {
             "rank": 4,
+            "id": "dj3l8r1wh95ycvexct37wrcer",
+            "storyPublicId": "41e8af29-6904-4e8b-881e-da27fe2a1caf",
+            "title": "AIVA ME7 盲订 12月21日 25-35万",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/dj3l8r1wh95ycvexct37wrcer",
+              "original": "https://www.ithome.com/1/042/445.htm",
+              "story": "http://localhost:3000/story/41e8af29-6904-4e8b-881e-da27fe2a1caf"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "车东西"
+            ],
+            "latestAt": "2026-12-21T13:42:50.000Z"
+          },
+          {
+            "rank": 5,
             "id": "finlemqwoyd0g7jt3r8gy77o2",
             "storyPublicId": "0e2e714d-b706-49ce-9a40-640baf83fab5",
             "title": "腾讯混元开放 Hy4.1 flash 轻量模型公测申请",
@@ -111,7 +133,7 @@
             "latestAt": "2026-12-21T09:59:48.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "id": "xa84bm6enjgann6gp7x2as49w",
             "storyPublicId": "362805a5-0e9a-4b9c-a8ce-e83001a9b260",
             "title": "美团推出小美App及AI钱包",
@@ -133,7 +155,7 @@
             "latestAt": "2026-12-21T05:40:13.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "z62wob2hggr429mzvfp22th0h",
             "storyPublicId": "f59fbaa0-548c-44f6-8f6f-8cd983141868",
             "title": "Meta为Muse智能体推出兴趣连接器",
@@ -156,7 +178,7 @@
             "latestAt": "2026-12-20T20:13:41.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "ueumqjnyy0q51l1u8z96mxmrn",
             "storyPublicId": "5b1d52c5-e246-4a26-8b16-38a30472225b",
             "title": "Epic 新条款禁止用其游戏内容训练生成式 AI",
@@ -178,7 +200,7 @@
             "latestAt": "2026-12-21T09:38:13.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "j7i70247z4l6z31g7vfgurtrf",
             "storyPublicId": "1b34c861-f5b9-4fcc-8ddb-38d642b332db",
             "title": "Elad Gil 预测 2027 年 AI 十倍加速",
@@ -201,7 +223,7 @@
             "latestAt": "2026-12-20T10:32:00.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "wnrcytghsp2uagpjq01ye5wik",
             "storyPublicId": "bb5d6efc-7d9f-4dd8-9ce9-28a85ed1abdd",
             "title": "OpenAI 发布预印本声称证明 BSD 秩猜想",
@@ -222,31 +244,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-20T03:11:08.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "onjh0qsbxp4s5hui6ow68q2vy",
-            "storyPublicId": "f191b40e-f146-4c2e-b905-62c87483a962",
-            "title": "Chalamet在SNL呼吁为AI设置护栏",
-            "source": {
-              "name": "CNN Business Tech"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/onjh0qsbxp4s5hui6ow68q2vy",
-              "original": "https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl",
-              "story": "http://localhost:3000/story/f191b40e-f146-4c2e-b905-62c87483a962"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "TechCrunch · AI",
-              "CNN Business Tech"
-            ],
-            "latestAt": "2026-12-20T17:26:34.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T12:45:06.403Z"
+        "syncedAt": "2026-12-21T14:00:06.634Z"
       }
     },
     "selected": {
@@ -304,15 +304,15 @@
     }
   },
   "retained": [
-    "data/v/7c8119d9/hot.json",
+    "data/v/e3c8ba0f/hot.json",
     "data/v/ca5c417d/selected.json",
     "data/v/4eca3958/catalog.json",
     "data/v/e676d481/freeModels.json",
+    "data/v/7c8119d9/hot.json",
     "data/v/5053273b/selected.json",
     "data/v/94aa54c4/selected.json",
     "data/v/600facf7/hot.json",
     "data/v/490a8a75/freeModels.json",
-    "data/v/26afe916/hot.json",
     "data/v/adcfe581/catalog.json",
     "data/v/4c06508b/catalog.json"
   ]
