@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "8e741e3b",
-  "updatedAt": "2026-12-21T14:15:16.528Z",
+  "version": "2e7c9c4a",
+  "updatedAt": "2026-12-21T15:00:10.506Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T14:15:06.695Z",
-      "hash": "be3e620a",
-      "file": "data/v/be3e620a/hot.json",
+      "syncedAt": "2026-12-21T15:00:10.506Z",
+      "hash": "ade8e963",
+      "file": "data/v/ade8e963/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -67,6 +67,29 @@
           },
           {
             "rank": 3,
+            "id": "eop3c95yorijp107wf6ghecq8",
+            "storyPublicId": "0ba16ddb-34a7-4092-abf4-77623dcf9866",
+            "title": "亚马逊授权 Instinct 接入 AI 购物服务",
+            "source": {
+              "name": "CNBC Technology"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/eop3c95yorijp107wf6ghecq8",
+              "original": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+              "story": "http://localhost:3000/story/0ba16ddb-34a7-4092-abf4-77623dcf9866"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "CNBC Technology",
+              "9to5Mac",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-21T14:49:34.000Z"
+          },
+          {
+            "rank": 4,
             "id": "n6bdrv40yjuski99v4vyf903e",
             "storyPublicId": "a4b76717-ac4c-489c-8cd7-fe3c69f56e8b",
             "title": "纳德拉警告AI助长攻击，呼吁防御优先",
@@ -89,7 +112,7 @@
             "latestAt": "2026-12-21T10:55:35.000Z"
           },
           {
-            "rank": 4,
+            "rank": 5,
             "id": "dj3l8r1wh95ycvexct37wrcer",
             "storyPublicId": "41e8af29-6904-4e8b-881e-da27fe2a1caf",
             "title": "AIVA ME7开启盲订，预售价25万-35万元",
@@ -111,7 +134,7 @@
             "latestAt": "2026-12-21T13:42:50.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "id": "finlemqwoyd0g7jt3r8gy77o2",
             "storyPublicId": "0e2e714d-b706-49ce-9a40-640baf83fab5",
             "title": "腾讯混元开放 Hy4.1 flash 轻量模型公测申请",
@@ -133,7 +156,7 @@
             "latestAt": "2026-12-21T09:59:48.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "xa84bm6enjgann6gp7x2as49w",
             "storyPublicId": "362805a5-0e9a-4b9c-a8ce-e83001a9b260",
             "title": "美团推出小美App及AI钱包",
@@ -155,7 +178,7 @@
             "latestAt": "2026-12-21T05:40:13.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "z62wob2hggr429mzvfp22th0h",
             "storyPublicId": "f59fbaa0-548c-44f6-8f6f-8cd983141868",
             "title": "Meta为Muse智能体推出兴趣连接器",
@@ -178,7 +201,7 @@
             "latestAt": "2026-12-20T20:13:41.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "ueumqjnyy0q51l1u8z96mxmrn",
             "storyPublicId": "5b1d52c5-e246-4a26-8b16-38a30472225b",
             "title": "Epic 新条款禁止用其游戏内容训练生成式 AI",
@@ -200,7 +223,7 @@
             "latestAt": "2026-12-21T09:38:13.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "j7i70247z4l6z31g7vfgurtrf",
             "storyPublicId": "1b34c861-f5b9-4fcc-8ddb-38d642b332db",
             "title": "Elad Gil 预测 2027 年 AI 十倍加速",
@@ -221,32 +244,9 @@
               "量子位"
             ],
             "latestAt": "2026-12-20T10:32:00.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "wnrcytghsp2uagpjq01ye5wik",
-            "storyPublicId": "bb5d6efc-7d9f-4dd8-9ce9-28a85ed1abdd",
-            "title": "OpenAI 发布预印本声称证明 BSD 秩猜想",
-            "source": {
-              "name": "机器之心"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/wnrcytghsp2uagpjq01ye5wik",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=2&sn=5ec79274e05212e4d42b572a1318f83d&chksm=8570d26f943690472c32cbba1917ead37fa6e9209bf58a650f027d23750037260f13b3c400a7&xtrack=1",
-              "story": "http://localhost:3000/story/bb5d6efc-7d9f-4dd8-9ce9-28a85ed1abdd"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "爱范儿",
-              "机器之心",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-20T03:11:08.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T14:15:06.695Z"
+        "syncedAt": "2026-12-21T15:00:10.506Z"
       }
     },
     "selected": {
@@ -304,13 +304,13 @@
     }
   },
   "retained": [
-    "data/v/be3e620a/hot.json",
+    "data/v/ade8e963/hot.json",
     "data/v/383a14b0/selected.json",
     "data/v/4eca3958/catalog.json",
     "data/v/e676d481/freeModels.json",
+    "data/v/be3e620a/hot.json",
     "data/v/ca5c417d/selected.json",
     "data/v/e3c8ba0f/hot.json",
-    "data/v/7c8119d9/hot.json",
     "data/v/5053273b/selected.json",
     "data/v/490a8a75/freeModels.json",
     "data/v/adcfe581/catalog.json",
