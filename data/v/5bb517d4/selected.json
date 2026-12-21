@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 69,
+  "count": 66,
   "items": [
     {
       "id": "ug7s1gwln2osudeglqq3sr1ta",
@@ -1453,75 +1453,6 @@
       }
     },
     {
-      "id": "e1j368edyyiqbt7fksad5pahr",
-      "title": "FTC 起诉材料披露谷歌曾推动向儿童默认开放 Gemini",
-      "originalTitle": "曝谷歌曾试图以激进手段向儿童强推 Gemini，要求员工别做“乖孩子”“老好人”",
-      "summary": "FTC 提交的诉讼材料显示，谷歌曾计划向不满 13 岁的用户默认开启 Gemini，并要求员工加快推广，内部对家长同意和儿童安全措施存在争议。谷歌最终与 FTC 和解，同意支付 10 亿美元罚款，并为学校提供不带 AI 聊天功能的谷歌搜索版本。起诉书还称，截至今年 5 月，美国仍有超过 99% 的儿童账户未开启 Gemini。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/e1j368edyyiqbt7fksad5pahr",
-        "original": "https://www.ithome.com/1/043/810.htm"
-      },
-      "publishedAt": "2026-12-18T00:06:56.000Z",
-      "discoveredAt": "2026-12-18T00:25:01.696Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "FTC 诉讼材料披露了谷歌推广 Gemini 时对家长同意与儿童安全措施的内部争议，可用于审视产品增长与合规审查之间的取舍。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/e1j368edyyiqbt7fksad5pahr"
-      }
-    },
-    {
-      "id": "pvs09t4iehc7j8jpebkbpoljp",
-      "title": "详解 GitHub Copilot Day：Copilot Fusion 选模机制及常见问题解答",
-      "originalTitle": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "summary": "GitHub 官方总结 Copilot Day 直播内容并解答 12 个高频问题。Copilot Fusion 根据任务需求在单模型、级联或批评模式中路由，高算力档位可降低 58% 成本。OpenAI 工程师演示了在 VS Code 中使用 GPT-6.3 Astra 生成 3D 模型，开发者也展示了使用 Copilot CLI 进行实时编程的案例。",
-      "source": {
-        "name": "GitHub Blog · AI & ML"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/pvs09t4iehc7j8jpebkbpoljp",
-        "original": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
-      },
-      "publishedAt": "2026-12-17T23:34:10.000Z",
-      "discoveredAt": "2026-12-17T23:51:01.249Z",
-      "category": "ai-products",
-      "score": 82,
-      "selected": true,
-      "reason": "详细解释了 Copilot Fusion 路由机制及多种执行模式，并提供了本地模型配置和云沙箱等实用指南。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/pvs09t4iehc7j8jpebkbpoljp"
-      }
-    },
-    {
-      "id": "pdojz3gmr1zlswit8oajsx47p",
-      "title": "Lovable 支持在对话中创建原生移动应用并提交至 App Store 和 Google Play",
-      "originalTitle": "Create native mobile apps with Lovable",
-      "summary": "Lovable 推出原生移动应用创建功能，用户可在同一项目中用 Expo 和 React Native 生成 iPhone 与 Android 应用，并提交至 App Store 和 Google Play。",
-      "source": {
-        "name": "Lovable Blog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/pdojz3gmr1zlswit8oajsx47p",
-        "original": "https://lovable.dev/blog/native-mobile-apps-in-lovable"
-      },
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "discoveredAt": "2026-12-17T23:05:01.142Z",
-      "category": "ai-products",
-      "score": 73,
-      "selected": true,
-      "reason": "Lovable 把原生移动应用开发、商店提交和设备预览整合进同一项目，读者可据此了解非开发者如何完成上架流程。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/pdojz3gmr1zlswit8oajsx47p"
-      }
-    },
-    {
       "id": "uaow7tmwt7n0he1n3qvd8io42",
       "title": "Mistral 联手英伟达发布 Mistral 5 Nano 与 Mistral 5 Flash 两款开放权重模型",
       "originalTitle": "开放权重模型前五！Mistral联手英伟达连发两款新模型",
@@ -1591,5 +1522,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-20T23:00:10.485Z"
+  "syncedAt": "2026-12-21T00:30:10.439Z"
 }
