@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "report": {
+    "date": "2026-12-21",
+    "generatedAt": "2026-12-21T00:00:00.171Z",
+    "windowStart": "2026-12-20T00:00:00.000Z",
+    "windowEnd": "2026-12-21T00:00:00.000Z",
+    "links": {
+      "laojiao-hot": "http://localhost:3000/daily/2026-12-21"
+    },
+    "attribution": {
+      "name": "老角Hot",
+      "url": "http://localhost:3000/daily/2026-12-21"
+    },
+    "lead": {
+      "title": "Magnitude v0.3.43 本地推理架构与性能实测",
+      "leadParagraph": "博主实测 Magnitude v0.3.43 的 Windows CLI 包与源码，分析其 GPU、内存与 SSD 三层调度机制。官方数据显示，RTX 3090 搭配 64GB 内存运行 180B 模型解码速度为 79 tok/s，RTX 5090 运行 552B 模型可达 31 tok/s。"
+    },
+    "sections": [
+      {
+        "label": "行业动态",
+        "items": [
+          {
+            "id": "ur57sul79k2t8pygfjui6tevj",
+            "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
+            "summary": "据英国《金融时报》报道，能证明自己用 Anthropic 的 Claude Code 或 OpenAI 的 Codex 等 AI 智能体提高效率、开发新产品的开发人员，正获得远高于同行的薪酬。",
+            "source": {
+              "id": "rss-ithome",
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ur57sul79k2t8pygfjui6tevj",
+              "original": "https://www.ithome.com/1/044/675.htm"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/ur57sul79k2t8pygfjui6tevj"
+            }
+          },
+          {
+            "id": "zrwk5f6ufqralufiwm7rj8r4s",
+            "title": "谷歌AI核心层人事变动：布林直接掌管TPU分配，Shazeer、Jumper、Jeff Dean相继离职",
+            "summary": "新智元援引外媒调查报道，谷歌联合创始人谢尔盖·布林在没有正式职位的情况下直接掌管TPU芯片分配，6月中旬一次周末电话会重划算力优先级后，Gemini团队部分前沿研究项目的芯片配额被抽空。",
+            "source": {
+              "id": "rss-wxrss-wechat",
+              "name": "微信公众号 L2"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/zrwk5f6ufqralufiwm7rj8r4s",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750233&idx=2&sn=ff6f4aeb3e2481f40f82c97bbfc0575e&chksm=f0c256614df6a4f1ba6750a87395017bbcf0bb77f49d60c6c8d8fe0f8225ce402f2d4ce77a7f&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/zrwk5f6ufqralufiwm7rj8r4s"
+            }
+          },
+          {
+            "id": "hzp4diup95ixld4s466amitkl",
+            "title": "OpenAI 面临贷款方缩短贷款期限和加强条款的要求",
+            "summary": "据报道，OpenAI 的贷款方在谈判中要求将贷款期限从五年缩短至三年，并要求在租约到期前全额偿还债务，这反映了外界对其偿债能力的疑虑。由于缺乏主要评级机构的信用评级，OpenAI 无法发行企业债券，只能依赖成本更高的贷款。",
+            "source": {
+              "id": "rss-the-decoder",
+              "name": "The Decoder"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/hzp4diup95ixld4s466amitkl",
+              "original": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/hzp4diup95ixld4s466amitkl"
+            }
+          }
+        ]
+      },
+      {
+        "label": "论文研究",
+        "items": [
+          {
+            "id": "ovu23a2xt50kxlwe6mqjyhzq4",
+            "title": "OpenAI 宣布 BSD 秩猜想证明，攻克千禧年难题",
+            "summary": "OpenAI 发布一篇长达 896 页的数学论文，证明有理数域上所有椭圆曲线的 BSD 秩猜想。该工作利用 AI Agent 协同探索，涵盖千禧年大奖难题中的五道，并引用 Tunnell 判定标准，为解析数论提供新理论基础。",
+            "source": {
+              "id": "rss-wxrss-wechat",
+              "name": "微信公众号 L2"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ovu23a2xt50kxlwe6mqjyhzq4",
+              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122534&idx=1&sn=ec1315f8275106d8268092a1ca53b6e2&chksm=bc48b9f5cab35c63b3dc178896f514723b654601852b31a23a72c1e2b96236ff14ec342dbb61&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/ovu23a2xt50kxlwe6mqjyhzq4"
+            }
+          },
+          {
+            "id": "lry0c1kf0a31sud6ha1ktyemd",
+            "title": "Anthropic 内部研究：简单 AI 智能体在检测软件逻辑漏洞上胜过复杂分析工具",
+            "summary": "Anthropic 安全研究人员在一项内部研究中发现，简单的 AI 智能体在找出软件中的逻辑漏洞方面明显优于复杂的分析工具。团队采用这一方法，在 macOS、Linux、Rust 编译器和芯片开源安全组件 Caliptra 中发现了多个此前未知的漏洞，但并非全部属于安全漏洞。",
+            "source": {
+              "id": "rss-the-decoder",
+              "name": "The Decoder"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/lry0c1kf0a31sud6ha1ktyemd",
+              "original": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/lry0c1kf0a31sud6ha1ktyemd"
+            }
+          }
+        ]
+      },
+      {
+        "label": "技巧与观点",
+        "items": [
+          {
+            "id": "u0s7qv4gasahhy6eis4wz15ir",
+            "title": "Magnitude v0.3.43 本地推理架构与性能实测",
+            "summary": "博主实测 Magnitude v0.3.43 的 Windows CLI 包与源码，分析其 GPU、内存与 SSD 三层调度机制。官方数据显示，RTX 3090 搭配 64GB 内存运行 180B 模型解码速度为 79 tok/s，RTX 5090 运行 552B 模型可达 31 tok/s。",
+            "source": {
+              "id": "web-cnblogs-ai",
+              "name": "博客园·AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/u0s7qv4gasahhy6eis4wz15ir",
+              "original": "https://www.cnblogs.com/Sereneoned/p/24027932/magnitude-v0343-local-llm-audit"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/u0s7qv4gasahhy6eis4wz15ir"
+            }
+          },
+          {
+            "id": "iuw2owv8yo1wqj7m731sk239h",
+            "title": "7AI 发布 ARTEX 自主 AI 攻击防御研究，展示 AI 驱动的检测与响应",
+            "summary": "7AI 发布研究《Preparing for Autonomous AI Attacks: Lessons from Artex》，分析开源 AI 渗透测试框架 ARTEX 被用于真实入侵的现状，指出自主 AI 攻击已从演示转向实战，月均公开报告事件在 2026 年末升至数十起。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/iuw2owv8yo1wqj7m731sk239h",
+              "original": "https://7ai.com/research/artex"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/iuw2owv8yo1wqj7m731sk239h"
+            }
+          }
+        ]
+      }
+    ],
+    "flashes": [
+      {
+        "id": "n6d5tuvr560eevggg8srcr3i5",
+        "title": "开源社区推出 MIT+NO CLAUDE 许可证，800+ 仓库已采用",
+        "source": {
+          "id": "rss-wxrss-wechat",
+          "name": "微信公众号 L2"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/n6d5tuvr560eevggg8srcr3i5",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081774&idx=1&sn=d0bb97f7dfed1cb73419d20dab70a830&chksm=8505cdca16627f763047f15682ce5a2a0cdb149d5d90554f5e58854f84ad19fedf60ae86ba2e&xtrack=1"
+        },
+        "publishedAt": "2026-12-20T08:27:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/n6d5tuvr560eevggg8srcr3i5"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "id": "iuw2owv8yo1wqj7m731sk239h",
+        "title": "7AI 发布 ARTEX 自主 AI 攻击防御研究，展示 AI 驱动的检测与响应",
+        "summary": "7AI 发布研究《Preparing for Autonomous AI Attacks: Lessons from Artex》，分析开源 AI 渗透测试框架 ARTEX 被用于真实入侵的现状，指出自主 AI 攻击已从演示转向实战，月均公开报告事件在 2026 年末升至数十起。",
+        "source": {
+          "id": "rss-hn-ai",
+          "name": "Hacker News AI"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/iuw2owv8yo1wqj7m731sk239h",
+          "original": "https://7ai.com/research/artex"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/iuw2owv8yo1wqj7m731sk239h"
+        }
+      },
+      {
+        "id": "ovu23a2xt50kxlwe6mqjyhzq4",
+        "title": "OpenAI 宣布 BSD 秩猜想证明，攻克千禧年难题",
+        "summary": "OpenAI 发布一篇长达 896 页的数学论文，证明有理数域上所有椭圆曲线的 BSD 秩猜想。该工作利用 AI Agent 协同探索，涵盖千禧年大奖难题中的五道，并引用 Tunnell 判定标准，为解析数论提供新理论基础。",
+        "source": {
+          "id": "rss-wxrss-wechat",
+          "name": "微信公众号 L2"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/ovu23a2xt50kxlwe6mqjyhzq4",
+          "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122534&idx=1&sn=ec1315f8275106d8268092a1ca53b6e2&chksm=bc48b9f5cab35c63b3dc178896f514723b654601852b31a23a72c1e2b96236ff14ec342dbb61&xtrack=1"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/ovu23a2xt50kxlwe6mqjyhzq4"
+        }
+      },
+      {
+        "id": "ur57sul79k2t8pygfjui6tevj",
+        "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
+        "summary": "据英国《金融时报》报道，能证明自己用 Anthropic 的 Claude Code 或 OpenAI 的 Codex 等 AI 智能体提高效率、开发新产品的开发人员，正获得远高于同行的薪酬。",
+        "source": {
+          "id": "rss-ithome",
+          "name": "IT之家·人工智能"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/ur57sul79k2t8pygfjui6tevj",
+          "original": "https://www.ithome.com/1/044/675.htm"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/ur57sul79k2t8pygfjui6tevj"
+        }
+      }
+    ]
+  },
+  "syncedAt": "2026-12-21T00:10:06.464Z"
+}
