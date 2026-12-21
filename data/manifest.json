@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "d65652b0",
-  "updatedAt": "2026-12-21T22:30:16.387Z",
+  "version": "4039a232",
+  "updatedAt": "2026-12-21T22:45:06.335Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T22:30:06.416Z",
-      "hash": "e47d0b3b",
-      "file": "data/v/e47d0b3b/hot.json",
+      "syncedAt": "2026-12-21T22:45:06.335Z",
+      "hash": "40d2d7b5",
+      "file": "data/v/40d2d7b5/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -16,31 +16,31 @@
         "items": [
           {
             "rank": 1,
-            "id": "gavc5qhmqhrtsde3ryl7nkn1a",
+            "id": "nf9qx3ybb2rjplvlklarkfjws",
             "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
             "title": "Anthropic 限制 Claude 预训练研究，社区推 MITNC 反制",
             "source": {
               "name": "机器之心"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/gavc5qhmqhrtsde3ryl7nkn1a",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=3&sn=bc5abf9093a0c25a9940330c7b2814e8&chksm=856b26152b5a00645d855775ed262b7285895fb4c3635b165f98f39683684178833c4169178e&xtrack=1",
+              "laojiao-hot": "http://localhost:3000/items/nf9qx3ybb2rjplvlklarkfjws",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082069&idx=1&sn=112285e6fbf8a0f7879e1b2f1927fa28&chksm=85a5f03fc7370e81ba661f0093da32605a30e1e29a9d28ef34882af8c1dac338e9466851fd2f&xtrack=1",
               "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
             },
             "sourceCount": 10,
             "signalCount": 0,
             "participantCount": 10,
             "sourceNames": [
+              "机器之心",
               "The Decoder",
               "9to5Mac",
               "TechCrunch · AI",
               "The New Stack",
               "The Verge · AI",
               "Hacker News AI",
-              "蓝点网",
-              "新智元"
+              "蓝点网"
             ],
-            "latestAt": "2026-12-21T21:06:47.000Z"
+            "latestAt": "2026-12-21T22:30:51.000Z"
           },
           {
             "rank": 2,
@@ -168,7 +168,7 @@
             "rank": 7,
             "id": "s0okl0547x8ps6oblzlvkr0wn",
             "storyPublicId": "a7033aa7-fc2c-4b0c-90a3-a2bb90cede64",
-            "title": "Anthropic发布Claude 3D Builds及Opus/Sonnet 5.6",
+            "title": "Anthropic发布3D Builds及5.6模型",
             "source": {
               "name": "The New Stack"
             },
@@ -210,6 +210,28 @@
           },
           {
             "rank": 9,
+            "id": "lafod9co21teajx5le8s01knx",
+            "storyPublicId": "b52c83ca-e74a-473b-bc81-a5ba32734f41",
+            "title": "OpenAI 通过 Voyager 计划向部分机构开放 GPT-Ada",
+            "source": {
+              "name": "数字生命卡兹克"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/lafod9co21teajx5le8s01knx",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689689&idx=1&sn=27749658d8d1b7e2e8342c26106ac659&chksm=f1e36983408136b83c6cd7208306fc6ffd9a35c9d99437b2bc0d1847692c2e833bea3b166017&xtrack=1",
+              "story": "http://localhost:3000/story/b52c83ca-e74a-473b-bc81-a5ba32734f41"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "数字生命卡兹克",
+              "CNBC Technology"
+            ],
+            "latestAt": "2026-12-21T22:25:12.000Z"
+          },
+          {
+            "rank": 10,
             "id": "onjh0qsbxp4s5hui6ow68q2vy",
             "storyPublicId": "f191b40e-f146-4c2e-b905-62c87483a962",
             "title": "Chalamet在SNL呼吁为AI设置护栏",
@@ -230,31 +252,9 @@
               "CNN Business Tech"
             ],
             "latestAt": "2026-12-21T17:46:05.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "ixhtytk5rbb8e4px09dxbvnir",
-            "storyPublicId": "ee95c005-4fa0-42a1-80f6-253795e84c40",
-            "title": "OpenAI发布模型GPT-Ada并公布芯片设计内部成果",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/ixhtytk5rbb8e4px09dxbvnir",
-              "original": "https://www.ithome.com/1/045/399.htm",
-              "story": "http://localhost:3000/story/ee95c005-4fa0-42a1-80f6-253795e84c40"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "卡尔的AI沃茨",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-21T16:55:33.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T22:30:06.416Z"
+        "syncedAt": "2026-12-21T22:45:06.335Z"
       }
     },
     "selected": {
@@ -312,15 +312,15 @@
     }
   },
   "retained": [
-    "data/v/e47d0b3b/hot.json",
+    "data/v/40d2d7b5/hot.json",
     "data/v/197cea31/selected.json",
     "data/v/4eca3958/catalog.json",
     "data/v/93bd72f5/freeModels.json",
+    "data/v/e47d0b3b/hot.json",
     "data/v/84f40dfb/selected.json",
     "data/v/0e4c9ce4/hot.json",
     "data/v/e676d481/freeModels.json",
     "data/v/43db2071/selected.json",
-    "data/v/bf65f85a/hot.json",
     "data/v/490a8a75/freeModels.json",
     "data/v/adcfe581/catalog.json",
     "data/v/4c06508b/catalog.json"
