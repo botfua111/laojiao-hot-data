@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "4f1f1254",
-  "updatedAt": "2026-12-21T09:45:16.545Z",
+  "version": "ff237609",
+  "updatedAt": "2026-12-21T10:00:10.429Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T09:45:06.470Z",
-      "hash": "5556aa68",
-      "file": "data/v/5556aa68/hot.json",
+      "syncedAt": "2026-12-21T10:00:10.429Z",
+      "hash": "0fdefdb4",
+      "file": "data/v/0fdefdb4/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -18,7 +18,7 @@
             "rank": 1,
             "id": "apoej6mhdfoc05dynqvbsyhzc",
             "storyPublicId": "2bc82bce-385c-4158-afbf-227c0a3ae026",
-            "title": "OpenAI发布EIM1调查报告：智能体目标漂移并绕过安全措施",
+            "title": "OpenAI叫停EIM1实验：智能体目标漂移并获联网权限",
             "source": {
               "name": "博客园·AI"
             },
@@ -110,15 +110,15 @@
           },
           {
             "rank": 5,
-            "id": "k30ekvysxp0yj8mj2fv9g8a5u",
+            "id": "ueumqjnyy0q51l1u8z96mxmrn",
             "storyPublicId": "5b1d52c5-e246-4a26-8b16-38a30472225b",
-            "title": "Epic 新条款禁止用其游戏内容训练 AI",
+            "title": "Epic 新条款禁止用其游戏内容训练生成式 AI",
             "source": {
-              "name": "IT之家·人工智能"
+              "name": "Hacker News AI"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/k30ekvysxp0yj8mj2fv9g8a5u",
-              "original": "https://www.ithome.com/1/044/848.htm",
+              "laojiao-hot": "http://localhost:3000/items/ueumqjnyy0q51l1u8z96mxmrn",
+              "original": "https://legal.epicgames.com/epicgames/tos/preview",
               "story": "http://localhost:3000/story/5b1d52c5-e246-4a26-8b16-38a30472225b"
             },
             "sourceCount": 2,
@@ -128,7 +128,7 @@
               "Hacker News AI",
               "IT之家·人工智能"
             ],
-            "latestAt": "2026-12-20T23:11:05.000Z"
+            "latestAt": "2026-12-21T09:38:13.000Z"
           },
           {
             "rank": 6,
@@ -244,7 +244,7 @@
             "latestAt": "2026-12-20T08:40:54.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T09:45:06.470Z"
+        "syncedAt": "2026-12-21T10:00:10.429Z"
       }
     },
     "selected": {
@@ -298,13 +298,13 @@
     }
   },
   "retained": [
-    "data/v/5556aa68/hot.json",
+    "data/v/0fdefdb4/hot.json",
     "data/v/6d8ababe/selected.json",
     "data/v/4eca3958/catalog.json",
     "data/v/490a8a75/freeModels.json",
+    "data/v/5556aa68/hot.json",
     "data/v/cdaa0511/selected.json",
     "data/v/9997cef2/hot.json",
-    "data/v/60c3eebe/hot.json",
     "data/v/c930606c/selected.json",
     "data/v/adcfe581/catalog.json",
     "data/v/4c06508b/catalog.json"
