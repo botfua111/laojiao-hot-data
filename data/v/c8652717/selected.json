@@ -1,8 +1,100 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 66,
+  "count": 68,
   "items": [
+    {
+      "id": "vg61qnbpupjact2xgfb6lefg4",
+      "title": "OpenAI 的 GPT-Ada 用 48 小时自主搭建扑克机器人，并解决困扰专家多年的研究问题",
+      "originalTitle": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+      "summary": "OpenAI 的 GPT-Ada 在 48 小时内无人工指导地自主搭建出单挑无限注德州扑克机器人 Tidal7c，据 Noam Brown 称其在 5 万手对局中以 2.1 bb/100 战胜 GTO Wizard v2。",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/vg61qnbpupjact2xgfb6lefg4",
+        "original": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/"
+      },
+      "publishedAt": "2026-12-21T18:55:59.000Z",
+      "discoveredAt": "2026-12-21T19:42:01.530Z",
+      "category": "ai-models",
+      "score": 94,
+      "selected": true,
+      "reason": "材料给出了 GPT-Ada 自主搭建扑克机器人并优化下注尺度的具体过程，可对照 Noam Brown 对模型研究能力的判断。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/vg61qnbpupjact2xgfb6lefg4"
+      }
+    },
+    {
+      "id": "hu71j6bidq9oami2vdqu6qume",
+      "title": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6 并限制 AI 研究",
+      "originalTitle": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，称其适合日常编码和专业工作。Anthropic 同步宣布扩大 Claude 在 AI 研究中的安全限制，从下一次模型发布开始先阻断用于预训练的研究，并新增防止密码分析和防范高级 AI 研发滥用的措施，其中高级 AI 研发保护仅适用于 Claude Opus 5.6。",
+      "source": {
+        "name": "The Verge · AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hu71j6bidq9oami2vdqu6qume",
+        "original": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+      },
+      "publishedAt": "2026-12-21T19:00:00.000Z",
+      "discoveredAt": "2026-12-21T19:38:00.748Z",
+      "category": "industry",
+      "score": 90,
+      "selected": true,
+      "reason": "新模型与 AI 研究限制同步出现，安全策略和行业争议是后续判断的关键。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hu71j6bidq9oami2vdqu6qume"
+      }
+    },
+    {
+      "id": "p5d0lio1w7d6dd31v413xkkb8",
+      "title": "AWS EFAv5 发布：基于 Nitro 的第五代高性能网络适配器",
+      "originalTitle": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "summary": "AWS 发布第五代 Elastic Fabric Adapter（EFAv5），该适配器基于 AWS Nitro 系统构建，支持 Amazon EC2 P7n UltraServers（加速芯片为 NVIDIA Vera Rubin NVL72）以及 Trn3SR、Trn4、C9gn 实例。",
+      "source": {
+        "name": "AWS Machine Learning Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/p5d0lio1w7d6dd31v413xkkb8",
+        "original": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/"
+      },
+      "publishedAt": "2026-12-21T19:01:49.000Z",
+      "discoveredAt": "2026-12-21T19:13:02.658Z",
+      "category": "ai-products",
+      "score": 65,
+      "selected": true,
+      "reason": "原文给出了EFAv5的关键性能指标、支持的实例类型及其基于Nitro硬件的演进历程，读者可据此了解AWS高性能网络能力对大规模AI训练与推理工作负载的支持变化。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/p5d0lio1w7d6dd31v413xkkb8"
+      }
+    },
+    {
+      "id": "mq3nn08qvd7t7a6a16lefvvop",
+      "title": "AWS 开源 macOS 本地 AI 应用 cross-app-local-ai，支持文本改写、语音识别与合成",
+      "originalTitle": "Open source local AI for text, speech, and LLMs with memory on macOS",
+      "summary": "AWS 开源了 macOS 原生应用 cross-app-local-ai，通过单个快捷键把文本改写、语音转文字和文字转语音接入支持 Accessibility API 或剪贴板访问的应用。",
+      "source": {
+        "name": "AWS Machine Learning Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/mq3nn08qvd7t7a6a16lefvvop",
+        "original": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/"
+      },
+      "publishedAt": "2026-12-21T18:55:13.000Z",
+      "discoveredAt": "2026-12-21T19:02:02.422Z",
+      "category": "ai-products",
+      "score": 67,
+      "selected": true,
+      "reason": "原文给出了本地模型组合、快捷键工作流和按应用记忆机制，读者可以据此判断它是否适合需要数据留在本机的文本与语音场景。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/mq3nn08qvd7t7a6a16lefvvop"
+      }
+    },
     {
       "id": "muvk9m8usz6qgj0024134d040",
       "title": "OpenAI 推出 Voyager 计划，向合作方开放未发布模型 GPT-Ada",
@@ -1430,52 +1522,6 @@
       }
     },
     {
-      "id": "rx3grqfdqav7lg35nx9ancf32",
-      "title": "Google Gemini Helium 在 GitHub Copilot 正式上线",
-      "originalTitle": "Gemini Helium in GitHub Copilot",
-      "summary": "Google 的 Gemini Helium 已在 GitHub Copilot 正式上线，面向通过连续工具调用完成任务的智能体编码场景。",
-      "source": {
-        "name": "GitHub Changelog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/rx3grqfdqav7lg35nx9ancf32",
-        "original": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
-      },
-      "publishedAt": "2026-12-18T18:58:43.000Z",
-      "discoveredAt": "2026-12-18T19:13:00.978Z",
-      "category": "ai-products",
-      "score": 70,
-      "selected": true,
-      "reason": "原文列出了 Gemini Helium 在 GitHub Copilot 的可用范围、计费方式与接入位置，便于评估其多步骤工具调用开发流程的可用条件。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/rx3grqfdqav7lg35nx9ancf32"
-      }
-    },
-    {
-      "id": "q2v243dpklq7xj4bwlvofls9m",
-      "title": "Google 发布 Gemini Helium，面向日常工作与 AI 智能体",
-      "originalTitle": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-      "summary": "Google 发布 Gemini Helium 新模型，定位日常流程、编程和并行运行的 AI 智能体，并将其设为新 Gemini 智能体的默认模型。",
-      "source": {
-        "name": "The Decoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/q2v243dpklq7xj4bwlvofls9m",
-        "original": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/"
-      },
-      "publishedAt": "2026-12-18T18:34:29.000Z",
-      "discoveredAt": "2026-12-18T19:01:01.200Z",
-      "category": "ai-models",
-      "score": 86,
-      "selected": true,
-      "reason": "原文给出 Helium 与 Hydrogen、Claude Opus 5.5 等模型的基准和成本对比，可据此了解其速度、价格与幻觉率取舍。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/q2v243dpklq7xj4bwlvofls9m"
-      }
-    },
-    {
       "id": "be8e53pecnkfgprcw35gnun9i",
       "title": "Google DeepMind 发布 Gemini Helium，主打速度与效率",
       "originalTitle": "刚刚，Gemini Helium来了！",
@@ -1522,5 +1568,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-21T19:00:16.418Z"
+  "syncedAt": "2026-12-21T19:45:06.417Z"
 }
