@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 65,
+  "count": 66,
   "items": [
+    {
+      "id": "p5d0lio1w7d6dd31v413xkkb8",
+      "title": "AWS EFAv5 发布：基于 Nitro 的第五代高性能网络适配器",
+      "originalTitle": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "summary": "AWS 发布第五代 Elastic Fabric Adapter（EFAv5），该适配器基于 AWS Nitro 系统构建，支持 Amazon EC2 P7n UltraServers（加速芯片为 NVIDIA Vera Rubin NVL72）以及 Trn3SR、Trn4、C9gn 实例。",
+      "source": {
+        "name": "AWS Machine Learning Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/p5d0lio1w7d6dd31v413xkkb8",
+        "original": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/"
+      },
+      "publishedAt": "2026-12-21T19:01:49.000Z",
+      "discoveredAt": "2026-12-21T19:13:02.658Z",
+      "category": "ai-products",
+      "score": 65,
+      "selected": true,
+      "reason": "原文给出了EFAv5的关键性能指标、支持的实例类型及其基于Nitro硬件的演进历程，读者可据此了解AWS高性能网络能力对大规模AI训练与推理工作负载的支持变化。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/p5d0lio1w7d6dd31v413xkkb8"
+      }
+    },
+    {
+      "id": "mq3nn08qvd7t7a6a16lefvvop",
+      "title": "AWS 开源 macOS 本地 AI 应用 cross-app-local-ai，支持文本改写、语音识别与合成",
+      "originalTitle": "Open source local AI for text, speech, and LLMs with memory on macOS",
+      "summary": "AWS 开源了 macOS 原生应用 cross-app-local-ai，通过单个快捷键把文本改写、语音转文字和文字转语音接入支持 Accessibility API 或剪贴板访问的应用。",
+      "source": {
+        "name": "AWS Machine Learning Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/mq3nn08qvd7t7a6a16lefvvop",
+        "original": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/"
+      },
+      "publishedAt": "2026-12-21T18:55:13.000Z",
+      "discoveredAt": "2026-12-21T19:02:02.422Z",
+      "category": "ai-products",
+      "score": 67,
+      "selected": true,
+      "reason": "原文给出了本地模型组合、快捷键工作流和按应用记忆机制，读者可以据此判断它是否适合需要数据留在本机的文本与语音场景。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/mq3nn08qvd7t7a6a16lefvvop"
+      }
+    },
+    {
+      "id": "muvk9m8usz6qgj0024134d040",
+      "title": "OpenAI 推出 Voyager 计划，向合作方开放未发布模型 GPT-Ada",
+      "originalTitle": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "summary": "OpenAI 推出 Voyager 计划，让企业和研究机构与 OpenAI 合作接入尚未发布的前沿模型 GPT-Ada。早期合作方包括 AMD、Shopify 和 Epic Games，企业用户按 token 付费，OpenAI 未公布定价；其他用户逐案议价。",
+      "source": {
+        "name": "TechCrunch · AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/muvk9m8usz6qgj0024134d040",
+        "original": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+      },
+      "publishedAt": "2026-12-21T18:05:35.000Z",
+      "discoveredAt": "2026-12-21T18:54:02.171Z",
+      "category": "ai-products",
+      "score": 87,
+      "selected": true,
+      "reason": "文章列出 Voyager 的首批合作方与 GPT-Ada 在芯片设计等任务上的自述表现，也点出联合开发中的知识产权与竞争顾虑。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/muvk9m8usz6qgj0024134d040"
+      }
+    },
     {
       "id": "akzd0gs3n485ab4z7pqths8sg",
       "title": "Comfy 团队五场直播用 Claude Code 和 Comfy Router 做出开源联机 3D 办公室游戏",
@@ -1407,52 +1476,6 @@
       }
     },
     {
-      "id": "rx3grqfdqav7lg35nx9ancf32",
-      "title": "Google Gemini Helium 在 GitHub Copilot 正式上线",
-      "originalTitle": "Gemini Helium in GitHub Copilot",
-      "summary": "Google 的 Gemini Helium 已在 GitHub Copilot 正式上线，面向通过连续工具调用完成任务的智能体编码场景。",
-      "source": {
-        "name": "GitHub Changelog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/rx3grqfdqav7lg35nx9ancf32",
-        "original": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
-      },
-      "publishedAt": "2026-12-18T18:58:43.000Z",
-      "discoveredAt": "2026-12-18T19:13:00.978Z",
-      "category": "ai-products",
-      "score": 70,
-      "selected": true,
-      "reason": "原文列出了 Gemini Helium 在 GitHub Copilot 的可用范围、计费方式与接入位置，便于评估其多步骤工具调用开发流程的可用条件。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/rx3grqfdqav7lg35nx9ancf32"
-      }
-    },
-    {
-      "id": "q2v243dpklq7xj4bwlvofls9m",
-      "title": "Google 发布 Gemini Helium，面向日常工作与 AI 智能体",
-      "originalTitle": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-      "summary": "Google 发布 Gemini Helium 新模型，定位日常流程、编程和并行运行的 AI 智能体，并将其设为新 Gemini 智能体的默认模型。",
-      "source": {
-        "name": "The Decoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/q2v243dpklq7xj4bwlvofls9m",
-        "original": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/"
-      },
-      "publishedAt": "2026-12-18T18:34:29.000Z",
-      "discoveredAt": "2026-12-18T19:01:01.200Z",
-      "category": "ai-models",
-      "score": 86,
-      "selected": true,
-      "reason": "原文给出 Helium 与 Hydrogen、Claude Opus 5.5 等模型的基准和成本对比，可据此了解其速度、价格与幻觉率取舍。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/q2v243dpklq7xj4bwlvofls9m"
-      }
-    },
-    {
       "id": "be8e53pecnkfgprcw35gnun9i",
       "title": "Google DeepMind 发布 Gemini Helium，主打速度与效率",
       "originalTitle": "刚刚，Gemini Helium来了！",
@@ -1499,5 +1522,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-21T18:30:06.387Z"
+  "syncedAt": "2026-12-21T19:30:06.387Z"
 }
