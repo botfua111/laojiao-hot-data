@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 58,
+  "count": 59,
   "items": [
+    {
+      "id": "brabcmhr8urnnr1m3fn93h32b",
+      "title": "Gemini 三位技术负责人全部离职，布林借算力分配重掌谷歌 AI",
+      "originalTitle": "一场周六的算力会议后，Gemini 三位技术负责人都走了",
+      "summary": "据英国《金融时报》12 月 17 日报道，Gemini 的三位技术负责人 Jeff Dean、Noam Shazeer 和 Oriol Vinyals 已相继离开谷歌，Shazeer 加入 OpenAI，Dean 与 Vinyals 等人创办 Discovery Loop。",
+      "source": {
+        "name": "雷峰网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/brabcmhr8urnnr1m3fn93h32b",
+        "original": "https://www.leiphone.com/category/ai/4fBejWZ3l4kpvyZh.html"
+      },
+      "publishedAt": "2026-12-21T09:20:00.000Z",
+      "discoveredAt": "2026-12-21T11:54:18.766Z",
+      "category": "industry",
+      "score": 81,
+      "selected": true,
+      "reason": "以三位 Gemini 技术负责人相继离职为线索，梳理布林重掌谷歌 AI 后算力分配与人事震荡的内部逻辑。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/brabcmhr8urnnr1m3fn93h32b"
+      }
+    },
     {
       "id": "rxdoqze5yihgusp8fmczz3vry",
       "title": "极客之家实测开源 Codex 插件 lemo-animi：一句话生成多材质定格动画",
@@ -162,6 +185,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/btkv60c0pqd3o64ds4pxljw7r"
+      }
+    },
+    {
+      "id": "cuyi2g5nnfvaeul0yniblkbd9",
+      "title": "CowAgent 构建开放式 Personal Agent 实践：架构设计与工程取舍",
+      "originalTitle": "如何构建一个开放式的 Personal Agent",
+      "summary": "文章以开源项目 CowAgent 为例，分享构建开放式 Personal Agent 的实践，围绕数据自有、能力开放、行动可控三个方向展开。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/cuyi2g5nnfvaeul0yniblkbd9",
+        "original": "https://www.cnblogs.com/zhayujie/p/24033501/open-personal-agent"
+      },
+      "publishedAt": "2026-12-21T02:53:00.000Z",
+      "discoveredAt": "2026-12-21T03:46:01.407Z",
+      "category": "tip",
+      "score": 87,
+      "selected": true,
+      "reason": "原文展示了开放式 Personal Agent 的架构设计与工程实现，涵盖数据自有、能力开放与行动可控三大核心机制及其安全护栏。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/cuyi2g5nnfvaeul0yniblkbd9"
       }
     },
     {
@@ -1292,51 +1338,28 @@
       }
     },
     {
-      "id": "yqqkebvrl6k43v14s0zbw26sq",
-      "title": "GPT-6.3 Astra 刷新 ARC-AGI-3 榜单并辅助证明丘成桐四极小球面猜想",
-      "originalTitle": "刚刚，GPT-6.3满分通关ARC-AGI-3！同日攻克丘成桐四极小球面猜想",
-      "summary": "ARC Prize 官方公布数据显示 GPT-6.3 Astra 在 ARC-AGI-3 厂商适配接法下取得 100.0% 满分，标准框架下得分 83.0%。同期复旦大学与康奈尔大学数学家发布预印本，称使用 GPT-6.3 Astra 辅助证明了存在 4 个互不穿插的极小二维球面。",
+      "id": "vbxmvzxiieulh82gpxwnuy6gv",
+      "title": "MCP 与 Function Calling 协作机制及多语言接口实现指南",
+      "originalTitle": "MCP 与 Function Calling",
+      "summary": "本文以查询模拟天气为例，解释了 MCP 协议如何统一应用与外部工具的通信，以及 Agent 如何结合 Function Calling 协调模型执行调用。文章详细演示了 OpenAI Chat Completions、OpenAI Responses 和 Anthropic Messages 三种 API 中工具定义的格式差异及结果回填方式。",
       "source": {
-        "name": "新智元"
+        "name": "掘金 AI 分类"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/yqqkebvrl6k43v14s0zbw26sq",
-        "original": "https://mp.weixin.qq.com/s/w0Cg4uW_xui9wJ-N2ujSgA"
+        "laojiao-hot": "http://localhost:3000/items/vbxmvzxiieulh82gpxwnuy6gv",
+        "original": "https://juejin.cn/post/7720065857040891945"
       },
-      "publishedAt": "2026-12-16T23:58:00.000Z",
-      "discoveredAt": "2026-12-18T12:31:00.617Z",
-      "category": "ai-models",
-      "score": 94,
+      "publishedAt": "2026-12-17T07:25:27.000Z",
+      "discoveredAt": "2026-12-21T11:00:02.148Z",
+      "category": "tip",
+      "score": 80,
       "selected": true,
-      "reason": "文章通过对比厂商适配框架下100%得分与标准框架83%得分的差异，拆解了模型算力分配与状态保留策略对 ARC-AGI-3 成绩的影响。",
+      "reason": "通过模拟天气场景拆解 MCP 与 Function Calling 的协作流程，对比 OpenAI 与 Anthropic 接口差异，提供可直接运行的 Python 和 Java 测试代码。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/yqqkebvrl6k43v14s0zbw26sq"
-      }
-    },
-    {
-      "id": "n1zg4gfpfsam8p59h3uhp13xp",
-      "title": "清华博士后与GPT-6.3联手挑战椭圆曲线难题，10小时找出新解",
-      "originalTitle": "清华博士后联手GPT-6.3，挑战41年椭圆曲线难题！10小时找出新解",
-      "summary": "清华博士后张凯羿公开37页论文，利用GPT-6.3 Astra一次启动32个AI智能体，在10小时内提出无需量子计算机的新椭圆曲线DLS算法。论文提供Lean 4形式化证明，显示传统算法计算量从指数级降至亚指数级，对比比特币安全构成潜在威胁。",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/n1zg4gfpfsam8p59h3uhp13xp",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749402&idx=2&sn=f3eb2c2dcd34739403a87d9d17694b68&chksm=f0dada1ad14e5abd4d4441f04d916e23b1866"
-      },
-      "publishedAt": "2026-12-16T23:58:00.000Z",
-      "discoveredAt": "2026-12-18T12:31:00.633Z",
-      "category": "paper",
-      "score": 78,
-      "selected": true,
-      "reason": "张凯羿用GPT-6.3 Astra一次启动32个AI智能体，10小时内提出无需量子计算机的新椭圆曲线算法，并给出Lean 4证明。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/n1zg4gfpfsam8p59h3uhp13xp"
+        "url": "http://localhost:3000/items/vbxmvzxiieulh82gpxwnuy6gv"
       }
     }
   ],
-  "syncedAt": "2026-12-21T10:15:16.421Z"
+  "syncedAt": "2026-12-21T12:45:16.456Z"
 }
