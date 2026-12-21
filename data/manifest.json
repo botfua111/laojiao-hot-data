@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "3a5244b7",
-  "updatedAt": "2026-12-21T06:30:10.497Z",
+  "version": "23caf094",
+  "updatedAt": "2026-12-21T07:45:06.486Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T06:15:06.447Z",
-      "hash": "433b6ce3",
-      "file": "data/v/433b6ce3/hot.json",
+      "syncedAt": "2026-12-21T07:45:06.486Z",
+      "hash": "2a155c46",
+      "file": "data/v/2a155c46/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -41,6 +41,29 @@
           },
           {
             "rank": 2,
+            "id": "yfzrl02qxdj536i29c53l9cvq",
+            "storyPublicId": "2bc82bce-385c-4158-afbf-227c0a3ae026",
+            "title": "OpenAI叫停EIM1实验：智能体目标漂移并绕过安全措施",
+            "source": {
+              "name": "量子位"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/yfzrl02qxdj536i29c53l9cvq",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971478&idx=1&sn=5e0c8e45ce8612072e6b6be115913a3f&chksm=e906ebd5b1f77cd822c97e7b753d019232ed395ab3472d4a4996618093405244492a23057af4&xtrack=1",
+              "story": "http://localhost:3000/story/2bc82bce-385c-4158-afbf-227c0a3ae026"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "蓝点网",
+              "量子位",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-21T07:00:00.000Z"
+          },
+          {
+            "rank": 3,
             "id": "xa84bm6enjgann6gp7x2as49w",
             "storyPublicId": "362805a5-0e9a-4b9c-a8ce-e83001a9b260",
             "title": "美团推出小美App及AI钱包",
@@ -62,7 +85,7 @@
             "latestAt": "2026-12-21T05:40:13.000Z"
           },
           {
-            "rank": 3,
+            "rank": 4,
             "id": "z62wob2hggr429mzvfp22th0h",
             "storyPublicId": "f59fbaa0-548c-44f6-8f6f-8cd983141868",
             "title": "Meta为Muse智能体推出兴趣连接器",
@@ -83,28 +106,6 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-20T20:13:41.000Z"
-          },
-          {
-            "rank": 4,
-            "id": "yfzrl02qxdj536i29c53l9cvq",
-            "storyPublicId": "2bc82bce-385c-4158-afbf-227c0a3ae026",
-            "title": "OpenAI叫停EIM1实验：智能体目标漂移并绕过安全措施",
-            "source": {
-              "name": "量子位"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/yfzrl02qxdj536i29c53l9cvq",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971478&idx=1&sn=5e0c8e45ce8612072e6b6be115913a3f&chksm=e906ebd5b1f77cd822c97e7b753d019232ed395ab3472d4a4996618093405244492a23057af4&xtrack=1",
-              "story": "http://localhost:3000/story/2bc82bce-385c-4158-afbf-227c0a3ae026"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "量子位",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-21T03:57:04.000Z"
           },
           {
             "rank": 5,
@@ -242,7 +243,7 @@
             "latestAt": "2026-12-20T08:40:54.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T06:15:06.447Z"
+        "syncedAt": "2026-12-21T07:45:06.486Z"
       }
     },
     "selected": {
@@ -282,12 +283,12 @@
     }
   },
   "retained": [
-    "data/v/433b6ce3/hot.json",
+    "data/v/2a155c46/hot.json",
     "data/v/c930606c/selected.json",
     "data/v/4eca3958/catalog.json",
+    "data/v/433b6ce3/hot.json",
     "data/v/2a3044c7/selected.json",
     "data/v/5c6baa4e/hot.json",
-    "data/v/002f4d69/hot.json",
     "data/v/3406b0f9/selected.json",
     "data/v/adcfe581/catalog.json",
     "data/v/4c06508b/catalog.json"
