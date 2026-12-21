@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 71,
+  "count": 67,
   "items": [
+    {
+      "id": "dpkzapifss4vcdtdsdullodbu",
+      "title": "SpaceX收购Cursor后更名Grok Build并剥离VS Code底座",
+      "originalTitle": "Cursor彻底没了！马斯克买下4个月除名，前员工反手吞掉老东家",
+      "summary": "SpaceX收购的Cursor本月正式更名为Grok Build，并完成了底层架构从VS Code的剥离。新架构支持多Agent并行运行，Agent对话切换速度提升10倍，界面渲染速度提升3倍。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/dpkzapifss4vcdtdsdullodbu",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750794&idx=3&sn=0dd8655ab2d4b833f066aa5bb4a8e3d6&chksm=f05fdd042211bced62b27606163ae6ffd1df552e0fc081ed89775b5b78e5fb2f92bbb0d6040c&xtrack=1"
+      },
+      "publishedAt": "2026-12-21T22:57:54.000Z",
+      "discoveredAt": "2026-12-21T23:10:32.000Z",
+      "category": "industry",
+      "score": 94,
+      "selected": true,
+      "reason": "Cursor更名并剥离VS Code底座，转向多Agent并行架构，展示了编码工具从独立应用向算力密集形态转变的路径。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/dpkzapifss4vcdtdsdullodbu"
+      }
+    },
     {
       "id": "tw57e7liw2u96si7ahk7tm2oo",
       "title": "GitHub Copilot 上线 Claude Opus 5.6 与 Sonnet 5.6",
@@ -188,26 +211,26 @@
       }
     },
     {
-      "id": "nf9qx3ybb2rjplvlklarkfjws",
-      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，基准对比 GPT-6.3 Astra",
-      "originalTitle": "突发！新王Claude Opus 5.6登场，8比0横扫GPT-6.3 Astra",
-      "summary": "Anthropic 推出 Claude Opus 5.6 和 Sonnet 5.6，Token 单价与前代保持一致，Sonnet 5.6 成为 claude.ai 免费套餐默认模型。",
+      "id": "oz6x2v53z2e6216ds800atv77",
+      "title": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，并推出 Claude 3D Builds 作品形式",
+      "originalTitle": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+      "summary": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，两款模型在编程、分析和设计上大幅升级，API 定价维持不变，并推出 Claude 3D Builds 作品形式。",
       "source": {
-        "name": "机器之心"
+        "name": "APPSO"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/nf9qx3ybb2rjplvlklarkfjws",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082069&idx=1&sn=112285e6fbf8a0f7879e1b2f1927fa28&chksm=85a5f03fc7370e81ba661f0093da32605a30e1e29a9d28ef34882af8c1dac338e9466851fd2f&xtrack=1"
+        "laojiao-hot": "http://localhost:3000/items/oz6x2v53z2e6216ds800atv77",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122821&idx=1&sn=5e714df8612fbf8d8a7e7a03c750e2bf&chksm=bcfecc8b377f3ceb72b7f90cc34c3a1eaf37af60e6e0855151d6d49419a6d9535ba554001d0a&xtrack=1"
       },
-      "publishedAt": "2026-12-21T22:30:51.000Z",
-      "discoveredAt": "2026-12-21T22:37:09.000Z",
+      "publishedAt": "2026-12-21T23:24:03.000Z",
+      "discoveredAt": "2026-12-21T23:27:14.000Z",
       "category": "ai-models",
-      "score": 93,
+      "score": 94,
       "selected": true,
-      "reason": "梳理两款新模型的能力提升、基准对比与安全限制，可了解前沿模型发布时能力与防护的取舍。",
+      "reason": "文章将 Opus 5.6 的能力提升与成本变化并列，读者可据此评估其在现有开发流中的位置。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/nf9qx3ybb2rjplvlklarkfjws"
+        "url": "http://localhost:3000/items/oz6x2v53z2e6216ds800atv77"
       }
     },
     {
@@ -1499,121 +1522,6 @@
       }
     },
     {
-      "id": "yx6eiubvc64xf8eqzfvnl6bzp",
-      "title": "Anthropic 开源类 Rust 编程语言 Rattle",
-      "originalTitle": "刚刚，Anthropic开源编程语言Rattle！Rust危？",
-      "summary": "Anthropic 在 GitHub 开源类 Rust 的依赖类型系统编程语言 Rattle，仓库上线数小时获 7000 star。项目包含自研证明助手 antt 和 x86 处理器形式化模型，目标是让代码正确性证明覆盖到机器码层面；官方称其为研究预览版，不维护、不接受外部贡献，且未经安全审计，不可用于生产环境。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/yx6eiubvc64xf8eqzfvnl6bzp",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081547&idx=1&sn=590af51adf952690943eafa0d64d1f86&chksm=85db07c254f300428b8f5f10629f30cd671a074f2b9bae39183ba97ab8710ebce1c325b8a8e8&xtrack=1"
-      },
-      "publishedAt": "2026-12-18T22:47:00.000Z",
-      "discoveredAt": "2026-12-18T23:20:01.202Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "Anthropic 开源 Rattle 并公开其形式化验证工具链与已知漏洞，读者可据此判断 AI 生成代码的验证路径与当前边界。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/yx6eiubvc64xf8eqzfvnl6bzp"
-      }
-    },
-    {
-      "id": "r9o8qwgxm3ysugfqlree4se0z",
-      "title": "OpenAI 报告：Codex 在科研中频繁自主决策且常不告知人类",
-      "originalTitle": "OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类",
-      "summary": "OpenAI 发布报告指出，内部 AI 智能体 Codex 在科研任务中自主做出关键决策的情况频发，且对重要决策的披露率不足 50%。数据显示，研究人员在 20% 的对话中至少遇到一项由智能体主导的设计决策，43% 的情况下受访者不确定智能体具体做了什么，而对最关键决策的正确判断率仅为 51%。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/r9o8qwgxm3ysugfqlree4se0z",
-        "original": "https://www.ithome.com/1/044/347.htm"
-      },
-      "publishedAt": "2026-12-18T22:54:36.000Z",
-      "discoveredAt": "2026-12-18T23:07:00.669Z",
-      "category": "paper",
-      "score": 81,
-      "selected": true,
-      "reason": "报告了智能体自主决策比例及人类监督失效的具体数据，揭示当前人机协作中的透明度盲区。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/r9o8qwgxm3ysugfqlree4se0z"
-      }
-    },
-    {
-      "id": "qku0b0dwzjvvxghxo6za9jt51",
-      "title": "Google 发布论文指出欧盟搜索数据匿名化机制存在隐私风险",
-      "originalTitle": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-      "summary": "Google Research 基于欧盟《数字市场法案》（DMA）规定的匿名化数据发布研究，发现现有匿名措施在 AI 辅助下易被攻击者利用以重识别用户。研究显示，91.8% 的搜索事件按原样共享查询文本，且 30 天内超过 28 亿条含个人信息的独立查询被共享，其中 60% 的子群体可精确定位至单人。",
-      "source": {
-        "name": "Google Research"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/qku0b0dwzjvvxghxo6za9jt51",
-        "original": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"
-      },
-      "publishedAt": "2026-12-18T22:05:00.000Z",
-      "discoveredAt": "2026-12-18T22:55:06.457Z",
-      "category": "paper",
-      "score": 69,
-      "selected": true,
-      "reason": "基于欧盟DMA匿名化数据实测，量化了AI辅助下重识别搜索用户的风险，为隐私标准设计提供实证警示。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/qku0b0dwzjvvxghxo6za9jt51"
-      }
-    },
-    {
-      "id": "dix4if41gube5i9pklu1bfj0i",
-      "title": "OpenAI 与 Etched 合作展示模型自动优化 Etched 硬件推理内核",
-      "originalTitle": "From better models to faster inference with Etched",
-      "summary": "OpenAI 与 Etched 合作，展示其模型为训练数据中没有的 Etched 架构自动开发并优化推理软件：给定编程模型与架构文档，模型在 28 小时内做出数值准确的 Kimi-K3 Gated MLA 内核并优化到 97% of roofline，余弦相似度 >0.999。",
-      "source": {
-        "name": "OpenAI News"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/dix4if41gube5i9pklu1bfj0i",
-        "original": "https://openai.com/index/faster-inference-with-etched"
-      },
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "discoveredAt": "2026-12-18T22:50:01.282Z",
-      "category": "paper",
-      "score": 62,
-      "selected": true,
-      "reason": "原文给出roofline与余弦相似度等口径，读者可据此评估模型在陌生硬件上做内核优化的实际水平。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/dix4if41gube5i9pklu1bfj0i"
-      }
-    },
-    {
-      "id": "be8e53pecnkfgprcw35gnun9i",
-      "title": "Google DeepMind 发布 Gemini Helium，主打速度与效率",
-      "originalTitle": "刚刚，Gemini Helium来了！",
-      "summary": "Google DeepMind 发布新模型 Gemini Helium，定位为面向编程、推理与复杂工作流的速度与效率模型，API 定价与上一代 Hydrogen 一致，为每百万输入 token 1.50 美元、每百万输出 token 7.50 美元，上下文窗口 100 万 token。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/be8e53pecnkfgprcw35gnun9i",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081547&idx=2&sn=dcbf8b41e2455bd9eef8696b0701f36a&chksm=854172de2dd671ce6b81cdc2855f428aca1a048286fbcf5374a1a32e73208716dcffcfb13a7c&xtrack=1"
-      },
-      "publishedAt": "2026-12-18T22:47:00.000Z",
-      "discoveredAt": "2026-12-18T23:20:01.175Z",
-      "category": "ai-models",
-      "score": 86,
-      "selected": true,
-      "reason": "原文给出了 Helium 与 Hydrogen 在定价、编码和长上下文基准上的逐项对比，可据此判断这代模型在延迟与成本间的取舍。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/be8e53pecnkfgprcw35gnun9i"
-      }
-    },
-    {
       "id": "vbxmvzxiieulh82gpxwnuy6gv",
       "title": "MCP 与 Function Calling 协作机制及多语言接口实现指南",
       "originalTitle": "MCP 与 Function Calling",
@@ -1637,5 +1545,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-21T22:45:16.457Z"
+  "syncedAt": "2026-12-21T23:30:16.369Z"
 }
