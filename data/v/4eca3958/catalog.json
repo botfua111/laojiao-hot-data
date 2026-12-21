@@ -6,6 +6,34 @@
     "count": 7,
     "items": [
       {
+        "date": "2026-12-21",
+        "generatedAt": "2026-12-21T00:00:00.171Z",
+        "leadTitle": "Magnitude v0.3.43 本地推理架构与性能实测",
+        "leadParagraph": "博主实测 Magnitude v0.3.43 的 Windows CLI 包与源码，分析其 GPU、内存与 SSD 三层调度机制。官方数据显示，RTX 3090 搭配 64GB 内存运行 180B 模型解码速度为 79 tok/s，RTX 5090 运行 552B 模型可达 31 tok/s。",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/daily/2026-12-21"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/daily/2026-12-21"
+        },
+        "file": "data/reports/daily/2026-12-21.json"
+      },
+      {
+        "date": "2026-12-20",
+        "generatedAt": "2026-12-20T00:00:00.224Z",
+        "leadTitle": "Anthropic 开源 AI 编程语言 Rattle：编译快 10 倍且具备数学级验证",
+        "leadParagraph": "Anthropic 开源了名为 Rattle 的编程语言，该语言声称编译速度比 Rust 快 10 倍，从修改代码到生成二进制仅需 100 毫秒。Rattle 支持在 x86 字节码层面进行数学级完全验证，并已被用于运行《毁灭战士》，目前已开放在 GitHub 仓库中。",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/daily/2026-12-20"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/daily/2026-12-20"
+        },
+        "file": "data/reports/daily/2026-12-20.json"
+      },
+      {
         "date": "2026-12-19",
         "generatedAt": "2026-12-19T00:00:00.238Z",
         "leadTitle": "GPT-Live-1.2 向 ChatGPT 和 OpenAI API 带来全双工视频",
@@ -74,43 +102,30 @@
           "url": "http://localhost:3000/daily/2026-12-15"
         },
         "file": "data/reports/daily/2026-12-15.json"
-      },
-      {
-        "date": "2026-12-14",
-        "generatedAt": "2026-12-14T00:00:30.416Z",
-        "leadTitle": "AIR Research Lab 披露针对 AI 智能体配置的 AI Hulud 恶意活动",
-        "leadParagraph": "AIR Research Lab 发现名为 AI Hulud 的在野恶意活动，攻击者用窃取的 GitHub token 向受害者已拥有的仓库植入 Claude、Gemini、Cursor 等智能体配置文件，打开文件夹即运行约 7 MB 的凭证窃取器；12 月 7 日夜间 44 分钟内 345 个仓库被植入，至 12 月 10 日已有 400 多个仓库、约 50 个账号受影响。",
-        "links": {
-          "laojiao-hot": "http://localhost:3000/daily/2026-12-14"
-        },
-        "attribution": {
-          "name": "老角Hot",
-          "url": "http://localhost:3000/daily/2026-12-14"
-        },
-        "file": "data/reports/daily/2026-12-14.json"
-      },
-      {
-        "date": "2026-12-13",
-        "generatedAt": "2026-12-13T00:00:12.114Z",
-        "leadTitle": "GPT-6.3 Astra 在 GitHub Copilot 正式可用",
-        "leadParagraph": "OpenAI 的 GPT-6.3 Astra 模型现已在 GitHub Copilot 正式可用，面向智能体编码、长时任务和终端工作。早期测试中，它在终端任务上表现与 GPT-6.2 Astra 持平或更好，同时消耗的 token 和步骤显著更少；在代码审查中捕获的真实问题数量接近 GPT-6.1 Sol 的两倍。",
-        "links": {
-          "laojiao-hot": "http://localhost:3000/daily/2026-12-13"
-        },
-        "attribution": {
-          "name": "老角Hot",
-          "url": "http://localhost:3000/daily/2026-12-13"
-        },
-        "file": "data/reports/daily/2026-12-13.json"
       }
     ],
-    "syncedAt": "2026-12-19T06:44:52.588Z"
+    "syncedAt": "2026-12-21T00:10:06.464Z"
   },
   "weekly": {
     "schemaVersion": 1,
     "kind": "weekly",
-    "count": 2,
+    "count": 3,
     "items": [
+      {
+        "week": "2026-W51",
+        "periodStart": "2026-12-14",
+        "periodEnd": "2026-12-20",
+        "generatedAt": "2026-12-21T02:00:14.536Z",
+        "headline": "Mistral 联手英伟达发布 Mistral 5 Nano 与 Mistral 5 Flash 两款开放权重模型",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/weekly/2026-W51"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/weekly/2026-W51"
+        },
+        "file": "data/reports/weekly/2026-W51.json"
+      },
       {
         "week": "2026-W50",
         "periodStart": "2026-12-07",
@@ -142,7 +157,7 @@
         "file": "data/reports/weekly/2026-W49.json"
       }
     ],
-    "syncedAt": "2026-12-19T06:44:52.596Z"
+    "syncedAt": "2026-12-21T02:20:06.487Z"
   },
   "monthly": {
     "schemaVersion": 1,
@@ -151,5 +166,5 @@
     "items": [],
     "syncedAt": "2026-12-19T06:44:52.599Z"
   },
-  "syncedAt": "2026-12-19T14:05:43.189Z"
+  "syncedAt": "2026-12-21T02:20:06.497Z"
 }
