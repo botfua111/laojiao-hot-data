@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "8bbea7ff",
-  "updatedAt": "2026-12-21T20:30:06.430Z",
+  "version": "012867c8",
+  "updatedAt": "2026-12-21T20:30:16.354Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T20:15:06.484Z",
-      "hash": "12215c5a",
-      "file": "data/v/12215c5a/hot.json",
+      "syncedAt": "2026-12-21T20:30:16.354Z",
+      "hash": "5410779c",
+      "file": "data/v/5410779c/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,18 +27,18 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=3&sn=bc5abf9093a0c25a9940330c7b2814e8&chksm=856b26152b5a00645d855775ed262b7285895fb4c3635b165f98f39683684178833c4169178e&xtrack=1",
               "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
             },
-            "sourceCount": 9,
+            "sourceCount": 10,
             "signalCount": 0,
-            "participantCount": 9,
+            "participantCount": 10,
             "sourceNames": [
               "9to5Mac",
               "CNBC Technology",
               "TechCrunch · AI",
+              "The New Stack",
               "The Verge · AI",
               "Hacker News AI",
               "蓝点网",
-              "新智元",
-              "机器之心"
+              "新智元"
             ],
             "latestAt": "2026-12-21T19:43:59.000Z"
           },
@@ -252,7 +252,7 @@
             "latestAt": "2026-12-21T05:40:13.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T20:15:06.484Z"
+        "syncedAt": "2026-12-21T20:30:16.354Z"
       }
     },
     "selected": {
@@ -310,14 +310,14 @@
     }
   },
   "retained": [
-    "data/v/12215c5a/hot.json",
+    "data/v/5410779c/hot.json",
     "data/v/3a0d81c8/selected.json",
     "data/v/4eca3958/catalog.json",
     "data/v/e676d481/freeModels.json",
+    "data/v/12215c5a/hot.json",
     "data/v/fe03a053/selected.json",
     "data/v/023d1a97/selected.json",
     "data/v/11eb1734/hot.json",
-    "data/v/71006da0/hot.json",
     "data/v/490a8a75/freeModels.json",
     "data/v/adcfe581/catalog.json",
     "data/v/4c06508b/catalog.json"

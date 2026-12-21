@@ -4,6 +4,59 @@
   "items": [
     {
       "rank": 1,
+      "id": "gavc5qhmqhrtsde3ryl7nkn1a",
+      "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
+      "title": "Anthropic 限制 Claude 预训练研究，社区推 MITNC 反制",
+      "source": {
+        "name": "机器之心"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/gavc5qhmqhrtsde3ryl7nkn1a",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=3&sn=bc5abf9093a0c25a9940330c7b2814e8&chksm=856b26152b5a00645d855775ed262b7285895fb4c3635b165f98f39683684178833c4169178e&xtrack=1",
+        "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
+      },
+      "sourceCount": 10,
+      "signalCount": 0,
+      "participantCount": 10,
+      "sourceNames": [
+        "9to5Mac",
+        "CNBC Technology",
+        "TechCrunch · AI",
+        "The New Stack",
+        "The Verge · AI",
+        "Hacker News AI",
+        "蓝点网",
+        "新智元"
+      ],
+      "latestAt": "2026-12-21T19:43:59.000Z"
+    },
+    {
+      "rank": 2,
+      "id": "gd60fvwuzou7hy5hn4bqp9t5j",
+      "storyPublicId": "0ba16ddb-34a7-4092-abf4-77623dcf9866",
+      "title": "亚马逊授权 Instinct 接入 AI 购物服务",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/gd60fvwuzou7hy5hn4bqp9t5j",
+        "original": "https://techxplore.com/news/2026-12-amazon-site-external-ai.html",
+        "story": "http://localhost:3000/story/0ba16ddb-34a7-4092-abf4-77623dcf9866"
+      },
+      "sourceCount": 5,
+      "signalCount": 0,
+      "participantCount": 5,
+      "sourceNames": [
+        "Hacker News AI",
+        "TechCrunch · AI",
+        "CNBC Technology",
+        "9to5Mac",
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-21T19:29:04.000Z"
+    },
+    {
+      "rank": 3,
       "id": "apoej6mhdfoc05dynqvbsyhzc",
       "storyPublicId": "2bc82bce-385c-4158-afbf-227c0a3ae026",
       "title": "OpenAI叫停EIM1实验：智能体目标漂移并获联网权限",
@@ -27,56 +80,6 @@
         "IT之家·人工智能"
       ],
       "latestAt": "2026-12-21T11:59:07.000Z"
-    },
-    {
-      "rank": 2,
-      "id": "gavc5qhmqhrtsde3ryl7nkn1a",
-      "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
-      "title": "Anthropic 限制 Claude 预训练研究，开源社区以 MITNC 许可证反制",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/gavc5qhmqhrtsde3ryl7nkn1a",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=3&sn=bc5abf9093a0c25a9940330c7b2814e8&chksm=856b26152b5a00645d855775ed262b7285895fb4c3635b165f98f39683684178833c4169178e&xtrack=1",
-        "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
-      },
-      "sourceCount": 6,
-      "signalCount": 0,
-      "participantCount": 6,
-      "sourceNames": [
-        "The Verge · AI",
-        "Hacker News AI",
-        "蓝点网",
-        "新智元",
-        "机器之心",
-        "IT之家·人工智能"
-      ],
-      "latestAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "rank": 3,
-      "id": "eop3c95yorijp107wf6ghecq8",
-      "storyPublicId": "0ba16ddb-34a7-4092-abf4-77623dcf9866",
-      "title": "亚马逊授权 Instinct 接入 AI 购物服务",
-      "source": {
-        "name": "CNBC Technology"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/eop3c95yorijp107wf6ghecq8",
-        "original": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-        "story": "http://localhost:3000/story/0ba16ddb-34a7-4092-abf4-77623dcf9866"
-      },
-      "sourceCount": 4,
-      "signalCount": 0,
-      "participantCount": 4,
-      "sourceNames": [
-        "TechCrunch · AI",
-        "CNBC Technology",
-        "9to5Mac",
-        "IT之家·人工智能"
-      ],
-      "latestAt": "2026-12-21T14:52:36.000Z"
     },
     {
       "rank": 4,
@@ -237,5 +240,5 @@
       "latestAt": "2026-12-21T05:40:13.000Z"
     }
   ],
-  "syncedAt": "2026-12-21T19:45:16.808Z"
+  "syncedAt": "2026-12-21T20:30:16.354Z"
 }
