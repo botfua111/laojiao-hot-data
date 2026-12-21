@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "31b94fe8",
-  "updatedAt": "2026-12-21T22:21:58.092Z",
+  "version": "d288a58b",
+  "updatedAt": "2026-12-21T22:30:06.416Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T22:15:06.454Z",
-      "hash": "0e4c9ce4",
-      "file": "data/v/0e4c9ce4/hot.json",
+      "syncedAt": "2026-12-21T22:30:06.416Z",
+      "hash": "e47d0b3b",
+      "file": "data/v/e47d0b3b/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -166,6 +166,28 @@
           },
           {
             "rank": 7,
+            "id": "s0okl0547x8ps6oblzlvkr0wn",
+            "storyPublicId": "a7033aa7-fc2c-4b0c-90a3-a2bb90cede64",
+            "title": "Anthropic发布Claude 3D Builds及Opus/Sonnet 5.6",
+            "source": {
+              "name": "The New Stack"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/s0okl0547x8ps6oblzlvkr0wn",
+              "original": "https://thenewstack.io/claude-3d-builds-cad/",
+              "story": "http://localhost:3000/story/a7033aa7-fc2c-4b0c-90a3-a2bb90cede64"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "GitHub Changelog",
+              "The New Stack"
+            ],
+            "latestAt": "2026-12-21T22:00:36.000Z"
+          },
+          {
+            "rank": 8,
             "id": "jd7xtj2mddfjxncwuyd84k4kh",
             "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
             "title": "Meta 推出 Muse Network 与 Shared Spaces",
@@ -187,7 +209,7 @@
             "latestAt": "2026-12-21T20:27:18.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "onjh0qsbxp4s5hui6ow68q2vy",
             "storyPublicId": "f191b40e-f146-4c2e-b905-62c87483a962",
             "title": "Chalamet在SNL呼吁为AI设置护栏",
@@ -210,7 +232,7 @@
             "latestAt": "2026-12-21T17:46:05.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "ixhtytk5rbb8e4px09dxbvnir",
             "storyPublicId": "ee95c005-4fa0-42a1-80f6-253795e84c40",
             "title": "OpenAI发布模型GPT-Ada并公布芯片设计内部成果",
@@ -230,31 +252,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-21T16:55:33.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "dj3l8r1wh95ycvexct37wrcer",
-            "storyPublicId": "41e8af29-6904-4e8b-881e-da27fe2a1caf",
-            "title": "AIVA ME7开启盲订，预售价25万-35万元",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/dj3l8r1wh95ycvexct37wrcer",
-              "original": "https://www.ithome.com/1/042/445.htm",
-              "story": "http://localhost:3000/story/41e8af29-6904-4e8b-881e-da27fe2a1caf"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "车东西"
-            ],
-            "latestAt": "2026-12-21T13:42:50.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T22:15:06.454Z"
+        "syncedAt": "2026-12-21T22:30:06.416Z"
       }
     },
     "selected": {
@@ -312,14 +312,14 @@
     }
   },
   "retained": [
-    "data/v/0e4c9ce4/hot.json",
+    "data/v/e47d0b3b/hot.json",
     "data/v/84f40dfb/selected.json",
     "data/v/4eca3958/catalog.json",
     "data/v/93bd72f5/freeModels.json",
+    "data/v/0e4c9ce4/hot.json",
     "data/v/e676d481/freeModels.json",
     "data/v/43db2071/selected.json",
     "data/v/bf65f85a/hot.json",
-    "data/v/599701c5/hot.json",
     "data/v/0a9ec121/selected.json",
     "data/v/490a8a75/freeModels.json",
     "data/v/adcfe581/catalog.json",
