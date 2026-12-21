@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "cb31b204",
-  "updatedAt": "2026-12-21T00:45:16.453Z",
+  "version": "d338870a",
+  "updatedAt": "2026-12-21T01:00:06.428Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T00:45:06.398Z",
-      "hash": "02175371",
-      "file": "data/v/02175371/hot.json",
+      "syncedAt": "2026-12-21T01:00:06.428Z",
+      "hash": "077a942f",
+      "file": "data/v/077a942f/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -18,7 +18,7 @@
             "rank": 1,
             "id": "gavc5qhmqhrtsde3ryl7nkn1a",
             "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
-            "title": "Anthropic 限制 Claude 预训练研究，引发反弹与 MITNC 反制",
+            "title": "Anthropic 屏蔽 Claude 预训练研究引开源社区反制",
             "source": {
               "name": "微信公众号 L2"
             },
@@ -242,7 +242,7 @@
             "latestAt": "2026-12-20T10:26:03.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T00:45:06.398Z"
+        "syncedAt": "2026-12-21T01:00:06.428Z"
       }
     },
     "selected": {
@@ -282,13 +282,13 @@
     }
   },
   "retained": [
-    "data/v/02175371/hot.json",
+    "data/v/077a942f/hot.json",
     "data/v/a4813d08/selected.json",
     "data/v/adcfe581/catalog.json",
+    "data/v/02175371/hot.json",
     "data/v/5bb517d4/selected.json",
     "data/v/a0053209/hot.json",
     "data/v/c375b3dc/selected.json",
-    "data/v/a88287ef/hot.json",
     "data/v/4c06508b/catalog.json",
     "data/v/c8daf0e7/catalog.json"
   ]
