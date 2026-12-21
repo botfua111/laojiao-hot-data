@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 63,
+  "count": 66,
   "items": [
+    {
+      "id": "zd39wa32u8pn90gplomfwyhxq",
+      "title": "MiniMax 发布 Chip-First-Exam 模拟电路设计基准与 arXiv 论文",
+      "originalTitle": "Chip-First-Exam",
+      "summary": "MiniMax 在 GitHub 开源 Chip-First-Exam 基准系列的首季 Analog 2608，并发布配套 arXiv 论文。",
+      "source": {
+        "name": "MiniMax GitHub"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/zd39wa32u8pn90gplomfwyhxq",
+        "original": "https://github.com/MiniMax-AI/Chip-First-Exam"
+      },
+      "publishedAt": "2026-12-21T11:27:33.000Z",
+      "discoveredAt": "2026-12-21T15:34:01.323Z",
+      "category": "paper",
+      "score": 85,
+      "selected": true,
+      "reason": "原文给出了 50 个晶体管级电路设计任务的完整基准协议和 33 个模型配置的 4950 次隔离运行结果，读者可以据此对比前沿 Agent 在真实 EDA signoff 下的工程上限。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/zd39wa32u8pn90gplomfwyhxq"
+      }
+    },
+    {
+      "id": "nnmgfyfimrgdiyejtwm65d4u2",
+      "title": "普通博主用 Claude 智能体一天内挖出 Milton、Chaucer、Rembrandt 等多份档案",
+      "originalTitle": "I, a Regular Dude, Just Used AI to Make Multiple Literary Discoveries",
+      "summary": "一位博客作者用 Claude 智能体配合手写识别软件和档案照片，在约 14 小时内从英国皇家法庭与阿姆斯特丹公证处档案中找出十余份学者此前未注意的文件，涉及 Spenser、Milton、Rembrandt 和 Chaucer。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/nnmgfyfimrgdiyejtwm65d4u2",
+        "original": "https://www.gettheleverage.com/p/i-a-regular-dude-just-used-ai-to"
+      },
+      "publishedAt": "2026-12-21T15:09:51.000Z",
+      "discoveredAt": "2026-12-21T15:19:03.257Z",
+      "category": "tip",
+      "score": 92,
+      "selected": true,
+      "reason": "作者用 Claude 智能体在一天内翻出多份文学史料，也把专家判断为何仍是瓶颈讲得很具体。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/nnmgfyfimrgdiyejtwm65d4u2"
+      }
+    },
+    {
+      "id": "umavka2sh427ndg77tp7ens3x",
+      "title": "Antitype 发布苹果芯片上的实时 AI 数字克隆工具",
+      "originalTitle": "Show HN: Video-call an AI clone of yourself while it uses your computer",
+      "summary": "作者开源 Antitype，一款在 Apple Silicon 上运行实时 AI 数字克隆的工具。它集成 Qwen3-TTS 本地语音克隆、claude-sonnet-5-5 交互大脑、macOS 桌面控制以及 LiveKit 实时通信，支持视频通话和桌面交互。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/umavka2sh427ndg77tp7ens3x",
+        "original": "https://github.com/dominikbraun/antitype"
+      },
+      "publishedAt": "2026-12-21T14:38:14.000Z",
+      "discoveredAt": "2026-12-21T15:03:03.730Z",
+      "category": "tip",
+      "score": 81,
+      "selected": true,
+      "reason": "作者开源了该实时克隆工具，读者可获取架构细节并在 Apple Silicon 设备上复现本地语音与桌面控制流。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/umavka2sh427ndg77tp7ens3x"
+      }
+    },
     {
       "id": "ebsu6815tgeozewbyp6qa2alb",
       "title": "OpenAI 与 Anthropic 被曝拟出售未公开前沿 AI 模型访问权限，部分交易达数亿美元",
@@ -1453,5 +1522,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-21T14:15:16.528Z"
+  "syncedAt": "2026-12-21T15:45:10.434Z"
 }
