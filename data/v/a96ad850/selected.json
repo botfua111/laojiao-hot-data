@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 64,
+  "count": 66,
   "items": [
+    {
+      "id": "zzho7e7uihuryh8u6vudcenjn",
+      "title": "GitHub 公开员工日常使用的 Copilot skills，并演示如何搭建一个",
+      "originalTitle": "These are the Copilot skills GitHub employees use every day",
+      "summary": "GitHub 官方博客介绍了员工日常使用的 Copilot skills，并以 sort-docs 为例演示从零写一个技能。技能是一个包含 SKILL.md 的文件夹，放在 .github/skills/ 下随仓库共享，个人使用可放到 ~/.copilot/skills/。",
+      "source": {
+        "name": "GitHub Blog · AI & ML"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/zzho7e7uihuryh8u6vudcenjn",
+        "original": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
+      },
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "discoveredAt": "2026-12-21T16:12:01.049Z",
+      "category": "tip",
+      "score": 74,
+      "selected": true,
+      "reason": "文章给出可直接照做的 Copilot skill 搭建步骤，并用 GitHub 内部四个工作流说明技能如何接管重复性准备工作。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/zzho7e7uihuryh8u6vudcenjn"
+      }
+    },
+    {
+      "id": "zd39wa32u8pn90gplomfwyhxq",
+      "title": "MiniMax 发布 Chip-First-Exam 模拟电路设计基准与 arXiv 论文",
+      "originalTitle": "Chip-First-Exam",
+      "summary": "MiniMax 在 GitHub 开源 Chip-First-Exam 基准系列的首季 Analog 2608，并发布配套 arXiv 论文。",
+      "source": {
+        "name": "MiniMax GitHub"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/zd39wa32u8pn90gplomfwyhxq",
+        "original": "https://github.com/MiniMax-AI/Chip-First-Exam"
+      },
+      "publishedAt": "2026-12-21T11:27:33.000Z",
+      "discoveredAt": "2026-12-21T15:34:01.323Z",
+      "category": "paper",
+      "score": 85,
+      "selected": true,
+      "reason": "原文给出了 50 个晶体管级电路设计任务的完整基准协议和 33 个模型配置的 4950 次隔离运行结果，读者可以据此对比前沿 Agent 在真实 EDA signoff 下的工程上限。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/zd39wa32u8pn90gplomfwyhxq"
+      }
+    },
+    {
+      "id": "nnmgfyfimrgdiyejtwm65d4u2",
+      "title": "普通博主用 Claude 智能体一天内挖出 Milton、Chaucer、Rembrandt 等多份档案",
+      "originalTitle": "I, a Regular Dude, Just Used AI to Make Multiple Literary Discoveries",
+      "summary": "一位博客作者用 Claude 智能体配合手写识别软件和档案照片，在约 14 小时内从英国皇家法庭与阿姆斯特丹公证处档案中找出十余份学者此前未注意的文件，涉及 Spenser、Milton、Rembrandt 和 Chaucer。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/nnmgfyfimrgdiyejtwm65d4u2",
+        "original": "https://www.gettheleverage.com/p/i-a-regular-dude-just-used-ai-to"
+      },
+      "publishedAt": "2026-12-21T15:09:51.000Z",
+      "discoveredAt": "2026-12-21T15:19:03.257Z",
+      "category": "tip",
+      "score": 92,
+      "selected": true,
+      "reason": "作者用 Claude 智能体在一天内翻出多份文学史料，也把专家判断为何仍是瓶颈讲得很具体。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/nnmgfyfimrgdiyejtwm65d4u2"
+      }
+    },
     {
       "id": "umavka2sh427ndg77tp7ens3x",
       "title": "Antitype 发布苹果芯片上的实时 AI 数字克隆工具",
@@ -1430,29 +1499,6 @@
       }
     },
     {
-      "id": "y19po1xgngotav29grr56fxep",
-      "title": "GPT-Live-1.2 向 ChatGPT 和 OpenAI API 带来全双工视频",
-      "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "OpenAI 的 GPT-Live-1.2 把全双工视频能力带入 ChatGPT 和 OpenAI API，用户可边说边听让模型看到分享的内容。模型能在此基础上实时回应。",
-      "source": {
-        "name": "OpenAI News"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/y19po1xgngotav29grr56fxep",
-        "original": "https://openai.com/index/introducing-gpt-live-1-2"
-      },
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "discoveredAt": "2026-12-18T16:14:00.890Z",
-      "category": "ai-models",
-      "score": 78,
-      "selected": true,
-      "reason": "这项更新将全双工视频能力带入 ChatGPT 和 OpenAI API，使用者可边说边听让模型看到分享的内容并获得实时回应，为实时多模态交互提供具体入口。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/y19po1xgngotav29grr56fxep"
-      }
-    },
-    {
       "id": "vbxmvzxiieulh82gpxwnuy6gv",
       "title": "MCP 与 Function Calling 协作机制及多语言接口实现指南",
       "originalTitle": "MCP 与 Function Calling",
@@ -1476,5 +1522,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-21T15:15:06.639Z"
+  "syncedAt": "2026-12-21T16:15:16.386Z"
 }
