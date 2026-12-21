@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "8c9cbe14",
-  "updatedAt": "2026-12-21T20:00:14.350Z",
+  "version": "260c3574",
+  "updatedAt": "2026-12-21T20:15:06.484Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T20:00:06.339Z",
-      "hash": "11eb1734",
-      "file": "data/v/11eb1734/hot.json",
+      "syncedAt": "2026-12-21T20:15:06.484Z",
+      "hash": "12215c5a",
+      "file": "data/v/12215c5a/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -18,7 +18,7 @@
             "rank": 1,
             "id": "gavc5qhmqhrtsde3ryl7nkn1a",
             "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
-            "title": "Anthropic 限制预训练研究，社区以 MITNC 反制",
+            "title": "Anthropic 限制 Claude 预训练研究，社区推 MITNC 反制",
             "source": {
               "name": "机器之心"
             },
@@ -27,18 +27,18 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=3&sn=bc5abf9093a0c25a9940330c7b2814e8&chksm=856b26152b5a00645d855775ed262b7285895fb4c3635b165f98f39683684178833c4169178e&xtrack=1",
               "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
             },
-            "sourceCount": 8,
+            "sourceCount": 9,
             "signalCount": 0,
-            "participantCount": 8,
+            "participantCount": 9,
             "sourceNames": [
               "9to5Mac",
+              "CNBC Technology",
               "TechCrunch · AI",
               "The Verge · AI",
               "Hacker News AI",
               "蓝点网",
               "新智元",
-              "机器之心",
-              "IT之家·人工智能"
+              "机器之心"
             ],
             "latestAt": "2026-12-21T19:43:59.000Z"
           },
@@ -252,7 +252,7 @@
             "latestAt": "2026-12-21T05:40:13.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T20:00:06.339Z"
+        "syncedAt": "2026-12-21T20:15:06.484Z"
       }
     },
     "selected": {
@@ -310,13 +310,13 @@
     }
   },
   "retained": [
-    "data/v/11eb1734/hot.json",
+    "data/v/12215c5a/hot.json",
     "data/v/023d1a97/selected.json",
     "data/v/4eca3958/catalog.json",
     "data/v/e676d481/freeModels.json",
+    "data/v/11eb1734/hot.json",
     "data/v/c8652717/selected.json",
     "data/v/71006da0/hot.json",
-    "data/v/1ee32d30/hot.json",
     "data/v/27680a35/selected.json",
     "data/v/490a8a75/freeModels.json",
     "data/v/adcfe581/catalog.json",
