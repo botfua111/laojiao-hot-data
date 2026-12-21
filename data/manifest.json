@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "22e7095a",
-  "updatedAt": "2026-12-21T10:15:16.421Z",
+  "version": "f50d73b0",
+  "updatedAt": "2026-12-21T10:30:10.413Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T10:15:06.504Z",
-      "hash": "2428c120",
-      "file": "data/v/2428c120/hot.json",
+      "syncedAt": "2026-12-21T10:30:10.413Z",
+      "hash": "f5addfd2",
+      "file": "data/v/f5addfd2/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -67,7 +67,7 @@
             "rank": 3,
             "id": "finlemqwoyd0g7jt3r8gy77o2",
             "storyPublicId": "0e2e714d-b706-49ce-9a40-640baf83fab5",
-            "title": "腾讯混元开放 Hy4.1 flash 公测",
+            "title": "腾讯混元开放 Hy4.1 flash 轻量模型公测申请",
             "source": {
               "name": "腾讯混元"
             },
@@ -243,7 +243,7 @@
             "latestAt": "2026-12-20T17:26:34.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T10:15:06.504Z"
+        "syncedAt": "2026-12-21T10:30:10.413Z"
       }
     },
     "selected": {
@@ -297,13 +297,13 @@
     }
   },
   "retained": [
-    "data/v/2428c120/hot.json",
+    "data/v/f5addfd2/hot.json",
     "data/v/a060bcaa/selected.json",
     "data/v/4eca3958/catalog.json",
     "data/v/490a8a75/freeModels.json",
+    "data/v/2428c120/hot.json",
     "data/v/6d8ababe/selected.json",
     "data/v/0fdefdb4/hot.json",
-    "data/v/5556aa68/hot.json",
     "data/v/cdaa0511/selected.json",
     "data/v/adcfe581/catalog.json",
     "data/v/4c06508b/catalog.json"
