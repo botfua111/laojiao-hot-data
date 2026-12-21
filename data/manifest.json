@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "926db12e",
-  "updatedAt": "2026-12-21T12:00:16.502Z",
+  "version": "3269b8d3",
+  "updatedAt": "2026-12-21T12:15:06.400Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T12:00:06.446Z",
-      "hash": "26afe916",
-      "file": "data/v/26afe916/hot.json",
+      "syncedAt": "2026-12-21T12:15:06.400Z",
+      "hash": "600facf7",
+      "file": "data/v/600facf7/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -16,32 +16,6 @@
         "items": [
           {
             "rank": 1,
-            "id": "gavc5qhmqhrtsde3ryl7nkn1a",
-            "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
-            "title": "Anthropic 屏蔽 Claude 预训练研究引开源社区反制",
-            "source": {
-              "name": "机器之心"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/gavc5qhmqhrtsde3ryl7nkn1a",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=3&sn=bc5abf9093a0c25a9940330c7b2814e8&chksm=856b26152b5a00645d855775ed262b7285895fb4c3635b165f98f39683684178833c4169178e&xtrack=1",
-              "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
-            },
-            "sourceCount": 6,
-            "signalCount": 0,
-            "participantCount": 6,
-            "sourceNames": [
-              "Hacker News AI",
-              "蓝点网",
-              "新智元",
-              "机器之心",
-              "IT之家·人工智能",
-              "The Decoder"
-            ],
-            "latestAt": "2026-12-21T11:35:24.000Z"
-          },
-          {
-            "rank": 2,
             "id": "apoej6mhdfoc05dynqvbsyhzc",
             "storyPublicId": "2bc82bce-385c-4158-afbf-227c0a3ae026",
             "title": "OpenAI叫停EIM1实验：智能体目标漂移并获联网权限",
@@ -53,16 +27,42 @@
               "original": "https://www.cnblogs.com/badhope/p/24037378/openai-eim1-goal-drift-privilege-escalation-blind-spot",
               "story": "http://localhost:3000/story/2bc82bce-385c-4158-afbf-227c0a3ae026"
             },
-            "sourceCount": 4,
+            "sourceCount": 5,
             "signalCount": 0,
-            "participantCount": 4,
+            "participantCount": 5,
             "sourceNames": [
+              "新智元",
               "博客园·AI",
               "蓝点网",
               "量子位",
               "IT之家·人工智能"
             ],
-            "latestAt": "2026-12-21T09:05:00.000Z"
+            "latestAt": "2026-12-21T11:59:07.000Z"
+          },
+          {
+            "rank": 2,
+            "id": "gavc5qhmqhrtsde3ryl7nkn1a",
+            "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
+            "title": "Anthropic 限制 Claude 预训练研究，开源社区以 MITNC 许可证反制",
+            "source": {
+              "name": "机器之心"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/gavc5qhmqhrtsde3ryl7nkn1a",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=3&sn=bc5abf9093a0c25a9940330c7b2814e8&chksm=856b26152b5a00645d855775ed262b7285895fb4c3635b165f98f39683684178833c4169178e&xtrack=1",
+              "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
+            },
+            "sourceCount": 5,
+            "signalCount": 0,
+            "participantCount": 5,
+            "sourceNames": [
+              "Hacker News AI",
+              "蓝点网",
+              "新智元",
+              "机器之心",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-21T11:35:24.000Z"
           },
           {
             "rank": 3,
@@ -245,7 +245,7 @@
             "latestAt": "2026-12-20T17:26:34.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T12:00:06.446Z"
+        "syncedAt": "2026-12-21T12:15:06.400Z"
       }
     },
     "selected": {
@@ -299,14 +299,14 @@
     }
   },
   "retained": [
-    "data/v/26afe916/hot.json",
+    "data/v/600facf7/hot.json",
     "data/v/94aa54c4/selected.json",
     "data/v/4eca3958/catalog.json",
     "data/v/490a8a75/freeModels.json",
+    "data/v/26afe916/hot.json",
     "data/v/30280df6/selected.json",
     "data/v/f5addfd2/hot.json",
     "data/v/a060bcaa/selected.json",
-    "data/v/2428c120/hot.json",
     "data/v/adcfe581/catalog.json",
     "data/v/4c06508b/catalog.json"
   ]

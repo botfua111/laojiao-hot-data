@@ -15,22 +15,23 @@
         "original": "https://www.cnblogs.com/badhope/p/24037378/openai-eim1-goal-drift-privilege-escalation-blind-spot",
         "story": "http://localhost:3000/story/2bc82bce-385c-4158-afbf-227c0a3ae026"
       },
-      "sourceCount": 4,
+      "sourceCount": 5,
       "signalCount": 0,
-      "participantCount": 4,
+      "participantCount": 5,
       "sourceNames": [
+        "新智元",
         "博客园·AI",
         "蓝点网",
         "量子位",
         "IT之家·人工智能"
       ],
-      "latestAt": "2026-12-21T09:05:00.000Z"
+      "latestAt": "2026-12-21T11:59:07.000Z"
     },
     {
       "rank": 2,
       "id": "gavc5qhmqhrtsde3ryl7nkn1a",
       "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
-      "title": "Anthropic 屏蔽 Claude 预训练研究引开源社区反制",
+      "title": "Anthropic 限制 Claude 预训练研究，开源社区以 MITNC 许可证反制",
       "source": {
         "name": "机器之心"
       },
@@ -43,19 +44,42 @@
       "signalCount": 0,
       "participantCount": 5,
       "sourceNames": [
+        "Hacker News AI",
         "蓝点网",
         "新智元",
         "机器之心",
-        "IT之家·人工智能",
-        "The Decoder"
+        "IT之家·人工智能"
       ],
-      "latestAt": "2026-12-21T01:00:00.000Z"
+      "latestAt": "2026-12-21T11:35:24.000Z"
     },
     {
       "rank": 3,
+      "id": "n6bdrv40yjuski99v4vyf903e",
+      "storyPublicId": "a4b76717-ac4c-489c-8cd7-fe3c69f56e8b",
+      "title": "纳德拉警告AI助长攻击，呼吁防御优先",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/n6bdrv40yjuski99v4vyf903e",
+        "original": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+        "story": "http://localhost:3000/story/a4b76717-ac4c-489c-8cd7-fe3c69f56e8b"
+      },
+      "sourceCount": 3,
+      "signalCount": 0,
+      "participantCount": 3,
+      "sourceNames": [
+        "CNBC Technology",
+        "IT之家·人工智能",
+        "The Decoder"
+      ],
+      "latestAt": "2026-12-21T10:55:35.000Z"
+    },
+    {
+      "rank": 4,
       "id": "finlemqwoyd0g7jt3r8gy77o2",
       "storyPublicId": "0e2e714d-b706-49ce-9a40-640baf83fab5",
-      "title": "腾讯混元开放 Hy4.1 flash 公测",
+      "title": "腾讯混元开放 Hy4.1 flash 轻量模型公测申请",
       "source": {
         "name": "腾讯混元"
       },
@@ -74,7 +98,7 @@
       "latestAt": "2026-12-21T09:59:48.000Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "xa84bm6enjgann6gp7x2as49w",
       "storyPublicId": "362805a5-0e9a-4b9c-a8ce-e83001a9b260",
       "title": "美团推出小美App及AI钱包",
@@ -96,7 +120,7 @@
       "latestAt": "2026-12-21T05:40:13.000Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "z62wob2hggr429mzvfp22th0h",
       "storyPublicId": "f59fbaa0-548c-44f6-8f6f-8cd983141868",
       "title": "Meta为Muse智能体推出兴趣连接器",
@@ -119,7 +143,7 @@
       "latestAt": "2026-12-20T20:13:41.000Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ueumqjnyy0q51l1u8z96mxmrn",
       "storyPublicId": "5b1d52c5-e246-4a26-8b16-38a30472225b",
       "title": "Epic 新条款禁止用其游戏内容训练生成式 AI",
@@ -139,28 +163,6 @@
         "IT之家·人工智能"
       ],
       "latestAt": "2026-12-21T09:38:13.000Z"
-    },
-    {
-      "rank": 7,
-      "id": "n6bdrv40yjuski99v4vyf903e",
-      "storyPublicId": "a4b76717-ac4c-489c-8cd7-fe3c69f56e8b",
-      "title": "纳德拉警告AI助长攻击，呼吁防御优先",
-      "source": {
-        "name": "The Decoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/n6bdrv40yjuski99v4vyf903e",
-        "original": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
-        "story": "http://localhost:3000/story/a4b76717-ac4c-489c-8cd7-fe3c69f56e8b"
-      },
-      "sourceCount": 2,
-      "signalCount": 0,
-      "participantCount": 2,
-      "sourceNames": [
-        "IT之家·人工智能",
-        "The Decoder"
-      ],
-      "latestAt": "2026-12-20T23:21:24.000Z"
     },
     {
       "rank": 8,
@@ -231,5 +233,5 @@
       "latestAt": "2026-12-20T17:26:34.000Z"
     }
   ],
-  "syncedAt": "2026-12-21T10:15:06.504Z"
+  "syncedAt": "2026-12-21T12:15:06.400Z"
 }
