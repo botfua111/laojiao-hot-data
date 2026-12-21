@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 68,
+  "count": 67,
   "items": [
+    {
+      "id": "ug7s1gwln2osudeglqq3sr1ta",
+      "title": "Anthropic 限制 Claude 用于 AI 研究，开源社区以 MIT+NO CLAUDE 许可证反制",
+      "originalTitle": "Anthropic惹毛AI圈！网友：Claude究竟站在了多少人的肩膀上？",
+      "summary": "Anthropic 于 12 月 18 日宣布进一步限制用户使用 Claude 开展 AI 研究，下一代 Opus 将拦截涉及大语言模型预训练数据、分词器、模型架构、优化器和 Scaling 等方面的研究，且不区分模型规模。",
+      "source": {
+        "name": "微信公众号 L2"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ug7s1gwln2osudeglqq3sr1ta",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081788&idx=1&sn=4c2d6d9baa61bc1777ea9e10f601ca8e&chksm=85ddb12d3a0e1677513f0ed46533ab54d31be5ebed2ce314a8af3716315999c0f2ff0a1302e9&xtrack=1"
+      },
+      "publishedAt": "2026-12-20T22:46:00.000Z",
+      "discoveredAt": "2026-12-20T22:57:00.955Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "梳理了 Anthropic 限制研究用途引发的争议，以及开源社区用许可证反制的具体做法，可看清这场冲突的来龙去脉。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ug7s1gwln2osudeglqq3sr1ta"
+      }
+    },
     {
       "id": "hzp4diup95ixld4s466amitkl",
       "title": "OpenAI 面临贷款方缩短贷款期限和加强条款的要求",
@@ -1453,52 +1476,6 @@
       }
     },
     {
-      "id": "pvs09t4iehc7j8jpebkbpoljp",
-      "title": "详解 GitHub Copilot Day：Copilot Fusion 选模机制及常见问题解答",
-      "originalTitle": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "summary": "GitHub 官方总结 Copilot Day 直播内容并解答 12 个高频问题。Copilot Fusion 根据任务需求在单模型、级联或批评模式中路由，高算力档位可降低 58% 成本。OpenAI 工程师演示了在 VS Code 中使用 GPT-6.3 Astra 生成 3D 模型，开发者也展示了使用 Copilot CLI 进行实时编程的案例。",
-      "source": {
-        "name": "GitHub Blog · AI & ML"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/pvs09t4iehc7j8jpebkbpoljp",
-        "original": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
-      },
-      "publishedAt": "2026-12-17T23:34:10.000Z",
-      "discoveredAt": "2026-12-17T23:51:01.249Z",
-      "category": "ai-products",
-      "score": 82,
-      "selected": true,
-      "reason": "详细解释了 Copilot Fusion 路由机制及多种执行模式，并提供了本地模型配置和云沙箱等实用指南。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/pvs09t4iehc7j8jpebkbpoljp"
-      }
-    },
-    {
-      "id": "pdojz3gmr1zlswit8oajsx47p",
-      "title": "Lovable 支持在对话中创建原生移动应用并提交至 App Store 和 Google Play",
-      "originalTitle": "Create native mobile apps with Lovable",
-      "summary": "Lovable 推出原生移动应用创建功能，用户可在同一项目中用 Expo 和 React Native 生成 iPhone 与 Android 应用，并提交至 App Store 和 Google Play。",
-      "source": {
-        "name": "Lovable Blog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/pdojz3gmr1zlswit8oajsx47p",
-        "original": "https://lovable.dev/blog/native-mobile-apps-in-lovable"
-      },
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "discoveredAt": "2026-12-17T23:05:01.142Z",
-      "category": "ai-products",
-      "score": 73,
-      "selected": true,
-      "reason": "Lovable 把原生移动应用开发、商店提交和设备预览整合进同一项目，读者可据此了解非开发者如何完成上架流程。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/pdojz3gmr1zlswit8oajsx47p"
-      }
-    },
-    {
       "id": "uaow7tmwt7n0he1n3qvd8io42",
       "title": "Mistral 联手英伟达发布 Mistral 5 Nano 与 Mistral 5 Flash 两款开放权重模型",
       "originalTitle": "开放权重模型前五！Mistral联手英伟达连发两款新模型",
@@ -1568,5 +1545,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-20T22:30:10.404Z"
+  "syncedAt": "2026-12-21T00:00:16.383Z"
 }
