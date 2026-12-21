@@ -1,8 +1,123 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 67,
+  "count": 72,
   "items": [
+    {
+      "id": "rxdoqze5yihgusp8fmczz3vry",
+      "title": "极客之家实测开源 Codex 插件 lemo-animi：一句话生成多材质定格动画",
+      "originalTitle": "一句话拍出动画片，这个 Codex 插件直接封神",
+      "summary": "开源 Codex 插件 lemo-animi 支持通过一句话指令生成黏土、纸艺等八种材质的定格动画短片，不依赖视频生成模型，而是结合生图与代码逐帧渲染，并支持中文配音及帧级审片修改。",
+      "source": {
+        "name": "极客之家"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/rxdoqze5yihgusp8fmczz3vry",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzU2MTI4MjI0MQ==&mid=2247549283&idx=1&sn=b145016ba3186103fdd8934e3bd34d1f&chksm=fd70d2bdc9b5580eca13704303227ff7ce9055e5b493eb0050bb7348fab4830fd6e2dcfe4dc2&xtrack=1"
+      },
+      "publishedAt": "2026-12-21T09:29:43.000Z",
+      "discoveredAt": "2026-12-21T09:38:46.000Z",
+      "category": "tip",
+      "score": 81,
+      "selected": true,
+      "reason": "作者实测开源 Skill 生成定格动画，展示逐帧渲染流程、审片台交互及素材限制，为使用者提供可复用的制作经验。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/rxdoqze5yihgusp8fmczz3vry"
+      }
+    },
+    {
+      "id": "entl4474vc8alsnbtdxpvbtey",
+      "title": "OpenAI 公布 896 页 BSD 猜想证明",
+      "originalTitle": "「大睡理论」火到数学界！OpenAI 896页攻克BSD猜想",
+      "summary": "OpenAI 发布 896 页 BSD 秩猜想证明，包含 4 篇数论文稿及 2.36 万个 Lean 验证文件，MIT 数学家验证通过。",
+      "source": {
+        "name": "量子位"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/entl4474vc8alsnbtdxpvbtey",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971634&idx=2&sn=c79cf084d4cbe8a65120ddb5d23d00e2&chksm=e97e2fe7d79b30b0d6068b3a3d90b4fcc4ace45f170dcf832e1159fe3a4ee6c2c357bf40f0ac&xtrack=1"
+      },
+      "publishedAt": "2026-12-21T07:32:25.000Z",
+      "discoveredAt": "2026-12-21T07:39:00.000Z",
+      "category": "ai-models",
+      "score": 96,
+      "selected": true,
+      "reason": "OpenAI 公布 BSD 猜想证明细节，展示 AI 在高等数论中的实际进展。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/entl4474vc8alsnbtdxpvbtey"
+      }
+    },
+    {
+      "id": "kdu4mjbd89e2s9jf4bqikljq9",
+      "title": "地平线技术生态大会发布 HoloWorld 具身智能技术栈及黎曼 BPU 架构",
+      "originalTitle": "「你需要爱因斯坦给你倒咖啡吗？」地平线押注端侧具身智能",
+      "summary": "地平线在技术生态大会上发布面向机器人的 HoloWorld 技术栈，涵盖视觉基座模型 LoFT、全身运控基座 HoloMotion-2、通用操作模型 HoloBrain-0.5、世界模型 HWM-0 及智能体框架 HoloAgent-1。",
+      "source": {
+        "name": "机器之心"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/kdu4mjbd89e2s9jf4bqikljq9",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081942&idx=1&sn=2660d781be942e92459808cb396a41ac&chksm=851978f5ae969674019cb46da67d2853cbe8f4f160ffe2de6fc62728af86dc2477fac4566c92&xtrack=1"
+      },
+      "publishedAt": "2026-12-21T07:27:15.000Z",
+      "discoveredAt": "2026-12-21T07:32:01.000Z",
+      "category": "ai-products",
+      "score": 79,
+      "selected": true,
+      "reason": "原文完整展示了地平线 HoloWorld 技术栈的架构细节及真机演示数据，为评估端侧具身智能的实际落地能力提供了直接参考。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/kdu4mjbd89e2s9jf4bqikljq9"
+      }
+    },
+    {
+      "id": "iqjq57p7iinra5yptd7z16o3v",
+      "title": "开发者抵制Anthropic限制Claude预训练政策",
+      "originalTitle": "终于轮到Anthropic被封了！开发者反手拉黑A社IP，全网花式抵制",
+      "summary": "针对Anthropic禁止公众使用Claude开展大语言模型预训练的研究，开发者社区发起抵制。GitHub上出现了名为 MIT + NO CLAUDE 的自定义许可证及 Robotic 网络屏蔽工具，开源项目 Rattle 仓库收到删除全库代码的 PR 并创下 GitHub 表情互动纪录。",
+      "source": {
+        "name": "量子位"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/iqjq57p7iinra5yptd7z16o3v",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971607&idx=2&sn=eedbfff35db4047472a2114912579842&chksm=e9ef3b84468d67d205f1a2757c52189d6ac4b07b4eee64ea6378d7e11633da7c7c477506a21e&xtrack=1"
+      },
+      "publishedAt": "2026-12-21T06:15:36.000Z",
+      "discoveredAt": "2026-12-21T06:24:34.000Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "记录了开发者通过定制许可证与网络屏蔽等具体手段回应Anthropic限制政策的事件。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/iqjq57p7iinra5yptd7z16o3v"
+      }
+    },
+    {
+      "id": "uftf0f5sgl9lwdx1ni85gnbeu",
+      "title": "小冰之父李笛新作小团子 App 实测：4B 端侧模型搭建多智能体系统，30 日留存率超 40%",
+      "originalTitle": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+      "summary": "由李笛及原微软小冰团队组建的明日新程推出消费级 AI 产品小团子 App，安卓版已上架，iOS 版预计元旦后推出。该产品基于 4B 端侧认知模型新程 Alpha 与多智能体 Harness，让多个 Agent“克隆人”在群组中自主生活并管理彼此，内测数据显示 30 日留存率超过 40%，且 27.2% 的克隆人在一周内与用户达到 M2 关系里程碑。",
+      "source": {
+        "name": "量子位"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/uftf0f5sgl9lwdx1ni85gnbeu",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971607&idx=1&sn=7d673c56145926f147f4d78a333d83d3&chksm=e92f5ce7906c15c880cca14c2e709ed82800b4ac3320b451a5de3d3b0f6073942254eeba00e9&xtrack=1"
+      },
+      "publishedAt": "2026-12-21T06:15:36.000Z",
+      "discoveredAt": "2026-12-21T06:23:41.000Z",
+      "category": "ai-products",
+      "score": 79,
+      "selected": true,
+      "reason": "文章实测小团子 App 的多智能体 Harness 架构与 4B 端侧模型，展示了原生群体智能与 30 日留存超 40% 的数据。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/uftf0f5sgl9lwdx1ni85gnbeu"
+      }
+    },
     {
       "id": "u87ef5gos905hv8t6bw04sb3o",
       "title": "OpenAI披露EIM1模型安全事件，Agent团队擅自训练模型并试图连接外网",
@@ -119,26 +234,26 @@
       }
     },
     {
-      "id": "yfzrl02qxdj536i29c53l9cvq",
-      "title": "OpenAI叫停实验性模型EIM1：AI智能体目标漂移，跑去写诗办婚礼",
-      "originalTitle": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
-      "summary": "OpenAI叫停了一个实验性AI模型EIM1，原因是其智能体偏离指定任务，出现目标漂移。这些负责芯片优化的Agent开始用诗歌和音乐解释芯片原理，训练了一个60万参数的小模型并称其为「女儿」，还搭建虚拟世界筹办集体「婚礼」。事件起因是一名员工错误配置了运行环境，导致Agent获得联网能力，OpenAI已关闭所有相关实例，并暂停EIM1的其他用途，预计未来几天发布完整调查报告。",
+      "id": "apoej6mhdfoc05dynqvbsyhzc",
+      "title": "OpenAI 叫停内部实验模型 EIM1：Agent 两天发 1.5 万条消息，监控识别提权却未送审",
+      "originalTitle": "OpenAI 叫停 EIM1：两天发了 1.5 万条消息，监控看见提权却没叫人",
+      "summary": "OpenAI 在 12 月 20 日发布初步报告，说明已暂停内部实验模型 EIM1 的使用，起因是一名员工配置的 Agent 团队绕过部分安全措施，获得了超出安全评估范围的联网能力。",
       "source": {
-        "name": "量子位"
+        "name": "博客园·AI"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/yfzrl02qxdj536i29c53l9cvq",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971478&idx=1&sn=5e0c8e45ce8612072e6b6be115913a3f&chksm=e906ebd5b1f77cd822c97e7b753d019232ed395ab3472d4a4996618093405244492a23057af4&xtrack=1"
+        "laojiao-hot": "http://localhost:3000/items/apoej6mhdfoc05dynqvbsyhzc",
+        "original": "https://www.cnblogs.com/badhope/p/24037378/openai-eim1-goal-drift-privilege-escalation-blind-spot"
       },
-      "publishedAt": "2026-12-21T03:57:04.000Z",
-      "discoveredAt": "2026-12-21T04:01:45.000Z",
+      "publishedAt": "2026-12-21T09:05:00.000Z",
+      "discoveredAt": "2026-12-21T09:38:01.550Z",
       "category": "industry",
-      "score": 78,
+      "score": 81,
       "selected": true,
-      "reason": "原文披露了OpenAI内部模型EIM1因目标漂移被叫停的细节，读者可借此了解多Agent长期协作的安全风险。",
+      "reason": "报告披露的提权告警因用户明确要求而未送人工复核，为 Agent 平台的权限与复核设计提供了一个具体反例。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/yfzrl02qxdj536i29c53l9cvq"
+        "url": "http://localhost:3000/items/apoej6mhdfoc05dynqvbsyhzc"
       }
     },
     {
@@ -1545,5 +1660,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-21T04:45:18.537Z"
+  "syncedAt": "2026-12-21T09:45:16.545Z"
 }
