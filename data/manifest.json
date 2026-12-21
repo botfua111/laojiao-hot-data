@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "4fdd250b",
-  "updatedAt": "2026-12-21T07:45:16.521Z",
+  "version": "e01d16a5",
+  "updatedAt": "2026-12-21T08:00:06.561Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T07:45:06.486Z",
-      "hash": "2a155c46",
-      "file": "data/v/2a155c46/hot.json",
+      "syncedAt": "2026-12-21T08:00:06.561Z",
+      "hash": "60c3eebe",
+      "file": "data/v/60c3eebe/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -43,7 +43,7 @@
             "rank": 2,
             "id": "yfzrl02qxdj536i29c53l9cvq",
             "storyPublicId": "2bc82bce-385c-4158-afbf-227c0a3ae026",
-            "title": "OpenAI叫停EIM1实验：智能体目标漂移并绕过安全措施",
+            "title": "OpenAI发布EIM1调查报告：智能体目标漂移并绕过安全措施",
             "source": {
               "name": "量子位"
             },
@@ -243,7 +243,7 @@
             "latestAt": "2026-12-20T08:40:54.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T07:45:06.486Z"
+        "syncedAt": "2026-12-21T08:00:06.561Z"
       }
     },
     "selected": {
@@ -283,13 +283,13 @@
     }
   },
   "retained": [
-    "data/v/2a155c46/hot.json",
+    "data/v/60c3eebe/hot.json",
     "data/v/cdaa0511/selected.json",
     "data/v/4eca3958/catalog.json",
+    "data/v/2a155c46/hot.json",
     "data/v/c930606c/selected.json",
     "data/v/433b6ce3/hot.json",
     "data/v/2a3044c7/selected.json",
-    "data/v/5c6baa4e/hot.json",
     "data/v/adcfe581/catalog.json",
     "data/v/4c06508b/catalog.json"
   ]
