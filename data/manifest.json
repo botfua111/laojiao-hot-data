@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "d338870a",
-  "updatedAt": "2026-12-21T01:00:06.428Z",
+  "version": "2c1f5bc0",
+  "updatedAt": "2026-12-21T01:30:06.415Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T01:00:06.428Z",
-      "hash": "077a942f",
-      "file": "data/v/077a942f/hot.json",
+      "syncedAt": "2026-12-21T01:30:06.415Z",
+      "hash": "1c1e839f",
+      "file": "data/v/1c1e839f/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -36,7 +36,7 @@
               "IT之家·人工智能",
               "The Decoder"
             ],
-            "latestAt": "2026-12-21T00:30:00.000Z"
+            "latestAt": "2026-12-21T01:00:00.000Z"
           },
           {
             "rank": 2,
@@ -242,7 +242,7 @@
             "latestAt": "2026-12-20T10:26:03.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T01:00:06.428Z"
+        "syncedAt": "2026-12-21T01:30:06.415Z"
       }
     },
     "selected": {
@@ -282,12 +282,12 @@
     }
   },
   "retained": [
-    "data/v/077a942f/hot.json",
+    "data/v/1c1e839f/hot.json",
     "data/v/a4813d08/selected.json",
     "data/v/adcfe581/catalog.json",
+    "data/v/077a942f/hot.json",
     "data/v/02175371/hot.json",
     "data/v/5bb517d4/selected.json",
-    "data/v/a0053209/hot.json",
     "data/v/c375b3dc/selected.json",
     "data/v/4c06508b/catalog.json",
     "data/v/c8daf0e7/catalog.json"
