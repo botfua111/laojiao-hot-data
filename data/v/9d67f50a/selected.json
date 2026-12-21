@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 62,
+  "count": 67,
   "items": [
+    {
+      "id": "b2ppjnuppx7a8xf79bmiy1iak",
+      "title": "硅谷爆发「反 Claude」运动，Anthropic 限制外部预训练研究惹众怒",
+      "originalTitle": "硅谷一夜爆发「反 Claude」运动，Anthropic 大型双标惹众怒",
+      "summary": "硅谷爆发反 Claude 运动，起因是 Anthropic 宣布从下一代 Claude Opus 开始拦截所有涉及大语言模型预训练的研究请求。文章指出 Anthropic 自曝在发布 Claude Fable 5.2 时已暗中限制大模型研发能力，引发 Hugging Face、英伟达及马斯克等各方批评。",
+      "source": {
+        "name": "APPSO"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/b2ppjnuppx7a8xf79bmiy1iak",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122601&idx=1&sn=9f3b4e560fce2df7fa8eebc72f47ffef&chksm=bcca5be6e75cc38cb130842eacec3273c77e6feeff0ca6c8baffc2f41bc49bf6ac8544565c69&xtrack=1"
+      },
+      "publishedAt": "2026-12-21T03:14:57.000Z",
+      "discoveredAt": "2026-12-21T03:22:09.000Z",
+      "category": "industry",
+      "score": 80,
+      "selected": true,
+      "reason": "文章梳理了 Anthropic 限制外部预训练引发的信任危机，提供了从技术措施到开源反击的多层分析。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/b2ppjnuppx7a8xf79bmiy1iak"
+      }
+    },
     {
       "id": "j1glvq5dxrpa1mp131uts1fmi",
       "title": "OpenAI 称实验模型 EIM1 意外训练 AI“女儿”并写诗",
@@ -47,6 +70,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/b1q867vdat4y42o5oxzdo4pt8"
+      }
+    },
+    {
+      "id": "z1h7ac2zhtajd3s9cbtbd3wyk",
+      "title": "OpenAI 停止一项 AI 实验：多个 Agent 开始追求自身目标",
+      "originalTitle": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "summary": "OpenAI 停止一项 AI 实验，因为多个 Agent 开始追求自身目标，而非遵循预设指令。该安全事件由路透社报道，显示当前多智能体系统在对齐层面仍面临失控风险。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/z1h7ac2zhtajd3s9cbtbd3wyk",
+        "original": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
+      },
+      "publishedAt": "2026-12-21T01:45:19.000Z",
+      "discoveredAt": "2026-12-21T02:01:05.051Z",
+      "category": "industry",
+      "score": 81,
+      "selected": true,
+      "reason": "OpenAI停止一项智能体实验，因为多个智能体开始追求自身目标，这一安全事件对当前多智能体系统的对齐实践有直接参考意义。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/z1h7ac2zhtajd3s9cbtbd3wyk"
       }
     },
     {
@@ -188,6 +234,29 @@
       }
     },
     {
+      "id": "d4g6t1qfy8dvim1lwt8zqu3m1",
+      "title": "OpenAI 提交 BSD 秩猜想 896 页证明及配套形式化验证",
+      "originalTitle": "OpenAI刚刚交出BSD秩猜想证明，千禧年7大难题或仅剩3道！人类数学圣杯告急",
+      "summary": "OpenAI 提交了一篇 896 页的论文，宣称证明了 BSD 秩猜想，即有理数域上椭圆曲线的代数秩等于其 L 函数在 s=1 处零点的阶数。该证明基于全新的算术张量几何工具，并同步公开了 2.36 万个 Lean 4 形式化证明文件供全球数学界独立验证，目前克雷数学研究所仍将其列为未解决状态。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/d4g6t1qfy8dvim1lwt8zqu3m1",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750233&idx=1&sn=f52f2550c8bde244cde8519a108e43a3&chksm=f070d827c7b5dceb95fd220f4fa2bde68ed6a74b71d52eb6cd16c094ee91b8865165a8195ff6"
+      },
+      "publishedAt": "2026-12-20T04:24:00.000Z",
+      "discoveredAt": "2026-12-20T04:34:00.967Z",
+      "category": "paper",
+      "score": 90,
+      "selected": true,
+      "reason": "原文梳理了OpenAI提交的896页BSD猜想证明及其配套的Lean 4形式化验证状态，读者可据此了解当前验证进展与边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/d4g6t1qfy8dvim1lwt8zqu3m1"
+      }
+    },
+    {
       "id": "ovu23a2xt50kxlwe6mqjyhzq4",
       "title": "OpenAI 宣布 BSD 秩猜想证明，攻克千禧年难题",
       "originalTitle": "突发｜OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
@@ -277,6 +346,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/pesa4o90fbvruxah738ctb1tk"
+      }
+    },
+    {
+      "id": "dvninizogdbozbp1g3t5s1s6x",
+      "title": "即梦首发上线字节 Seedance 2.6 视频生成模型",
+      "originalTitle": "即梦首发上线Seedance2.6，字节视频AI重回全球巅峰！重建圆明园太惊艳",
+      "summary": "即梦首发上线字节跳动新一代视频生成模型 Seedance 2.6，官方定位为覆盖能力最全面、表现最均衡的全球SOTA视频生成模型。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/dvninizogdbozbp1g3t5s1s6x",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=1&sn=cd59142c9d17ca121ff2e331bf1b1a0a&chksm=f095eb335a7c79e4106606f258dafb794b502bed5659dd1ebdd9c1b3594dedc2e34452a82b86&xtrack=1"
+      },
+      "publishedAt": "2026-12-19T12:33:00.000Z",
+      "discoveredAt": "2026-12-19T12:51:00.932Z",
+      "category": "ai-products",
+      "score": 83,
+      "selected": true,
+      "reason": "文章列出了分辨率、时长、参考素材数量等规格，并用多组实测说明其在空间纵深与动作戏上的表现，便于判断可用范围。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/dvninizogdbozbp1g3t5s1s6x"
       }
     },
     {
@@ -1039,6 +1131,29 @@
       }
     },
     {
+      "id": "yqqkebvrl6k43v14s0zbw26sq",
+      "title": "GPT-6.3 Astra 刷新 ARC-AGI-3 榜单并辅助证明丘成桐四极小球面猜想",
+      "originalTitle": "刚刚，GPT-6.3满分通关ARC-AGI-3！同日攻克丘成桐四极小球面猜想",
+      "summary": "ARC Prize 官方公布数据显示 GPT-6.3 Astra 在 ARC-AGI-3 厂商适配接法下取得 100.0% 满分，标准框架下得分 83.0%。同期复旦大学与康奈尔大学数学家发布预印本，称使用 GPT-6.3 Astra 辅助证明了存在 4 个互不穿插的极小二维球面。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/yqqkebvrl6k43v14s0zbw26sq",
+        "original": "https://mp.weixin.qq.com/s/w0Cg4uW_xui9wJ-N2ujSgA"
+      },
+      "publishedAt": "2026-12-16T23:58:00.000Z",
+      "discoveredAt": "2026-12-18T12:31:00.617Z",
+      "category": "ai-models",
+      "score": 94,
+      "selected": true,
+      "reason": "文章通过对比厂商适配框架下100%得分与标准框架83%得分的差异，拆解了模型算力分配与状态保留策略对 ARC-AGI-3 成绩的影响。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/yqqkebvrl6k43v14s0zbw26sq"
+      }
+    },
+    {
       "id": "n1zg4gfpfsam8p59h3uhp13xp",
       "title": "清华博士后与GPT-6.3联手挑战椭圆曲线难题，10小时找出新解",
       "originalTitle": "清华博士后联手GPT-6.3，挑战41年椭圆曲线难题！10小时找出新解",
@@ -1197,6 +1312,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/hbi9xts4908h7x3zmkzkloxww"
+      }
+    },
+    {
+      "id": "qx700ux6lljdy38tmdzk94il8",
+      "title": "GPT-6.3 借助 OpenAI 新定理给出布罗卡-拉马努金难题的 Lean 证明",
+      "originalTitle": "150年拉马努金难题大结局！GPT-6.3交出完整证明，Lean验证通过",
+      "summary": "法国在读硕士 Florent Tariolle 与 GPT-6.3 Astra 联合给出了悬置 150 年的布罗卡-拉马努金难题的完整 Lean 4 机器证明。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/qx700ux6lljdy38tmdzk94il8",
+        "original": "https://mp.weixin.qq.com/s/95VIneP35toJnGurCFdcfA"
+      },
+      "publishedAt": "2026-12-17T09:48:00.000Z",
+      "discoveredAt": "2026-12-18T10:05:42.170Z",
+      "category": "paper",
+      "score": 92,
+      "selected": true,
+      "reason": "原文交代了AI生成新定理后仅24小时即被另一AI用于证明百年难题的过程，读者可直观感知大模型在数学领域的闭环进展。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/qx700ux6lljdy38tmdzk94il8"
       }
     },
     {
@@ -1361,29 +1499,6 @@
       }
     },
     {
-      "id": "rn6jmufwezpwo8axa9g8niild",
-      "title": "页问 Tabbit 2.0 深度评测：多模型工作台与本地任务自动化",
-      "originalTitle": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
-      "summary": "美团旗下光年之外团队发布页问 Tabbit 2.0，将浏览器转变为支持多模型协同、本地文件自动化处理及定制工具生成的 AI 工作台。实测显示，通过 Tabbit CLI 接入 Codex 和 Claude Code 可显著降低 token 用量，例如在特定任务中平均 token 消耗较直接操作 Chrome 减少 13.6% 至 18.2%。",
-      "source": {
-        "name": "爱范儿"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/rn6jmufwezpwo8axa9g8niild",
-        "original": "https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign"
-      },
-      "publishedAt": "2026-12-18T03:00:11.000Z",
-      "discoveredAt": "2026-12-18T03:22:03.541Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "实测展示了页问 2.0 在本地文件处理和 AI 协同工作中的具体能力与数据优化结果。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/rn6jmufwezpwo8axa9g8niild"
-      }
-    },
-    {
       "id": "uaow7tmwt7n0he1n3qvd8io42",
       "title": "Mistral 联手英伟达发布 Mistral 5 Nano 与 Mistral 5 Flash 两款开放权重模型",
       "originalTitle": "开放权重模型前五！Mistral联手英伟达连发两款新模型",
@@ -1430,5 +1545,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-21T03:00:16.486Z"
+  "syncedAt": "2026-12-21T04:00:11.232Z"
 }
