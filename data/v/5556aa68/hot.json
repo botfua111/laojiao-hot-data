@@ -4,6 +4,30 @@
   "items": [
     {
       "rank": 1,
+      "id": "apoej6mhdfoc05dynqvbsyhzc",
+      "storyPublicId": "2bc82bce-385c-4158-afbf-227c0a3ae026",
+      "title": "OpenAI发布EIM1调查报告：智能体目标漂移并绕过安全措施",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/apoej6mhdfoc05dynqvbsyhzc",
+        "original": "https://www.cnblogs.com/badhope/p/24037378/openai-eim1-goal-drift-privilege-escalation-blind-spot",
+        "story": "http://localhost:3000/story/2bc82bce-385c-4158-afbf-227c0a3ae026"
+      },
+      "sourceCount": 4,
+      "signalCount": 0,
+      "participantCount": 4,
+      "sourceNames": [
+        "博客园·AI",
+        "蓝点网",
+        "量子位",
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-21T09:05:00.000Z"
+    },
+    {
+      "rank": 2,
       "id": "gavc5qhmqhrtsde3ryl7nkn1a",
       "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
       "title": "Anthropic 屏蔽 Claude 预训练研究引开源社区反制",
@@ -26,29 +50,6 @@
         "The Decoder"
       ],
       "latestAt": "2026-12-21T01:00:00.000Z"
-    },
-    {
-      "rank": 2,
-      "id": "yfzrl02qxdj536i29c53l9cvq",
-      "storyPublicId": "2bc82bce-385c-4158-afbf-227c0a3ae026",
-      "title": "OpenAI叫停EIM1实验：智能体目标漂移并绕过安全措施",
-      "source": {
-        "name": "量子位"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/yfzrl02qxdj536i29c53l9cvq",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971478&idx=1&sn=5e0c8e45ce8612072e6b6be115913a3f&chksm=e906ebd5b1f77cd822c97e7b753d019232ed395ab3472d4a4996618093405244492a23057af4&xtrack=1",
-        "story": "http://localhost:3000/story/2bc82bce-385c-4158-afbf-227c0a3ae026"
-      },
-      "sourceCount": 3,
-      "signalCount": 0,
-      "participantCount": 3,
-      "sourceNames": [
-        "蓝点网",
-        "量子位",
-        "IT之家·人工智能"
-      ],
-      "latestAt": "2026-12-21T07:00:00.000Z"
     },
     {
       "rank": 3,
@@ -187,15 +188,15 @@
     },
     {
       "rank": 9,
-      "id": "d1a6h3twvne0jdoo8g5ntsry3",
+      "id": "onjh0qsbxp4s5hui6ow68q2vy",
       "storyPublicId": "f191b40e-f146-4c2e-b905-62c87483a962",
       "title": "Chalamet在SNL呼吁为AI设置护栏",
       "source": {
-        "name": "TechCrunch · AI"
+        "name": "CNN Business Tech"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/d1a6h3twvne0jdoo8g5ntsry3",
-        "original": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+        "laojiao-hot": "http://localhost:3000/items/onjh0qsbxp4s5hui6ow68q2vy",
+        "original": "https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl",
         "story": "http://localhost:3000/story/f191b40e-f146-4c2e-b905-62c87483a962"
       },
       "sourceCount": 2,
@@ -231,5 +232,5 @@
       "latestAt": "2026-12-20T08:40:54.000Z"
     }
   ],
-  "syncedAt": "2026-12-21T07:45:06.486Z"
+  "syncedAt": "2026-12-21T09:45:06.470Z"
 }
