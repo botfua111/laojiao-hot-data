@@ -1,8 +1,123 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 59,
+  "count": 64,
   "items": [
+    {
+      "id": "umavka2sh427ndg77tp7ens3x",
+      "title": "Antitype 发布苹果芯片上的实时 AI 数字克隆工具",
+      "originalTitle": "Show HN: Video-call an AI clone of yourself while it uses your computer",
+      "summary": "作者开源 Antitype，一款在 Apple Silicon 上运行实时 AI 数字克隆的工具。它集成 Qwen3-TTS 本地语音克隆、claude-sonnet-5-5 交互大脑、macOS 桌面控制以及 LiveKit 实时通信，支持视频通话和桌面交互。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/umavka2sh427ndg77tp7ens3x",
+        "original": "https://github.com/dominikbraun/antitype"
+      },
+      "publishedAt": "2026-12-21T14:38:14.000Z",
+      "discoveredAt": "2026-12-21T15:03:03.730Z",
+      "category": "tip",
+      "score": 81,
+      "selected": true,
+      "reason": "作者开源了该实时克隆工具，读者可获取架构细节并在 Apple Silicon 设备上复现本地语音与桌面控制流。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/umavka2sh427ndg77tp7ens3x"
+      }
+    },
+    {
+      "id": "ebsu6815tgeozewbyp6qa2alb",
+      "title": "OpenAI 与 Anthropic 被曝拟出售未公开前沿 AI 模型访问权限，部分交易达数亿美元",
+      "originalTitle": "OpenAI 与 Anthropic 被曝拟出售未公开前沿 AI 模型的访问权限，部分交易或达数亿美元",
+      "summary": "OpenAI 和 Anthropic 被曝向合作伙伴提议付费开放未公开的前沿 AI 模型访问权限，部分交易金额达数亿美元。OpenAI 推出 Voyager 项目允许少数伙伴访问新模型 GPT-Ada，此举引发客户担忧及“向纵火犯买灭火器”的争议，而英伟达和特斯拉随后发声支持开放研究。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ebsu6815tgeozewbyp6qa2alb",
+        "original": "https://www.ithome.com/1/045/392.htm"
+      },
+      "publishedAt": "2026-12-21T14:00:49.000Z",
+      "discoveredAt": "2026-12-21T14:07:00.708Z",
+      "category": "industry",
+      "score": 83,
+      "selected": true,
+      "reason": "报道揭示了前沿模型访问权商业化趋势及部分交易的九位数规模，有助于理解行业竞争策略。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ebsu6815tgeozewbyp6qa2alb"
+      }
+    },
+    {
+      "id": "eirho213iyywrjsgkumk0ag13",
+      "title": "OpenAI 发布 GPT‑Ada 并启动 Voyager 计划开放游戏开发能力",
+      "originalTitle": "The next generation of game development",
+      "summary": "OpenAI 发布 GPT‑Ada 模型并启动 Voyager 计划，向部分公司和研究机构开放最先进的 AI 能力访问权限。GPT‑Ada 可创建逼真的可编辑 3D 世界，协助处理游戏开发中的技术工作，同时让艺术家保留对角色动作和光影的精确控制。",
+      "source": {
+        "name": "OpenAI News"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/eirho213iyywrjsgkumk0ag13",
+        "original": "https://openai.com/index/next-generation-game-development"
+      },
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "discoveredAt": "2026-12-21T14:04:02.243Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "原文展示了 GPT‑Ada 在游戏开发中的 3D 建模与动画能力，并说明了 OpenAI 通过 Voyager 计划开放访问的具体场景。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/eirho213iyywrjsgkumk0ag13"
+      }
+    },
+    {
+      "id": "v7kooygmnpq5v1ojfjk8xhixk",
+      "title": "OpenAI发布Voyager计划与GPT-Ada模型",
+      "originalTitle": "Introducing OpenAI Voyager",
+      "summary": "OpenAI正式发布Voyager计划并开放首个模型GPT-Ada，该模型在芯片设计与软件优化中展现出重大突破。在芯片设计评估中，GPT-Ada生成的64位RISC-V CPU内核吞吐量达到参考内核的5.0倍。在GPU内核优化方面，利用GPT-Ada编写的代码可使Kimi K3.1-Pro在特定硬件平台上的百万美元硬件成本降至2800万美元，并显著提升了推理吞吐量。",
+      "source": {
+        "name": "OpenAI News"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/v7kooygmnpq5v1ojfjk8xhixk",
+        "original": "https://openai.com/index/voyager"
+      },
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "discoveredAt": "2026-12-21T14:04:02.116Z",
+      "category": "ai-models",
+      "score": 92,
+      "selected": true,
+      "reason": "OpenAI将GPT-Ada作为Voyager计划的首个开放模型，展示了其在芯片设计、GPU内核优化、3D动画游戏开发及机器人物理交互中的前沿进展。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/v7kooygmnpq5v1ojfjk8xhixk"
+      }
+    },
+    {
+      "id": "qmf3p5u5xhu3n63to426ysw3n",
+      "title": "OpenAI Skydive 演示惊艳但实用性与安全性遭质疑",
+      "originalTitle": "OpenAI’s Skydive ‘gives great demo’ on iPhone and Mac, as Steve might have said",
+      "summary": "OpenAI 的 Skydive 将 Mac 和 iPhone 变成智能体，展示了高速自动化能力，但被评价为演示效果极佳而实际不实用且危险。早期用户发现其在后台持续听音会导致 token 消耗过快，甚至耗尽高额订阅额度；此外，该工具在操作期间需要频繁审批权限，且执行速度过快，难以监控和审查，带来了显著的安全隐患。",
+      "source": {
+        "name": "9to5Mac"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/qmf3p5u5xhu3n63to426ysw3n",
+        "original": "https://9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said/"
+      },
+      "publishedAt": "2026-12-21T13:21:59.000Z",
+      "discoveredAt": "2026-12-21T13:29:01.006Z",
+      "category": "opinion",
+      "score": 86,
+      "selected": true,
+      "reason": "文章将 Skydive 定位为演示效果极佳但实际不实用且危险的功能，并列举了高昂订阅费用与 token 消耗风险。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/qmf3p5u5xhu3n63to426ysw3n"
+      }
+    },
     {
       "id": "brabcmhr8urnnr1m3fn93h32b",
       "title": "Gemini 三位技术负责人全部离职，布林借算力分配重掌谷歌 AI",
@@ -1361,5 +1476,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-21T12:45:16.456Z"
+  "syncedAt": "2026-12-21T15:15:06.639Z"
 }
