@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 67,
+  "count": 69,
   "items": [
+    {
+      "id": "wmiryvee9daos6l1iv1lyhqcq",
+      "title": "用 Amazon Bedrock AgentCore 数据集生成构建校准集，以人类专家校准 LLM 评审模型",
+      "originalTitle": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "summary": "AWS 博客发布教程，演示如何用 Amazon Bedrock AgentCore evaluation 的 dataset generation 功能，把智能体已产生的会话转成校准集来校准 LLM 评审模型（LLM-as-a-judge）。",
+      "source": {
+        "name": "AWS Machine Learning Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/wmiryvee9daos6l1iv1lyhqcq",
+        "original": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/"
+      },
+      "publishedAt": "2026-12-21T21:20:55.000Z",
+      "discoveredAt": "2026-12-21T21:26:01.393Z",
+      "category": "tip",
+      "score": 68,
+      "selected": true,
+      "reason": "原文给出从真实会话构建校准集、由业务专家定标并比对候选评审模型的完整流程，方法可迁移到其他领域的智能体评测。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/wmiryvee9daos6l1iv1lyhqcq"
+      }
+    },
+    {
+      "id": "h61dxc63vwfccon021odiu68p",
+      "title": "OpenAI 发布 GPT-6.2 Cyber：能在无源码情况下修补编译软件漏洞",
+      "originalTitle": "OpenAI’s GPT-6.2 Cyber can now patch software without access to source code",
+      "summary": "OpenAI 发布 GPT-6.2 Cyber，该模型可在无源码情况下发现编译软件及固件漏洞、编写二进制补丁并在物理设备上测试修复。GPT-6.2 Cyber 在 Binary ExploitBench 测试中成功率达 93.3%，显著高于前代的 26.7%。",
+      "source": {
+        "name": "The New Stack"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/h61dxc63vwfccon021odiu68p",
+        "original": "https://thenewstack.io/gpt62-cyber-binary-scanning/"
+      },
+      "publishedAt": "2026-12-21T20:30:00.000Z",
+      "discoveredAt": "2026-12-21T21:23:01.470Z",
+      "category": "ai-products",
+      "score": 79,
+      "selected": true,
+      "reason": "展示 AI 在二进制固件安全领域的具体进展，揭示其对软件供应链安全的潜在影响。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/h61dxc63vwfccon021odiu68p"
+      }
+    },
     {
       "id": "jd7xtj2mddfjxncwuyd84k4kh",
       "title": "Meta 推出 Muse Network 智能体协作功能与 Shared Spaces，WhatsApp 支持即将上线",
@@ -70,6 +116,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/cjk8cqdx604at48zp8jtjf6ge"
+      }
+    },
+    {
+      "id": "u8mx0zisx4qwdgnwgvmdyixfs",
+      "title": "美国众议院通过 AI 芯片出口管制法案并送交特朗普",
+      "originalTitle": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "summary": "美国众议院通过一揽子 AI 芯片出口管制法案，并将其送交总统特朗普签署。该法案包含 AI Overwatch Act、MATCH Act 和 Chip Security Act 三项内容，分别涉及限制向中国等对手出口最强 AI 芯片、禁止向对手国家企业出售芯片制造设备，以及要求具备检测非法转运的安全机制。",
+      "source": {
+        "name": "CNBC Technology"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/u8mx0zisx4qwdgnwgvmdyixfs",
+        "original": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+      },
+      "publishedAt": "2026-12-21T19:56:26.000Z",
+      "discoveredAt": "2026-12-21T20:07:01.148Z",
+      "category": "industry",
+      "score": 79,
+      "selected": true,
+      "reason": "众议院通过三项 AI 芯片出口管制法案并送交特朗普，读者可了解法案内容及 Nvidia 丑闻后的立法动向。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/u8mx0zisx4qwdgnwgvmdyixfs"
       }
     },
     {
@@ -372,26 +441,26 @@
       }
     },
     {
-      "id": "j375glk7qy70mzzif5118fotg",
-      "title": "OpenAI 将新研究模型 GPT-Ada 限制向部分 Voyager 合作伙伴开放",
-      "originalTitle": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
-      "summary": "OpenAI 将其处于开发阶段的新模型 GPT-Ada 仅向部分 Voyager 合作伙伴开放。OpenAI 表示 GPT-Ada 在芯片设计和推理内核优化方面显著降低了计算成本，在内部测试中的性能甚至超过了新一代硬件带来的提升。",
+      "id": "qmfrs8ags6hkxfb6a8wm5ezyl",
+      "title": "OpenAI 发布 GPT-Ada 并推出 Voyager 计划",
+      "originalTitle": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+      "summary": "OpenAI 正式推出新模型 GPT-Ada，并启动让企业与研究机构提前使用前沿模型的 Voyager 计划。GPT-Ada 能够协调大量智能体在两天内编写超 37 万行代码，在芯片设计基准中吞吐量达参考核心的 5 倍。OpenAI 还展示了该模型优化 GPU 内核代码、制作 3D 游戏以及操控机器人完成复杂任务的潜力，并计划探索基于实际成果分成的商业模式。",
       "source": {
-        "name": "The Decoder"
+        "name": "APPSO"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/j375glk7qy70mzzif5118fotg",
-        "original": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/"
+        "laojiao-hot": "http://localhost:3000/items/qmfrs8ags6hkxfb6a8wm5ezyl",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122785&idx=1&sn=b3dc3d044bde9ab4ec9f5e6214f636bb&chksm=bc61541aeea73a5c58c5a523240ab5c63551236a9b76ba3a45f6bdcaa6ec7f20880df9255786&xtrack=1"
       },
-      "publishedAt": "2026-12-21T17:38:31.000Z",
-      "discoveredAt": "2026-12-21T18:06:01.705Z",
+      "publishedAt": "2026-12-21T22:02:27.000Z",
+      "discoveredAt": "2026-12-21T22:07:06.000Z",
       "category": "ai-models",
-      "score": 78,
+      "score": 92,
       "selected": true,
-      "reason": "原文揭示了 GPT-Ada 因触及网络安全最高警戒线而仅限少数合作伙伴使用，并附带了具体的算力优化与机器人性能数据。",
+      "reason": "文章梳理了 GPT-Ada 在自主代码协作和硬件优化上的表现，揭示了 OpenAI 通过新模型推动芯片设计与算力成本下降的路径。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/j375glk7qy70mzzif5118fotg"
+        "url": "http://localhost:3000/items/qmfrs8ags6hkxfb6a8wm5ezyl"
       }
     },
     {
@@ -1476,29 +1545,6 @@
       }
     },
     {
-      "id": "v90fdqj8veub6c4rqx03qogw8",
-      "title": "Meta 发布 Muse Glimmer 1.5：30B 开源模型实现本地 Haiku 级编码体验",
-      "originalTitle": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
-      "summary": "Meta 发布 Muse Glimmer 1.5，这是一款 30B 稠密开源权重模型，采用 Apache 2.0 许可，原生支持多模态输入。在 Terminal-Bench 4.1 上，Glimmer 1.5 得分 34.9，超过了 Claude Haiku 5.5（33.3）和 GPT-6 Luna（12.6）。",
-      "source": {
-        "name": "The New Stack"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/v90fdqj8veub6c4rqx03qogw8",
-        "original": "https://thenewstack.io/meta-muse-glimmer-1-5-local/"
-      },
-      "publishedAt": "2026-12-18T21:00:00.000Z",
-      "discoveredAt": "2026-12-18T21:37:01.525Z",
-      "category": "ai-models",
-      "score": 83,
-      "selected": true,
-      "reason": "文章对比了 Muse Glimmer 1.5 与 Claude Haiku 5.5 等模型在本地部署性能上的差异，帮助开发者评估其在 Mac 和消费级 GPU 上的实际可用性。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/v90fdqj8veub6c4rqx03qogw8"
-      }
-    },
-    {
       "id": "be8e53pecnkfgprcw35gnun9i",
       "title": "Google DeepMind 发布 Gemini Helium，主打速度与效率",
       "originalTitle": "刚刚，Gemini Helium来了！",
@@ -1545,5 +1591,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-21T20:45:10.424Z"
+  "syncedAt": "2026-12-21T22:15:16.359Z"
 }
