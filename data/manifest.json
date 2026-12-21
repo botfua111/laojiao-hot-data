@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "df04ab4a",
-  "updatedAt": "2026-12-21T03:30:10.510Z",
+  "version": "a7eed6f2",
+  "updatedAt": "2026-12-21T03:45:06.519Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T03:15:07.371Z",
-      "hash": "0cc31fe8",
-      "file": "data/v/0cc31fe8/hot.json",
+      "syncedAt": "2026-12-21T03:45:06.519Z",
+      "hash": "d4fd97df",
+      "file": "data/v/d4fd97df/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -64,15 +64,15 @@
           },
           {
             "rank": 3,
-            "id": "j75nw3emxi74uajj4lwymcxys",
+            "id": "k30ekvysxp0yj8mj2fv9g8a5u",
             "storyPublicId": "5b1d52c5-e246-4a26-8b16-38a30472225b",
             "title": "Epic 新条款禁止用其游戏内容训练 AI",
             "source": {
-              "name": "Hacker News AI"
+              "name": "IT之家·人工智能"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/j75nw3emxi74uajj4lwymcxys",
-              "original": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+              "laojiao-hot": "http://localhost:3000/items/k30ekvysxp0yj8mj2fv9g8a5u",
+              "original": "https://www.ithome.com/1/044/848.htm",
               "story": "http://localhost:3000/story/5b1d52c5-e246-4a26-8b16-38a30472225b"
             },
             "sourceCount": 2,
@@ -82,7 +82,7 @@
               "Hacker News AI",
               "IT之家·人工智能"
             ],
-            "latestAt": "2026-12-21T01:31:50.000Z"
+            "latestAt": "2026-12-20T23:11:05.000Z"
           },
           {
             "rank": 4,
@@ -244,7 +244,7 @@
             "latestAt": "2026-12-19T14:50:23.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T03:15:07.371Z"
+        "syncedAt": "2026-12-21T03:45:06.519Z"
       }
     },
     "selected": {
@@ -284,13 +284,13 @@
     }
   },
   "retained": [
-    "data/v/0cc31fe8/hot.json",
+    "data/v/d4fd97df/hot.json",
     "data/v/eb09c8ae/selected.json",
     "data/v/4eca3958/catalog.json",
+    "data/v/0cc31fe8/hot.json",
     "data/v/4a6a67b6/selected.json",
     "data/v/886c2e82/selected.json",
     "data/v/e95c5955/hot.json",
-    "data/v/b3dadc0d/hot.json",
     "data/v/adcfe581/catalog.json",
     "data/v/4c06508b/catalog.json"
   ]
