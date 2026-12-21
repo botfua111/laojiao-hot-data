@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "1e8ae8ff",
-  "updatedAt": "2026-12-21T17:15:16.443Z",
+  "version": "87c2d2c2",
+  "updatedAt": "2026-12-21T17:30:06.400Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T17:15:06.429Z",
-      "hash": "f4791f9c",
-      "file": "data/v/f4791f9c/hot.json",
+      "syncedAt": "2026-12-21T17:30:06.400Z",
+      "hash": "c273e0ec",
+      "file": "data/v/c273e0ec/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -117,7 +117,7 @@
             "rank": 5,
             "id": "ixhtytk5rbb8e4px09dxbvnir",
             "storyPublicId": "ee95c005-4fa0-42a1-80f6-253795e84c40",
-            "title": "OpenAI 公布 GPT-Ada 芯片设计早期成果",
+            "title": "OpenAI发布模型GPT-Ada并公布芯片设计内部成果",
             "source": {
               "name": "IT之家·人工智能"
             },
@@ -139,7 +139,7 @@
             "rank": 6,
             "id": "tvg3fdefnlaympnhtzaa8hfym",
             "storyPublicId": "b90c0192-27e3-4ef5-aab7-b42628d2070c",
-            "title": "OpenAI 推出 Voyager 计划及 GPT-Ada",
+            "title": "OpenAI 推出 Voyager 计划及 GPT-Ada 模型",
             "source": {
               "name": "IT之家·人工智能"
             },
@@ -247,7 +247,7 @@
             "latestAt": "2026-12-20T20:13:41.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T17:15:06.429Z"
+        "syncedAt": "2026-12-21T17:30:06.400Z"
       }
     },
     "selected": {
@@ -305,14 +305,14 @@
     }
   },
   "retained": [
-    "data/v/f4791f9c/hot.json",
+    "data/v/c273e0ec/hot.json",
     "data/v/5769ec8d/selected.json",
     "data/v/4eca3958/catalog.json",
     "data/v/e676d481/freeModels.json",
+    "data/v/f4791f9c/hot.json",
     "data/v/90371f13/selected.json",
     "data/v/23efbc7b/hot.json",
     "data/v/4e92ac5c/selected.json",
-    "data/v/43d4efaa/hot.json",
     "data/v/490a8a75/freeModels.json",
     "data/v/adcfe581/catalog.json",
     "data/v/4c06508b/catalog.json"
