@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 69,
+  "count": 70,
   "items": [
+    {
+      "id": "plv1zivelfp9psxo6r7feclu3",
+      "title": "vLLM 支持 Meta Muse Glimmer 1.5，覆盖 DGX Spark 到数据中心 GPU",
+      "originalTitle": "Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter",
+      "summary": "vLLM 宣布从 day 0 支持 Meta 发布的 30B 多模态模型 Muse Glimmer 1.5，并提供 NVIDIA 与 AMD 的 Docker 镜像。",
+      "source": {
+        "name": "vLLM Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/plv1zivelfp9psxo6r7feclu3",
+        "original": "https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5"
+      },
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "discoveredAt": "2026-12-22T00:45:01.183Z",
+      "category": "ai-products",
+      "score": 76,
+      "selected": true,
+      "reason": "原文给出从 RTX 5090 到 GB300 的吞吐与显存数据，可据此判断 30B 多模态模型在单卡与集群上的部署取舍。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/plv1zivelfp9psxo6r7feclu3"
+      }
+    },
     {
       "id": "vs9hb6i83knyvsaty94j6ryyp",
       "title": "Davinci3D：用于 Blender 精密零件设计的 MCP 服务器发布",
@@ -1545,26 +1568,26 @@
       }
     },
     {
-      "id": "de9efy0jfw1728jpuxg3756m7",
-      "title": "菲尔兹奖得主借助 Claude 和 ChatGPT 一日连发三篇数学论文，陶哲轩用 35 页解释 AI 的 5 页证明",
-      "originalTitle": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-      "summary": "普林斯顿大学数学教授 Manjul Bhargava 借助 Claude 和 ChatGPT 辅助完成三篇关于判别式密度与类群阶矩的数论论文并集中发布。陶哲轩随后录制 60 多分钟视频，将 Anthropic 的 Claude 给出的 5 页不变子空间问题否定证明扩写为 35 页论文。",
+      "id": "kmid278esnzhq5p16sh8z3ad4",
+      "title": "GPT-6.3 真能看穿你的马赛克，不必紧张",
+      "originalTitle": null,
+      "summary": "爱范儿实测发现 GPT-6.3 能高概率还原高斯模糊和部分马赛克文字，但无法破解油画刷马赛克。 文章指出其原理是自动化了传统的密码学与 OSINT 信息检索流程，并建议用户通过彻底色块覆盖和强密码管理来保护隐私。",
       "source": {
-        "name": "量子位"
+        "name": "爱范儿"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/de9efy0jfw1728jpuxg3756m7",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971227&idx=2&sn=6d17f571a3e9f738341ceb6619ac78b2&chksm=e9a89d7df95e79e7dd66fc8b4e0c4a21af3ac361bdad0bb168969e0779246f535b16cda9ed27&xtrack=1"
+        "laojiao-hot": "http://localhost:3000/items/kmid278esnzhq5p16sh8z3ad4",
+        "original": "https://www.ifanr.com/1703192?utm_source=rss&utm_medium=rss&utm_campaign"
       },
-      "publishedAt": "2026-12-19T00:10:00.000Z",
-      "discoveredAt": "2026-12-19T00:41:01.137Z",
-      "category": "paper",
-      "score": 83,
+      "publishedAt": "2026-12-18T10:50:47.000Z",
+      "discoveredAt": "2026-12-22T01:01:00.895Z",
+      "category": "tip",
+      "score": 80,
       "selected": true,
-      "reason": "菲尔兹奖得主借助 AI 密集产出论文，陶哲轩则把 AI 的 5 页证明扩写为 35 页，展示了人类消化 AI 成果成为新瓶颈。",
+      "reason": "通过实测不同打码工具还原效果，展示了多模态模型在信息破解上的能力边界与应对建议。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/de9efy0jfw1728jpuxg3756m7"
+        "url": "http://localhost:3000/items/kmid278esnzhq5p16sh8z3ad4"
       }
     },
     {
@@ -1591,5 +1614,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-22T00:30:06.422Z"
+  "syncedAt": "2026-12-22T01:15:06.441Z"
 }
