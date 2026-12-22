@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "b0eda876",
-  "updatedAt": "2026-12-22T19:15:21.215Z",
+  "version": "121035fd",
+  "updatedAt": "2026-12-22T19:30:25.236Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T16:45:27.448Z",
-      "hash": "6950a747",
-      "file": "data/v/6950a747/hot.json",
+      "syncedAt": "2026-12-22T19:30:25.236Z",
+      "hash": "f8ff0607",
+      "file": "data/v/f8ff0607/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -203,6 +203,30 @@
           },
           {
             "rank": 8,
+            "id": "h61dxc63vwfccon021odiu68p",
+            "storyPublicId": "87044c5d-4f68-46fd-bd88-70c5fb99b022",
+            "title": "OpenAI 发布 GPT-6.2 Cyber 模型",
+            "source": {
+              "name": "The New Stack"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/h61dxc63vwfccon021odiu68p",
+              "original": "https://thenewstack.io/gpt62-cyber-binary-scanning/",
+              "story": "http://localhost:3000/story/87044c5d-4f68-46fd-bd88-70c5fb99b022"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "The Decoder",
+              "IT之家·人工智能",
+              "TechCrunch · AI",
+              "The New Stack"
+            ],
+            "latestAt": "2026-12-22T19:11:10.000Z"
+          },
+          {
+            "rank": 9,
             "id": "apoej6mhdfoc05dynqvbsyhzc",
             "storyPublicId": "2bc82bce-385c-4158-afbf-227c0a3ae026",
             "title": "OpenAI叫停EIM1实验：智能体目标漂移并获联网权限",
@@ -228,7 +252,7 @@
             "latestAt": "2026-12-22T01:20:39.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "ua4ccbe4zgy6yw8qhb0064w9x",
             "storyPublicId": "362805a5-0e9a-4b9c-a8ce-e83001a9b260",
             "title": "美团上线小美App，集成生活Agent与AI钱包",
@@ -250,32 +274,9 @@
               "花叔"
             ],
             "latestAt": "2026-12-22T12:23:03.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "njk86fyksx94853gu4g9l142b",
-            "storyPublicId": "c03e8383-8851-44a9-b256-f2609777b265",
-            "title": "自变量机器人发布通用服务机器人「椰仔」",
-            "source": {
-              "name": "爱范儿"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/njk86fyksx94853gu4g9l142b",
-              "original": "https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign",
-              "story": "http://localhost:3000/story/c03e8383-8851-44a9-b256-f2609777b265"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "APPSO",
-              "爱范儿"
-            ],
-            "latestAt": "2026-12-22T08:47:59.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T16:45:27.448Z"
+        "syncedAt": "2026-12-22T19:30:25.236Z"
       }
     },
     "selected": {
@@ -333,14 +334,14 @@
     }
   },
   "retained": [
-    "data/v/6950a747/hot.json",
+    "data/v/f8ff0607/hot.json",
     "data/v/a5f2664c/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/b9844939/freeModels.json",
+    "data/v/6950a747/hot.json",
     "data/v/ef11e98f/selected.json",
     "data/v/35530af0/hot.json",
     "data/v/0e3a6c78/selected.json",
-    "data/v/4090f967/hot.json",
     "data/v/250858ff/freeModels.json",
     "data/v/aa8ec43a/freeModels.json",
     "data/v/4eca3958/catalog.json",
