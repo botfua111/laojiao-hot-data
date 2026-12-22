@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "f8d4e6c6",
-  "updatedAt": "2026-12-22T16:15:17.161Z",
+  "version": "e92c229a",
+  "updatedAt": "2026-12-22T16:15:29.067Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T16:00:26.794Z",
-      "hash": "60c79835",
-      "file": "data/v/60c79835/hot.json",
+      "syncedAt": "2026-12-22T16:15:29.067Z",
+      "hash": "4090f967",
+      "file": "data/v/4090f967/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,20 +27,20 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122821&idx=1&sn=5e714df8612fbf8d8a7e7a03c750e2bf&chksm=bcfecc8b377f3ceb72b7f90cc34c3a1eaf37af60e6e0855151d6d49419a6d9535ba554001d0a&xtrack=1",
               "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
             },
-            "sourceCount": 16,
+            "sourceCount": 17,
             "signalCount": 0,
-            "participantCount": 16,
+            "participantCount": 17,
             "sourceNames": [
+              "Datawhale",
               "The Decoder",
               "t3n",
               "蓝点网",
               "新智元",
               "Latent Space",
               "爱范儿",
-              "量子位",
-              "Simon Willison"
+              "量子位"
             ],
-            "latestAt": "2026-12-22T11:47:55.000Z"
+            "latestAt": "2026-12-22T16:02:11.000Z"
           },
           {
             "rank": 2,
@@ -275,7 +275,7 @@
             "latestAt": "2026-12-22T08:47:59.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T16:00:26.794Z"
+        "syncedAt": "2026-12-22T16:15:29.067Z"
       }
     },
     "selected": {
@@ -333,15 +333,15 @@
     }
   },
   "retained": [
-    "data/v/60c79835/hot.json",
+    "data/v/4090f967/hot.json",
     "data/v/9b0e27f7/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/b9844939/freeModels.json",
+    "data/v/60c79835/hot.json",
     "data/v/2e9c4f8c/selected.json",
     "data/v/efdc570a/hot.json",
     "data/v/df26a5b3/selected.json",
     "data/v/250858ff/freeModels.json",
-    "data/v/bb6e2490/hot.json",
     "data/v/aa8ec43a/freeModels.json",
     "data/v/4eca3958/catalog.json",
     "data/v/adcfe581/catalog.json"
