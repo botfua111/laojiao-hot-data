@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 73,
+  "count": 74,
   "items": [
+    {
+      "id": "nqoyz80cyv7pqzf2iu2lozfsm",
+      "title": "AI 网络攻击波及美国 30 多州，堪萨斯州宣布进入灾难紧急状态",
+      "originalTitle": null,
+      "summary": "美国堪萨斯州州长劳拉·凯利 12 月 21 日宣布该州进入灾难紧急状态并签署第 26-08 号行政令，应对一起基于 AI 的网络攻击，该州失业保险系统已连续两周无法正常提供服务。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/nqoyz80cyv7pqzf2iu2lozfsm",
+        "original": "https://www.ithome.com/1/045/701.htm"
+      },
+      "publishedAt": "2026-12-22T07:37:00.000Z",
+      "discoveredAt": "2026-12-22T07:45:00.606Z",
+      "category": "industry",
+      "score": 85,
+      "selected": true,
+      "reason": "事件披露了 AI 智能体入侵公共服务系统的确认过程与波及 30 多州的规模，可作为 AI 安全风险的现实参照。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/nqoyz80cyv7pqzf2iu2lozfsm"
+      }
+    },
     {
       "id": "fiorsd44gc8ysl2swtntetcqj",
       "title": "美国国会通过限制对华AI芯片出口法案，波及ASML等欧洲供应商",
@@ -668,6 +691,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/no7rqmrrmz8wejpn26qchz2zt"
+      }
+    },
+    {
+      "id": "egopzrjt2iy49mh2xgiytlwm1",
+      "title": "OpenRouter 引入金丝雀凭证与 Verified ZDR 强化推理数据安全",
+      "originalTitle": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.",
+      "summary": "OpenRouter 推出安全升级，向 1,436 个推理端点发送包含可追踪凭证的测试 prompt 以检测数据泄露。同时发布 Verified ZDR，引入独立季度审计，并新增 TEE 加密推理支持 16 个模型，确保请求路由至硬件隔离环境。",
+      "source": {
+        "name": "The New Stack"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/egopzrjt2iy49mh2xgiytlwm1",
+        "original": "https://thenewstack.io/openrouter-canary-tokens-zdr/"
+      },
+      "publishedAt": "2026-12-22T08:00:56.000Z",
+      "discoveredAt": "2026-12-22T08:11:01.733Z",
+      "category": "ai-products",
+      "score": 80,
+      "selected": true,
+      "reason": "通过植入可追踪凭证和独立审计机制，OpenRouter展示了如何在不牺牲路由灵活性的前提下，解决推理数据被第三方留存的安全盲区。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/egopzrjt2iy49mh2xgiytlwm1"
       }
     },
     {
@@ -1591,29 +1637,6 @@
       }
     },
     {
-      "id": "m2353s0j1irhapgx4uae6xwcw",
-      "title": "GPT-6.3 Astra 音视频推理实测：听声辨故障与唇语识别",
-      "originalTitle": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-      "summary": "GPT-6.3 Astra 直接处理音频 Token 和视频多帧联合编码，在汽车异响诊断中准确判断了 6 个案例中的 5 个，并支持唇语识别等任务。测试显示其具备从物理现象反推隐藏信息的能力，可辅助机械故障排查，但准确率仍待系统评估。",
-      "source": {
-        "name": "量子位"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/m2353s0j1irhapgx4uae6xwcw",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971239&idx=1&sn=75a0a7b67273da90ad86d8c5630cd73f&chksm=e93eca471ff639d4c43464adecf65340102e7d558461c04eb60cdfc7e10b73da19c9bc3a6822&xtrack=1"
-      },
-      "publishedAt": "2026-12-19T07:30:00.000Z",
-      "discoveredAt": "2026-12-19T07:54:02.424Z",
-      "category": "paper",
-      "score": 87,
-      "selected": true,
-      "reason": "通过汽车异响和唇语识别等实测，展示了GPT-6.3 Astra在音视频推理上的能力边界。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/m2353s0j1irhapgx4uae6xwcw"
-      }
-    },
-    {
       "id": "gavc5qhmqhrtsde3ryl7nkn1a",
       "title": "Anthropic 宣布扩展 Claude 安全防护措施，禁止其协助大模型预训练研究",
       "originalTitle": "全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能",
@@ -1683,5 +1706,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-22T07:30:10.358Z"
+  "syncedAt": "2026-12-22T08:30:10.443Z"
 }
