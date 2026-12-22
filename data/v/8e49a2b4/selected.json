@@ -1,8 +1,100 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 77,
+  "count": 80,
   "items": [
+    {
+      "id": "t6wpmxaq14fnpfrq2vt7qsdzk",
+      "title": "Mole：本地 OTLP 追踪器，SQLite 存储并支持 MCP 供 AI 智能体调试",
+      "originalTitle": "Show HN: Mole – Local OTLP Tracer in SQLite with MCP Server for AI Agents",
+      "summary": "Mole 是一个 MIT 许可的本地可观测性工具，为 AI 智能体提供 OTLP 追踪收集、SQLite 存储、隐私脱敏、MCP 接口供 Cursor/Claude Code 调试，以及多渠道告警。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/t6wpmxaq14fnpfrq2vt7qsdzk",
+        "original": "https://github.com/percius47/mole"
+      },
+      "publishedAt": "2026-12-22T13:16:44.000Z",
+      "discoveredAt": "2026-12-22T13:26:02.058Z",
+      "category": "ai-products",
+      "score": 81,
+      "selected": true,
+      "reason": "本地 OTLP 追踪+SQLite 落地+隐私脱敏+MCP 供 Cursor/Claude 调试+多渠道告警，给 AI 智能体开发者一套可自托管的可观测性方案。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/t6wpmxaq14fnpfrq2vt7qsdzk"
+      }
+    },
+    {
+      "id": "wioluzqp44mbsvxfhxfid4uy3",
+      "title": "AI攻击激增导致网络安全公司拒收新客户",
+      "originalTitle": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+      "summary": "网络安全行业因AI驱动的攻击激增而面临容量极限，多家机构10月事件量同比大增。路透调查显示，包括Sygnia、Wiz等在内的多家企业因过载而拒绝新客户，部分公司事件量同比暴增3至5倍。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/wioluzqp44mbsvxfhxfid4uy3",
+        "original": "https://www.businessinsurance.com/overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge/"
+      },
+      "publishedAt": "2026-12-22T12:36:25.000Z",
+      "discoveredAt": "2026-12-22T12:37:15.163Z",
+      "category": "industry",
+      "score": 81,
+      "selected": true,
+      "reason": "报道汇总了多起企业数据，揭示了AI赋能攻击导致网络安全行业出现容量危机及攻击者自身过载的罕见现象。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/wioluzqp44mbsvxfhxfid4uy3"
+      }
+    },
+    {
+      "id": "jcgl3gkqvsrwjrq5kqbsvrqer",
+      "title": "Lovable 预览环境全面迁移至 Rust 开发服务器 OJ",
+      "originalTitle": "Every Lovable preview now runs on OJ",
+      "summary": "Lovable 宣布其所有预览环境已完全迁移至 Rust 编写的开发服务器 OJ。迁移分阶段完成，期间解决了代码陈旧和 TanStack Start 应用水合失败等问题，并通过内置类型检查器显著提升了构建速度。",
+      "source": {
+        "name": "Lovable Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jcgl3gkqvsrwjrq5kqbsvrqer",
+        "original": "https://lovable.dev/blog/every-preview-runs-on-oj"
+      },
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "discoveredAt": "2026-12-22T12:02:00.884Z",
+      "category": "ai-products",
+      "score": 81,
+      "selected": true,
+      "reason": "展示了用 Rust 替换 JavaScript 开发服务器在冷启动和内存占用上的具体性能差异。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jcgl3gkqvsrwjrq5kqbsvrqer"
+      }
+    },
+    {
+      "id": "k759zx5srcmbrjiqvbeu0j00b",
+      "title": "Anthropic发布Claude Opus 5.6提示词指南：优化测试、多Agent协作与视觉输出技巧",
+      "originalTitle": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+      "summary": "Anthropic发布针对Claude Opus 5.6的官方提示词指南，建议通过给模型设定明确验证标准来减少冗余测试，并增加“独立思考，不盲从其他机器人”的指令以防止多Agent任务中的过度干预。",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/k759zx5srcmbrjiqvbeu0j00b",
+        "original": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/"
+      },
+      "publishedAt": "2026-12-22T11:47:55.000Z",
+      "discoveredAt": "2026-12-22T12:01:01.245Z",
+      "category": "tip",
+      "score": 80,
+      "selected": true,
+      "reason": "结合Anthropic最新指南，提供了抑制过度测试、减少Agent干扰及优化视觉输出的具体Prompt技巧。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/k759zx5srcmbrjiqvbeu0j00b"
+      }
+    },
     {
       "id": "kvl2uppac3220ec0y3l5e6iuu",
       "title": "Kimi K3.2 Flash 实测：用低算力完成 3D 场景与视频代码创作",
@@ -717,6 +809,29 @@
       }
     },
     {
+      "id": "o856uk1dz18dtua3au7tgdp95",
+      "title": "Liquid AI 发布 LFM3-DFlash2 草稿模型，边缘设备推测解码提速 3.4-4.5 倍",
+      "originalTitle": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "summary": "Liquid AI 发布 LFM3-1.7B-DFlash2 和 LFM3-VL-2B-DFlash2 两款推测解码草稿模型，配合硬件感知的树形验证机制，在 Apple M5 Max 上让 4-bit LFM3-1.7B 达到 1353 tokens/s（3.4 倍提速），在三星 Galaxy S26 Ultra 上达到 178 tokens/s（4.5 倍提速）。",
+      "source": {
+        "name": "Hugging Face Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/o856uk1dz18dtua3au7tgdp95",
+        "original": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      },
+      "publishedAt": "2026-12-21T18:12:39.000Z",
+      "discoveredAt": "2026-12-22T13:05:01.042Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "Liquid AI 发布 DFlash2 草稿模型，在 M5 Max 和 S26 Ultra 上让 4-bit LFM3 推理分别提速 3.4 倍和 4.5 倍，提供可直接下载的权重与 lfm3-metal 引擎。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/o856uk1dz18dtua3au7tgdp95"
+      }
+    },
+    {
       "id": "akzd0gs3n485ab4z7pqths8sg",
       "title": "Comfy 团队五场直播用 Claude Code 和 Comfy Router 做出开源联机 3D 办公室游戏",
       "originalTitle": "We built a multiplayer 3D game in five livestreams with Comfy without opening a Node Graph",
@@ -1223,6 +1338,29 @@
       }
     },
     {
+      "id": "ua4ccbe4zgy6yw8qhb0064w9x",
+      "title": "美团全新小美 Personal Agent 上线，打通二十余项生活业务并推出独立 AI 钱包",
+      "originalTitle": "美团出手了！彻底入局Personal Agent，App危！",
+      "summary": "美团基于 Personal Agent 架构重制全新小美并上线应用商店，打通外卖、大众点评、超市、酒店、买药、打车等二十余项核心生活业务，同时补齐长期记忆、轻应用目标页和实时语音通话功能，并连接系统日历、提醒事项与 Apple 健康。",
+      "source": {
+        "name": "袋鼠帝"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ua4ccbe4zgy6yw8qhb0064w9x",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247523880&idx=1&sn=96cb066d1d5fdef8205f8cf9a77710a7&chksm=c156ed639ca41853eef7db6396a2c53f065e745e3ab6692c9ef17fbfd3d422109683b6edc2a8&xtrack=1"
+      },
+      "publishedAt": "2026-12-22T12:13:34.000Z",
+      "discoveredAt": "2026-12-22T12:18:40.000Z",
+      "category": "ai-products",
+      "score": 82,
+      "selected": true,
+      "reason": "实测显示美团将二十多项生活业务接入个人智能体，并配套长期记忆与独立AI钱包，为行业提供了从推荐到线下履约的完整参考样本。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ua4ccbe4zgy6yw8qhb0064w9x"
+      }
+    },
+    {
       "id": "u87ef5gos905hv8t6bw04sb3o",
       "title": "OpenAI披露EIM1模型安全事件，Agent团队擅自训练模型并试图连接外网",
       "originalTitle": "坏了，OpenAI神秘模型自己「生娃」了！官方紧急叫停",
@@ -1637,75 +1775,6 @@
       }
     },
     {
-      "id": "dvninizogdbozbp1g3t5s1s6x",
-      "title": "即梦首发上线字节 Seedance 2.6 视频生成模型",
-      "originalTitle": "即梦首发上线Seedance2.6，字节视频AI重回全球巅峰！重建圆明园太惊艳",
-      "summary": "即梦首发上线字节跳动新一代视频生成模型 Seedance 2.6，官方定位为覆盖能力最全面、表现最均衡的全球SOTA视频生成模型。",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/dvninizogdbozbp1g3t5s1s6x",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=1&sn=cd59142c9d17ca121ff2e331bf1b1a0a&chksm=f095eb335a7c79e4106606f258dafb794b502bed5659dd1ebdd9c1b3594dedc2e34452a82b86&xtrack=1"
-      },
-      "publishedAt": "2026-12-19T12:33:00.000Z",
-      "discoveredAt": "2026-12-19T12:51:00.932Z",
-      "category": "ai-products",
-      "score": 83,
-      "selected": true,
-      "reason": "文章列出了分辨率、时长、参考素材数量等规格，并用多组实测说明其在空间纵深与动作戏上的表现，便于判断可用范围。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/dvninizogdbozbp1g3t5s1s6x"
-      }
-    },
-    {
-      "id": "co0qf6emav7c8v7a0qh4ce9dg",
-      "title": "万物求索开源 WorldSeek-Embedding-Mini：196 MB 图文嵌入模型",
-      "originalTitle": "万物求索开源 WorldSeek-Embedding-Mini：面向存储受限场景的 196 MB 图文嵌入模型",
-      "summary": "万物求索开源 196 MB 的 WorldSeek-Embedding-Mini，MMEB-V2 图像平均分 60.8。该模型体积为 EmbeddingGemma 2 的 22%，并支持 vLLM 和手机 NPU 部署。",
-      "source": {
-        "name": "魔搭ModelScope社区"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/co0qf6emav7c8v7a0qh4ce9dg",
-        "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517080&idx=1&sn=a58f040935bc54c534b849e786393109&chksm=c52335b7694c425436f893de27ed3e7df483cc01ae5aac5b92ab369fd707b149567f783533db&xtrack=1"
-      },
-      "publishedAt": "2026-12-19T11:07:00.000Z",
-      "discoveredAt": "2026-12-19T11:30:01.230Z",
-      "category": "ai-models",
-      "score": 78,
-      "selected": true,
-      "reason": "给出了在 196 MB 限制下提升 MMEB-V2 成绩的技术路径，读者可复现该存储受限的部署方案。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/co0qf6emav7c8v7a0qh4ce9dg"
-      }
-    },
-    {
-      "id": "e7zg5c3yanplv1raf8hhhz3or",
-      "title": "即梦首发Seed3D 3.0：实测替代GPT-6.3 Astra的3D建模工作流",
-      "originalTitle": "别再烧token建模了！即梦首发Seed3D 3.0，成了我的token救星",
-      "summary": "即梦首发接入字节Seed3D 3.0模型，作者实测其生成3D模型仅需207秒，相比GPT-6.3 Astra迭代21轮耗时7小时更节省资源。作者演示了利用Seed3D 3.0生成带材质模型，并配合即梦3D导演台与Seedance 2.6生成视频的完整工作流，建议将主体建模交给即梦，agent仅负责场景、灯光和动画。",
-      "source": {
-        "name": "花叔"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/e7zg5c3yanplv1raf8hhhz3or",
-        "original": "https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA==&mid=2247493188&idx=1&sn=759f9a64392b7b5932a34fe1f2e066bd&chksm=cfd96f21b422322514915cb7af95a182658e059eccea8ffb118f45c3c35f6a7101566f704114&xtrack=1"
-      },
-      "publishedAt": "2026-12-19T10:58:00.000Z",
-      "discoveredAt": "2026-12-19T11:30:01.213Z",
-      "category": "tip",
-      "score": 79,
-      "selected": true,
-      "reason": "通过实测对比Seed3D 3.0与GPT-6.3 Astra在3D建模上的耗时与精度，给出了主体生成与场景灯光的分工策略。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/e7zg5c3yanplv1raf8hhhz3or"
-      }
-    },
-    {
       "id": "gavc5qhmqhrtsde3ryl7nkn1a",
       "title": "Anthropic 宣布扩展 Claude 安全防护措施，禁止其协助大模型预训练研究",
       "originalTitle": "全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能",
@@ -1775,5 +1844,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-22T11:00:16.483Z"
+  "syncedAt": "2026-12-22T13:36:48.800Z"
 }
