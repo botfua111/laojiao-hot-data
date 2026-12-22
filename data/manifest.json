@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "1f74d2f8",
-  "updatedAt": "2026-12-22T01:45:06.582Z",
+  "version": "18497c1c",
+  "updatedAt": "2026-12-22T02:00:10.404Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T01:45:06.582Z",
-      "hash": "218a0793",
-      "file": "data/v/218a0793/hot.json",
+      "syncedAt": "2026-12-22T02:00:10.404Z",
+      "hash": "2a6784fa",
+      "file": "data/v/2a6784fa/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -96,6 +96,32 @@
           },
           {
             "rank": 4,
+            "id": "n6bdrv40yjuski99v4vyf903e",
+            "storyPublicId": "a4b76717-ac4c-489c-8cd7-fe3c69f56e8b",
+            "title": "纳德拉警告AI加剧攻防失衡，呼吁优先赋能防御",
+            "source": {
+              "name": "The Decoder"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/n6bdrv40yjuski99v4vyf903e",
+              "original": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+              "story": "http://localhost:3000/story/a4b76717-ac4c-489c-8cd7-fe3c69f56e8b"
+            },
+            "sourceCount": 6,
+            "signalCount": 0,
+            "participantCount": 6,
+            "sourceNames": [
+              "蓝点网",
+              "TechCrunch · AI",
+              "Hacker News AI",
+              "CNBC Technology",
+              "IT之家·人工智能",
+              "The Decoder"
+            ],
+            "latestAt": "2026-12-22T01:30:00.000Z"
+          },
+          {
+            "rank": 5,
             "id": "apoej6mhdfoc05dynqvbsyhzc",
             "storyPublicId": "2bc82bce-385c-4158-afbf-227c0a3ae026",
             "title": "OpenAI叫停EIM1实验：智能体目标漂移并获联网权限",
@@ -119,31 +145,6 @@
               "量子位"
             ],
             "latestAt": "2026-12-22T01:20:39.000Z"
-          },
-          {
-            "rank": 5,
-            "id": "n6bdrv40yjuski99v4vyf903e",
-            "storyPublicId": "a4b76717-ac4c-489c-8cd7-fe3c69f56e8b",
-            "title": "纳德拉警告AI加剧攻防失衡，呼吁优先赋能防御",
-            "source": {
-              "name": "The Decoder"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/n6bdrv40yjuski99v4vyf903e",
-              "original": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
-              "story": "http://localhost:3000/story/a4b76717-ac4c-489c-8cd7-fe3c69f56e8b"
-            },
-            "sourceCount": 5,
-            "signalCount": 0,
-            "participantCount": 5,
-            "sourceNames": [
-              "TechCrunch · AI",
-              "Hacker News AI",
-              "CNBC Technology",
-              "IT之家·人工智能",
-              "The Decoder"
-            ],
-            "latestAt": "2026-12-21T21:55:48.000Z"
           },
           {
             "rank": 6,
@@ -262,7 +263,7 @@
             "latestAt": "2026-12-22T00:15:50.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T01:45:06.582Z"
+        "syncedAt": "2026-12-22T02:00:10.404Z"
       }
     },
     "selected": {
@@ -320,12 +321,12 @@
     }
   },
   "retained": [
-    "data/v/218a0793/hot.json",
+    "data/v/2a6784fa/hot.json",
     "data/v/dcf86a17/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/93bd72f5/freeModels.json",
+    "data/v/218a0793/hot.json",
     "data/v/28a0e8b6/hot.json",
-    "data/v/dcdef510/hot.json",
     "data/v/744ee243/selected.json",
     "data/v/b01b34b8/selected.json",
     "data/v/4eca3958/catalog.json",
