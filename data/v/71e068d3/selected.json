@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 73,
+  "count": 72,
   "items": [
+    {
+      "id": "fiorsd44gc8ysl2swtntetcqj",
+      "title": "美国国会通过限制对华AI芯片出口法案，波及ASML等欧洲供应商",
+      "originalTitle": "US-Kongress erschwert Chiplieferungen nach China – und trifft damit auch Europa",
+      "summary": "美国国会通过一揽子法律，旨在阻止高性能AI芯片流向中国，众议院以331票无反对通过，待总统特朗普签署。其中Match Act可能影响ASML等欧洲设备供应商，包括禁止向中国出售更多机型及维护已售设备，JPMorgan预测ASML 2028年营收或损失约10%。",
+      "source": {
+        "name": "t3n"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/fiorsd44gc8ysl2swtntetcqj",
+        "original": "https://t3n.de/news/us-kongress-erschwert-chiplieferungen-nach-china-und-trifft-damit-auch-europa-1779666/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+      },
+      "publishedAt": "2026-12-22T06:30:55.000Z",
+      "discoveredAt": "2026-12-22T06:48:01.591Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "美国国会通过限制对华AI芯片出口的法律包，波及ASML等欧洲供应商，可据此评估全球芯片供应链的连锁影响。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/fiorsd44gc8ysl2swtntetcqj"
+      }
+    },
     {
       "id": "owgfs4fnow58ix5y79yc5o0y9",
       "title": "Visualize 项目利用 Codex 一句话生成 3D 交互原理课",
@@ -1568,52 +1591,6 @@
       }
     },
     {
-      "id": "m2353s0j1irhapgx4uae6xwcw",
-      "title": "GPT-6.3 Astra 音视频推理实测：听声辨故障与唇语识别",
-      "originalTitle": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-      "summary": "GPT-6.3 Astra 直接处理音频 Token 和视频多帧联合编码，在汽车异响诊断中准确判断了 6 个案例中的 5 个，并支持唇语识别等任务。测试显示其具备从物理现象反推隐藏信息的能力，可辅助机械故障排查，但准确率仍待系统评估。",
-      "source": {
-        "name": "量子位"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/m2353s0j1irhapgx4uae6xwcw",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971239&idx=1&sn=75a0a7b67273da90ad86d8c5630cd73f&chksm=e93eca471ff639d4c43464adecf65340102e7d558461c04eb60cdfc7e10b73da19c9bc3a6822&xtrack=1"
-      },
-      "publishedAt": "2026-12-19T07:30:00.000Z",
-      "discoveredAt": "2026-12-19T07:54:02.424Z",
-      "category": "paper",
-      "score": 87,
-      "selected": true,
-      "reason": "通过汽车异响和唇语识别等实测，展示了GPT-6.3 Astra在音视频推理上的能力边界。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/m2353s0j1irhapgx4uae6xwcw"
-      }
-    },
-    {
-      "id": "a09c9l9v5074ejdn7lfoqju7v",
-      "title": "上海 AI Lab 开源多模态决策模型 Sage-Decision-1.5",
-      "originalTitle": "补齐智能体 System 1 快决策：上海 AI Lab 开源多模态决策模型 Sage-Decision-1.5",
-      "summary": "上海人工智能实验室开源多模态原生决策模型 Sage-Decision-1.5，提供 0.8B 至 27B 五档尺寸权重及代码。9B 版本在 Decision Index 0.3 综合得分 70.60，优于 Gemini Decision 1、Microsoft Decision 1.1 等商业模型，并具备自动驾驶规划、具身智能控制及科研文献精排等跨领域实测能力。",
-      "source": {
-        "name": "魔搭ModelScope社区"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/a09c9l9v5074ejdn7lfoqju7v",
-        "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517069&idx=1&sn=00b97f78b16ff3db93abc2a56a5f9556&chksm=c540f880f5b8ce4a35ed26e04fd6b9a00c75a1c358000c443e0d57e1c77f622b9f04087b5c93&xtrack=1"
-      },
-      "publishedAt": "2026-12-19T07:01:00.000Z",
-      "discoveredAt": "2026-12-19T07:27:01.105Z",
-      "category": "ai-models",
-      "score": 76,
-      "selected": true,
-      "reason": "材料给出了Sage-Decision-1.5的基准成绩与多场景实测，读者可据此判断原生决策模型在智能体工作流中的定位。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/a09c9l9v5074ejdn7lfoqju7v"
-      }
-    },
-    {
       "id": "gavc5qhmqhrtsde3ryl7nkn1a",
       "title": "Anthropic 宣布扩展 Claude 安全防护措施，禁止其协助大模型预训练研究",
       "originalTitle": "全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能",
@@ -1683,5 +1660,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-22T06:15:06.458Z"
+  "syncedAt": "2026-12-22T08:00:11.363Z"
 }
