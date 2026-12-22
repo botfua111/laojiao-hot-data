@@ -4,6 +4,29 @@
   "count": 84,
   "items": [
     {
+      "id": "w9o673l66ujfzhr9kzv7ciayi",
+      "title": "METR 独立评估 Anthropic 智能体控制与监控系统",
+      "originalTitle": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "summary": "METR 于 2026 年 10 月 8 日至 12 月 11 日派驻两名研究员进入 Anthropic，独立评估其内部智能体的控制与监控系统。METR 向生产监控管线注入 861 条尝试创建未监控内部部署（RID）的轨迹，其中 15% 被阻断分类器拦截，仅 2% 进入人工复核且无人标记为可疑；781 条含明显缺陷的粗糙攻击中 45% 被拦截。",
+      "source": {
+        "name": "METR"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/w9o673l66ujfzhr9kzv7ciayi",
+        "original": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+      },
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "discoveredAt": "2026-12-22T19:06:04.606Z",
+      "category": "paper",
+      "score": 82,
+      "selected": true,
+      "reason": "METR 向 Anthropic 生产监控管线注入 861 条攻击轨迹，仅 2% 进入人工复核，可作为评估智能体监控有效性的参照。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/w9o673l66ujfzhr9kzv7ciayi"
+      }
+    },
+    {
       "id": "ir4tny4k2z7ex8gwy3pzz7id8",
       "title": "APPSO 实测 Claude Opus 5.6：生成「AI 味」视频与复杂 3D 场景",
       "originalTitle": "一手实测 Claude Opus 5.6， 我让它拍了一条史上 「AI 味」最冲的视频",
@@ -28,9 +51,9 @@
     },
     {
       "id": "ltvtsu5sqjzmkvuaym9ewndzq",
-      "title": "ProdBench 评测 6 个 AI 编码工具：36 个应用仅 1 个通过安全审查",
+      "title": "ProdBench 审计 6 个 AI 编码工具生成的 36 个应用，安全修复后仅 1 个通过",
       "originalTitle": "I audited 36 apps from 6 AI coding tools; 1 passed after security checks",
-      "summary": "开发者构建并测试了 6 个 AI 编码工具产出的 36 个全栈应用，结果 36 个一次性构建无一安全，仅 1 个在安全检查后通过。Claude Code 和 Codex 表现最佳，而 Lovable 和 Replit 内置的安全扫描器存在严重漏洞。审计发现，涉及支付、库存和医疗数据的复杂应用在所有平台上均失败，仅简单 CRUD 应用接近上线标准，内置检查易给开发者带来错误的心理安全感。",
+      "summary": "ProdBench 用同一套 6 个应用分别交给 Claude Code、Codex CLI、Cursor CLI、Lovable、Replit 和 Base44 生成共 36 个，首轮无一可安全上线，跑完各平台内置安全检查并追加修复提示后仅 1 个通过。",
       "source": {
         "name": "Hacker News AI"
       },
@@ -43,7 +66,7 @@
       "category": "paper",
       "score": 82,
       "selected": true,
-      "reason": "通过6个编码工具构建36个应用，揭示vibe coding在支付和医疗场景下的安全漏洞盲区。",
+      "reason": "作者用同一套 6 个应用横评 6 个 AI 编码工具，并公开每个遗留缺陷对应的源码，可据此判断内置安全扫描的可信度。",
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/ltvtsu5sqjzmkvuaym9ewndzq"
@@ -1844,29 +1867,6 @@
       }
     },
     {
-      "id": "pesa4o90fbvruxah738ctb1tk",
-      "title": "工程师基于真实事故构建的 AI 代码评审量规",
-      "originalTitle": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
-      "summary": "当 AI 编写大部分代码时，稀缺的技能变成判断代码架构是否合理、安全及在边缘条件下的表现，而非生成代码本身。作者团队基于生产环境事故构建了一套评审量规，核心维度包括资源生命周期、授权范围、并发幂等性、架构一致性以及不存在的声明，并将这些维度转化为具体问题与通过条件。",
-      "source": {
-        "name": "The New Stack"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/pesa4o90fbvruxah738ctb1tk",
-        "original": "https://thenewstack.io/ai-code-review-rubric-2/"
-      },
-      "publishedAt": "2026-12-19T16:30:00.000Z",
-      "discoveredAt": "2026-12-19T16:39:02.945Z",
-      "category": "tip",
-      "score": 82,
-      "selected": true,
-      "reason": "文章分享了一套基于真实事故构建的AI代码评审量规，展示了如何将其嵌入工作流以改变评审行为。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/pesa4o90fbvruxah738ctb1tk"
-      }
-    },
-    {
       "id": "gavc5qhmqhrtsde3ryl7nkn1a",
       "title": "Anthropic 宣布扩展 Claude 安全防护措施，禁止其协助大模型预训练研究",
       "originalTitle": "全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能",
@@ -1936,5 +1936,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-22T16:15:17.161Z"
+  "syncedAt": "2026-12-22T19:15:21.215Z"
 }
