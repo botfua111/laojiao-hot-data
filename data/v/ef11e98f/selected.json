@@ -1,13 +1,36 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 82,
+  "count": 83,
   "items": [
     {
+      "id": "ir4tny4k2z7ex8gwy3pzz7id8",
+      "title": "APPSO 实测 Claude Opus 5.6：生成「AI 味」视频与复杂 3D 场景",
+      "originalTitle": "一手实测 Claude Opus 5.6， 我让它拍了一条史上 「AI 味」最冲的视频",
+      "summary": "APPSO 实测 Claude Opus 5.6，让它编写代码生成带有明显「AI 味」的宣传片和复杂的 3D 场景，如应县木塔和微缩重庆。在 3D 能力上，Opus 5.6 表现强劲，能根据文字描述生成可交互的 3D 模型；但在人脸生成上仍有短板。文章还对比了 GPT-Ada 的表现，探讨了模型快速迭代下用户对 AI 工作流边界的判断。",
+      "source": {
+        "name": "APPSO"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ir4tny4k2z7ex8gwy3pzz7id8",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123072&idx=1&sn=b544e26211c8c724a1008f456249164d&chksm=bc2a722b53fb93cb3e3c738fe2b302182bd9aecfebac132bf1b8fd99bd59bfb6b656"
+      },
+      "publishedAt": "2026-12-22T16:01:00.000Z",
+      "discoveredAt": "2026-12-22T16:05:24.000Z",
+      "category": "tip",
+      "score": 83,
+      "selected": true,
+      "reason": "作者实测了 Claude Opus 5.6 生成视频和 3D 场景的能力，并对比了 GPT-Ada 表现。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ir4tny4k2z7ex8gwy3pzz7id8"
+      }
+    },
+    {
       "id": "ltvtsu5sqjzmkvuaym9ewndzq",
-      "title": "ProdBench 评测 6 个 AI 编码工具：36 个应用仅 1 个通过安全审查",
+      "title": "ProdBench 审计 6 个 AI 编码工具生成的 36 个应用，安全修复后仅 1 个通过",
       "originalTitle": "I audited 36 apps from 6 AI coding tools; 1 passed after security checks",
-      "summary": "开发者构建并测试了 6 个 AI 编码工具产出的 36 个全栈应用，结果 36 个一次性构建无一安全，仅 1 个在安全检查后通过。Claude Code 和 Codex 表现最佳，而 Lovable 和 Replit 内置的安全扫描器存在严重漏洞。审计发现，涉及支付、库存和医疗数据的复杂应用在所有平台上均失败，仅简单 CRUD 应用接近上线标准，内置检查易给开发者带来错误的心理安全感。",
+      "summary": "ProdBench 用同一套 6 个应用分别交给 Claude Code、Codex CLI、Cursor CLI、Lovable、Replit 和 Base44 生成共 36 个，首轮无一可安全上线，跑完各平台内置安全检查并追加修复提示后仅 1 个通过。",
       "source": {
         "name": "Hacker News AI"
       },
@@ -20,7 +43,7 @@
       "category": "paper",
       "score": 82,
       "selected": true,
-      "reason": "通过6个编码工具构建36个应用，揭示vibe coding在支付和医疗场景下的安全漏洞盲区。",
+      "reason": "作者用同一套 6 个应用横评 6 个 AI 编码工具，并公开每个遗留缺陷对应的源码，可据此判断内置安全扫描的可信度。",
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/ltvtsu5sqjzmkvuaym9ewndzq"
@@ -165,26 +188,26 @@
       }
     },
     {
-      "id": "d6xh4eeweismbcriu8j4svg3y",
-      "title": "李飞飞团队发布Martel，免代码1分钟生成可编辑3D世界",
-      "originalTitle": "李飞飞同日硬刚OpenAI！不靠写代码建3D，1分钟造出可编辑三维世界",
-      "summary": "World Labs发布了生成式3D世界模型Martel，该模型跳过多视角重建与代码编写，直接从图片在三维空间中生成几何结构与PBR材质。Martel约1分钟可生成10米见方的3D区块，支持用户通过鼠标直接拖拽修改建筑布局、调整光照及扩展地图。",
+      "id": "mjdqwe5zdgi01fcknb6zjogha",
+      "title": "World Labs发布世界模型Martel：原生3D生成技术直接构建可编辑三维世界",
+      "originalTitle": "AI圈神仙打架！李飞飞甩出3D王炸：像盖房子一样直接造世界",
+      "summary": "World Labs 发布最新世界模型 Martel，其核心创新在于采用原生 3D 生成（Native 3D Generation）技术，直接生成世界的三维几何结构而非依赖视角画面拼接。",
       "source": {
-        "name": "量子位"
+        "name": "APPSO"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/d6xh4eeweismbcriu8j4svg3y",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972619&idx=2&sn=4f5d9945dbe9229900745813fef26fb0&chksm=e93613472beb171032b5c5b45a371af2958f6c057e54ba1c0440e122c0f5679095027d135c25&xtrack=1"
+        "laojiao-hot": "http://localhost:3000/items/mjdqwe5zdgi01fcknb6zjogha",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123072&idx=2&sn=4db49fbe7b4072baec9dec5b10a66656&chksm=bccf9e42187f579c792dad3a83f5093d51812a53d25aa2bfc334822f6cb4dcac18ededf321a4&xtrack=1"
       },
-      "publishedAt": "2026-12-22T09:46:27.000Z",
-      "discoveredAt": "2026-12-22T10:28:43.000Z",
-      "category": "ai-models",
-      "score": 76,
+      "publishedAt": "2026-12-22T16:01:00.000Z",
+      "discoveredAt": "2026-12-22T16:06:38.000Z",
+      "category": "paper",
+      "score": 87,
       "selected": true,
-      "reason": "展示了原生3D生成模型在体素表示、可编辑性与游戏开发工作流上的具体落地路径。",
+      "reason": "李飞飞团队提出原生3D生成方法，通过直接生成三维几何结构解决了视角生成中的一致性问题。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/d6xh4eeweismbcriu8j4svg3y"
+        "url": "http://localhost:3000/items/mjdqwe5zdgi01fcknb6zjogha"
       }
     },
     {
@@ -714,6 +737,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/cjk8cqdx604at48zp8jtjf6ge"
+      }
+    },
+    {
+      "id": "ej3ig4i27hxu7kf48g73pymb7",
+      "title": "Claude Opus 5.6 与 Claude Sonnet 5.6 登陆 Amazon Bedrock",
+      "originalTitle": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "summary": "Claude Opus 5.6 与 Claude Sonnet 5.6 在 Amazon Bedrock 上线，提供编码、长文档处理和视觉能力的显著增强。Claude Opus 5.6 可长时间自主运行以审计代码库或追溯故障根因，并支持通过代码生成短视频；Claude Sonnet 5.6 强化日常编程与知识工作流，可自动处理截图和表单并构建交互式网页应用。",
+      "source": {
+        "name": "AWS Machine Learning Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ej3ig4i27hxu7kf48g73pymb7",
+        "original": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
+      },
+      "publishedAt": "2026-12-21T19:58:28.000Z",
+      "discoveredAt": "2026-12-21T20:08:02.068Z",
+      "category": "ai-models",
+      "score": 85,
+      "selected": true,
+      "reason": "AWS 详细演示了两个新模型在编码、视觉、批量推理上的升级点与集成方法，可直接用于生产规划。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ej3ig4i27hxu7kf48g73pymb7"
       }
     },
     {
@@ -1798,29 +1844,6 @@
       }
     },
     {
-      "id": "pesa4o90fbvruxah738ctb1tk",
-      "title": "工程师基于真实事故构建的 AI 代码评审量规",
-      "originalTitle": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
-      "summary": "当 AI 编写大部分代码时，稀缺的技能变成判断代码架构是否合理、安全及在边缘条件下的表现，而非生成代码本身。作者团队基于生产环境事故构建了一套评审量规，核心维度包括资源生命周期、授权范围、并发幂等性、架构一致性以及不存在的声明，并将这些维度转化为具体问题与通过条件。",
-      "source": {
-        "name": "The New Stack"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/pesa4o90fbvruxah738ctb1tk",
-        "original": "https://thenewstack.io/ai-code-review-rubric-2/"
-      },
-      "publishedAt": "2026-12-19T16:30:00.000Z",
-      "discoveredAt": "2026-12-19T16:39:02.945Z",
-      "category": "tip",
-      "score": 82,
-      "selected": true,
-      "reason": "文章分享了一套基于真实事故构建的AI代码评审量规，展示了如何将其嵌入工作流以改变评审行为。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/pesa4o90fbvruxah738ctb1tk"
-      }
-    },
-    {
       "id": "gavc5qhmqhrtsde3ryl7nkn1a",
       "title": "Anthropic 宣布扩展 Claude 安全防护措施，禁止其协助大模型预训练研究",
       "originalTitle": "全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能",
@@ -1890,5 +1913,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-22T16:00:16.842Z"
+  "syncedAt": "2026-12-22T16:45:17.468Z"
 }
