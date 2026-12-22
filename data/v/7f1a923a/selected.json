@@ -1,8 +1,100 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 75,
+  "count": 76,
   "items": [
+    {
+      "id": "kvl2uppac3220ec0y3l5e6iuu",
+      "title": "Kimi K3.2 Flash 实测：用低算力完成 3D 场景与视频代码创作",
+      "originalTitle": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+      "summary": "APPSO 实测 Kimi K3.2 Flash，确认该模型在 3D 场景与视频代码生成上具备接近旗舰模型的能力。在 Kimi Code 中，K3.2 Flash 耗时 42 分钟完成《千里江山图》3D 网页，15 分钟完成曾侯乙编钟虚拟展厅，并成功复刻 Spotify 年度总结网页；其 API 输入定价为 2 元/百万 Token，一个耗时约 1 小时的复杂 3D 动画项目总成本约 6 元。",
+      "source": {
+        "name": "APPSO"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/kvl2uppac3220ec0y3l5e6iuu",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122957&idx=1&sn=c1b38a123a924dbece9fb9eda0781fbc&chksm=bcbb5cdbb517a16087eaf35af58e9c8425da9519407058de2bfba8ea0c85dd181adaf130625e&xtrack=1"
+      },
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "discoveredAt": "2026-12-22T10:33:39.000Z",
+      "category": "ai-models",
+      "score": 78,
+      "selected": true,
+      "reason": "作者将此前由旗舰模型主导的3D代码创作、视频生成和网页复刻任务交给 Flash 实测，展示了其作为高频日常工作工具的可用性与成本优势。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/kvl2uppac3220ec0y3l5e6iuu"
+      }
+    },
+    {
+      "id": "d6xh4eeweismbcriu8j4svg3y",
+      "title": "李飞飞团队发布Martel，免代码1分钟生成可编辑3D世界",
+      "originalTitle": "李飞飞同日硬刚OpenAI！不靠写代码建3D，1分钟造出可编辑三维世界",
+      "summary": "World Labs发布了生成式3D世界模型Martel，该模型跳过多视角重建与代码编写，直接从图片在三维空间中生成几何结构与PBR材质。Martel约1分钟可生成10米见方的3D区块，支持用户通过鼠标直接拖拽修改建筑布局、调整光照及扩展地图。",
+      "source": {
+        "name": "量子位"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/d6xh4eeweismbcriu8j4svg3y",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972619&idx=2&sn=4f5d9945dbe9229900745813fef26fb0&chksm=e93613472beb171032b5c5b45a371af2958f6c057e54ba1c0440e122c0f5679095027d135c25&xtrack=1"
+      },
+      "publishedAt": "2026-12-22T09:46:27.000Z",
+      "discoveredAt": "2026-12-22T10:28:43.000Z",
+      "category": "ai-models",
+      "score": 76,
+      "selected": true,
+      "reason": "展示了原生3D生成模型在体素表示、可编辑性与游戏开发工作流上的具体落地路径。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/d6xh4eeweismbcriu8j4svg3y"
+      }
+    },
+    {
+      "id": "lqfkm64cael6xhwz00yaptqdo",
+      "title": "Qoder 平台首发 Kimi K3.2 Flash 模型",
+      "originalTitle": "Qoder 同步首发 Kimi K3.2 Flash",
+      "summary": "Kimi 首款 Flash 模型 Kimi K3.2 Flash 正式上线 Qoder 和 Qoder CN 全系产品。该模型支持 1M 上下文及图片和视频输入，Credits 消耗系数为 0.1×，旨在性能、速度与成本间取得平衡，适用于探索代码库、修改代码及运行测试等日常开发任务。",
+      "source": {
+        "name": "Qoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/lqfkm64cael6xhwz00yaptqdo",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzE5ODI2NzI5Nw==&mid=2247495914&idx=1&sn=262385c30d6053b88bab59578c79d096&chksm=969ce824a1eb6132315aae895b80def423678160da341700fe5cbf636b254546a0c0ac230275&is_red_dot=1"
+      },
+      "publishedAt": "2026-12-22T09:52:57.000Z",
+      "discoveredAt": "2026-12-22T10:28:06.000Z",
+      "category": "ai-products",
+      "score": 69,
+      "selected": true,
+      "reason": "Kimi K3.2 Flash 在 Qoder 全系产品上线，提供 1M 上下文与 0.1× 消耗系数，适合日常高频开发场景。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/lqfkm64cael6xhwz00yaptqdo"
+      }
+    },
+    {
+      "id": "mk6hl0fkpfu7c8mfy42x9sf1o",
+      "title": "Claude Code 开发者称“软件奇点”已到来，Anthropic 代码几乎全由 AI 生成",
+      "originalTitle": "Claude Code 开发者称“软件奇点”已到来，Anthropic 几乎全部代码已由 AI 生成",
+      "summary": "Claude Code 创建者 Boris Cherny 提出“软件奇点”概念，认为 AI 生成软件的速度已超过人类决策速度。数据显示 Anthropic 内部 AI 编写代码比例已从 2025 年 2 月的个位数百分比升至目前的接近 100%。Cherny 指出团队已放弃传统长期路线图，改为以自然语言描述需求由 AI 执行，主要瓶颈转变为人类构思下一步方向的能力。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/mk6hl0fkpfu7c8mfy42x9sf1o",
+        "original": "https://www.ithome.com/1/045/889.htm"
+      },
+      "publishedAt": "2026-12-22T10:28:03.000Z",
+      "discoveredAt": "2026-12-22T10:41:01.798Z",
+      "category": "opinion",
+      "score": 76,
+      "selected": true,
+      "reason": "作者提供了 Anthropic 内部 AI 代码占比的具体数据和时间线，揭示了软件开发现状从写码向规划决策转移的趋势。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/mk6hl0fkpfu7c8mfy42x9sf1o"
+      }
+    },
     {
       "id": "xha78xxrfh9mydx9hz3w9gbyf",
       "title": "手把手拆解 5 层只读安全 SQLite/SQL MCP 网关设计与对抗边界",
@@ -1591,75 +1683,6 @@
       }
     },
     {
-      "id": "tjsy9m914me83aw8004t0ipz4",
-      "title": "博客园因放任170万篇GEO软文污染AI语料被罚100万元",
-      "originalTitle": "博客园给GEO黑产发文170万篇用于污染AI搜索 被监管机构罚款100万元",
-      "summary": "杭州市西湖区市场监督管理局对博客园运营主体杭州市语源科技有限公司罚款100万元，原因是其企业付费发帖业务放任大量虚假软文污染AI语料库、干扰大模型输出。处罚决定书显示，该业务自2025年10月开始，累计付费企业客户1000家、发布营销软文170多万篇、违法收入500万元，平均每篇约3元。监管机构责令其立即停止付费发帖业务、清理违规软文并整改内容审核制度。",
-      "source": {
-        "name": "蓝点网"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/tjsy9m914me83aw8004t0ipz4",
-        "original": "https://www.landian.news/archives/156159.html"
-      },
-      "publishedAt": "2026-12-19T10:16:05.000Z",
-      "discoveredAt": "2026-12-19T10:23:00.978Z",
-      "category": "industry",
-      "score": 76,
-      "selected": true,
-      "reason": "处罚决定书披露了付费发帖业务的规模、单价与审核缺位细节，可作为理解GEO语料投毒链条的具体案例。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/tjsy9m914me83aw8004t0ipz4"
-      }
-    },
-    {
-      "id": "d3thorgrni29zyvjs12xp5uh6",
-      "title": "Anthropic Rattle 深度解析：x86 字节级验证与前端信任边界",
-      "originalTitle": "Anthropic 开源 Rattle：1.3 万 star，验证到 x86 字节，前端仍是信任边界",
-      "summary": "作者对 Anthropic 开源的 Rattle 仓库进行静态审计，指出其证明链覆盖至 x86 字节但前端编译仍需信任。仓库包含 59,151 个文件，官方演示验证了 zlib 性能及 Linux 启动，但构建需 16GB 内存及 4-6 小时自举时间，作者未进行编译复现，仅确认了其作为参考实现的价值及信任边界。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/d3thorgrni29zyvjs12xp5uh6",
-        "original": "https://www.cnblogs.com/badhope/p/24022731/anthropic-rattle-13k-stars-verified-x86-trusted-frontend"
-      },
-      "publishedAt": "2026-12-19T09:01:00.000Z",
-      "discoveredAt": "2026-12-19T09:47:02.196Z",
-      "category": "opinion",
-      "score": 84,
-      "selected": true,
-      "reason": "作者通过本地浅克隆和静态分析，厘清了 Rattle 验证链中前端编译作为信任边界的局限，并给出了具体的复现门槛与使用建议。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/d3thorgrni29zyvjs12xp5uh6"
-      }
-    },
-    {
-      "id": "qeajvwdb9fdcej2oc0g53mnjn",
-      "title": "Muse Glimmer 1.5 本地部署内存测算：1M 上下文 INT4 KV 占 4.14 GiB",
-      "originalTitle": "Muse Glimmer 1.5 本地部署账本：1M 上下文 KV 4.14 GiB，32GB 内存刚好压线",
-      "summary": "作者基于 Muse Glimmer 1.5 的配置文件和 Hugging Face 元数据，测算出 32GB 内存下运行 1M 上下文的可行性。该模型 52 层中仅 13 层为全注意力，其余为滑动窗口，1M 上下文 INT4 全局 KV 缓存需 4.14 GiB，加上 GGUF 权重和辅助文件共约 22.05 GiB，32GB 内存余量约 9.95 GiB 可容纳但较为紧张。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/qeajvwdb9fdcej2oc0g53mnjn",
-        "original": "https://www.cnblogs.com/badhope/p/24022739/muse-glimmer-1-5-30b-1m-kv-cache-32gb-budget"
-      },
-      "publishedAt": "2026-12-19T09:03:00.000Z",
-      "discoveredAt": "2026-12-19T09:47:02.147Z",
-      "category": "tip",
-      "score": 83,
-      "selected": true,
-      "reason": "作者通过解析配置文件复算内存占用，提供 32GB 设备运行 1M 上下文的量化参数与风险边界。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/qeajvwdb9fdcej2oc0g53mnjn"
-      }
-    },
-    {
       "id": "gavc5qhmqhrtsde3ryl7nkn1a",
       "title": "Anthropic 宣布扩展 Claude 安全防护措施，禁止其协助大模型预训练研究",
       "originalTitle": "全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能",
@@ -1729,5 +1752,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-22T09:45:16.381Z"
+  "syncedAt": "2026-12-22T10:45:16.471Z"
 }
