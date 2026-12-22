@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "ec963465",
-  "updatedAt": "2026-12-22T03:45:10.757Z",
+  "version": "92d32c09",
+  "updatedAt": "2026-12-22T04:15:06.609Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T02:45:16.540Z",
-      "hash": "a450bb7d",
-      "file": "data/v/a450bb7d/hot.json",
+      "syncedAt": "2026-12-22T04:15:06.609Z",
+      "hash": "e7fcf318",
+      "file": "data/v/e7fcf318/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -148,6 +148,53 @@
           },
           {
             "rank": 6,
+            "id": "gssurktl0ddbsojvzwwcmsw01",
+            "storyPublicId": "25ba5d4c-ede6-42b9-8171-37bd6298e7bc",
+            "title": "月之暗面发布Kimi K3.2 Flash",
+            "source": {
+              "name": "月之暗面 Kimi"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/gssurktl0ddbsojvzwwcmsw01",
+              "original": "https://mp.weixin.qq.com/s/y3ARlOFyQjcdhjWur7eg4g",
+              "story": "http://localhost:3000/story/25ba5d4c-ede6-42b9-8171-37bd6298e7bc"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "Kimi智能助手",
+              "IT之家·人工智能",
+              "月之暗面 Kimi",
+              "月之暗面 Kimi 新闻"
+            ],
+            "latestAt": "2026-12-22T03:53:57.000Z"
+          },
+          {
+            "rank": 7,
+            "id": "b0ctmtlm32gfmcgc8amp47mg2",
+            "storyPublicId": "ca2a6eea-d5a4-4d3f-97bf-873e42ae6671",
+            "title": "阿里公益与千问办公在黄龙岛推出Token自由岛",
+            "source": {
+              "name": "APPSO"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/b0ctmtlm32gfmcgc8amp47mg2",
+              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122896&idx=1&sn=b7826716c98d0c28ace92807f59831dc&chksm=bc9e76a544e63d2f14abc9d687dff35f36f51cf4152164788330622245e315b893666c153528&xtrack=1",
+              "story": "http://localhost:3000/story/ca2a6eea-d5a4-4d3f-97bf-873e42ae6671"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "阿里云",
+              "爱范儿",
+              "APPSO"
+            ],
+            "latestAt": "2026-12-22T03:38:21.000Z"
+          },
+          {
+            "rank": 8,
             "id": "h61dxc63vwfccon021odiu68p",
             "storyPublicId": "87044c5d-4f68-46fd-bd88-70c5fb99b022",
             "title": "OpenAI 发布 GPT-6.2 Cyber 模型",
@@ -170,7 +217,7 @@
             "latestAt": "2026-12-21T23:17:18.000Z"
           },
           {
-            "rank": 7,
+            "rank": 9,
             "id": "v7kooygmnpq5v1ojfjk8xhixk",
             "storyPublicId": "7d6b43ee-bce3-4f09-bee7-836469d8c0bf",
             "title": "OpenAI发布GPT-Ada模型及Voyager计划",
@@ -193,7 +240,7 @@
             "latestAt": "2026-12-22T01:39:34.000Z"
           },
           {
-            "rank": 8,
+            "rank": 10,
             "id": "jd7xtj2mddfjxncwuyd84k4kh",
             "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
             "title": "Meta 推出 Muse Network 与 Shared Spaces",
@@ -214,55 +261,9 @@
               "Meta Newsroom"
             ],
             "latestAt": "2026-12-21T23:36:10.000Z"
-          },
-          {
-            "rank": 9,
-            "id": "lafod9co21teajx5le8s01knx",
-            "storyPublicId": "b52c83ca-e74a-473b-bc81-a5ba32734f41",
-            "title": "OpenAI 通过 Voyager 计划向部分机构开放 GPT-Ada",
-            "source": {
-              "name": "数字生命卡兹克"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/lafod9co21teajx5le8s01knx",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689689&idx=1&sn=27749658d8d1b7e2e8342c26106ac659&chksm=f1e36983408136b83c6cd7208306fc6ffd9a35c9d99437b2bc0d1847692c2e833bea3b166017&xtrack=1",
-              "story": "http://localhost:3000/story/b52c83ca-e74a-473b-bc81-a5ba32734f41"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "cxuanAI",
-              "数字生命卡兹克",
-              "CNBC Technology"
-            ],
-            "latestAt": "2026-12-21T22:47:04.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "gssurktl0ddbsojvzwwcmsw01",
-            "storyPublicId": "25ba5d4c-ede6-42b9-8171-37bd6298e7bc",
-            "title": "月之暗面发布Kimi K3.2 Flash",
-            "source": {
-              "name": "月之暗面 Kimi"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/gssurktl0ddbsojvzwwcmsw01",
-              "original": "https://mp.weixin.qq.com/s/y3ARlOFyQjcdhjWur7eg4g",
-              "story": "http://localhost:3000/story/25ba5d4c-ede6-42b9-8171-37bd6298e7bc"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "月之暗面 Kimi",
-              "月之暗面 Kimi 新闻"
-            ],
-            "latestAt": "2026-12-22T02:28:54.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T02:45:16.540Z"
+        "syncedAt": "2026-12-22T04:15:06.609Z"
       }
     },
     "selected": {
@@ -320,14 +321,14 @@
     }
   },
   "retained": [
-    "data/v/a450bb7d/hot.json",
+    "data/v/e7fcf318/hot.json",
     "data/v/06deb7f5/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/93bd72f5/freeModels.json",
+    "data/v/a450bb7d/hot.json",
     "data/v/fdef1ab2/selected.json",
     "data/v/2a6784fa/hot.json",
     "data/v/0e7f3d20/selected.json",
-    "data/v/218a0793/hot.json",
     "data/v/4eca3958/catalog.json",
     "data/v/e676d481/freeModels.json",
     "data/v/490a8a75/freeModels.json",
