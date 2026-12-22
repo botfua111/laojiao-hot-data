@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "b46d20d8",
-  "updatedAt": "2026-12-22T04:30:06.455Z",
+  "version": "d8115f37",
+  "updatedAt": "2026-12-22T04:45:06.909Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T04:30:06.455Z",
-      "hash": "b964c130",
-      "file": "data/v/b964c130/hot.json",
+      "syncedAt": "2026-12-22T04:45:06.909Z",
+      "hash": "bc8c501e",
+      "file": "data/v/bc8c501e/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -196,6 +196,29 @@
           },
           {
             "rank": 8,
+            "id": "ueumqjnyy0q51l1u8z96mxmrn",
+            "storyPublicId": "5b1d52c5-e246-4a26-8b16-38a30472225b",
+            "title": "Epic 条款禁游戏内容训练 AI，CEO 回应双标质疑",
+            "source": {
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ueumqjnyy0q51l1u8z96mxmrn",
+              "original": "https://legal.epicgames.com/epicgames/tos/preview",
+              "story": "http://localhost:3000/story/5b1d52c5-e246-4a26-8b16-38a30472225b"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "蓝点网",
+              "Hacker News AI"
+            ],
+            "latestAt": "2026-12-22T04:26:41.000Z"
+          },
+          {
+            "rank": 9,
             "id": "h61dxc63vwfccon021odiu68p",
             "storyPublicId": "87044c5d-4f68-46fd-bd88-70c5fb99b022",
             "title": "OpenAI 发布 GPT-6.2 Cyber 模型",
@@ -218,7 +241,7 @@
             "latestAt": "2026-12-21T23:17:18.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "v7kooygmnpq5v1ojfjk8xhixk",
             "storyPublicId": "7d6b43ee-bce3-4f09-bee7-836469d8c0bf",
             "title": "OpenAI发布GPT-Ada模型及Voyager计划",
@@ -239,32 +262,9 @@
               "OpenAI News"
             ],
             "latestAt": "2026-12-22T01:39:34.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "jd7xtj2mddfjxncwuyd84k4kh",
-            "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
-            "title": "Meta 推出 Muse Network 与 Shared Spaces",
-            "source": {
-              "name": "9to5Mac"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/jd7xtj2mddfjxncwuyd84k4kh",
-              "original": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
-              "story": "http://localhost:3000/story/273cbdb1-f412-4a84-a6bb-8c089484b1ad"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "9to5Mac",
-              "Meta Newsroom"
-            ],
-            "latestAt": "2026-12-21T23:36:10.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T04:30:06.455Z"
+        "syncedAt": "2026-12-22T04:45:06.909Z"
       }
     },
     "selected": {
@@ -322,12 +322,12 @@
     }
   },
   "retained": [
-    "data/v/b964c130/hot.json",
+    "data/v/bc8c501e/hot.json",
     "data/v/06deb7f5/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/93bd72f5/freeModels.json",
+    "data/v/b964c130/hot.json",
     "data/v/e7fcf318/hot.json",
-    "data/v/a450bb7d/hot.json",
     "data/v/fdef1ab2/selected.json",
     "data/v/0e7f3d20/selected.json",
     "data/v/4eca3958/catalog.json",
