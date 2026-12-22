@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "ba657cd7",
-  "updatedAt": "2026-12-22T06:15:06.458Z",
+  "version": "c308c368",
+  "updatedAt": "2026-12-22T06:30:06.405Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T04:45:06.909Z",
-      "hash": "bc8c501e",
-      "file": "data/v/bc8c501e/hot.json",
+      "syncedAt": "2026-12-22T06:30:06.405Z",
+      "hash": "a16d7158",
+      "file": "data/v/a16d7158/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -31,19 +31,44 @@
             "signalCount": 0,
             "participantCount": 15,
             "sourceNames": [
+              "新智元",
               "Latent Space",
               "爱范儿",
               "量子位",
               "Simon Willison",
               "APPSO",
               "IT之家·人工智能",
-              "新智元",
               "机器之心"
             ],
-            "latestAt": "2026-12-22T03:18:21.000Z"
+            "latestAt": "2026-12-22T05:46:40.000Z"
           },
           {
             "rank": 2,
+            "id": "x3yoce3wedp30mnpuqjvkcm5s",
+            "storyPublicId": "ca2a6eea-d5a4-4d3f-97bf-873e42ae6671",
+            "title": "阿里联合浙江黄龙岛推出“Token自由岛”",
+            "source": {
+              "name": "雷峰网"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/x3yoce3wedp30mnpuqjvkcm5s",
+              "original": "https://www.leiphone.com/category/industrynews/DiWGzm1tAXgCHfFX.html",
+              "story": "http://localhost:3000/story/ca2a6eea-d5a4-4d3f-97bf-873e42ae6671"
+            },
+            "sourceCount": 5,
+            "signalCount": 0,
+            "participantCount": 5,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "阿里云",
+              "爱范儿",
+              "APPSO",
+              "雷峰网"
+            ],
+            "latestAt": "2026-12-22T03:53:28.000Z"
+          },
+          {
+            "rank": 3,
             "id": "qmfrs8ags6hkxfb6a8wm5ezyl",
             "storyPublicId": "b90c0192-27e3-4ef5-aab7-b42628d2070c",
             "title": "OpenAI Voyager 计划：GPT-Ada 定向开放",
@@ -69,7 +94,7 @@
             "latestAt": "2026-12-22T00:27:16.000Z"
           },
           {
-            "rank": 3,
+            "rank": 4,
             "id": "gd60fvwuzou7hy5hn4bqp9t5j",
             "storyPublicId": "0ba16ddb-34a7-4092-abf4-77623dcf9866",
             "title": "亚马逊授权 Instinct 接入 AI 购物服务",
@@ -93,30 +118,6 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-21T23:58:03.000Z"
-          },
-          {
-            "rank": 4,
-            "id": "b0ctmtlm32gfmcgc8amp47mg2",
-            "storyPublicId": "ca2a6eea-d5a4-4d3f-97bf-873e42ae6671",
-            "title": "阿里联合浙江黄龙岛推出“Token自由岛”",
-            "source": {
-              "name": "APPSO"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/b0ctmtlm32gfmcgc8amp47mg2",
-              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122896&idx=1&sn=b7826716c98d0c28ace92807f59831dc&chksm=bc9e76a544e63d2f14abc9d687dff35f36f51cf4152164788330622245e315b893666c153528&xtrack=1",
-              "story": "http://localhost:3000/story/ca2a6eea-d5a4-4d3f-97bf-873e42ae6671"
-            },
-            "sourceCount": 4,
-            "signalCount": 0,
-            "participantCount": 4,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "阿里云",
-              "爱范儿",
-              "APPSO"
-            ],
-            "latestAt": "2026-12-22T03:53:28.000Z"
           },
           {
             "rank": 5,
@@ -264,7 +265,7 @@
             "latestAt": "2026-12-22T01:39:34.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T04:45:06.909Z"
+        "syncedAt": "2026-12-22T06:30:06.405Z"
       }
     },
     "selected": {
@@ -322,15 +323,15 @@
     }
   },
   "retained": [
-    "data/v/bc8c501e/hot.json",
+    "data/v/a16d7158/hot.json",
     "data/v/fca52600/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/e1baed1a/freeModels.json",
+    "data/v/bc8c501e/hot.json",
     "data/v/f85d8853/selected.json",
     "data/v/77833fe9/selected.json",
     "data/v/93bd72f5/freeModels.json",
     "data/v/b964c130/hot.json",
-    "data/v/e7fcf318/hot.json",
     "data/v/4eca3958/catalog.json",
     "data/v/e676d481/freeModels.json",
     "data/v/adcfe581/catalog.json"
