@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "0cbb6004",
-  "updatedAt": "2026-12-22T14:15:27.496Z",
+  "version": "b8d12fcc",
+  "updatedAt": "2026-12-22T14:30:19.383Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T14:15:27.496Z",
-      "hash": "9097fa6a",
-      "file": "data/v/9097fa6a/hot.json",
+      "syncedAt": "2026-12-22T14:30:19.383Z",
+      "hash": "bb6e2490",
+      "file": "data/v/bb6e2490/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -55,19 +55,20 @@
               "original": "https://mp.weixin.qq.com/s/y3ARlOFyQjcdhjWur7eg4g",
               "story": "http://localhost:3000/story/25ba5d4c-ede6-42b9-8171-37bd6298e7bc"
             },
-            "sourceCount": 7,
+            "sourceCount": 9,
             "signalCount": 0,
-            "participantCount": 7,
+            "participantCount": 9,
             "sourceNames": [
+              "AI科技风向标",
+              "The Decoder",
               "IT之家·人工智能",
               "爱范儿",
               "APPSO",
               "Qoder",
               "Kimi智能助手",
-              "月之暗面 Kimi",
-              "月之暗面 Kimi 新闻"
+              "月之暗面 Kimi"
             ],
-            "latestAt": "2026-12-22T11:15:20.000Z"
+            "latestAt": "2026-12-22T14:22:37.000Z"
           },
           {
             "rank": 3,
@@ -274,7 +275,7 @@
             "latestAt": "2026-12-22T08:47:59.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T14:15:27.496Z"
+        "syncedAt": "2026-12-22T14:30:19.383Z"
       }
     },
     "selected": {
@@ -332,14 +333,14 @@
     }
   },
   "retained": [
-    "data/v/9097fa6a/hot.json",
+    "data/v/bb6e2490/hot.json",
     "data/v/df26a5b3/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/250858ff/freeModels.json",
+    "data/v/9097fa6a/hot.json",
     "data/v/1b5d5154/hot.json",
     "data/v/8e49a2b4/selected.json",
     "data/v/aa8ec43a/freeModels.json",
-    "data/v/5df782b8/hot.json",
     "data/v/e9ac3768/selected.json",
     "data/v/90ddf5ce/freeModels.json",
     "data/v/4eca3958/catalog.json",
