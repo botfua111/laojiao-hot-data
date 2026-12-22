@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 69,
+  "count": 70,
   "items": [
+    {
+      "id": "quzz29dwbf3bj1lapmaczbvry",
+      "title": "伯克利数学系教授用ChatGPT Astra抢发博士生课题，双方论文仅差19小时上线",
+      "originalTitle": "教授用Astra抢发博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+      "summary": "伯克利数学系副教授Vivek Shende及其博士后利用ChatGPT Astra在周末证明了系内博士生Josephine Hlavinka花一年多时间证明的数学问题，并在11月9日早于博士生约19小时将论文挂上arXiv。",
+      "source": {
+        "name": "量子位"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/quzz29dwbf3bj1lapmaczbvry",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972383&idx=2&sn=4fb302f7231b45ccec39d7eff46d0bc7&chksm=e96b1a0c5f69d9e0e5fbd98ba2c997ab76454ea7ae500cd02245963e8c681ccb8db645fa4b4b&xtrack=1"
+      },
+      "publishedAt": "2026-12-22T02:27:58.000Z",
+      "discoveredAt": "2026-12-22T03:31:36.000Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "原文披露了伯克利数学系师生使用ChatGPT Astra抢先证明同一课题并发表论文的完整经过，展现了AI加速数学研究引发的新伦理困境。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/quzz29dwbf3bj1lapmaczbvry"
+      }
+    },
+    {
+      "id": "gssurktl0ddbsojvzwwcmsw01",
+      "title": "Kimi K3.2 Flash：月之暗面首个 Flash 模型发布",
+      "originalTitle": "Kimi K3.2 Flash：我们第一个 Flash 模型",
+      "summary": "Kimi K3.2 Flash 发布，主打更快、更便宜的日常高频使用，支持 100 万 tokens 上下文及图片视频输入，在国产芯片上优化推理。该模型通过 Kimi API 开放，定价为输入 2 元/百万 token，输出 8 元/百万 token，缓存命中输入 0.04 元/百万 token。",
+      "source": {
+        "name": "月之暗面 Kimi"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/gssurktl0ddbsojvzwwcmsw01",
+        "original": "https://mp.weixin.qq.com/s/y3ARlOFyQjcdhjWur7eg4g"
+      },
+      "publishedAt": "2026-12-22T02:04:19.000Z",
+      "discoveredAt": "2026-12-22T02:13:02.000Z",
+      "category": "ai-models",
+      "score": 73,
+      "selected": true,
+      "reason": "K3.2 Flash 在速度、成本与性能间取得平衡，支持国产芯片高效推理，适合日常高频任务与子 Agent 协作。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/gssurktl0ddbsojvzwwcmsw01"
+      }
+    },
     {
       "id": "plv1zivelfp9psxo6r7feclu3",
       "title": "vLLM 支持 Meta Muse Glimmer 1.5，覆盖 DGX Spark 到数据中心 GPU",
@@ -1522,29 +1568,6 @@
       }
     },
     {
-      "id": "zbw124cqmpcrttrlzyqv19l9e",
-      "title": "谷歌 Gemini Helium 跑分出炉：智能指数追平 Claude Opus 5.5，单项成本约三分之一",
-      "originalTitle": "谷歌 Gemini Helium 跑分出炉：AI 性能追平 Claude Opus 5.5、成本只要 1/3 左右",
-      "summary": "Artificial Analysis 12 月 19 日发布评测，谷歌 Gemini Helium 在智能指数 v5.1 的 xhigh 档位得 55 分，与 Claude Opus 5.5 持平，单项任务成本 3.80 美元，约为 Opus 11.99 美元的三分之一。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/zbw124cqmpcrttrlzyqv19l9e",
-        "original": "https://www.ithome.com/1/044/395.htm"
-      },
-      "publishedAt": "2026-12-19T02:15:56.000Z",
-      "discoveredAt": "2026-12-19T02:38:01.754Z",
-      "category": "ai-models",
-      "score": 88,
-      "selected": true,
-      "reason": "评测给出 Helium 与 Claude Opus 5.5 智能指数持平、单项成本约三分之一的对照，也点出幻觉率上升的代价。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/zbw124cqmpcrttrlzyqv19l9e"
-      }
-    },
-    {
       "id": "kmid278esnzhq5p16sh8z3ad4",
       "title": "GPT-6.3 真能看穿你的马赛克，不必紧张",
       "originalTitle": null,
@@ -1591,5 +1614,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-22T02:15:10.501Z"
+  "syncedAt": "2026-12-22T03:45:10.757Z"
 }
