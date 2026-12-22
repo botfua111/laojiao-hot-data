@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "c386e5aa",
-  "updatedAt": "2026-12-22T00:45:16.303Z",
+  "version": "8f5858ac",
+  "updatedAt": "2026-12-22T01:00:06.434Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T00:45:06.388Z",
-      "hash": "88916c12",
-      "file": "data/v/88916c12/hot.json",
+      "syncedAt": "2026-12-22T01:00:06.434Z",
+      "hash": "5ab5d242",
+      "file": "data/v/5ab5d242/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,23 +27,49 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122821&idx=1&sn=5e714df8612fbf8d8a7e7a03c750e2bf&chksm=bcfecc8b377f3ceb72b7f90cc34c3a1eaf37af60e6e0855151d6d49419a6d9535ba554001d0a&xtrack=1",
               "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
             },
-            "sourceCount": 13,
+            "sourceCount": 14,
             "signalCount": 0,
-            "participantCount": 13,
+            "participantCount": 14,
             "sourceNames": [
               "量子位",
+              "Simon Willison",
               "APPSO",
               "IT之家·人工智能",
               "爱范儿",
               "新智元",
               "机器之心",
-              "The Decoder",
-              "9to5Mac"
+              "The Decoder"
             ],
             "latestAt": "2026-12-22T00:17:04.000Z"
           },
           {
             "rank": 2,
+            "id": "gd60fvwuzou7hy5hn4bqp9t5j",
+            "storyPublicId": "0ba16ddb-34a7-4092-abf4-77623dcf9866",
+            "title": "亚马逊授权 Instinct 接入 AI 购物服务",
+            "source": {
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/gd60fvwuzou7hy5hn4bqp9t5j",
+              "original": "https://techxplore.com/news/2026-12-amazon-site-external-ai.html",
+              "story": "http://localhost:3000/story/0ba16ddb-34a7-4092-abf4-77623dcf9866"
+            },
+            "sourceCount": 6,
+            "signalCount": 0,
+            "participantCount": 6,
+            "sourceNames": [
+              "CNET",
+              "Hacker News AI",
+              "TechCrunch · AI",
+              "CNBC Technology",
+              "9to5Mac",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-21T23:58:03.000Z"
+          },
+          {
+            "rank": 3,
             "id": "qmfrs8ags6hkxfb6a8wm5ezyl",
             "storyPublicId": "b90c0192-27e3-4ef5-aab7-b42628d2070c",
             "title": "OpenAI Voyager 计划：GPT-Ada 定向开放",
@@ -66,31 +92,6 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-21T22:57:54.000Z"
-          },
-          {
-            "rank": 3,
-            "id": "gd60fvwuzou7hy5hn4bqp9t5j",
-            "storyPublicId": "0ba16ddb-34a7-4092-abf4-77623dcf9866",
-            "title": "亚马逊授权 Instinct 接入 AI 购物服务",
-            "source": {
-              "name": "Hacker News AI"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/gd60fvwuzou7hy5hn4bqp9t5j",
-              "original": "https://techxplore.com/news/2026-12-amazon-site-external-ai.html",
-              "story": "http://localhost:3000/story/0ba16ddb-34a7-4092-abf4-77623dcf9866"
-            },
-            "sourceCount": 5,
-            "signalCount": 0,
-            "participantCount": 5,
-            "sourceNames": [
-              "Hacker News AI",
-              "TechCrunch · AI",
-              "CNBC Technology",
-              "9to5Mac",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-21T19:29:04.000Z"
           },
           {
             "rank": 4,
@@ -214,6 +215,30 @@
           },
           {
             "rank": 9,
+            "id": "rxpuaiw5qzqgscs42ufthoq3r",
+            "storyPublicId": "f59fbaa0-548c-44f6-8f6f-8cd983141868",
+            "title": "Meta为Muse智能体推出兴趣连接器",
+            "source": {
+              "name": "CNET"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/rxpuaiw5qzqgscs42ufthoq3r",
+              "original": "https://www.cnet.com/tech/metas-muse-ai-agent-data-collection-targeted-ads/",
+              "story": "http://localhost:3000/story/f59fbaa0-548c-44f6-8f6f-8cd983141868"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "CNET",
+              "Hacker News AI",
+              "The Decoder",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-22T00:15:50.000Z"
+          },
+          {
+            "rank": 10,
             "id": "s0okl0547x8ps6oblzlvkr0wn",
             "storyPublicId": "a7033aa7-fc2c-4b0c-90a3-a2bb90cede64",
             "title": "Anthropic发布3D Builds及5.6模型",
@@ -233,31 +258,9 @@
               "The New Stack"
             ],
             "latestAt": "2026-12-21T22:00:36.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "v7kooygmnpq5v1ojfjk8xhixk",
-            "storyPublicId": "7d6b43ee-bce3-4f09-bee7-836469d8c0bf",
-            "title": "OpenAI发布GPT-Ada模型及Voyager计划",
-            "source": {
-              "name": "OpenAI News"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/v7kooygmnpq5v1ojfjk8xhixk",
-              "original": "https://openai.com/index/voyager",
-              "story": "http://localhost:3000/story/7d6b43ee-bce3-4f09-bee7-836469d8c0bf"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "量子位",
-              "OpenAI News"
-            ],
-            "latestAt": "2026-12-22T00:17:04.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T00:45:06.388Z"
+        "syncedAt": "2026-12-22T01:00:06.434Z"
       }
     },
     "selected": {
@@ -315,13 +318,13 @@
     }
   },
   "retained": [
-    "data/v/88916c12/hot.json",
+    "data/v/5ab5d242/hot.json",
     "data/v/b01b34b8/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/93bd72f5/freeModels.json",
+    "data/v/88916c12/hot.json",
     "data/v/7eea94fb/selected.json",
     "data/v/39d1da25/hot.json",
-    "data/v/dee08c17/hot.json",
     "data/v/ad64cf4a/selected.json",
     "data/v/4eca3958/catalog.json",
     "data/v/e676d481/freeModels.json",

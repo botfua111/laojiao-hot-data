@@ -15,23 +15,49 @@
         "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122821&idx=1&sn=5e714df8612fbf8d8a7e7a03c750e2bf&chksm=bcfecc8b377f3ceb72b7f90cc34c3a1eaf37af60e6e0855151d6d49419a6d9535ba554001d0a&xtrack=1",
         "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
       },
-      "sourceCount": 12,
+      "sourceCount": 14,
       "signalCount": 0,
-      "participantCount": 12,
+      "participantCount": 14,
       "sourceNames": [
+        "量子位",
+        "Simon Willison",
         "APPSO",
         "IT之家·人工智能",
         "爱范儿",
         "新智元",
         "机器之心",
-        "The Decoder",
-        "9to5Mac",
-        "TechCrunch · AI"
+        "The Decoder"
       ],
-      "latestAt": "2026-12-21T23:24:03.000Z"
+      "latestAt": "2026-12-22T00:17:04.000Z"
     },
     {
       "rank": 2,
+      "id": "gd60fvwuzou7hy5hn4bqp9t5j",
+      "storyPublicId": "0ba16ddb-34a7-4092-abf4-77623dcf9866",
+      "title": "亚马逊授权 Instinct 接入 AI 购物服务",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/gd60fvwuzou7hy5hn4bqp9t5j",
+        "original": "https://techxplore.com/news/2026-12-amazon-site-external-ai.html",
+        "story": "http://localhost:3000/story/0ba16ddb-34a7-4092-abf4-77623dcf9866"
+      },
+      "sourceCount": 6,
+      "signalCount": 0,
+      "participantCount": 6,
+      "sourceNames": [
+        "CNET",
+        "Hacker News AI",
+        "TechCrunch · AI",
+        "CNBC Technology",
+        "9to5Mac",
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-21T23:58:03.000Z"
+    },
+    {
+      "rank": 3,
       "id": "qmfrs8ags6hkxfb6a8wm5ezyl",
       "storyPublicId": "b90c0192-27e3-4ef5-aab7-b42628d2070c",
       "title": "OpenAI Voyager 计划：GPT-Ada 定向开放",
@@ -54,31 +80,6 @@
         "IT之家·人工智能"
       ],
       "latestAt": "2026-12-21T22:57:54.000Z"
-    },
-    {
-      "rank": 3,
-      "id": "gd60fvwuzou7hy5hn4bqp9t5j",
-      "storyPublicId": "0ba16ddb-34a7-4092-abf4-77623dcf9866",
-      "title": "亚马逊授权 Instinct 接入 AI 购物服务",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/gd60fvwuzou7hy5hn4bqp9t5j",
-        "original": "https://techxplore.com/news/2026-12-amazon-site-external-ai.html",
-        "story": "http://localhost:3000/story/0ba16ddb-34a7-4092-abf4-77623dcf9866"
-      },
-      "sourceCount": 5,
-      "signalCount": 0,
-      "participantCount": 5,
-      "sourceNames": [
-        "Hacker News AI",
-        "TechCrunch · AI",
-        "CNBC Technology",
-        "9to5Mac",
-        "IT之家·人工智能"
-      ],
-      "latestAt": "2026-12-21T19:29:04.000Z"
     },
     {
       "rank": 4,
@@ -202,6 +203,30 @@
     },
     {
       "rank": 9,
+      "id": "rxpuaiw5qzqgscs42ufthoq3r",
+      "storyPublicId": "f59fbaa0-548c-44f6-8f6f-8cd983141868",
+      "title": "Meta为Muse智能体推出兴趣连接器",
+      "source": {
+        "name": "CNET"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/rxpuaiw5qzqgscs42ufthoq3r",
+        "original": "https://www.cnet.com/tech/metas-muse-ai-agent-data-collection-targeted-ads/",
+        "story": "http://localhost:3000/story/f59fbaa0-548c-44f6-8f6f-8cd983141868"
+      },
+      "sourceCount": 4,
+      "signalCount": 0,
+      "participantCount": 4,
+      "sourceNames": [
+        "CNET",
+        "Hacker News AI",
+        "The Decoder",
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-22T00:15:50.000Z"
+    },
+    {
+      "rank": 10,
       "id": "s0okl0547x8ps6oblzlvkr0wn",
       "storyPublicId": "a7033aa7-fc2c-4b0c-90a3-a2bb90cede64",
       "title": "Anthropic发布3D Builds及5.6模型",
@@ -221,30 +246,7 @@
         "The New Stack"
       ],
       "latestAt": "2026-12-21T22:00:36.000Z"
-    },
-    {
-      "rank": 10,
-      "id": "onjh0qsbxp4s5hui6ow68q2vy",
-      "storyPublicId": "f191b40e-f146-4c2e-b905-62c87483a962",
-      "title": "Chalamet在SNL呼吁为AI设置护栏",
-      "source": {
-        "name": "CNN Business Tech"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/onjh0qsbxp4s5hui6ow68q2vy",
-        "original": "https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl",
-        "story": "http://localhost:3000/story/f191b40e-f146-4c2e-b905-62c87483a962"
-      },
-      "sourceCount": 3,
-      "signalCount": 0,
-      "participantCount": 3,
-      "sourceNames": [
-        "CNET",
-        "TechCrunch · AI",
-        "CNN Business Tech"
-      ],
-      "latestAt": "2026-12-21T17:46:05.000Z"
     }
   ],
-  "syncedAt": "2026-12-22T00:15:06.345Z"
+  "syncedAt": "2026-12-22T01:00:06.434Z"
 }
