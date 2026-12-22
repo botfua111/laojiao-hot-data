@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 84,
+  "count": 85,
   "items": [
+    {
+      "id": "ivzu2l595tezgs4flhpq6f7z0",
+      "title": "OpenAI 更新安全案例做法，并公开 IM2 前沿 RL 训练的脱敏安全案例",
+      "originalTitle": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI 发文更新其安全案例（safety case）实践，并公开一份覆盖未发布模型 IM2 前沿强化学习训练的脱敏安全案例。",
+      "source": {
+        "name": "OpenAI News"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ivzu2l595tezgs4flhpq6f7z0",
+        "original": "https://openai.com/index/openai-safety-cases-update"
+      },
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "discoveredAt": "2026-12-22T19:33:00.600Z",
+      "category": "paper",
+      "score": 65,
+      "selected": true,
+      "reason": "文中披露了安全案例的审批耗时、暂停规模与脱敏案例细节，可作为观察前沿训练风险治理落地的参照。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ivzu2l595tezgs4flhpq6f7z0"
+      }
+    },
+    {
+      "id": "w9o673l66ujfzhr9kzv7ciayi",
+      "title": "METR 独立评估 Anthropic 智能体控制与监控系统",
+      "originalTitle": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "summary": "METR 于 2026 年 10 月 8 日至 12 月 11 日派驻两名研究员进入 Anthropic，独立评估其内部智能体的控制与监控系统。METR 向生产监控管线注入 861 条尝试创建未监控内部部署（RID）的轨迹，其中 15% 被阻断分类器拦截，仅 2% 进入人工复核且无人标记为可疑；781 条含明显缺陷的粗糙攻击中 45% 被拦截。",
+      "source": {
+        "name": "METR"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/w9o673l66ujfzhr9kzv7ciayi",
+        "original": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+      },
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "discoveredAt": "2026-12-22T19:06:04.606Z",
+      "category": "paper",
+      "score": 82,
+      "selected": true,
+      "reason": "METR 向 Anthropic 生产监控管线注入 861 条攻击轨迹，仅 2% 进入人工复核，可作为评估智能体监控有效性的参照。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/w9o673l66ujfzhr9kzv7ciayi"
+      }
+    },
     {
       "id": "ir4tny4k2z7ex8gwy3pzz7id8",
       "title": "APPSO 实测 Claude Opus 5.6：生成「AI 味」视频与复杂 3D 场景",
@@ -1844,29 +1890,6 @@
       }
     },
     {
-      "id": "pesa4o90fbvruxah738ctb1tk",
-      "title": "工程师基于真实事故构建的 AI 代码评审量规",
-      "originalTitle": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
-      "summary": "当 AI 编写大部分代码时，稀缺的技能变成判断代码架构是否合理、安全及在边缘条件下的表现，而非生成代码本身。作者团队基于生产环境事故构建了一套评审量规，核心维度包括资源生命周期、授权范围、并发幂等性、架构一致性以及不存在的声明，并将这些维度转化为具体问题与通过条件。",
-      "source": {
-        "name": "The New Stack"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/pesa4o90fbvruxah738ctb1tk",
-        "original": "https://thenewstack.io/ai-code-review-rubric-2/"
-      },
-      "publishedAt": "2026-12-19T16:30:00.000Z",
-      "discoveredAt": "2026-12-19T16:39:02.945Z",
-      "category": "tip",
-      "score": 82,
-      "selected": true,
-      "reason": "文章分享了一套基于真实事故构建的AI代码评审量规，展示了如何将其嵌入工作流以改变评审行为。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/pesa4o90fbvruxah738ctb1tk"
-      }
-    },
-    {
       "id": "gavc5qhmqhrtsde3ryl7nkn1a",
       "title": "Anthropic 宣布扩展 Claude 安全防护措施，禁止其协助大模型预训练研究",
       "originalTitle": "全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能",
@@ -1936,5 +1959,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-22T16:30:17.272Z"
+  "syncedAt": "2026-12-22T20:30:22.308Z"
 }
