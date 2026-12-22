@@ -4,6 +4,52 @@
   "count": 70,
   "items": [
     {
+      "id": "xtjb4gkgby1u8ugg2fzse6o98",
+      "title": "Claude Opus 5.6 与 Sonnet 5.6 首批实测：代码生成三维场景与物理交互",
+      "originalTitle": "Claude 5.6首批全网实测炸了！把物理定律按在地上摩擦",
+      "summary": "Anthropic 公开 Claude Opus 5.6 与 Sonnet 5.6，文章汇总首批社区演示和自测，重点展示纯代码生成三维场景、物理仿真与交互原型。案例包括手写物理流体、Blender 建模、机械臂博弈和电路板探针自检；免费版 Sonnet 5.6 在多米诺骨牌测试中用 66.5 秒一次直出成品，而 Opus 5.6 默认状态消耗 1.6 万个推理 token 未输出代码。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/xtjb4gkgby1u8ugg2fzse6o98",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750935&idx=3&sn=2a4c70265b9b8a8c7bf2b7abbac271b0&chksm=f0e6ae8343679328f6425ac8ccaaef26ccdc08e0c9b3fe45c06f4423407eaa662899cba5e07d&xtrack=1"
+      },
+      "publishedAt": "2026-12-22T04:31:41.000Z",
+      "discoveredAt": "2026-12-22T04:39:01.000Z",
+      "category": "ai-models",
+      "score": 77,
+      "selected": true,
+      "reason": "文章把 Claude Opus 5.6 与 Sonnet 5.6 的社区演示和自测放在一起，便于比较代码生成、三维交互与物理仿真中的实际表现。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/xtjb4gkgby1u8ugg2fzse6o98"
+      }
+    },
+    {
+      "id": "quzz29dwbf3bj1lapmaczbvry",
+      "title": "伯克利数学系教授用ChatGPT Astra抢发博士生课题，双方论文仅差19小时上线",
+      "originalTitle": "教授用Astra抢发博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+      "summary": "伯克利数学系副教授Vivek Shende及其博士后利用ChatGPT Astra在周末证明了系内博士生Josephine Hlavinka花一年多时间证明的数学问题，并在11月9日早于博士生约19小时将论文挂上arXiv。",
+      "source": {
+        "name": "量子位"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/quzz29dwbf3bj1lapmaczbvry",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972383&idx=2&sn=4fb302f7231b45ccec39d7eff46d0bc7&chksm=e96b1a0c5f69d9e0e5fbd98ba2c997ab76454ea7ae500cd02245963e8c681ccb8db645fa4b4b&xtrack=1"
+      },
+      "publishedAt": "2026-12-22T02:27:58.000Z",
+      "discoveredAt": "2026-12-22T03:31:36.000Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "原文披露了伯克利数学系师生使用ChatGPT Astra抢先证明同一课题并发表论文的完整经过，展现了AI加速数学研究引发的新伦理困境。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/quzz29dwbf3bj1lapmaczbvry"
+      }
+    },
+    {
       "id": "gssurktl0ddbsojvzwwcmsw01",
       "title": "Kimi K3.2 Flash：月之暗面首个 Flash 模型发布",
       "originalTitle": "Kimi K3.2 Flash：我们第一个 Flash 模型",
@@ -1499,29 +1545,6 @@
       }
     },
     {
-      "id": "io07vxdypyy8mx2pfxg6kh2y7",
-      "title": "Grok工程师Lauren Tan分享文档瘦身提示词，Agent任务Token节省40%",
-      "originalTitle": "Grok“土豆姐”神级提示词，狂省40% Token",
-      "summary": "xAI Grok Bot核心工程师Lauren Tan在X上分享了一套针对代码库文档的Agent调优技巧，开发者实测输入Token节省41%，输出节省39%。该方法核心为“剃刀工作流”，通过规则代码化、双盲消融评估等步骤剔除无效文档，并已封装进开源Agent技能库pstack供Cursor和Claude Code使用。",
-      "source": {
-        "name": "量子位"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/io07vxdypyy8mx2pfxg6kh2y7",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971238&idx=2&sn=0315132a0f07f524f4a203f2af1530a2&chksm=e9d2984de88c286521ddf5f5685f6d8813d91605712db4c33e386c850f5e97fcc01c53387c9f&xtrack=1"
-      },
-      "publishedAt": "2026-12-19T04:30:00.000Z",
-      "discoveredAt": "2026-12-19T04:45:01.086Z",
-      "category": "tip",
-      "score": 78,
-      "selected": true,
-      "reason": "内容提供了一套可复用的文档瘦身提示词和工作流，开发者可直接用于优化Agent任务中的Token消耗。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/io07vxdypyy8mx2pfxg6kh2y7"
-      }
-    },
-    {
       "id": "gavc5qhmqhrtsde3ryl7nkn1a",
       "title": "Anthropic 宣布扩展 Claude 安全防护措施，禁止其协助大模型预训练研究",
       "originalTitle": "全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能",
@@ -1542,29 +1565,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/gavc5qhmqhrtsde3ryl7nkn1a"
-      }
-    },
-    {
-      "id": "zbw124cqmpcrttrlzyqv19l9e",
-      "title": "谷歌 Gemini Helium 跑分出炉：智能指数追平 Claude Opus 5.5，单项成本约三分之一",
-      "originalTitle": "谷歌 Gemini Helium 跑分出炉：AI 性能追平 Claude Opus 5.5、成本只要 1/3 左右",
-      "summary": "Artificial Analysis 12 月 19 日发布评测，谷歌 Gemini Helium 在智能指数 v5.1 的 xhigh 档位得 55 分，与 Claude Opus 5.5 持平，单项任务成本 3.80 美元，约为 Opus 11.99 美元的三分之一。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/zbw124cqmpcrttrlzyqv19l9e",
-        "original": "https://www.ithome.com/1/044/395.htm"
-      },
-      "publishedAt": "2026-12-19T02:15:56.000Z",
-      "discoveredAt": "2026-12-19T02:38:01.754Z",
-      "category": "ai-models",
-      "score": 88,
-      "selected": true,
-      "reason": "评测给出 Helium 与 Claude Opus 5.5 智能指数持平、单项成本约三分之一的对照，也点出幻觉率上升的代价。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/zbw124cqmpcrttrlzyqv19l9e"
       }
     },
     {
@@ -1614,5 +1614,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-22T02:30:10.464Z"
+  "syncedAt": "2026-12-22T04:45:16.483Z"
 }
