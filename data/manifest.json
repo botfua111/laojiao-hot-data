@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "330a9cd4",
-  "updatedAt": "2026-12-22T00:00:06.478Z",
+  "version": "639af561",
+  "updatedAt": "2026-12-22T00:00:16.354Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-21T23:45:06.332Z",
-      "hash": "1d2ffd1e",
-      "file": "data/v/1d2ffd1e/hot.json",
+      "syncedAt": "2026-12-22T00:00:16.354Z",
+      "hash": "b852e763",
+      "file": "data/v/b852e763/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -168,6 +168,29 @@
           },
           {
             "rank": 7,
+            "id": "jd7xtj2mddfjxncwuyd84k4kh",
+            "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
+            "title": "Meta 推出 Muse Network 与 Shared Spaces",
+            "source": {
+              "name": "9to5Mac"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/jd7xtj2mddfjxncwuyd84k4kh",
+              "original": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
+              "story": "http://localhost:3000/story/273cbdb1-f412-4a84-a6bb-8c089484b1ad"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "9to5Mac",
+              "Meta Newsroom"
+            ],
+            "latestAt": "2026-12-21T23:36:10.000Z"
+          },
+          {
+            "rank": 8,
             "id": "lafod9co21teajx5le8s01knx",
             "storyPublicId": "b52c83ca-e74a-473b-bc81-a5ba32734f41",
             "title": "OpenAI 通过 Voyager 计划向部分机构开放 GPT-Ada",
@@ -190,7 +213,7 @@
             "latestAt": "2026-12-21T22:47:04.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "s0okl0547x8ps6oblzlvkr0wn",
             "storyPublicId": "a7033aa7-fc2c-4b0c-90a3-a2bb90cede64",
             "title": "Anthropic发布3D Builds及5.6模型",
@@ -210,28 +233,6 @@
               "The New Stack"
             ],
             "latestAt": "2026-12-21T22:00:36.000Z"
-          },
-          {
-            "rank": 9,
-            "id": "jd7xtj2mddfjxncwuyd84k4kh",
-            "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
-            "title": "Meta 推出 Muse Network 与 Shared Spaces",
-            "source": {
-              "name": "9to5Mac"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/jd7xtj2mddfjxncwuyd84k4kh",
-              "original": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
-              "story": "http://localhost:3000/story/273cbdb1-f412-4a84-a6bb-8c089484b1ad"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "9to5Mac",
-              "Meta Newsroom"
-            ],
-            "latestAt": "2026-12-21T20:27:18.000Z"
           },
           {
             "rank": 10,
@@ -257,7 +258,7 @@
             "latestAt": "2026-12-21T17:46:05.000Z"
           }
         ],
-        "syncedAt": "2026-12-21T23:45:06.332Z"
+        "syncedAt": "2026-12-22T00:00:16.354Z"
       }
     },
     "selected": {
@@ -315,14 +316,14 @@
     }
   },
   "retained": [
-    "data/v/1d2ffd1e/hot.json",
+    "data/v/b852e763/hot.json",
     "data/v/9caef195/selected.json",
     "data/v/4eca3958/catalog.json",
     "data/v/93bd72f5/freeModels.json",
+    "data/v/1d2ffd1e/hot.json",
     "data/v/d3149f6d/selected.json",
     "data/v/cb3e9138/selected.json",
     "data/v/de7b1f5a/hot.json",
-    "data/v/cd9dc525/hot.json",
     "data/v/e676d481/freeModels.json",
     "data/v/490a8a75/freeModels.json",
     "data/v/adcfe581/catalog.json",
