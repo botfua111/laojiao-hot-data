@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "087fe19a",
-  "updatedAt": "2026-12-22T09:00:06.491Z",
+  "version": "e6920a2f",
+  "updatedAt": "2026-12-22T09:15:06.459Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T09:00:06.491Z",
-      "hash": "f7062a0c",
-      "file": "data/v/f7062a0c/hot.json",
+      "syncedAt": "2026-12-22T09:15:06.459Z",
+      "hash": "223a18f1",
+      "file": "data/v/223a18f1/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -175,7 +175,7 @@
             "rank": 7,
             "id": "jd7xtj2mddfjxncwuyd84k4kh",
             "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
-            "title": "Meta 推出 Muse Network 与 Shared Spaces",
+            "title": "Meta 推出 Muse Network 与共享空间",
             "source": {
               "name": "9to5Mac"
             },
@@ -221,6 +221,29 @@
           },
           {
             "rank": 9,
+            "id": "njk86fyksx94853gu4g9l142b",
+            "storyPublicId": "c03e8383-8851-44a9-b256-f2609777b265",
+            "title": "自变量机器人发布通用服务机器人「椰仔」",
+            "source": {
+              "name": "爱范儿"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/njk86fyksx94853gu4g9l142b",
+              "original": "https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign",
+              "story": "http://localhost:3000/story/c03e8383-8851-44a9-b256-f2609777b265"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "APPSO",
+              "爱范儿"
+            ],
+            "latestAt": "2026-12-22T08:47:59.000Z"
+          },
+          {
+            "rank": 10,
             "id": "ueumqjnyy0q51l1u8z96mxmrn",
             "storyPublicId": "5b1d52c5-e246-4a26-8b16-38a30472225b",
             "title": "Epic 条款禁游戏内容训练 AI，CEO 回应双标质疑",
@@ -241,32 +264,9 @@
               "Hacker News AI"
             ],
             "latestAt": "2026-12-22T04:26:41.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "h61dxc63vwfccon021odiu68p",
-            "storyPublicId": "87044c5d-4f68-46fd-bd88-70c5fb99b022",
-            "title": "OpenAI 发布 GPT-6.2 Cyber 模型",
-            "source": {
-              "name": "The New Stack"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/h61dxc63vwfccon021odiu68p",
-              "original": "https://thenewstack.io/gpt62-cyber-binary-scanning/",
-              "story": "http://localhost:3000/story/87044c5d-4f68-46fd-bd88-70c5fb99b022"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "TechCrunch · AI",
-              "The New Stack"
-            ],
-            "latestAt": "2026-12-21T23:17:18.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T09:00:06.491Z"
+        "syncedAt": "2026-12-22T09:15:06.459Z"
       }
     },
     "selected": {
@@ -325,16 +325,16 @@
     }
   },
   "retained": [
-    "data/v/f7062a0c/hot.json",
+    "data/v/223a18f1/hot.json",
     "data/v/00b3ca3a/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/aa8ec43a/freeModels.json",
+    "data/v/f7062a0c/hot.json",
     "data/v/39c06621/hot.json",
     "data/v/61cf1bdd/selected.json",
     "data/v/71e068d3/selected.json",
     "data/v/90ddf5ce/freeModels.json",
     "data/v/e1baed1a/freeModels.json",
-    "data/v/a16d7158/hot.json",
     "data/v/4eca3958/catalog.json",
     "data/v/adcfe581/catalog.json"
   ]
