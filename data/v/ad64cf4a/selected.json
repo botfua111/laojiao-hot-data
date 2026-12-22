@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 67,
+  "count": 69,
   "items": [
+    {
+      "id": "vs9hb6i83knyvsaty94j6ryyp",
+      "title": "Davinci3D 发布：支持 AI 智能体在 Blender 中构建经几何校验的 3D 零件",
+      "originalTitle": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
+      "summary": "Davinci3D 发布了一款面向 Blender 的 MCP 服务器，允许 AI 智能体使用毫米级参数化命令构建 3D 模型，并通过几何数值校验确保精度。该工具支持导出 STL、GLB 及渲染视频，提供了独立于截图的几何测量与干涉检查功能，目前已在 macOS Apple Silicon 平台完成测试。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/vs9hb6i83knyvsaty94j6ryyp",
+        "original": "https://github.com/lordamdal/davinci3d"
+      },
+      "publishedAt": "2026-12-21T23:49:54.000Z",
+      "discoveredAt": "2026-12-22T00:04:02.271Z",
+      "category": "ai-products",
+      "score": 77,
+      "selected": true,
+      "reason": "原文展示了该 MCP 服务器如何通过毫米级参数化指令与几何校验解决 AI 生成 3D 零件的精度问题，读者可评估其在工作流中的可靠性。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/vs9hb6i83knyvsaty94j6ryyp"
+      }
+    },
+    {
+      "id": "rgtgg5cl2yd6zz8opogsq5qfv",
+      "title": "Anthropic 研究揭示 AI 在研发中自动化程度达 AL4 且 Agent 支出增长 100 倍",
+      "originalTitle": "How AI is changing AI research",
+      "summary": "Anthropic 发布关于 AI 如何改变 AI 研究的研究更新，数据显示 2026 年 10 月约 50% 的研发工作处于 AL4 级别（人类管理，AI 主导），且中位数研究员对 AI Agent 的 API 支出较 1 月增长约 100 倍。报告指出代码产出人均提升 150 倍，但风险缓解类工作因目标模糊，自动化程度仍低于模型开发。",
+      "source": {
+        "name": "Anthropic：Research"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/rgtgg5cl2yd6zz8opogsq5qfv",
+        "original": "https://www.anthropic.com/research/ai-changing-ai-research"
+      },
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "discoveredAt": "2026-12-22T00:01:01.098Z",
+      "category": "paper",
+      "score": 82,
+      "selected": true,
+      "reason": "报告揭示了AI在研发中的自动化等级（AL4）占比升至50%，且中位数研究员的Agent支出在2026年内增长100倍。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/rgtgg5cl2yd6zz8opogsq5qfv"
+      }
+    },
+    {
+      "id": "le97ssa11ey9nmteka691jprb",
+      "title": "Nvidia 丑闻后美国国会通过三项芯片出口管制法案并送交总统",
+      "originalTitle": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "美国众议院以331比0通过 AI OVERWATCH Act、MATCH Act 和 Chip Security Act 三项芯片出口管制法案，并送交总统特朗普签署。法案将加强国会对芯片出口的监督、收紧芯片制造设备限制，并要求先进芯片在出口前具备位置核查机制。这批法案在 Nvidia 安全丑闻后加速推进，Nvidia 上月已表示将要求美国境外的 neocloud 客户使用追踪工具。",
+      "source": {
+        "name": "The Verge · AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/le97ssa11ey9nmteka691jprb",
+        "original": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+      },
+      "publishedAt": "2026-12-21T23:05:26.000Z",
+      "discoveredAt": "2026-12-21T23:42:00.718Z",
+      "category": "industry",
+      "score": 82,
+      "selected": true,
+      "reason": "众议院以331比0通过三项芯片出口管制法案，可据此观察美国对AI芯片外流的立法收紧。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/le97ssa11ey9nmteka691jprb"
+      }
+    },
     {
       "id": "dpkzapifss4vcdtdsdullodbu",
       "title": "SpaceX收购Cursor后更名Grok Build并剥离VS Code底座",
@@ -1499,29 +1568,6 @@
       }
     },
     {
-      "id": "tqwlk7fwg0kvl6bxro0amtblz",
-      "title": "Google 发布 Gemini Helium 并开放免费使用",
-      "originalTitle": "Google 真的杀疯了，Gemini Helium 全员免费了",
-      "summary": "Google 发布 Gemini Helium，并向免费用户和全套餐开放，同时成为 Antigravity 免费版和 Pro 试用账号的默认模型。",
-      "source": {
-        "name": "cxuanAI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/tqwlk7fwg0kvl6bxro0amtblz",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI0ODk2NDIyMQ==&mid=2247511111&idx=1&sn=7e4f997bc369af4bddef648a7c4757a9&chksm=e83d7da0b69970622581669083131788801fdd0a2a7c62ac7471f74f2d0fca13a2a0e22ac8ca&xtrack=1"
-      },
-      "publishedAt": "2026-12-18T23:20:00.000Z",
-      "discoveredAt": "2026-12-18T23:47:03.006Z",
-      "category": "ai-models",
-      "score": 95,
-      "selected": true,
-      "reason": "结合官方与第三方测评展示性能、成本与免费策略，帮助定位其在日常高频场景中的替代关系。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/tqwlk7fwg0kvl6bxro0amtblz"
-      }
-    },
-    {
       "id": "vbxmvzxiieulh82gpxwnuy6gv",
       "title": "MCP 与 Function Calling 协作机制及多语言接口实现指南",
       "originalTitle": "MCP 与 Function Calling",
@@ -1545,5 +1591,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-21T23:30:16.369Z"
+  "syncedAt": "2026-12-22T00:15:16.472Z"
 }
