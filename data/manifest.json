@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "bed853ab",
-  "updatedAt": "2026-12-22T10:45:16.471Z",
+  "version": "20eca57a",
+  "updatedAt": "2026-12-22T11:00:06.430Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T10:45:06.393Z",
-      "hash": "2f869ae2",
-      "file": "data/v/2f869ae2/hot.json",
+      "syncedAt": "2026-12-22T11:00:06.430Z",
+      "hash": "01cdb897",
+      "file": "data/v/01cdb897/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -55,10 +55,11 @@
               "original": "https://mp.weixin.qq.com/s/y3ARlOFyQjcdhjWur7eg4g",
               "story": "http://localhost:3000/story/25ba5d4c-ede6-42b9-8171-37bd6298e7bc"
             },
-            "sourceCount": 6,
+            "sourceCount": 7,
             "signalCount": 0,
-            "participantCount": 6,
+            "participantCount": 7,
             "sourceNames": [
+              "爱范儿",
               "APPSO",
               "Qoder",
               "Kimi智能助手",
@@ -66,10 +67,36 @@
               "月之暗面 Kimi",
               "月之暗面 Kimi 新闻"
             ],
-            "latestAt": "2026-12-22T10:00:00.000Z"
+            "latestAt": "2026-12-22T10:01:37.000Z"
           },
           {
             "rank": 3,
+            "id": "jd7xtj2mddfjxncwuyd84k4kh",
+            "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
+            "title": "Meta 推出 Muse Network 与共享空间",
+            "source": {
+              "name": "9to5Mac"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/jd7xtj2mddfjxncwuyd84k4kh",
+              "original": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
+              "story": "http://localhost:3000/story/273cbdb1-f412-4a84-a6bb-8c089484b1ad"
+            },
+            "sourceCount": 6,
+            "signalCount": 0,
+            "participantCount": 6,
+            "sourceNames": [
+              "The Verge · AI",
+              "蓝点网",
+              "t3n",
+              "IT之家·人工智能",
+              "9to5Mac",
+              "Meta Newsroom"
+            ],
+            "latestAt": "2026-12-22T10:41:22.000Z"
+          },
+          {
+            "rank": 4,
             "id": "x3yoce3wedp30mnpuqjvkcm5s",
             "storyPublicId": "ca2a6eea-d5a4-4d3f-97bf-873e42ae6671",
             "title": "阿里联合浙江黄龙岛推出“Token自由岛”",
@@ -94,7 +121,7 @@
             "latestAt": "2026-12-22T03:53:28.000Z"
           },
           {
-            "rank": 4,
+            "rank": 5,
             "id": "qmfrs8ags6hkxfb6a8wm5ezyl",
             "storyPublicId": "b90c0192-27e3-4ef5-aab7-b42628d2070c",
             "title": "OpenAI Voyager 计划：GPT-Ada 定向开放",
@@ -118,31 +145,6 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-22T00:27:16.000Z"
-          },
-          {
-            "rank": 5,
-            "id": "jd7xtj2mddfjxncwuyd84k4kh",
-            "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
-            "title": "Meta 推出 Muse Network 与共享空间",
-            "source": {
-              "name": "9to5Mac"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/jd7xtj2mddfjxncwuyd84k4kh",
-              "original": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
-              "story": "http://localhost:3000/story/273cbdb1-f412-4a84-a6bb-8c089484b1ad"
-            },
-            "sourceCount": 5,
-            "signalCount": 0,
-            "participantCount": 5,
-            "sourceNames": [
-              "蓝点网",
-              "t3n",
-              "IT之家·人工智能",
-              "9to5Mac",
-              "Meta Newsroom"
-            ],
-            "latestAt": "2026-12-22T09:00:00.000Z"
           },
           {
             "rank": 6,
@@ -269,7 +271,7 @@
             "latestAt": "2026-12-22T04:26:41.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T10:45:06.393Z"
+        "syncedAt": "2026-12-22T11:00:06.430Z"
       }
     },
     "selected": {
@@ -328,14 +330,14 @@
     }
   },
   "retained": [
-    "data/v/2f869ae2/hot.json",
+    "data/v/01cdb897/hot.json",
     "data/v/7f1a923a/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/aa8ec43a/freeModels.json",
+    "data/v/2f869ae2/hot.json",
     "data/v/5b3f6cac/selected.json",
     "data/v/7a2bf190/hot.json",
     "data/v/ad69a8eb/selected.json",
-    "data/v/223a18f1/hot.json",
     "data/v/90ddf5ce/freeModels.json",
     "data/v/e1baed1a/freeModels.json",
     "data/v/4eca3958/catalog.json",
