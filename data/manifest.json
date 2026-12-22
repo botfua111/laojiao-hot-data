@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "ad9e4bc6",
-  "updatedAt": "2026-12-22T13:36:48.800Z",
+  "version": "29386a35",
+  "updatedAt": "2026-12-22T14:00:22.183Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T12:52:35.287Z",
-      "hash": "5df782b8",
-      "file": "data/v/5df782b8/hot.json",
+      "syncedAt": "2026-12-22T14:00:22.183Z",
+      "hash": "1b5d5154",
+      "file": "data/v/1b5d5154/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -124,6 +124,33 @@
           },
           {
             "rank": 5,
+            "id": "n6bdrv40yjuski99v4vyf903e",
+            "storyPublicId": "a4b76717-ac4c-489c-8cd7-fe3c69f56e8b",
+            "title": "纳德拉警告AI加剧攻防失衡，呼吁优先赋能防御",
+            "source": {
+              "name": "The Decoder"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/n6bdrv40yjuski99v4vyf903e",
+              "original": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+              "story": "http://localhost:3000/story/a4b76717-ac4c-489c-8cd7-fe3c69f56e8b"
+            },
+            "sourceCount": 7,
+            "signalCount": 0,
+            "participantCount": 7,
+            "sourceNames": [
+              "t3n",
+              "蓝点网",
+              "TechCrunch · AI",
+              "Hacker News AI",
+              "CNBC Technology",
+              "IT之家·人工智能",
+              "The Decoder"
+            ],
+            "latestAt": "2026-12-22T13:30:28.000Z"
+          },
+          {
+            "rank": 6,
             "id": "x3yoce3wedp30mnpuqjvkcm5s",
             "storyPublicId": "ca2a6eea-d5a4-4d3f-97bf-873e42ae6671",
             "title": "阿里联合浙江黄龙岛推出“Token自由岛”",
@@ -148,7 +175,7 @@
             "latestAt": "2026-12-22T03:53:28.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "gd60fvwuzou7hy5hn4bqp9t5j",
             "storyPublicId": "0ba16ddb-34a7-4092-abf4-77623dcf9866",
             "title": "亚马逊授权 Instinct 接入 AI 购物服务",
@@ -172,32 +199,6 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-21T23:58:03.000Z"
-          },
-          {
-            "rank": 7,
-            "id": "n6bdrv40yjuski99v4vyf903e",
-            "storyPublicId": "a4b76717-ac4c-489c-8cd7-fe3c69f56e8b",
-            "title": "纳德拉警告AI加剧攻防失衡，呼吁优先赋能防御",
-            "source": {
-              "name": "The Decoder"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/n6bdrv40yjuski99v4vyf903e",
-              "original": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
-              "story": "http://localhost:3000/story/a4b76717-ac4c-489c-8cd7-fe3c69f56e8b"
-            },
-            "sourceCount": 6,
-            "signalCount": 0,
-            "participantCount": 6,
-            "sourceNames": [
-              "蓝点网",
-              "TechCrunch · AI",
-              "Hacker News AI",
-              "CNBC Technology",
-              "IT之家·人工智能",
-              "The Decoder"
-            ],
-            "latestAt": "2026-12-22T01:30:00.000Z"
           },
           {
             "rank": 8,
@@ -273,7 +274,7 @@
             "latestAt": "2026-12-22T08:47:59.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T12:52:35.287Z"
+        "syncedAt": "2026-12-22T14:00:22.183Z"
       }
     },
     "selected": {
@@ -332,14 +333,14 @@
     }
   },
   "retained": [
-    "data/v/5df782b8/hot.json",
+    "data/v/1b5d5154/hot.json",
     "data/v/8e49a2b4/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/aa8ec43a/freeModels.json",
+    "data/v/5df782b8/hot.json",
     "data/v/e9ac3768/selected.json",
     "data/v/cb992d9d/hot.json",
     "data/v/521f74ca/selected.json",
-    "data/v/6a6abac8/hot.json",
     "data/v/90ddf5ce/freeModels.json",
     "data/v/e1baed1a/freeModels.json",
     "data/v/4eca3958/catalog.json",
