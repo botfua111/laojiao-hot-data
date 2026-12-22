@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 85,
+  "count": 86,
   "items": [
+    {
+      "id": "xg5jfl31an5njtr3f1cj2w27h",
+      "title": "AWS 教程：在 Amazon Bedrock 上构建带语义缓存的自修正 Text-to-SQL 智能体",
+      "originalTitle": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "summary": "AWS 发布教程，演示如何用 Strands Agents SDK 与 Amazon Bedrock 构建可部署的自修正 Text-to-SQL 智能体：含两阶段语义缓存（MemoryDB 向量检索 + Claude Haiku 意图验证）、最多三次自修正重试、可插拔多数据库引擎连接器、AgentCore 运行时与可观测性。",
+      "source": {
+        "name": "AWS Machine Learning Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/xg5jfl31an5njtr3f1cj2w27h",
+        "original": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/"
+      },
+      "publishedAt": "2026-12-22T22:45:37.000Z",
+      "discoveredAt": "2026-12-22T22:49:01.311Z",
+      "category": null,
+      "score": 88,
+      "selected": true,
+      "reason": "提供了可直接部署的自修正 Text-to-SQL 智能体完整实现，含语义缓存、多引擎适配与可观测性，填补了生产级参考架构的空白。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/xg5jfl31an5njtr3f1cj2w27h"
+      }
+    },
+    {
+      "id": "juh6rkzb9lxr4bdwzskt1ot7n",
+      "title": "OpenAI 为 Microsoft Office 插件带来共享 ChatGPT 历史记录",
+      "originalTitle": "OpenAI brings shared ChatGPT history to Microsoft Office",
+      "summary": "OpenAI 更新 ChatGPT for Microsoft Office，让用户在 iPhone 上开始的对话可在 Mac 的 Word、Excel 或 PowerPoint 中接续，也支持反向操作。",
+      "source": {
+        "name": "9to5Mac"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/juh6rkzb9lxr4bdwzskt1ot7n",
+        "original": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/"
+      },
+      "publishedAt": "2026-12-22T20:27:02.000Z",
+      "discoveredAt": "2026-12-22T20:36:00.388Z",
+      "category": "ai-products",
+      "score": 76,
+      "selected": true,
+      "reason": "原文给出跨设备接续办公与金融服务更新的具体细节，便于读者判断 ChatGPT 在不同办公和投研流程中的实际落点。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/juh6rkzb9lxr4bdwzskt1ot7n"
+      }
+    },
     {
       "id": "ivzu2l595tezgs4flhpq6f7z0",
       "title": "OpenAI 更新安全案例做法，并公开 IM2 前沿 RL 训练的脱敏安全案例",
@@ -1062,29 +1108,6 @@
       }
     },
     {
-      "id": "egopzrjt2iy49mh2xgiytlwm1",
-      "title": "OpenRouter 引入金丝雀凭证与 Verified ZDR 强化推理数据安全",
-      "originalTitle": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.",
-      "summary": "OpenRouter 推出安全升级，向 1,436 个推理端点发送包含可追踪凭证的测试 prompt 以检测数据泄露。同时发布 Verified ZDR，引入独立季度审计，并新增 TEE 加密推理支持 16 个模型，确保请求路由至硬件隔离环境。",
-      "source": {
-        "name": "The New Stack"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/egopzrjt2iy49mh2xgiytlwm1",
-        "original": "https://thenewstack.io/openrouter-canary-tokens-zdr/"
-      },
-      "publishedAt": "2026-12-22T08:00:56.000Z",
-      "discoveredAt": "2026-12-22T08:11:01.733Z",
-      "category": "ai-products",
-      "score": 80,
-      "selected": true,
-      "reason": "通过植入可追踪凭证和独立审计机制，OpenRouter展示了如何在不牺牲路由灵活性的前提下，解决推理数据被第三方留存的安全盲区。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/egopzrjt2iy49mh2xgiytlwm1"
-      }
-    },
-    {
       "id": "zzho7e7uihuryh8u6vudcenjn",
       "title": "GitHub 公开员工日常使用的 Copilot skills，并演示如何搭建一个",
       "originalTitle": "These are the Copilot skills GitHub employees use every day",
@@ -1959,5 +1982,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-22T20:30:22.308Z"
+  "syncedAt": "2026-12-22T23:00:24.520Z"
 }
