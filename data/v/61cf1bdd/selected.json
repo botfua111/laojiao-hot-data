@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 74,
+  "count": 73,
   "items": [
     {
       "id": "fiorsd44gc8ysl2swtntetcqj",
@@ -668,6 +668,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/no7rqmrrmz8wejpn26qchz2zt"
+      }
+    },
+    {
+      "id": "egopzrjt2iy49mh2xgiytlwm1",
+      "title": "OpenRouter 引入金丝雀凭证与 Verified ZDR 强化推理数据安全",
+      "originalTitle": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.",
+      "summary": "OpenRouter 推出安全升级，向 1,436 个推理端点发送包含可追踪凭证的测试 prompt 以检测数据泄露。同时发布 Verified ZDR，引入独立季度审计，并新增 TEE 加密推理支持 16 个模型，确保请求路由至硬件隔离环境。",
+      "source": {
+        "name": "The New Stack"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/egopzrjt2iy49mh2xgiytlwm1",
+        "original": "https://thenewstack.io/openrouter-canary-tokens-zdr/"
+      },
+      "publishedAt": "2026-12-22T08:00:56.000Z",
+      "discoveredAt": "2026-12-22T08:11:01.733Z",
+      "category": "ai-products",
+      "score": 80,
+      "selected": true,
+      "reason": "通过植入可追踪凭证和独立审计机制，OpenRouter展示了如何在不牺牲路由灵活性的前提下，解决推理数据被第三方留存的安全盲区。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/egopzrjt2iy49mh2xgiytlwm1"
       }
     },
     {
@@ -1591,52 +1614,6 @@
       }
     },
     {
-      "id": "m2353s0j1irhapgx4uae6xwcw",
-      "title": "GPT-6.3 Astra 音视频推理实测：听声辨故障与唇语识别",
-      "originalTitle": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-      "summary": "GPT-6.3 Astra 直接处理音频 Token 和视频多帧联合编码，在汽车异响诊断中准确判断了 6 个案例中的 5 个，并支持唇语识别等任务。测试显示其具备从物理现象反推隐藏信息的能力，可辅助机械故障排查，但准确率仍待系统评估。",
-      "source": {
-        "name": "量子位"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/m2353s0j1irhapgx4uae6xwcw",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971239&idx=1&sn=75a0a7b67273da90ad86d8c5630cd73f&chksm=e93eca471ff639d4c43464adecf65340102e7d558461c04eb60cdfc7e10b73da19c9bc3a6822&xtrack=1"
-      },
-      "publishedAt": "2026-12-19T07:30:00.000Z",
-      "discoveredAt": "2026-12-19T07:54:02.424Z",
-      "category": "paper",
-      "score": 87,
-      "selected": true,
-      "reason": "通过汽车异响和唇语识别等实测，展示了GPT-6.3 Astra在音视频推理上的能力边界。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/m2353s0j1irhapgx4uae6xwcw"
-      }
-    },
-    {
-      "id": "a09c9l9v5074ejdn7lfoqju7v",
-      "title": "上海 AI Lab 开源多模态决策模型 Sage-Decision-1.5",
-      "originalTitle": "补齐智能体 System 1 快决策：上海 AI Lab 开源多模态决策模型 Sage-Decision-1.5",
-      "summary": "上海人工智能实验室开源多模态原生决策模型 Sage-Decision-1.5，提供 0.8B 至 27B 五档尺寸权重及代码。9B 版本在 Decision Index 0.3 综合得分 70.60，优于 Gemini Decision 1、Microsoft Decision 1.1 等商业模型，并具备自动驾驶规划、具身智能控制及科研文献精排等跨领域实测能力。",
-      "source": {
-        "name": "魔搭ModelScope社区"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/a09c9l9v5074ejdn7lfoqju7v",
-        "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517069&idx=1&sn=00b97f78b16ff3db93abc2a56a5f9556&chksm=c540f880f5b8ce4a35ed26e04fd6b9a00c75a1c358000c443e0d57e1c77f622b9f04087b5c93&xtrack=1"
-      },
-      "publishedAt": "2026-12-19T07:01:00.000Z",
-      "discoveredAt": "2026-12-19T07:27:01.105Z",
-      "category": "ai-models",
-      "score": 76,
-      "selected": true,
-      "reason": "材料给出了Sage-Decision-1.5的基准成绩与多场景实测，读者可据此判断原生决策模型在智能体工作流中的定位。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/a09c9l9v5074ejdn7lfoqju7v"
-      }
-    },
-    {
       "id": "gavc5qhmqhrtsde3ryl7nkn1a",
       "title": "Anthropic 宣布扩展 Claude 安全防护措施，禁止其协助大模型预训练研究",
       "originalTitle": "全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能",
@@ -1706,5 +1683,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-22T07:00:11.190Z"
+  "syncedAt": "2026-12-22T08:15:10.680Z"
 }
