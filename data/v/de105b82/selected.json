@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 72,
+  "count": 75,
   "items": [
+    {
+      "id": "xha78xxrfh9mydx9hz3w9gbyf",
+      "title": "手把手拆解 5 层只读安全 SQLite/SQL MCP 网关设计与对抗边界",
+      "originalTitle": "别让 AI Agent 裸连生产数据库：手把手拆解 5 层只读安全 SQLite/SQL MCP 网关设计与对抗边界",
+      "summary": "作者基于纯 Python 3 标准库构建了 5 层纵深防御的只读 SQLite/SQL MCP 网关，原生兼容 MCP 协议 2025-03-26。该方案在词法扫描与物理只读锁之外，集成了自动 PII 脱敏与结构化审计日志，并公开了 28 项核心红队对抗测试用例及迁移至 PostgreSQL、MySQL 的实施路径。",
+      "source": {
+        "name": "掘金 AI 分类"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/xha78xxrfh9mydx9hz3w9gbyf",
+        "original": "https://juejin.cn/post/7721669814129967119"
+      },
+      "publishedAt": "2026-12-22T04:31:42.000Z",
+      "discoveredAt": "2026-12-22T09:35:01.128Z",
+      "category": "tip",
+      "score": 80,
+      "selected": true,
+      "reason": "文章拆解了5层纵深防御架构，提供了纯Python实现的SQL网关代码与红队对抗测试案例，便于直接复用构建安全读入口。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/xha78xxrfh9mydx9hz3w9gbyf"
+      }
+    },
+    {
+      "id": "nqoyz80cyv7pqzf2iu2lozfsm",
+      "title": "AI 网络攻击波及美国 30 多州，堪萨斯州宣布进入灾难紧急状态",
+      "originalTitle": null,
+      "summary": "美国堪萨斯州州长劳拉·凯利 12 月 21 日宣布该州进入灾难紧急状态并签署第 26-08 号行政令，应对一起基于 AI 的网络攻击，该州失业保险系统已连续两周无法正常提供服务。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/nqoyz80cyv7pqzf2iu2lozfsm",
+        "original": "https://www.ithome.com/1/045/701.htm"
+      },
+      "publishedAt": "2026-12-22T07:37:00.000Z",
+      "discoveredAt": "2026-12-22T07:45:00.606Z",
+      "category": "industry",
+      "score": 85,
+      "selected": true,
+      "reason": "事件披露了 AI 智能体入侵公共服务系统的确认过程与波及 30 多州的规模，可作为 AI 安全风险的现实参照。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/nqoyz80cyv7pqzf2iu2lozfsm"
+      }
+    },
     {
       "id": "fiorsd44gc8ysl2swtntetcqj",
       "title": "美国国会通过限制对华AI芯片出口法案，波及ASML等欧洲供应商",
@@ -668,6 +714,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/no7rqmrrmz8wejpn26qchz2zt"
+      }
+    },
+    {
+      "id": "egopzrjt2iy49mh2xgiytlwm1",
+      "title": "OpenRouter 引入金丝雀凭证与 Verified ZDR 强化推理数据安全",
+      "originalTitle": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.",
+      "summary": "OpenRouter 推出安全升级，向 1,436 个推理端点发送包含可追踪凭证的测试 prompt 以检测数据泄露。同时发布 Verified ZDR，引入独立季度审计，并新增 TEE 加密推理支持 16 个模型，确保请求路由至硬件隔离环境。",
+      "source": {
+        "name": "The New Stack"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/egopzrjt2iy49mh2xgiytlwm1",
+        "original": "https://thenewstack.io/openrouter-canary-tokens-zdr/"
+      },
+      "publishedAt": "2026-12-22T08:00:56.000Z",
+      "discoveredAt": "2026-12-22T08:11:01.733Z",
+      "category": "ai-products",
+      "score": 80,
+      "selected": true,
+      "reason": "通过植入可追踪凭证和独立审计机制，OpenRouter展示了如何在不牺牲路由灵活性的前提下，解决推理数据被第三方留存的安全盲区。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/egopzrjt2iy49mh2xgiytlwm1"
       }
     },
     {
@@ -1660,5 +1729,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-22T08:00:11.363Z"
+  "syncedAt": "2026-12-22T09:45:16.381Z"
 }
