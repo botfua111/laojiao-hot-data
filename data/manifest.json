@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "82b73ab6",
-  "updatedAt": "2026-12-22T12:51:05.387Z",
+  "version": "0f8ae79b",
+  "updatedAt": "2026-12-22T12:52:35.287Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T12:15:52.139Z",
-      "hash": "cb992d9d",
-      "file": "data/v/cb992d9d/hot.json",
+      "syncedAt": "2026-12-22T12:52:35.287Z",
+      "hash": "5df782b8",
+      "file": "data/v/5df782b8/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -227,6 +227,30 @@
           },
           {
             "rank": 9,
+            "id": "ua4ccbe4zgy6yw8qhb0064w9x",
+            "storyPublicId": "362805a5-0e9a-4b9c-a8ce-e83001a9b260",
+            "title": "美团上线小美App，集成生活Agent与AI钱包",
+            "source": {
+              "name": "袋鼠帝"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ua4ccbe4zgy6yw8qhb0064w9x",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247523880&idx=1&sn=96cb066d1d5fdef8205f8cf9a77710a7&chksm=c156ed639ca41853eef7db6396a2c53f065e745e3ab6692c9ef17fbfd3d422109683b6edc2a8&xtrack=1",
+              "story": "http://localhost:3000/story/362805a5-0e9a-4b9c-a8ce-e83001a9b260"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "苍何",
+              "袋鼠帝",
+              "IT之家·人工智能",
+              "花叔"
+            ],
+            "latestAt": "2026-12-22T12:23:03.000Z"
+          },
+          {
+            "rank": 10,
             "id": "njk86fyksx94853gu4g9l142b",
             "storyPublicId": "c03e8383-8851-44a9-b256-f2609777b265",
             "title": "自变量机器人发布通用服务机器人「椰仔」",
@@ -247,32 +271,9 @@
               "爱范儿"
             ],
             "latestAt": "2026-12-22T08:47:59.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "ueumqjnyy0q51l1u8z96mxmrn",
-            "storyPublicId": "5b1d52c5-e246-4a26-8b16-38a30472225b",
-            "title": "Epic 条款禁游戏内容训练 AI，CEO 回应双标质疑",
-            "source": {
-              "name": "Hacker News AI"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/ueumqjnyy0q51l1u8z96mxmrn",
-              "original": "https://legal.epicgames.com/epicgames/tos/preview",
-              "story": "http://localhost:3000/story/5b1d52c5-e246-4a26-8b16-38a30472225b"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "蓝点网",
-              "Hacker News AI"
-            ],
-            "latestAt": "2026-12-22T04:26:41.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T12:15:52.139Z"
+        "syncedAt": "2026-12-22T12:52:35.287Z"
       }
     },
     "selected": {
@@ -331,13 +332,13 @@
     }
   },
   "retained": [
-    "data/v/cb992d9d/hot.json",
+    "data/v/5df782b8/hot.json",
     "data/v/e9ac3768/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/aa8ec43a/freeModels.json",
+    "data/v/cb992d9d/hot.json",
     "data/v/521f74ca/selected.json",
     "data/v/6a6abac8/hot.json",
-    "data/v/f869efff/hot.json",
     "data/v/eefedc8b/selected.json",
     "data/v/90ddf5ce/freeModels.json",
     "data/v/e1baed1a/freeModels.json",
