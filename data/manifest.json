@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "1330e92b",
-  "updatedAt": "2026-12-22T20:45:22.419Z",
+  "version": "f60a7400",
+  "updatedAt": "2026-12-22T21:30:27.263Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T19:45:25.594Z",
-      "hash": "7ea922d3",
-      "file": "data/v/7ea922d3/hot.json",
+      "syncedAt": "2026-12-22T21:30:27.263Z",
+      "hash": "34b3bc95",
+      "file": "data/v/34b3bc95/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,20 +27,20 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122821&idx=1&sn=5e714df8612fbf8d8a7e7a03c750e2bf&chksm=bcfecc8b377f3ceb72b7f90cc34c3a1eaf37af60e6e0855151d6d49419a6d9535ba554001d0a&xtrack=1",
               "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
             },
-            "sourceCount": 17,
+            "sourceCount": 18,
             "signalCount": 0,
-            "participantCount": 17,
+            "participantCount": 18,
             "sourceNames": [
+              "CNET",
               "Datawhale",
               "The Decoder",
               "t3n",
               "蓝点网",
               "新智元",
               "Latent Space",
-              "爱范儿",
-              "量子位"
+              "爱范儿"
             ],
-            "latestAt": "2026-12-22T16:02:11.000Z"
+            "latestAt": "2026-12-22T20:31:25.000Z"
           },
           {
             "rank": 2,
@@ -276,7 +276,7 @@
             "latestAt": "2026-12-22T12:23:03.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T19:45:25.594Z"
+        "syncedAt": "2026-12-22T21:30:27.263Z"
       }
     },
     "selected": {
@@ -334,14 +334,14 @@
     }
   },
   "retained": [
-    "data/v/7ea922d3/hot.json",
+    "data/v/34b3bc95/hot.json",
     "data/v/51a0427e/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/b9844939/freeModels.json",
+    "data/v/7ea922d3/hot.json",
     "data/v/0f46ffb4/selected.json",
     "data/v/a5f2664c/selected.json",
     "data/v/f8ff0607/hot.json",
-    "data/v/6950a747/hot.json",
     "data/v/250858ff/freeModels.json",
     "data/v/aa8ec43a/freeModels.json",
     "data/v/4eca3958/catalog.json",
