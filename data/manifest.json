@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "e036b07d",
-  "updatedAt": "2026-12-22T12:02:39.713Z",
+  "version": "e3829315",
+  "updatedAt": "2026-12-22T12:15:52.139Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T12:02:39.713Z",
-      "hash": "6a6abac8",
-      "file": "data/v/6a6abac8/hot.json",
+      "syncedAt": "2026-12-22T12:15:52.139Z",
+      "hash": "cb992d9d",
+      "file": "data/v/cb992d9d/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -18,7 +18,7 @@
             "rank": 1,
             "id": "oz6x2v53z2e6216ds800atv77",
             "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
-            "title": "Anthropic 限制 Claude 预训练研究，社区推 MITNC 反制",
+            "title": "Anthropic 限制 Claude 预训练研究，社区推出 MITNC 反制",
             "source": {
               "name": "APPSO"
             },
@@ -27,20 +27,20 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122821&idx=1&sn=5e714df8612fbf8d8a7e7a03c750e2bf&chksm=bcfecc8b377f3ceb72b7f90cc34c3a1eaf37af60e6e0855151d6d49419a6d9535ba554001d0a&xtrack=1",
               "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
             },
-            "sourceCount": 15,
+            "sourceCount": 16,
             "signalCount": 0,
-            "participantCount": 15,
+            "participantCount": 16,
             "sourceNames": [
+              "The Decoder",
+              "t3n",
               "蓝点网",
               "新智元",
               "Latent Space",
               "爱范儿",
               "量子位",
-              "Simon Willison",
-              "APPSO",
-              "IT之家·人工智能"
+              "Simon Willison"
             ],
-            "latestAt": "2026-12-22T11:00:36.000Z"
+            "latestAt": "2026-12-22T11:47:55.000Z"
           },
           {
             "rank": 2,
@@ -272,7 +272,7 @@
             "latestAt": "2026-12-22T04:26:41.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T12:02:39.713Z"
+        "syncedAt": "2026-12-22T12:15:52.139Z"
       }
     },
     "selected": {
@@ -331,12 +331,12 @@
     }
   },
   "retained": [
-    "data/v/6a6abac8/hot.json",
+    "data/v/cb992d9d/hot.json",
     "data/v/521f74ca/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/aa8ec43a/freeModels.json",
+    "data/v/6a6abac8/hot.json",
     "data/v/f869efff/hot.json",
-    "data/v/5eb99c1b/hot.json",
     "data/v/eefedc8b/selected.json",
     "data/v/7f1a923a/selected.json",
     "data/v/90ddf5ce/freeModels.json",
