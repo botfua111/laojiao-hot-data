@@ -1,8 +1,123 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 70,
+  "count": 74,
   "items": [
+    {
+      "id": "fiorsd44gc8ysl2swtntetcqj",
+      "title": "美国国会通过限制对华AI芯片出口法案，波及ASML等欧洲供应商",
+      "originalTitle": "US-Kongress erschwert Chiplieferungen nach China – und trifft damit auch Europa",
+      "summary": "美国国会通过一揽子法律，旨在阻止高性能AI芯片流向中国，众议院以331票无反对通过，待总统特朗普签署。其中Match Act可能影响ASML等欧洲设备供应商，包括禁止向中国出售更多机型及维护已售设备，JPMorgan预测ASML 2028年营收或损失约10%。",
+      "source": {
+        "name": "t3n"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/fiorsd44gc8ysl2swtntetcqj",
+        "original": "https://t3n.de/news/us-kongress-erschwert-chiplieferungen-nach-china-und-trifft-damit-auch-europa-1779666/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+      },
+      "publishedAt": "2026-12-22T06:30:55.000Z",
+      "discoveredAt": "2026-12-22T06:48:01.591Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "美国国会通过限制对华AI芯片出口的法律包，波及ASML等欧洲供应商，可据此评估全球芯片供应链的连锁影响。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/fiorsd44gc8ysl2swtntetcqj"
+      }
+    },
+    {
+      "id": "owgfs4fnow58ix5y79yc5o0y9",
+      "title": "Visualize 项目利用 Codex 一句话生成 3D 交互原理课",
+      "originalTitle": "Codex + Visualize，一句话生成 3D 原理课，太硬核了！",
+      "summary": "GitHub 开源项目 Visualize 支持用户通过 Codex 等 Agent 输入自然语言，自动生成包含 3D 交互模型或 2D 图解的 HTML 原理课件。该项目采用 MIT 协议，支持本地离线运行，生成过程包含模型校验、截图检查及双角色事实与设计评审，确保内容准确性。",
+      "source": {
+        "name": "极客之家"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/owgfs4fnow58ix5y79yc5o0y9",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzU2MTI4MjI0MQ==&mid=2247549308&idx=1&sn=8320b4a4e4a1fab548fdc6bae8ccd0a3&chksm=fdb508f0aaadd20ce5ee0b276873d6bf78ffc29634da06b161fe92bb2e7ca5a7e76f225b3a02&xtrack=1"
+      },
+      "publishedAt": "2026-12-22T06:05:00.000Z",
+      "discoveredAt": "2026-12-22T06:10:04.000Z",
+      "category": "tip",
+      "score": 81,
+      "selected": true,
+      "reason": "项目将抽象知识转化为可交互的 3D 模型，展示了 AI 辅助教学与可视化落地的具体路径。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/owgfs4fnow58ix5y79yc5o0y9"
+      }
+    },
+    {
+      "id": "s3q4b3o9c7j7105gh4z76f1vj",
+      "title": "MiniMax与四家EDA企业达成战略合作，M4完成百万门级加速器全流程验证",
+      "originalTitle": "迈向芯片设计智能化，MiniMax 与四家 EDA 龙头企业达成战略合作",
+      "summary": "MiniMax宣布与华大九天、概伦电子、鸿芯微纳及芯和半导体达成战略合作，共同推动芯片设计智能化。MiniMax 10x 团队联合中科院计算所等机构，使用M4模型接入国产EDA工具，完成了基于浙江创芯55nm工艺的MSA稀疏注意力加速器从RTL到物理版图的百万门级设计，并在FPGA上通过硬件验证。",
+      "source": {
+        "name": "MiniMax 稀宇科技"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/s3q4b3o9c7j7105gh4z76f1vj",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489583&idx=1&sn=a1cf3e48d12f01905306168b23ee6478&chksm=97ad8b67f34f0a67653a746dfbd2e0545d5d215bec264d868b5d1a92757430927ea0da75d237&xtrack=1"
+      },
+      "publishedAt": "2026-12-22T06:00:00.000Z",
+      "discoveredAt": "2026-12-22T06:08:37.000Z",
+      "category": "industry",
+      "score": 73,
+      "selected": true,
+      "reason": "原文通过M4在国产EDA全流程验证与四家企业合作，展示了大模型接入确定性工业软件以打通芯片设计闭环的具体路径。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/s3q4b3o9c7j7105gh4z76f1vj"
+      }
+    },
+    {
+      "id": "jcbzhweuwwzadtknr1uwi4w0x",
+      "title": "43,000 个 agent 对 5,300 名员工：Anthropic 把 agent 团队扩展做成了可测量的工程",
+      "originalTitle": null,
+      "summary": "汇智网编译的 The Anthropic Institute 技术报告《Evidence from scaling agents at Anthropic》全文显示，2026 年 10 月 Anthropic 最常用内部平台同时运行约 43,000 个 agent，而员工约 5,300 人。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jcbzhweuwwzadtknr1uwi4w0x",
+        "original": "https://www.cnblogs.com/tiaforge/p/24044801"
+      },
+      "publishedAt": "2026-12-22T04:38:00.000Z",
+      "discoveredAt": "2026-12-22T05:05:01.380Z",
+      "category": "paper",
+      "score": 78,
+      "selected": true,
+      "reason": "原文用 Anthropic 内部八个月数据给出团队扩展因子等可复用度量，读者可据此判断多 agent 团队的收益边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jcbzhweuwwzadtknr1uwi4w0x"
+      }
+    },
+    {
+      "id": "ly354zubggm40bg208v0des3e",
+      "title": "Meilisearch 用 360 场对话实测 MCP 服务器设计，API 包装器答对 67%、容错搜索工具达 99%",
+      "originalTitle": "360 场对话实测 MCP 服务器：把 REST API 包成工具答对 67%，一个容错搜索工具到 99%",
+      "summary": "Meilisearch 在生产数据上跑了 360 场 agent 对话，用 Claude Opus 5.5、Sonnet 5.5 和 GPT-5.4 对比三种 MCP 服务器设计，把 REST API 逐端点包成 37 个工具的方案答对 67%、每题读 172k 输入 token，而以容错搜索为核心的方案达到 99%、21k token。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ly354zubggm40bg208v0des3e",
+        "original": "https://www.cnblogs.com/tiaforge/p/24044803"
+      },
+      "publishedAt": "2026-12-22T04:40:00.000Z",
+      "discoveredAt": "2026-12-22T05:05:01.362Z",
+      "category": "tip",
+      "score": 78,
+      "selected": true,
+      "reason": "三种 MCP 设计的同题对比给出了正确率与 token 消耗的具体差距，可作为设计自家 MCP 服务器时的参照。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ly354zubggm40bg208v0des3e"
+      }
+    },
     {
       "id": "xtjb4gkgby1u8ugg2fzse6o98",
       "title": "Claude Opus 5.6 与 Sonnet 5.6 首批实测：代码生成三维场景与物理交互",
@@ -1522,29 +1637,6 @@
       }
     },
     {
-      "id": "kp0b7o4fevhyg4lz4xy5l2kkz",
-      "title": "Meta 开源 30B 模型 Muse Glimmer 1.5，编程跑分追平 2.8T 的 Kimi K3.1 Pro",
-      "originalTitle": "单卡就能跑！Meta开源30B新模型，编程跑分追平2.8T Kimi",
-      "summary": "Meta 发布开放权重模型 Muse Glimmer 1.5，约 29.6B 参数，模型权重与本地推理框架 muse-inference 均采用 Apache 2.0 协议。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/kp0b7o4fevhyg4lz4xy5l2kkz",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081633&idx=2&sn=70cdad0e87ac8751a1708c0f24285087&chksm=85dc462a5bae6caec3a119930ff152018255d0448e202889e63511eee29ecc5fab795a6975c4&xtrack=1"
-      },
-      "publishedAt": "2026-12-19T04:47:00.000Z",
-      "discoveredAt": "2026-12-19T05:12:01.279Z",
-      "category": "ai-models",
-      "score": 87,
-      "selected": true,
-      "reason": "30B 模型在 DeepSWE 上从 4.4% 升至 74.1%，并给出 INT4 量化与 KV Cache 压缩方案，让百万 Token 上下文装进 32GB 内存。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/kp0b7o4fevhyg4lz4xy5l2kkz"
-      }
-    },
-    {
       "id": "gavc5qhmqhrtsde3ryl7nkn1a",
       "title": "Anthropic 宣布扩展 Claude 安全防护措施，禁止其协助大模型预训练研究",
       "originalTitle": "全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能",
@@ -1614,5 +1706,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-22T04:45:16.483Z"
+  "syncedAt": "2026-12-22T07:00:11.190Z"
 }
