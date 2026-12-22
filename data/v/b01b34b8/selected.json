@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 67,
+  "count": 68,
   "items": [
+    {
+      "id": "vs9hb6i83knyvsaty94j6ryyp",
+      "title": "Davinci3D：用于 Blender 精密零件设计的 MCP 服务器发布",
+      "originalTitle": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
+      "summary": "作者发布 Davinci3D，一个专为在 Blender 中构建精准 3D 设计设计的 MCP 服务器。它通过 44 个基于毫米单位的类型化命令和参数化表达式，允许 AI Agent 在 Blender 中进行精确建模。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/vs9hb6i83knyvsaty94j6ryyp",
+        "original": "https://github.com/lordamdal/davinci3d"
+      },
+      "publishedAt": "2026-12-21T23:49:54.000Z",
+      "discoveredAt": "2026-12-22T00:04:02.271Z",
+      "category": "ai-products",
+      "score": 77,
+      "selected": true,
+      "reason": "提供数值化校验与事务机制，将生成结果从视觉确认转为工程精度验证，适合构建可打印的 3D 部件。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/vs9hb6i83knyvsaty94j6ryyp"
+      }
+    },
+    {
+      "id": "rgtgg5cl2yd6zz8opogsq5qfv",
+      "title": "Anthropic 研究揭示 AI 在研发中自动化程度达 AL4 且 Agent 支出增长 100 倍",
+      "originalTitle": "How AI is changing AI research",
+      "summary": "Anthropic 发布关于 AI 如何改变 AI 研究的研究更新，数据显示 2026 年 10 月约 50% 的研发工作处于 AL4 级别（人类管理，AI 主导），且中位数研究员对 AI Agent 的 API 支出较 1 月增长约 100 倍。报告指出代码产出人均提升 150 倍，但风险缓解类工作因目标模糊，自动化程度仍低于模型开发。",
+      "source": {
+        "name": "Anthropic：Research"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/rgtgg5cl2yd6zz8opogsq5qfv",
+        "original": "https://www.anthropic.com/research/ai-changing-ai-research"
+      },
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "discoveredAt": "2026-12-22T00:01:01.098Z",
+      "category": "paper",
+      "score": 82,
+      "selected": true,
+      "reason": "报告揭示了AI在研发中的自动化等级（AL4）占比升至50%，且中位数研究员的Agent支出在2026年内增长100倍。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/rgtgg5cl2yd6zz8opogsq5qfv"
+      }
+    },
     {
       "id": "le97ssa11ey9nmteka691jprb",
       "title": "Nvidia 丑闻后美国国会通过三项芯片出口管制法案并送交总统",
@@ -1499,29 +1545,6 @@
       }
     },
     {
-      "id": "de9efy0jfw1728jpuxg3756m7",
-      "title": "菲尔兹奖得主借助 Claude 和 ChatGPT 一日连发三篇数学论文，陶哲轩用 35 页解释 AI 的 5 页证明",
-      "originalTitle": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-      "summary": "普林斯顿大学数学教授 Manjul Bhargava 借助 Claude 和 ChatGPT 辅助完成三篇关于判别式密度与类群阶矩的数论论文并集中发布。陶哲轩随后录制 60 多分钟视频，将 Anthropic 的 Claude 给出的 5 页不变子空间问题否定证明扩写为 35 页论文。",
-      "source": {
-        "name": "量子位"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/de9efy0jfw1728jpuxg3756m7",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971227&idx=2&sn=6d17f571a3e9f738341ceb6619ac78b2&chksm=e9a89d7df95e79e7dd66fc8b4e0c4a21af3ac361bdad0bb168969e0779246f535b16cda9ed27&xtrack=1"
-      },
-      "publishedAt": "2026-12-19T00:10:00.000Z",
-      "discoveredAt": "2026-12-19T00:41:01.137Z",
-      "category": "paper",
-      "score": 83,
-      "selected": true,
-      "reason": "菲尔兹奖得主借助 AI 密集产出论文，陶哲轩则把 AI 的 5 页证明扩写为 35 页，展示了人类消化 AI 成果成为新瓶颈。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/de9efy0jfw1728jpuxg3756m7"
-      }
-    },
-    {
       "id": "vbxmvzxiieulh82gpxwnuy6gv",
       "title": "MCP 与 Function Calling 协作机制及多语言接口实现指南",
       "originalTitle": "MCP 与 Function Calling",
@@ -1545,5 +1568,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-22T00:00:06.478Z"
+  "syncedAt": "2026-12-22T00:45:16.303Z"
 }
