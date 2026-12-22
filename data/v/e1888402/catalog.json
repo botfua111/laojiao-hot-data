@@ -6,6 +6,34 @@
     "count": 7,
     "items": [
       {
+        "date": "2026-12-22",
+        "generatedAt": "2026-12-22T00:00:00.220Z",
+        "leadTitle": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，并推出 Claude 3D Builds 作品形式",
+        "leadParagraph": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，两款模型在编程、分析和设计上大幅升级，API 定价维持不变，并推出 Claude 3D Builds 作品形式。",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/daily/2026-12-22"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/daily/2026-12-22"
+        },
+        "file": "data/reports/daily/2026-12-22.json"
+      },
+      {
+        "date": "2026-12-21",
+        "generatedAt": "2026-12-21T00:00:00.171Z",
+        "leadTitle": "Magnitude v0.3.43 本地推理架构与性能实测",
+        "leadParagraph": "博主实测 Magnitude v0.3.43 的 Windows CLI 包与源码，分析其 GPU、内存与 SSD 三层调度机制。官方数据显示，RTX 3090 搭配 64GB 内存运行 180B 模型解码速度为 79 tok/s，RTX 5090 运行 552B 模型可达 31 tok/s。",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/daily/2026-12-21"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/daily/2026-12-21"
+        },
+        "file": "data/reports/daily/2026-12-21.json"
+      },
+      {
         "date": "2026-12-20",
         "generatedAt": "2026-12-20T00:00:00.224Z",
         "leadTitle": "Anthropic 开源 AI 编程语言 Rattle：编译快 10 倍且具备数学级验证",
@@ -74,43 +102,30 @@
           "url": "http://localhost:3000/daily/2026-12-16"
         },
         "file": "data/reports/daily/2026-12-16.json"
-      },
-      {
-        "date": "2026-12-15",
-        "generatedAt": "2026-12-15T00:00:20.727Z",
-        "leadTitle": "OpenAI 在 ChatGPT macOS 桌面端推出 Skydive 电脑操作界面",
-        "leadParagraph": "OpenAI 在 ChatGPT macOS 桌面应用中推出 Skydive，用户可通过语音或文字让它在电脑上点击、输入和导航，速度比现有 computer use 能力快 10 倍以上。",
-        "links": {
-          "laojiao-hot": "http://localhost:3000/daily/2026-12-15"
-        },
-        "attribution": {
-          "name": "老角Hot",
-          "url": "http://localhost:3000/daily/2026-12-15"
-        },
-        "file": "data/reports/daily/2026-12-15.json"
-      },
-      {
-        "date": "2026-12-14",
-        "generatedAt": "2026-12-14T00:00:30.416Z",
-        "leadTitle": "AIR Research Lab 披露针对 AI 智能体配置的 AI Hulud 恶意活动",
-        "leadParagraph": "AIR Research Lab 发现名为 AI Hulud 的在野恶意活动，攻击者用窃取的 GitHub token 向受害者已拥有的仓库植入 Claude、Gemini、Cursor 等智能体配置文件，打开文件夹即运行约 7 MB 的凭证窃取器；12 月 7 日夜间 44 分钟内 345 个仓库被植入，至 12 月 10 日已有 400 多个仓库、约 50 个账号受影响。",
-        "links": {
-          "laojiao-hot": "http://localhost:3000/daily/2026-12-14"
-        },
-        "attribution": {
-          "name": "老角Hot",
-          "url": "http://localhost:3000/daily/2026-12-14"
-        },
-        "file": "data/reports/daily/2026-12-14.json"
       }
     ],
-    "syncedAt": "2026-12-20T00:10:06.516Z"
+    "syncedAt": "2026-12-22T00:10:06.462Z"
   },
   "weekly": {
     "schemaVersion": 1,
     "kind": "weekly",
-    "count": 2,
+    "count": 3,
     "items": [
+      {
+        "week": "2026-W51",
+        "periodStart": "2026-12-14",
+        "periodEnd": "2026-12-20",
+        "generatedAt": "2026-12-21T02:00:14.536Z",
+        "headline": "Mistral 联手英伟达发布 Mistral 5 Nano 与 Mistral 5 Flash 两款开放权重模型",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/weekly/2026-W51"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/weekly/2026-W51"
+        },
+        "file": "data/reports/weekly/2026-W51.json"
+      },
       {
         "week": "2026-W50",
         "periodStart": "2026-12-07",
@@ -142,7 +157,7 @@
         "file": "data/reports/weekly/2026-W49.json"
       }
     ],
-    "syncedAt": "2026-12-19T06:44:52.596Z"
+    "syncedAt": "2026-12-21T02:20:06.487Z"
   },
   "monthly": {
     "schemaVersion": 1,
@@ -151,5 +166,5 @@
     "items": [],
     "syncedAt": "2026-12-19T06:44:52.599Z"
   },
-  "syncedAt": "2026-12-20T00:10:06.527Z"
+  "syncedAt": "2026-12-22T00:10:06.470Z"
 }
