@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 68,
+  "count": 69,
   "items": [
+    {
+      "id": "vs9hb6i83knyvsaty94j6ryyp",
+      "title": "Davinci3D：用于 Blender 精密零件设计的 MCP 服务器发布",
+      "originalTitle": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
+      "summary": "作者发布 Davinci3D，一个专为在 Blender 中构建精准 3D 设计设计的 MCP 服务器。它通过 44 个基于毫米单位的类型化命令和参数化表达式，允许 AI Agent 在 Blender 中进行精确建模。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/vs9hb6i83knyvsaty94j6ryyp",
+        "original": "https://github.com/lordamdal/davinci3d"
+      },
+      "publishedAt": "2026-12-21T23:49:54.000Z",
+      "discoveredAt": "2026-12-22T00:04:02.271Z",
+      "category": "ai-products",
+      "score": 77,
+      "selected": true,
+      "reason": "提供数值化校验与事务机制，将生成结果从视觉确认转为工程精度验证，适合构建可打印的 3D 部件。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/vs9hb6i83knyvsaty94j6ryyp"
+      }
+    },
+    {
+      "id": "rgtgg5cl2yd6zz8opogsq5qfv",
+      "title": "Anthropic 研究揭示 AI 在研发中自动化程度达 AL4 且 Agent 支出增长 100 倍",
+      "originalTitle": "How AI is changing AI research",
+      "summary": "Anthropic 发布关于 AI 如何改变 AI 研究的研究更新，数据显示 2026 年 10 月约 50% 的研发工作处于 AL4 级别（人类管理，AI 主导），且中位数研究员对 AI Agent 的 API 支出较 1 月增长约 100 倍。报告指出代码产出人均提升 150 倍，但风险缓解类工作因目标模糊，自动化程度仍低于模型开发。",
+      "source": {
+        "name": "Anthropic：Research"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/rgtgg5cl2yd6zz8opogsq5qfv",
+        "original": "https://www.anthropic.com/research/ai-changing-ai-research"
+      },
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "discoveredAt": "2026-12-22T00:01:01.098Z",
+      "category": "paper",
+      "score": 82,
+      "selected": true,
+      "reason": "报告揭示了AI在研发中的自动化等级（AL4）占比升至50%，且中位数研究员的Agent支出在2026年内增长100倍。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/rgtgg5cl2yd6zz8opogsq5qfv"
+      }
+    },
     {
       "id": "le97ssa11ey9nmteka691jprb",
       "title": "Nvidia 丑闻后美国国会通过三项芯片出口管制法案并送交总统",
@@ -1522,29 +1568,6 @@
       }
     },
     {
-      "id": "tqwlk7fwg0kvl6bxro0amtblz",
-      "title": "Google 发布 Gemini Helium 并开放免费使用",
-      "originalTitle": "Google 真的杀疯了，Gemini Helium 全员免费了",
-      "summary": "Google 发布 Gemini Helium，并向免费用户和全套餐开放，同时成为 Antigravity 免费版和 Pro 试用账号的默认模型。",
-      "source": {
-        "name": "cxuanAI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/tqwlk7fwg0kvl6bxro0amtblz",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI0ODk2NDIyMQ==&mid=2247511111&idx=1&sn=7e4f997bc369af4bddef648a7c4757a9&chksm=e83d7da0b69970622581669083131788801fdd0a2a7c62ac7471f74f2d0fca13a2a0e22ac8ca&xtrack=1"
-      },
-      "publishedAt": "2026-12-18T23:20:00.000Z",
-      "discoveredAt": "2026-12-18T23:47:03.006Z",
-      "category": "ai-models",
-      "score": 95,
-      "selected": true,
-      "reason": "结合官方与第三方测评展示性能、成本与免费策略，帮助定位其在日常高频场景中的替代关系。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/tqwlk7fwg0kvl6bxro0amtblz"
-      }
-    },
-    {
       "id": "vbxmvzxiieulh82gpxwnuy6gv",
       "title": "MCP 与 Function Calling 协作机制及多语言接口实现指南",
       "originalTitle": "MCP 与 Function Calling",
@@ -1568,5 +1591,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-21T23:45:16.318Z"
+  "syncedAt": "2026-12-22T00:30:06.422Z"
 }
