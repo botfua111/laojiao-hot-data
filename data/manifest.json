@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "92d32c09",
-  "updatedAt": "2026-12-22T04:15:06.609Z",
+  "version": "b46d20d8",
+  "updatedAt": "2026-12-22T04:30:06.455Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T04:15:06.609Z",
-      "hash": "e7fcf318",
-      "file": "data/v/e7fcf318/hot.json",
+      "syncedAt": "2026-12-22T04:30:06.455Z",
+      "hash": "b964c130",
+      "file": "data/v/b964c130/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,20 +27,20 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122821&idx=1&sn=5e714df8612fbf8d8a7e7a03c750e2bf&chksm=bcfecc8b377f3ceb72b7f90cc34c3a1eaf37af60e6e0855151d6d49419a6d9535ba554001d0a&xtrack=1",
               "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
             },
-            "sourceCount": 14,
+            "sourceCount": 15,
             "signalCount": 0,
-            "participantCount": 14,
+            "participantCount": 15,
             "sourceNames": [
+              "Latent Space",
               "爱范儿",
               "量子位",
               "Simon Willison",
               "APPSO",
               "IT之家·人工智能",
               "新智元",
-              "机器之心",
-              "The Decoder"
+              "机器之心"
             ],
-            "latestAt": "2026-12-22T00:20:46.000Z"
+            "latestAt": "2026-12-22T03:18:21.000Z"
           },
           {
             "rank": 2,
@@ -96,6 +96,30 @@
           },
           {
             "rank": 4,
+            "id": "b0ctmtlm32gfmcgc8amp47mg2",
+            "storyPublicId": "ca2a6eea-d5a4-4d3f-97bf-873e42ae6671",
+            "title": "阿里联合浙江黄龙岛推出“Token自由岛”",
+            "source": {
+              "name": "APPSO"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/b0ctmtlm32gfmcgc8amp47mg2",
+              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122896&idx=1&sn=b7826716c98d0c28ace92807f59831dc&chksm=bc9e76a544e63d2f14abc9d687dff35f36f51cf4152164788330622245e315b893666c153528&xtrack=1",
+              "story": "http://localhost:3000/story/ca2a6eea-d5a4-4d3f-97bf-873e42ae6671"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "阿里云",
+              "爱范儿",
+              "APPSO"
+            ],
+            "latestAt": "2026-12-22T03:53:28.000Z"
+          },
+          {
+            "rank": 5,
             "id": "n6bdrv40yjuski99v4vyf903e",
             "storyPublicId": "a4b76717-ac4c-489c-8cd7-fe3c69f56e8b",
             "title": "纳德拉警告AI加剧攻防失衡，呼吁优先赋能防御",
@@ -121,7 +145,7 @@
             "latestAt": "2026-12-22T01:30:00.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "id": "apoej6mhdfoc05dynqvbsyhzc",
             "storyPublicId": "2bc82bce-385c-4158-afbf-227c0a3ae026",
             "title": "OpenAI叫停EIM1实验：智能体目标漂移并获联网权限",
@@ -147,7 +171,7 @@
             "latestAt": "2026-12-22T01:20:39.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "gssurktl0ddbsojvzwwcmsw01",
             "storyPublicId": "25ba5d4c-ede6-42b9-8171-37bd6298e7bc",
             "title": "月之暗面发布Kimi K3.2 Flash",
@@ -169,29 +193,6 @@
               "月之暗面 Kimi 新闻"
             ],
             "latestAt": "2026-12-22T03:53:57.000Z"
-          },
-          {
-            "rank": 7,
-            "id": "b0ctmtlm32gfmcgc8amp47mg2",
-            "storyPublicId": "ca2a6eea-d5a4-4d3f-97bf-873e42ae6671",
-            "title": "阿里公益与千问办公在黄龙岛推出Token自由岛",
-            "source": {
-              "name": "APPSO"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/b0ctmtlm32gfmcgc8amp47mg2",
-              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122896&idx=1&sn=b7826716c98d0c28ace92807f59831dc&chksm=bc9e76a544e63d2f14abc9d687dff35f36f51cf4152164788330622245e315b893666c153528&xtrack=1",
-              "story": "http://localhost:3000/story/ca2a6eea-d5a4-4d3f-97bf-873e42ae6671"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "阿里云",
-              "爱范儿",
-              "APPSO"
-            ],
-            "latestAt": "2026-12-22T03:38:21.000Z"
           },
           {
             "rank": 8,
@@ -263,7 +264,7 @@
             "latestAt": "2026-12-21T23:36:10.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T04:15:06.609Z"
+        "syncedAt": "2026-12-22T04:30:06.455Z"
       }
     },
     "selected": {
@@ -321,13 +322,13 @@
     }
   },
   "retained": [
-    "data/v/e7fcf318/hot.json",
+    "data/v/b964c130/hot.json",
     "data/v/06deb7f5/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/93bd72f5/freeModels.json",
+    "data/v/e7fcf318/hot.json",
     "data/v/a450bb7d/hot.json",
     "data/v/fdef1ab2/selected.json",
-    "data/v/2a6784fa/hot.json",
     "data/v/0e7f3d20/selected.json",
     "data/v/4eca3958/catalog.json",
     "data/v/e676d481/freeModels.json",
