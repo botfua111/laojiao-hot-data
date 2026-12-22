@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "e6e7f7b7",
-  "updatedAt": "2026-12-22T07:00:11.190Z",
+  "version": "db2d089d",
+  "updatedAt": "2026-12-22T07:15:06.407Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T06:30:06.405Z",
-      "hash": "a16d7158",
-      "file": "data/v/a16d7158/hot.json",
+      "syncedAt": "2026-12-22T07:15:06.407Z",
+      "hash": "39c06621",
+      "file": "data/v/39c06621/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -31,16 +31,16 @@
             "signalCount": 0,
             "participantCount": 15,
             "sourceNames": [
+              "蓝点网",
               "新智元",
               "Latent Space",
               "爱范儿",
               "量子位",
               "Simon Willison",
               "APPSO",
-              "IT之家·人工智能",
-              "机器之心"
+              "IT之家·人工智能"
             ],
-            "latestAt": "2026-12-22T05:46:40.000Z"
+            "latestAt": "2026-12-22T06:30:00.000Z"
           },
           {
             "rank": 2,
@@ -265,7 +265,7 @@
             "latestAt": "2026-12-22T01:39:34.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T06:30:06.405Z"
+        "syncedAt": "2026-12-22T07:15:06.407Z"
       }
     },
     "selected": {
@@ -323,15 +323,15 @@
     }
   },
   "retained": [
-    "data/v/a16d7158/hot.json",
+    "data/v/39c06621/hot.json",
     "data/v/18066977/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/e1baed1a/freeModels.json",
+    "data/v/a16d7158/hot.json",
     "data/v/fca52600/selected.json",
     "data/v/bc8c501e/hot.json",
     "data/v/f85d8853/selected.json",
     "data/v/93bd72f5/freeModels.json",
-    "data/v/b964c130/hot.json",
     "data/v/4eca3958/catalog.json",
     "data/v/e676d481/freeModels.json",
     "data/v/adcfe581/catalog.json"
