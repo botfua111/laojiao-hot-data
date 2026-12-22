@@ -15,20 +15,20 @@
         "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122821&idx=1&sn=5e714df8612fbf8d8a7e7a03c750e2bf&chksm=bcfecc8b377f3ceb72b7f90cc34c3a1eaf37af60e6e0855151d6d49419a6d9535ba554001d0a&xtrack=1",
         "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
       },
-      "sourceCount": 16,
+      "sourceCount": 17,
       "signalCount": 0,
-      "participantCount": 16,
+      "participantCount": 17,
       "sourceNames": [
+        "Datawhale",
         "The Decoder",
         "t3n",
         "蓝点网",
         "新智元",
         "Latent Space",
         "爱范儿",
-        "量子位",
-        "Simon Willison"
+        "量子位"
       ],
-      "latestAt": "2026-12-22T11:47:55.000Z"
+      "latestAt": "2026-12-22T16:02:11.000Z"
     },
     {
       "rank": 2,
@@ -43,9 +43,9 @@
         "original": "https://mp.weixin.qq.com/s/y3ARlOFyQjcdhjWur7eg4g",
         "story": "http://localhost:3000/story/25ba5d4c-ede6-42b9-8171-37bd6298e7bc"
       },
-      "sourceCount": 9,
+      "sourceCount": 8,
       "signalCount": 0,
-      "participantCount": 9,
+      "participantCount": 8,
       "sourceNames": [
         "AI科技风向标",
         "The Decoder",
@@ -60,6 +60,33 @@
     },
     {
       "rank": 3,
+      "id": "jd7xtj2mddfjxncwuyd84k4kh",
+      "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
+      "title": "Meta 推出 Muse Network 与共享空间",
+      "source": {
+        "name": "9to5Mac"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jd7xtj2mddfjxncwuyd84k4kh",
+        "original": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
+        "story": "http://localhost:3000/story/273cbdb1-f412-4a84-a6bb-8c089484b1ad"
+      },
+      "sourceCount": 7,
+      "signalCount": 0,
+      "participantCount": 7,
+      "sourceNames": [
+        "TechCrunch · AI",
+        "The Verge · AI",
+        "蓝点网",
+        "t3n",
+        "IT之家·人工智能",
+        "9to5Mac",
+        "Meta Newsroom"
+      ],
+      "latestAt": "2026-12-22T15:45:15.000Z"
+    },
+    {
+      "rank": 4,
       "id": "qmfrs8ags6hkxfb6a8wm5ezyl",
       "storyPublicId": "b90c0192-27e3-4ef5-aab7-b42628d2070c",
       "title": "OpenAI Voyager 计划：GPT-Ada 定向开放",
@@ -84,32 +111,6 @@
         "IT之家·人工智能"
       ],
       "latestAt": "2026-12-22T11:19:57.000Z"
-    },
-    {
-      "rank": 4,
-      "id": "jd7xtj2mddfjxncwuyd84k4kh",
-      "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
-      "title": "Meta 推出 Muse Network 与共享空间",
-      "source": {
-        "name": "9to5Mac"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/jd7xtj2mddfjxncwuyd84k4kh",
-        "original": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
-        "story": "http://localhost:3000/story/273cbdb1-f412-4a84-a6bb-8c089484b1ad"
-      },
-      "sourceCount": 6,
-      "signalCount": 0,
-      "participantCount": 6,
-      "sourceNames": [
-        "The Verge · AI",
-        "蓝点网",
-        "t3n",
-        "IT之家·人工智能",
-        "9to5Mac",
-        "Meta Newsroom"
-      ],
-      "latestAt": "2026-12-22T10:41:22.000Z"
     },
     {
       "rank": 5,
@@ -263,5 +264,5 @@
       "latestAt": "2026-12-22T08:47:59.000Z"
     }
   ],
-  "syncedAt": "2026-12-22T14:45:19.557Z"
+  "syncedAt": "2026-12-22T16:30:27.172Z"
 }
