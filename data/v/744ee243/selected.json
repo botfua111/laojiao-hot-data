@@ -4,10 +4,33 @@
   "count": 69,
   "items": [
     {
+      "id": "plv1zivelfp9psxo6r7feclu3",
+      "title": "vLLM 支持 Meta Muse Glimmer 1.5，覆盖 DGX Spark 到数据中心 GPU",
+      "originalTitle": "Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter",
+      "summary": "vLLM 宣布从 day 0 支持 Meta 发布的 30B 多模态模型 Muse Glimmer 1.5，并提供 NVIDIA 与 AMD 的 Docker 镜像。",
+      "source": {
+        "name": "vLLM Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/plv1zivelfp9psxo6r7feclu3",
+        "original": "https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5"
+      },
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "discoveredAt": "2026-12-22T00:45:01.183Z",
+      "category": "ai-products",
+      "score": 76,
+      "selected": true,
+      "reason": "原文给出从 RTX 5090 到 GB300 的吞吐与显存数据，可据此判断 30B 多模态模型在单卡与集群上的部署取舍。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/plv1zivelfp9psxo6r7feclu3"
+      }
+    },
+    {
       "id": "vs9hb6i83knyvsaty94j6ryyp",
-      "title": "Davinci3D 发布：支持 AI 智能体在 Blender 中构建经几何校验的 3D 零件",
+      "title": "Davinci3D：用于 Blender 精密零件设计的 MCP 服务器发布",
       "originalTitle": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
-      "summary": "Davinci3D 发布了一款面向 Blender 的 MCP 服务器，允许 AI 智能体使用毫米级参数化命令构建 3D 模型，并通过几何数值校验确保精度。该工具支持导出 STL、GLB 及渲染视频，提供了独立于截图的几何测量与干涉检查功能，目前已在 macOS Apple Silicon 平台完成测试。",
+      "summary": "作者发布 Davinci3D，一个专为在 Blender 中构建精准 3D 设计设计的 MCP 服务器。它通过 44 个基于毫米单位的类型化命令和参数化表达式，允许 AI Agent 在 Blender 中进行精确建模。",
       "source": {
         "name": "Hacker News AI"
       },
@@ -20,7 +43,7 @@
       "category": "ai-products",
       "score": 77,
       "selected": true,
-      "reason": "原文展示了该 MCP 服务器如何通过毫米级参数化指令与几何校验解决 AI 生成 3D 零件的精度问题，读者可评估其在工作流中的可靠性。",
+      "reason": "提供数值化校验与事务机制，将生成结果从视觉确认转为工程精度验证，适合构建可打印的 3D 部件。",
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/vs9hb6i83knyvsaty94j6ryyp"
@@ -1545,29 +1568,6 @@
       }
     },
     {
-      "id": "de9efy0jfw1728jpuxg3756m7",
-      "title": "菲尔兹奖得主借助 Claude 和 ChatGPT 一日连发三篇数学论文，陶哲轩用 35 页解释 AI 的 5 页证明",
-      "originalTitle": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-      "summary": "普林斯顿大学数学教授 Manjul Bhargava 借助 Claude 和 ChatGPT 辅助完成三篇关于判别式密度与类群阶矩的数论论文并集中发布。陶哲轩随后录制 60 多分钟视频，将 Anthropic 的 Claude 给出的 5 页不变子空间问题否定证明扩写为 35 页论文。",
-      "source": {
-        "name": "量子位"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/de9efy0jfw1728jpuxg3756m7",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971227&idx=2&sn=6d17f571a3e9f738341ceb6619ac78b2&chksm=e9a89d7df95e79e7dd66fc8b4e0c4a21af3ac361bdad0bb168969e0779246f535b16cda9ed27&xtrack=1"
-      },
-      "publishedAt": "2026-12-19T00:10:00.000Z",
-      "discoveredAt": "2026-12-19T00:41:01.137Z",
-      "category": "paper",
-      "score": 83,
-      "selected": true,
-      "reason": "菲尔兹奖得主借助 AI 密集产出论文，陶哲轩则把 AI 的 5 页证明扩写为 35 页，展示了人类消化 AI 成果成为新瓶颈。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/de9efy0jfw1728jpuxg3756m7"
-      }
-    },
-    {
       "id": "vbxmvzxiieulh82gpxwnuy6gv",
       "title": "MCP 与 Function Calling 协作机制及多语言接口实现指南",
       "originalTitle": "MCP 与 Function Calling",
@@ -1591,5 +1591,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-22T00:15:16.472Z"
+  "syncedAt": "2026-12-22T01:00:16.402Z"
 }
