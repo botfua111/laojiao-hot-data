@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "79e51592",
-  "updatedAt": "2026-12-22T00:10:06.462Z",
+  "version": "e179dfea",
+  "updatedAt": "2026-12-22T00:15:06.345Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T00:00:16.354Z",
-      "hash": "b852e763",
-      "file": "data/v/b852e763/hot.json",
+      "syncedAt": "2026-12-22T00:15:06.345Z",
+      "hash": "dee08c17",
+      "file": "data/v/dee08c17/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,18 +27,18 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122821&idx=1&sn=5e714df8612fbf8d8a7e7a03c750e2bf&chksm=bcfecc8b377f3ceb72b7f90cc34c3a1eaf37af60e6e0855151d6d49419a6d9535ba554001d0a&xtrack=1",
               "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
             },
-            "sourceCount": 11,
+            "sourceCount": 12,
             "signalCount": 0,
-            "participantCount": 11,
+            "participantCount": 12,
             "sourceNames": [
               "APPSO",
               "IT之家·人工智能",
+              "爱范儿",
               "新智元",
               "机器之心",
               "The Decoder",
               "9to5Mac",
-              "TechCrunch · AI",
-              "The New Stack"
+              "TechCrunch · AI"
             ],
             "latestAt": "2026-12-21T23:24:03.000Z"
           },
@@ -258,7 +258,7 @@
             "latestAt": "2026-12-21T17:46:05.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T00:00:16.354Z"
+        "syncedAt": "2026-12-22T00:15:06.345Z"
       }
     },
     "selected": {
@@ -316,15 +316,15 @@
     }
   },
   "retained": [
-    "data/v/b852e763/hot.json",
+    "data/v/dee08c17/hot.json",
     "data/v/9caef195/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/93bd72f5/freeModels.json",
+    "data/v/b852e763/hot.json",
     "data/v/4eca3958/catalog.json",
     "data/v/1d2ffd1e/hot.json",
     "data/v/d3149f6d/selected.json",
     "data/v/cb3e9138/selected.json",
-    "data/v/de7b1f5a/hot.json",
     "data/v/e676d481/freeModels.json",
     "data/v/490a8a75/freeModels.json",
     "data/v/adcfe581/catalog.json"
