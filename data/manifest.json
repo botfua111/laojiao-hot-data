@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "839ed514",
-  "updatedAt": "2026-12-22T02:45:06.418Z",
+  "version": "a9e135dc",
+  "updatedAt": "2026-12-22T02:45:16.540Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T02:00:10.404Z",
-      "hash": "2a6784fa",
-      "file": "data/v/2a6784fa/hot.json",
+      "syncedAt": "2026-12-22T02:45:16.540Z",
+      "hash": "a450bb7d",
+      "file": "data/v/a450bb7d/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -171,6 +171,29 @@
           },
           {
             "rank": 7,
+            "id": "v7kooygmnpq5v1ojfjk8xhixk",
+            "storyPublicId": "7d6b43ee-bce3-4f09-bee7-836469d8c0bf",
+            "title": "OpenAI发布GPT-Ada模型及Voyager计划",
+            "source": {
+              "name": "OpenAI News"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/v7kooygmnpq5v1ojfjk8xhixk",
+              "original": "https://openai.com/index/voyager",
+              "story": "http://localhost:3000/story/7d6b43ee-bce3-4f09-bee7-836469d8c0bf"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "量子位",
+              "OpenAI News"
+            ],
+            "latestAt": "2026-12-22T01:39:34.000Z"
+          },
+          {
+            "rank": 8,
             "id": "jd7xtj2mddfjxncwuyd84k4kh",
             "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
             "title": "Meta 推出 Muse Network 与 Shared Spaces",
@@ -193,7 +216,7 @@
             "latestAt": "2026-12-21T23:36:10.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "lafod9co21teajx5le8s01knx",
             "storyPublicId": "b52c83ca-e74a-473b-bc81-a5ba32734f41",
             "title": "OpenAI 通过 Voyager 计划向部分机构开放 GPT-Ada",
@@ -216,54 +239,30 @@
             "latestAt": "2026-12-21T22:47:04.000Z"
           },
           {
-            "rank": 9,
-            "id": "ueumqjnyy0q51l1u8z96mxmrn",
-            "storyPublicId": "5b1d52c5-e246-4a26-8b16-38a30472225b",
-            "title": "Epic 新条款禁止用其游戏内容训练生成式 AI",
+            "rank": 10,
+            "id": "gssurktl0ddbsojvzwwcmsw01",
+            "storyPublicId": "25ba5d4c-ede6-42b9-8171-37bd6298e7bc",
+            "title": "月之暗面发布Kimi K3.2 Flash",
             "source": {
-              "name": "Hacker News AI"
+              "name": "月之暗面 Kimi"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/ueumqjnyy0q51l1u8z96mxmrn",
-              "original": "https://legal.epicgames.com/epicgames/tos/preview",
-              "story": "http://localhost:3000/story/5b1d52c5-e246-4a26-8b16-38a30472225b"
+              "laojiao-hot": "http://localhost:3000/items/gssurktl0ddbsojvzwwcmsw01",
+              "original": "https://mp.weixin.qq.com/s/y3ARlOFyQjcdhjWur7eg4g",
+              "story": "http://localhost:3000/story/25ba5d4c-ede6-42b9-8171-37bd6298e7bc"
             },
             "sourceCount": 3,
             "signalCount": 0,
             "participantCount": 3,
             "sourceNames": [
-              "蓝点网",
-              "Hacker News AI",
-              "IT之家·人工智能"
+              "IT之家·人工智能",
+              "月之暗面 Kimi",
+              "月之暗面 Kimi 新闻"
             ],
-            "latestAt": "2026-12-22T01:00:00.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "rxpuaiw5qzqgscs42ufthoq3r",
-            "storyPublicId": "f59fbaa0-548c-44f6-8f6f-8cd983141868",
-            "title": "Meta推出Muse兴趣连接器，对话数据将用于广告",
-            "source": {
-              "name": "CNET"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/rxpuaiw5qzqgscs42ufthoq3r",
-              "original": "https://www.cnet.com/tech/metas-muse-ai-agent-data-collection-targeted-ads/",
-              "story": "http://localhost:3000/story/f59fbaa0-548c-44f6-8f6f-8cd983141868"
-            },
-            "sourceCount": 4,
-            "signalCount": 0,
-            "participantCount": 4,
-            "sourceNames": [
-              "CNET",
-              "Hacker News AI",
-              "The Decoder",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-22T00:15:50.000Z"
+            "latestAt": "2026-12-22T02:28:54.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T02:00:10.404Z"
+        "syncedAt": "2026-12-22T02:45:16.540Z"
       }
     },
     "selected": {
@@ -321,14 +320,14 @@
     }
   },
   "retained": [
-    "data/v/2a6784fa/hot.json",
+    "data/v/a450bb7d/hot.json",
     "data/v/fdef1ab2/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/93bd72f5/freeModels.json",
+    "data/v/2a6784fa/hot.json",
     "data/v/0e7f3d20/selected.json",
     "data/v/025a022b/selected.json",
     "data/v/218a0793/hot.json",
-    "data/v/28a0e8b6/hot.json",
     "data/v/4eca3958/catalog.json",
     "data/v/e676d481/freeModels.json",
     "data/v/490a8a75/freeModels.json",
