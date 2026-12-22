@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "abef4434",
-  "updatedAt": "2026-12-22T01:15:06.441Z",
+  "version": "41d88439",
+  "updatedAt": "2026-12-22T01:15:16.410Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-22T01:00:06.434Z",
-      "hash": "5ab5d242",
-      "file": "data/v/5ab5d242/hot.json",
+      "syncedAt": "2026-12-22T01:15:16.410Z",
+      "hash": "dcdef510",
+      "file": "data/v/dcdef510/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -31,19 +31,45 @@
             "signalCount": 0,
             "participantCount": 14,
             "sourceNames": [
+              "爱范儿",
               "量子位",
               "Simon Willison",
               "APPSO",
               "IT之家·人工智能",
-              "爱范儿",
               "新智元",
               "机器之心",
               "The Decoder"
             ],
-            "latestAt": "2026-12-22T00:17:04.000Z"
+            "latestAt": "2026-12-22T00:20:46.000Z"
           },
           {
             "rank": 2,
+            "id": "qmfrs8ags6hkxfb6a8wm5ezyl",
+            "storyPublicId": "b90c0192-27e3-4ef5-aab7-b42628d2070c",
+            "title": "OpenAI Voyager 计划：GPT-Ada 定向开放",
+            "source": {
+              "name": "APPSO"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/qmfrs8ags6hkxfb6a8wm5ezyl",
+              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122785&idx=1&sn=b3dc3d044bde9ab4ec9f5e6214f636bb&chksm=bc61541aeea73a5c58c5a523240ab5c63551236a9b76ba3a45f6bdcaa6ec7f20880df9255786&xtrack=1",
+              "story": "http://localhost:3000/story/b90c0192-27e3-4ef5-aab7-b42628d2070c"
+            },
+            "sourceCount": 6,
+            "signalCount": 0,
+            "participantCount": 6,
+            "sourceNames": [
+              "爱范儿",
+              "新智元",
+              "APPSO",
+              "JackCui",
+              "The Decoder",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-22T00:27:16.000Z"
+          },
+          {
+            "rank": 3,
             "id": "gd60fvwuzou7hy5hn4bqp9t5j",
             "storyPublicId": "0ba16ddb-34a7-4092-abf4-77623dcf9866",
             "title": "亚马逊授权 Instinct 接入 AI 购物服务",
@@ -67,31 +93,6 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-21T23:58:03.000Z"
-          },
-          {
-            "rank": 3,
-            "id": "qmfrs8ags6hkxfb6a8wm5ezyl",
-            "storyPublicId": "b90c0192-27e3-4ef5-aab7-b42628d2070c",
-            "title": "OpenAI Voyager 计划：GPT-Ada 定向开放",
-            "source": {
-              "name": "APPSO"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/qmfrs8ags6hkxfb6a8wm5ezyl",
-              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122785&idx=1&sn=b3dc3d044bde9ab4ec9f5e6214f636bb&chksm=bc61541aeea73a5c58c5a523240ab5c63551236a9b76ba3a45f6bdcaa6ec7f20880df9255786&xtrack=1",
-              "story": "http://localhost:3000/story/b90c0192-27e3-4ef5-aab7-b42628d2070c"
-            },
-            "sourceCount": 5,
-            "signalCount": 0,
-            "participantCount": 5,
-            "sourceNames": [
-              "新智元",
-              "APPSO",
-              "JackCui",
-              "The Decoder",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-21T22:57:54.000Z"
           },
           {
             "rank": 4,
@@ -217,7 +218,7 @@
             "rank": 9,
             "id": "rxpuaiw5qzqgscs42ufthoq3r",
             "storyPublicId": "f59fbaa0-548c-44f6-8f6f-8cd983141868",
-            "title": "Meta为Muse智能体推出兴趣连接器",
+            "title": "Meta推出Muse兴趣连接器，对话数据将用于广告",
             "source": {
               "name": "CNET"
             },
@@ -260,7 +261,7 @@
             "latestAt": "2026-12-21T22:00:36.000Z"
           }
         ],
-        "syncedAt": "2026-12-22T01:00:06.434Z"
+        "syncedAt": "2026-12-22T01:15:16.410Z"
       }
     },
     "selected": {
@@ -318,14 +319,14 @@
     }
   },
   "retained": [
-    "data/v/5ab5d242/hot.json",
+    "data/v/dcdef510/hot.json",
     "data/v/dcf86a17/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/93bd72f5/freeModels.json",
+    "data/v/5ab5d242/hot.json",
     "data/v/744ee243/selected.json",
     "data/v/b01b34b8/selected.json",
     "data/v/88916c12/hot.json",
-    "data/v/39d1da25/hot.json",
     "data/v/4eca3958/catalog.json",
     "data/v/e676d481/freeModels.json",
     "data/v/490a8a75/freeModels.json",
