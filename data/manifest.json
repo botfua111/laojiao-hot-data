@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "87360b24",
-  "updatedAt": "2026-12-23T23:30:40.003Z",
+  "version": "139d1ee4",
+  "updatedAt": "2026-12-23T23:45:10.261Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-23T23:30:40.003Z",
-      "hash": "ff84b0da",
-      "file": "data/v/ff84b0da/hot.json",
+      "syncedAt": "2026-12-23T23:45:10.261Z",
+      "hash": "49775326",
+      "file": "data/v/49775326/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -120,50 +120,47 @@
           },
           {
             "rank": 5,
-            "id": "jd7xtj2mddfjxncwuyd84k4kh",
-            "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
-            "title": "Meta 推出 Muse Network 与共享空间",
-            "source": {
-              "name": "9to5Mac"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/jd7xtj2mddfjxncwuyd84k4kh",
-              "original": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
-              "story": "http://localhost:3000/story/273cbdb1-f412-4a84-a6bb-8c089484b1ad"
-            },
-            "sourceCount": 5,
-            "signalCount": 0,
-            "participantCount": 5,
-            "sourceNames": [
-              "TechCrunch · AI",
-              "The Verge · AI",
-              "蓝点网",
-              "t3n",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-22T15:45:15.000Z"
-          },
-          {
-            "rank": 6,
-            "id": "mjawvh8g2uw0jbq7r019gcmqd",
+            "id": "ohapa65m4eqtgcco146g6auwf",
             "storyPublicId": "db2ff2f2-2596-43a6-89e2-f84af6e5f74b",
             "title": "METR 评估揭示 Anthropic 智能体监控盲区与内部协作现状",
             "source": {
-              "name": "IT之家·人工智能"
+              "name": "新智元"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/mjawvh8g2uw0jbq7r019gcmqd",
-              "original": "https://www.ithome.com/1/046/089.htm",
+              "laojiao-hot": "http://localhost:3000/items/ohapa65m4eqtgcco146g6auwf",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751404&idx=1&sn=2ea363367667ec8e1b0201a504e0eb4e&chksm=f087df838c138b806b1f4ae4856645be384c2decd8f31e80193d9b3b88071229ccb2432d82b6&xtrack=1",
               "story": "http://localhost:3000/story/db2ff2f2-2596-43a6-89e2-f84af6e5f74b"
             },
             "sourceCount": 2,
             "signalCount": 0,
             "participantCount": 2,
             "sourceNames": [
-              "新智元",
-              "IT之家·人工智能"
+              "IT之家·人工智能",
+              "新智元"
             ],
-            "latestAt": "2026-12-23T23:05:56.000Z"
+            "latestAt": "2026-12-23T23:14:09.000Z"
+          },
+          {
+            "rank": 6,
+            "id": "d7l8sjku75jg64wl2dfwir842",
+            "storyPublicId": "b14a07ea-ab11-478e-8a3b-ac1688ccec5f",
+            "title": "OpenAI 宣布 2027 年 1 月 15 日终止 Intel Mac 官方支持",
+            "source": {
+              "name": "9to5Mac"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/d7l8sjku75jg64wl2dfwir842",
+              "original": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
+              "story": "http://localhost:3000/story/b14a07ea-ab11-478e-8a3b-ac1688ccec5f"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "9to5Mac"
+            ],
+            "latestAt": "2026-12-23T22:51:15.000Z"
           },
           {
             "rank": 7,
@@ -237,28 +234,30 @@
           },
           {
             "rank": 10,
-            "id": "gjc9eius2lwjolltdmaqn07me",
-            "storyPublicId": "88b41aad-5ac8-43ff-bbca-f4b4004a103c",
-            "title": "苹果推送 iOS 27.4 Beta 1 修订版",
+            "id": "jd7xtj2mddfjxncwuyd84k4kh",
+            "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
+            "title": "Meta 推出 Muse Network 与共享空间",
             "source": {
-              "name": "IT之家·人工智能"
+              "name": "9to5Mac"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/gjc9eius2lwjolltdmaqn07me",
-              "original": "https://www.ithome.com/1/046/005.htm",
-              "story": "http://localhost:3000/story/88b41aad-5ac8-43ff-bbca-f4b4004a103c"
+              "laojiao-hot": "http://localhost:3000/items/jd7xtj2mddfjxncwuyd84k4kh",
+              "original": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
+              "story": "http://localhost:3000/story/273cbdb1-f412-4a84-a6bb-8c089484b1ad"
             },
-            "sourceCount": 2,
+            "sourceCount": 4,
             "signalCount": 0,
-            "participantCount": 2,
+            "participantCount": 4,
             "sourceNames": [
-              "9to5Mac",
-              "IT之家·人工智能"
+              "TechCrunch · AI",
+              "The Verge · AI",
+              "蓝点网",
+              "t3n"
             ],
-            "latestAt": "2026-12-23T19:45:07.000Z"
+            "latestAt": "2026-12-22T15:45:15.000Z"
           }
         ],
-        "syncedAt": "2026-12-23T23:30:40.003Z"
+        "syncedAt": "2026-12-23T23:45:10.261Z"
       }
     },
     "selected": {
@@ -316,12 +315,12 @@
     }
   },
   "retained": [
-    "data/v/ff84b0da/hot.json",
+    "data/v/49775326/hot.json",
     "data/v/f777e0e3/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/27cb58c1/freeModels.json",
+    "data/v/ff84b0da/hot.json",
     "data/v/22ca11ee/hot.json",
-    "data/v/f9701e54/hot.json",
     "data/v/0603dced/selected.json",
     "data/v/1061c8c1/selected.json",
     "data/v/131bd2f8/freeModels.json",
