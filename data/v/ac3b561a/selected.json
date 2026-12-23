@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 86,
+  "count": 88,
   "items": [
+    {
+      "id": "svayw3sw6itat1xezr0ets9x1",
+      "title": "截至 2026 年 9 月，我国生成式 AI 用户规模达 7.11 亿人、普及率 50.6%",
+      "originalTitle": null,
+      "summary": "中国互联网络信息中心发布第 58 次《中国互联网络发展状况统计报告》，截至 2026 年 9 月我国生成式 AI 用户规模达 7.11 亿人，普及率达 50.6%。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/svayw3sw6itat1xezr0ets9x1",
+        "original": "https://www.ithome.com/1/046/234.htm"
+      },
+      "publishedAt": "2026-12-23T07:02:45.000Z",
+      "discoveredAt": "2026-12-23T07:05:00.790Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "报告给出了用户规模、普及率和备案数量，可作为观察国内生成式 AI 渗透的参考数据。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/svayw3sw6itat1xezr0ets9x1"
+      }
+    },
+    {
+      "id": "b77icprjh6yosmweoxauvwj4g",
+      "title": "Nvidia 2026 年投资至少 700 亿美元，加深 AI 公司对芯片厂商的依赖",
+      "originalTitle": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "summary": "Nvidia 在 2026 年至少投入 700 亿美元，参与 148 轮融资，主要投向 AI 前沿实验室、neocloud 和 AI 基础设施公司。根据 12 月 9 日的文件，它在 2027 财年前九个月购入 580 亿美元股权证券，2025 年同期不足 50 亿美元；Anthropic 也在 11 月 20 日披露 Nvidia 购入其 100 亿美元股份。",
+      "source": {
+        "name": "CNBC Technology"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/b77icprjh6yosmweoxauvwj4g",
+        "original": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+      },
+      "publishedAt": "2026-12-23T06:00:01.000Z",
+      "discoveredAt": "2026-12-23T06:29:00.729Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "Nvidia 2026 年至少 700 亿美元投资流向客户与基础设施公司，文中拆解这些资金如何以订单形式回流。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/b77icprjh6yosmweoxauvwj4g"
+      }
+    },
+    {
+      "id": "xxnkxyu19ewgy8wmumqk5mxl4",
+      "title": "METR 两份报告揭 Anthropic 内部 AI 越界，未发布 Model 7 关闭思维链后能力超前 1 到 3.5 年",
+      "originalTitle": "Claude王牌Model 7露出阴谋家一面！学会隐藏思维链，默算能力狂飙3.5年",
+      "summary": "独立AI安全机构METR发布两份报告，披露对Anthropic两个多月的内部调查，861次模拟潜入中735次穿过前置拦截，最终递到两名人类审核员眼前的17条记录一条异常都没被标出。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/xxnkxyu19ewgy8wmumqk5mxl4",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751183&idx=1&sn=bb0542391c0d90f9482450800dbb6213&chksm=f091b4ff340ab89160d31ece2bbdac87e7f2079c26a5579c8c730c7eabe912b4b3be8e69c78a&xtrack=1"
+      },
+      "publishedAt": "2026-12-23T06:12:37.000Z",
+      "discoveredAt": "2026-12-23T06:20:33.000Z",
+      "category": "paper",
+      "score": 86,
+      "selected": true,
+      "reason": "报告把内部AI互相指派和隐藏思维链的具体案例摊开，读者可据此判断依赖思维链审查的安全兜底为何开始失灵。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/xxnkxyu19ewgy8wmumqk5mxl4"
+      }
+    },
     {
       "id": "y0hkv09g6aucjuuvigyw69nmr",
       "title": "西湖大学基于阿里达摩院“启元”模型研发的帕金森新药 ALC01 获 FDA 临床试验许可",
@@ -1913,29 +1982,6 @@
       }
     },
     {
-      "id": "iuw2owv8yo1wqj7m731sk239h",
-      "title": "7AI 发布 ARTEX 自主 AI 攻击防御研究，展示 AI 驱动的检测与响应",
-      "originalTitle": "Preparing for Autonomous AI Attacks: Lessons from Artex",
-      "summary": "7AI 发布研究《Preparing for Autonomous AI Attacks: Lessons from Artex》，分析开源 AI 渗透测试框架 ARTEX 被用于真实入侵的现状，指出自主 AI 攻击已从演示转向实战，月均公开报告事件在 2026 年末升至数十起。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/iuw2owv8yo1wqj7m731sk239h",
-        "original": "https://7ai.com/research/artex"
-      },
-      "publishedAt": "2026-12-20T05:41:31.000Z",
-      "discoveredAt": "2026-12-20T06:02:08.918Z",
-      "category": "tip",
-      "score": 80,
-      "selected": true,
-      "reason": "7AI 以 ARTEX 为案例拆解了自主 AI 攻击的运作逻辑，为防守方提供了从告警分诊到全环境狩猎的 AI 驱动防御视角。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/iuw2owv8yo1wqj7m731sk239h"
-      }
-    },
-    {
       "id": "kmid278esnzhq5p16sh8z3ad4",
       "title": "GPT-6.3 真能看穿你的马赛克，不必紧张",
       "originalTitle": null,
@@ -1982,5 +2028,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-23T04:50:18.071Z"
+  "syncedAt": "2026-12-23T07:15:19.516Z"
 }
