@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "e2e14189",
-  "updatedAt": "2026-12-23T06:30:27.181Z",
+  "version": "8a3e343d",
+  "updatedAt": "2026-12-23T07:00:19.359Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-23T06:30:27.181Z",
-      "hash": "72610dfb",
-      "file": "data/v/72610dfb/hot.json",
+      "syncedAt": "2026-12-23T07:00:19.359Z",
+      "hash": "e6c4849f",
+      "file": "data/v/e6c4849f/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -59,16 +59,16 @@
             "signalCount": 0,
             "participantCount": 10,
             "sourceNames": [
+              "IT之家·人工智能",
               "AI科技风向标",
               "The Decoder",
               "豆包工作",
-              "IT之家·人工智能",
               "爱范儿",
               "APPSO",
               "Qoder",
               "Ai模型监控"
             ],
-            "latestAt": "2026-12-22T14:22:37.000Z"
+            "latestAt": "2026-12-23T06:39:37.000Z"
           },
           {
             "rank": 3,
@@ -271,7 +271,7 @@
             "latestAt": "2026-12-22T23:34:23.000Z"
           }
         ],
-        "syncedAt": "2026-12-23T06:30:27.181Z"
+        "syncedAt": "2026-12-23T07:00:19.359Z"
       }
     },
     "selected": {
@@ -329,14 +329,14 @@
     }
   },
   "retained": [
-    "data/v/72610dfb/hot.json",
+    "data/v/e6c4849f/hot.json",
     "data/v/d0e02b9a/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
+    "data/v/72610dfb/hot.json",
     "data/v/7bc5b642/hot.json",
     "data/v/21945a5a/selected.json",
     "data/v/9551e001/selected.json",
-    "data/v/552f66f3/hot.json",
     "data/v/6f0714ba/freeModels.json",
     "data/v/e1888402/catalog.json",
     "data/v/b9844939/freeModels.json",
