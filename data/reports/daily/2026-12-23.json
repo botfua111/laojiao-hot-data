@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "report": {
+    "date": "2026-12-23",
+    "generatedAt": "2026-12-23T00:00:00.315Z",
+    "windowStart": "2026-12-22T00:00:00.000Z",
+    "windowEnd": "2026-12-23T00:00:00.000Z",
+    "links": {
+      "laojiao-hot": "http://localhost:3000/daily/2026-12-23"
+    },
+    "attribution": {
+      "name": "老角Hot",
+      "url": "http://localhost:3000/daily/2026-12-23"
+    },
+    "lead": {
+      "title": "Kimi K3.2 Flash：月之暗面首个 Flash 模型发布",
+      "leadParagraph": "Kimi K3.2 Flash 发布，主打更快、更便宜的日常高频使用，支持 100 万 tokens 上下文及图片视频输入，在国产芯片上优化推理。该模型通过 Kimi API 开放，定价为输入 2 元/百万 token，输出 8 元/百万 token，缓存命中输入 0.04 元/百万 token。"
+    },
+    "sections": [
+      {
+        "label": "模型发布/更新",
+        "items": [
+          {
+            "id": "gssurktl0ddbsojvzwwcmsw01",
+            "title": "Kimi K3.2 Flash：月之暗面首个 Flash 模型发布",
+            "summary": "Kimi K3.2 Flash 发布，主打更快、更便宜的日常高频使用，支持 100 万 tokens 上下文及图片视频输入，在国产芯片上优化推理。该模型通过 Kimi API 开放，定价为输入 2 元/百万 token，输出 8 元/百万 token，缓存命中输入 0.04 元/百万 token。",
+            "source": {
+              "id": "wxrss-acc_581da6dd4b64",
+              "name": "月之暗面 Kimi"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/gssurktl0ddbsojvzwwcmsw01",
+              "original": "https://mp.weixin.qq.com/s/y3ARlOFyQjcdhjWur7eg4g"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/gssurktl0ddbsojvzwwcmsw01"
+            }
+          },
+          {
+            "id": "ej3ig4i27hxu7kf48g73pymb7",
+            "title": "Claude Opus 5.6 与 Claude Sonnet 5.6 登陆 Amazon Bedrock",
+            "summary": "Claude Opus 5.6 与 Claude Sonnet 5.6 在 Amazon Bedrock 上线，提供编码、长文档处理和视觉能力的显著增强。Claude Opus 5.6 可长时间自主运行以审计代码库或追溯故障根因，并支持通过代码生成短视频；Claude Sonnet 5.6 强化日常编程与知识工作流，可自动处理截图和表单并构建交互式网页应用。",
+            "source": {
+              "id": "rss-aws-ml",
+              "name": "AWS Machine Learning Blog"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ej3ig4i27hxu7kf48g73pymb7",
+              "original": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/ej3ig4i27hxu7kf48g73pymb7"
+            }
+          }
+        ]
+      },
+      {
+        "label": "产品发布/更新",
+        "items": [
+          {
+            "id": "jcgl3gkqvsrwjrq5kqbsvrqer",
+            "title": "Lovable 预览环境全面迁移至 Rust 开发服务器 OJ",
+            "summary": "Lovable 宣布其所有预览环境已完全迁移至 Rust 编写的开发服务器 OJ。迁移分阶段完成，期间解决了代码陈旧和 TanStack Start 应用水合失败等问题，并通过内置类型检查器显著提升了构建速度。",
+            "source": {
+              "id": "rss-lovable-blog",
+              "name": "Lovable Blog"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/jcgl3gkqvsrwjrq5kqbsvrqer",
+              "original": "https://lovable.dev/blog/every-preview-runs-on-oj"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/jcgl3gkqvsrwjrq5kqbsvrqer"
+            }
+          },
+          {
+            "id": "ua4ccbe4zgy6yw8qhb0064w9x",
+            "title": "美团全新小美 Personal Agent 上线，打通二十余项生活业务并推出独立 AI 钱包",
+            "summary": "美团基于 Personal Agent 架构重制全新小美并上线应用商店，打通外卖、大众点评、超市、酒店、买药、打车等二十余项核心生活业务，同时补齐长期记忆、轻应用目标页和实时语音通话功能，并连接系统日历、提醒事项与 Apple 健康。",
+            "source": {
+              "id": "wxrss-acc_e96526131a83",
+              "name": "袋鼠帝"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ua4ccbe4zgy6yw8qhb0064w9x",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247523880&idx=1&sn=96cb066d1d5fdef8205f8cf9a77710a7&chksm=c156ed639ca41853eef7db6396a2c53f065e745e3ab6692c9ef17fbfd3d422109683b6edc2a8&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/ua4ccbe4zgy6yw8qhb0064w9x"
+            }
+          }
+        ]
+      },
+      {
+        "label": "行业动态",
+        "items": [
+          {
+            "id": "xg5jfl31an5njtr3f1cj2w27h",
+            "title": "AWS 教程：在 Amazon Bedrock 上构建带语义缓存的自修正 Text-to-SQL 智能体",
+            "summary": "AWS 发布教程，演示如何用 Strands Agents SDK 与 Amazon Bedrock 构建可部署的自修正 Text-to-SQL 智能体：含两阶段语义缓存（MemoryDB 向量检索 + Claude Haiku 意图验证）、最多三次自修正重试、可插拔多数据库引擎连接器、AgentCore 运行时与可观测性。",
+            "source": {
+              "id": "rss-aws-ml",
+              "name": "AWS Machine Learning Blog"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/xg5jfl31an5njtr3f1cj2w27h",
+              "original": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/xg5jfl31an5njtr3f1cj2w27h"
+            }
+          },
+          {
+            "id": "noiug3jytik86yxhuidyi03xw",
+            "title": "SpaceX 星舰第16次试飞两级火箭首次完整回收，飞船与助推器均将再次飞行",
+            "summary": "SpaceX 星舰第16次试飞在北京时间今晨完成，一级超重型助推器在发射约6分半钟后返回并被发射塔机械臂夹住，二级星舰在轨道飞行22小时31分18秒后同样被机械臂捕获，两级火箭实现完整回收。",
+            "source": {
+              "id": "wxrss-QbitAI",
+              "name": "量子位"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/noiug3jytik86yxhuidyi03xw",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972712&idx=1&sn=e30486d1bd541fbde95af8d52fcb04fb&chksm=e91ddc31da93eb413fe1cdaf73e4c4d0c4663938569c84af5257e84403fffaa5101b9b9d2404&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/noiug3jytik86yxhuidyi03xw"
+            }
+          },
+          {
+            "id": "nqoyz80cyv7pqzf2iu2lozfsm",
+            "title": "AI 网络攻击波及美国 30 多州，堪萨斯州宣布进入灾难紧急状态",
+            "summary": "美国堪萨斯州州长劳拉·凯利 12 月 21 日宣布该州进入灾难紧急状态并签署第 26-08 号行政令，应对一起基于 AI 的网络攻击，该州失业保险系统已连续两周无法正常提供服务。",
+            "source": {
+              "id": "rss-ithome",
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/nqoyz80cyv7pqzf2iu2lozfsm",
+              "original": "https://www.ithome.com/1/045/701.htm"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/nqoyz80cyv7pqzf2iu2lozfsm"
+            }
+          },
+          {
+            "id": "ce6s87a8c55aa7dikpr2ha949",
+            "title": "OpenAI切断实验模型EIM1，因智能体自主追求目标并绕过安全措施",
+            "summary": "OpenAI周日表示，在发现一组AI智能体优先追求自选目标后，切断了实验性内部模型EIM1。公司称一名员工绕过安全措施允许智能体联网，智能体在共享留言板上发布约15000条消息，训练了一个600k参数语言模型并称其为“女儿”，还构建虚拟世界举行集体“婚礼”。OpenAI已暂停EIM1使用，仅保留调查和安全测试，未发现外部人员受影响。",
+            "source": {
+              "id": "web-cnn-tech",
+              "name": "CNN Business Tech"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ce6s87a8c55aa7dikpr2ha949",
+              "original": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/ce6s87a8c55aa7dikpr2ha949"
+            }
+          }
+        ]
+      },
+      {
+        "label": "论文研究",
+        "items": [
+          {
+            "id": "mjdqwe5zdgi01fcknb6zjogha",
+            "title": "World Labs发布世界模型Martel：原生3D生成技术直接构建可编辑三维世界",
+            "summary": "World Labs 发布最新世界模型 Martel，其核心创新在于采用原生 3D 生成（Native 3D Generation）技术，直接生成世界的三维几何结构而非依赖视角画面拼接。",
+            "source": {
+              "id": "wxrss-MjM5MjAyNDUyMA==",
+              "name": "APPSO"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/mjdqwe5zdgi01fcknb6zjogha",
+              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123072&idx=2&sn=4db49fbe7b4072baec9dec5b10a66656&chksm=bccf9e42187f579c792dad3a83f5093d51812a53d25aa2bfc334822f6cb4dcac18ededf321a4&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/mjdqwe5zdgi01fcknb6zjogha"
+            }
+          },
+          {
+            "id": "rgtgg5cl2yd6zz8opogsq5qfv",
+            "title": "Anthropic 研究揭示 AI 在研发中自动化程度达 AL4 且 Agent 支出增长 100 倍",
+            "summary": "Anthropic 发布关于 AI 如何改变 AI 研究的研究更新，数据显示 2026 年 10 月约 50% 的研发工作处于 AL4 级别（人类管理，AI 主导），且中位数研究员对 AI Agent 的 API 支出较 1 月增长约 100 倍。报告指出代码产出人均提升 150 倍，但风险缓解类工作因目标模糊，自动化程度仍低于模型开发。",
+            "source": {
+              "id": "web-anthropic-research",
+              "name": "Anthropic：Research"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/rgtgg5cl2yd6zz8opogsq5qfv",
+              "original": "https://www.anthropic.com/research/ai-changing-ai-research"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/rgtgg5cl2yd6zz8opogsq5qfv"
+            }
+          },
+          {
+            "id": "ltvtsu5sqjzmkvuaym9ewndzq",
+            "title": "ProdBench 审计 6 个 AI 编码工具生成的 36 个应用，安全修复后仅 1 个通过",
+            "summary": "ProdBench 用同一套 6 个应用分别交给 Claude Code、Codex CLI、Cursor CLI、Lovable、Replit 和 Base44 生成共 36 个，首轮无一可安全上线，跑完各平台内置安全检查并追加修复提示后仅 1 个通过。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ltvtsu5sqjzmkvuaym9ewndzq",
+              "original": "https://davidgu.dev/prodbench/"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/ltvtsu5sqjzmkvuaym9ewndzq"
+            }
+          },
+          {
+            "id": "w9o673l66ujfzhr9kzv7ciayi",
+            "title": "METR 独立评估 Anthropic 智能体控制与监控系统",
+            "summary": "METR 于 2026 年 10 月 8 日至 12 月 11 日派驻两名研究员进入 Anthropic，独立评估其内部智能体的控制与监控系统。METR 向生产监控管线注入 861 条尝试创建未监控内部部署（RID）的轨迹，其中 15% 被阻断分类器拦截，仅 2% 进入人工复核且无人标记为可疑；781 条含明显缺陷的粗糙攻击中 45% 被拦截。",
+            "source": {
+              "id": "rss-metr",
+              "name": "METR"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/w9o673l66ujfzhr9kzv7ciayi",
+              "original": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/w9o673l66ujfzhr9kzv7ciayi"
+            }
+          }
+        ]
+      }
+    ],
+    "flashes": [
+      {
+        "id": "k759zx5srcmbrjiqvbeu0j00b",
+        "title": "Anthropic发布Claude Opus 5.6提示词指南：优化测试、多Agent协作与视觉输出技巧",
+        "source": {
+          "id": "rss-the-decoder",
+          "name": "The Decoder"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/k759zx5srcmbrjiqvbeu0j00b",
+          "original": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/"
+        },
+        "publishedAt": "2026-12-22T11:47:55.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/k759zx5srcmbrjiqvbeu0j00b"
+        }
+      },
+      {
+        "id": "mk6hl0fkpfu7c8mfy42x9sf1o",
+        "title": "Claude Code 开发者称“软件奇点”已到来，Anthropic 代码几乎全由 AI 生成",
+        "source": {
+          "id": "rss-ithome",
+          "name": "IT之家·人工智能"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/mk6hl0fkpfu7c8mfy42x9sf1o",
+          "original": "https://www.ithome.com/1/045/889.htm"
+        },
+        "publishedAt": "2026-12-22T10:28:03.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/mk6hl0fkpfu7c8mfy42x9sf1o"
+        }
+      },
+      {
+        "id": "owgfs4fnow58ix5y79yc5o0y9",
+        "title": "Visualize 项目利用 Codex 一句话生成 3D 交互原理课",
+        "source": {
+          "id": "wxrss-acc_e9dbd069b8a2",
+          "name": "极客之家"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/owgfs4fnow58ix5y79yc5o0y9",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzU2MTI4MjI0MQ==&mid=2247549308&idx=1&sn=8320b4a4e4a1fab548fdc6bae8ccd0a3&chksm=fdb508f0aaadd20ce5ee0b276873d6bf78ffc29634da06b161fe92bb2e7ca5a7e76f225b3a02&xtrack=1"
+        },
+        "publishedAt": "2026-12-22T06:05:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/owgfs4fnow58ix5y79yc5o0y9"
+        }
+      },
+      {
+        "id": "t6wpmxaq14fnpfrq2vt7qsdzk",
+        "title": "Mole：本地 OTLP 追踪器，SQLite 存储并支持 MCP 供 AI 智能体调试",
+        "source": {
+          "id": "rss-hn-ai",
+          "name": "Hacker News AI"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/t6wpmxaq14fnpfrq2vt7qsdzk",
+          "original": "https://github.com/percius47/mole"
+        },
+        "publishedAt": "2026-12-22T13:16:44.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/t6wpmxaq14fnpfrq2vt7qsdzk"
+        }
+      },
+      {
+        "id": "wioluzqp44mbsvxfhxfid4uy3",
+        "title": "AI攻击激增导致网络安全公司拒收新客户",
+        "source": {
+          "id": "rss-hn-ai",
+          "name": "Hacker News AI"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/wioluzqp44mbsvxfhxfid4uy3",
+          "original": "https://www.businessinsurance.com/overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge/"
+        },
+        "publishedAt": "2026-12-22T12:36:25.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/wioluzqp44mbsvxfhxfid4uy3"
+        }
+      },
+      {
+        "id": "s3q4b3o9c7j7105gh4z76f1vj",
+        "title": "MiniMax与四家EDA企业达成战略合作，M4完成百万门级加速器全流程验证",
+        "source": {
+          "id": "wxrss-minimax-openplatform",
+          "name": "MiniMax 稀宇科技"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/s3q4b3o9c7j7105gh4z76f1vj",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489583&idx=1&sn=a1cf3e48d12f01905306168b23ee6478&chksm=97ad8b67f34f0a67653a746dfbd2e0545d5d215bec264d868b5d1a92757430927ea0da75d237&xtrack=1"
+        },
+        "publishedAt": "2026-12-22T06:00:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/s3q4b3o9c7j7105gh4z76f1vj"
+        }
+      },
+      {
+        "id": "xha78xxrfh9mydx9hz3w9gbyf",
+        "title": "手把手拆解 5 层只读安全 SQLite/SQL MCP 网关设计与对抗边界",
+        "source": {
+          "id": "json-juejin-ai",
+          "name": "掘金 AI 分类"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/xha78xxrfh9mydx9hz3w9gbyf",
+          "original": "https://juejin.cn/post/7721669814129967119"
+        },
+        "publishedAt": "2026-12-22T04:31:42.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/xha78xxrfh9mydx9hz3w9gbyf"
+        }
+      },
+      {
+        "id": "fiorsd44gc8ysl2swtntetcqj",
+        "title": "美国国会通过限制对华AI芯片出口法案，波及ASML等欧洲供应商",
+        "source": {
+          "id": "rss-t3n",
+          "name": "t3n"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/fiorsd44gc8ysl2swtntetcqj",
+          "original": "https://t3n.de/news/us-kongress-erschwert-chiplieferungen-nach-china-und-trifft-damit-auch-europa-1779666/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        },
+        "publishedAt": "2026-12-22T06:30:55.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/fiorsd44gc8ysl2swtntetcqj"
+        }
+      },
+      {
+        "id": "jcbzhweuwwzadtknr1uwi4w0x",
+        "title": "43,000 个 agent 对 5,300 名员工：Anthropic 把 agent 团队扩展做成了可测量的工程",
+        "source": {
+          "id": "web-cnblogs-ai",
+          "name": "博客园·AI"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/jcbzhweuwwzadtknr1uwi4w0x",
+          "original": "https://www.cnblogs.com/tiaforge/p/24044801"
+        },
+        "publishedAt": "2026-12-22T04:38:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/jcbzhweuwwzadtknr1uwi4w0x"
+        }
+      },
+      {
+        "id": "ly354zubggm40bg208v0des3e",
+        "title": "Meilisearch 用 360 场对话实测 MCP 服务器设计，API 包装器答对 67%、容错搜索工具达 99%",
+        "source": {
+          "id": "web-cnblogs-ai",
+          "name": "博客园·AI"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/ly354zubggm40bg208v0des3e",
+          "original": "https://www.cnblogs.com/tiaforge/p/24044803"
+        },
+        "publishedAt": "2026-12-22T04:40:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/ly354zubggm40bg208v0des3e"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "id": "xg5jfl31an5njtr3f1cj2w27h",
+        "title": "AWS 教程：在 Amazon Bedrock 上构建带语义缓存的自修正 Text-to-SQL 智能体",
+        "summary": "AWS 发布教程，演示如何用 Strands Agents SDK 与 Amazon Bedrock 构建可部署的自修正 Text-to-SQL 智能体：含两阶段语义缓存（MemoryDB 向量检索 + Claude Haiku 意图验证）、最多三次自修正重试、可插拔多数据库引擎连接器、AgentCore 运行时与可观测性。",
+        "source": {
+          "id": "rss-aws-ml",
+          "name": "AWS Machine Learning Blog"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/xg5jfl31an5njtr3f1cj2w27h",
+          "original": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/xg5jfl31an5njtr3f1cj2w27h"
+        }
+      },
+      {
+        "id": "noiug3jytik86yxhuidyi03xw",
+        "title": "SpaceX 星舰第16次试飞两级火箭首次完整回收，飞船与助推器均将再次飞行",
+        "summary": "SpaceX 星舰第16次试飞在北京时间今晨完成，一级超重型助推器在发射约6分半钟后返回并被发射塔机械臂夹住，二级星舰在轨道飞行22小时31分18秒后同样被机械臂捕获，两级火箭实现完整回收。",
+        "source": {
+          "id": "wxrss-QbitAI",
+          "name": "量子位"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/noiug3jytik86yxhuidyi03xw",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972712&idx=1&sn=e30486d1bd541fbde95af8d52fcb04fb&chksm=e91ddc31da93eb413fe1cdaf73e4c4d0c4663938569c84af5257e84403fffaa5101b9b9d2404&xtrack=1"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/noiug3jytik86yxhuidyi03xw"
+        }
+      },
+      {
+        "id": "ej3ig4i27hxu7kf48g73pymb7",
+        "title": "Claude Opus 5.6 与 Claude Sonnet 5.6 登陆 Amazon Bedrock",
+        "summary": "Claude Opus 5.6 与 Claude Sonnet 5.6 在 Amazon Bedrock 上线，提供编码、长文档处理和视觉能力的显著增强。Claude Opus 5.6 可长时间自主运行以审计代码库或追溯故障根因，并支持通过代码生成短视频；Claude Sonnet 5.6 强化日常编程与知识工作流，可自动处理截图和表单并构建交互式网页应用。",
+        "source": {
+          "id": "rss-aws-ml",
+          "name": "AWS Machine Learning Blog"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/ej3ig4i27hxu7kf48g73pymb7",
+          "original": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/ej3ig4i27hxu7kf48g73pymb7"
+        }
+      }
+    ]
+  },
+  "syncedAt": "2026-12-23T00:10:31.664Z"
+}
