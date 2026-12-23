@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "a65d18b2",
-  "updatedAt": "2026-12-23T11:45:26.502Z",
+  "version": "0f82690a",
+  "updatedAt": "2026-12-23T12:00:27.020Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-23T11:45:26.502Z",
-      "hash": "58bb025a",
-      "file": "data/v/58bb025a/hot.json",
+      "syncedAt": "2026-12-23T12:00:27.020Z",
+      "hash": "eeee3502",
+      "file": "data/v/eeee3502/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -245,32 +245,28 @@
           },
           {
             "rank": 10,
-            "id": "gd60fvwuzou7hy5hn4bqp9t5j",
-            "storyPublicId": "0ba16ddb-34a7-4092-abf4-77623dcf9866",
-            "title": "亚马逊授权 Instinct 接入 AI 购物服务",
+            "id": "gvbu3y8btj8rjaoqu5nv44n4i",
+            "storyPublicId": "98d76dfc-6203-4410-b586-b5ec51d7952a",
+            "title": "Anthropic发布Claude生物学猜想与亿元验证资助，哈佛学者反驳其中第163号",
             "source": {
-              "name": "Hacker News AI"
+              "name": "新智元"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/gd60fvwuzou7hy5hn4bqp9t5j",
-              "original": "https://techxplore.com/news/2026-12-amazon-site-external-ai.html",
-              "story": "http://localhost:3000/story/0ba16ddb-34a7-4092-abf4-77623dcf9866"
+              "laojiao-hot": "http://localhost:3000/items/gvbu3y8btj8rjaoqu5nv44n4i",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749669&idx=1&sn=95277f59fac5960bda539921cd55e39a&chksm=f0ad814867022238f006925db6420d62-b",
+              "story": "http://localhost:3000/story/98d76dfc-6203-4410-b586-b5ec51d7952a"
             },
-            "sourceCount": 6,
+            "sourceCount": 2,
             "signalCount": 0,
-            "participantCount": 6,
+            "participantCount": 2,
             "sourceNames": [
-              "CNET",
               "Hacker News AI",
-              "TechCrunch · AI",
-              "CNBC Technology",
-              "9to5Mac",
               "IT之家·人工智能"
             ],
-            "latestAt": "2026-12-21T23:58:03.000Z"
+            "latestAt": "2026-12-23T11:38:49.000Z"
           }
         ],
-        "syncedAt": "2026-12-23T11:45:26.502Z"
+        "syncedAt": "2026-12-23T12:00:27.020Z"
       }
     },
     "selected": {
@@ -328,14 +324,14 @@
     }
   },
   "retained": [
-    "data/v/58bb025a/hot.json",
+    "data/v/eeee3502/hot.json",
     "data/v/9af8f651/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
+    "data/v/58bb025a/hot.json",
     "data/v/9bed71b9/hot.json",
     "data/v/b552b772/selected.json",
     "data/v/6a491557/selected.json",
-    "data/v/a47958b9/hot.json",
     "data/v/6f0714ba/freeModels.json",
     "data/v/e1888402/catalog.json",
     "data/v/b9844939/freeModels.json",
