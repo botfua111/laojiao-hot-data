@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "5e2e1f56",
-  "updatedAt": "2026-12-23T20:30:36.902Z",
+  "version": "88a3b427",
+  "updatedAt": "2026-12-23T20:45:37.261Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-23T20:30:36.902Z",
-      "hash": "6a50ad61",
-      "file": "data/v/6a50ad61/hot.json",
+      "syncedAt": "2026-12-23T20:45:37.261Z",
+      "hash": "9b154eb2",
+      "file": "data/v/9b154eb2/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -97,6 +97,29 @@
           },
           {
             "rank": 4,
+            "id": "g7cxfsvezphorsrqd7xntkiqn",
+            "storyPublicId": "8b619f22-50c5-4af8-97af-c6f8a5a0ae4b",
+            "title": "Friend 吊坠改做 AI 智能体，月费最高 999 美元",
+            "source": {
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/g7cxfsvezphorsrqd7xntkiqn",
+              "original": "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/",
+              "story": "http://localhost:3000/story/8b619f22-50c5-4af8-97af-c6f8a5a0ae4b"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "Hacker News AI",
+              "The Verge · AI",
+              "TechCrunch · AI"
+            ],
+            "latestAt": "2026-12-23T19:41:22.000Z"
+          },
+          {
+            "rank": 5,
             "id": "qmfrs8ags6hkxfb6a8wm5ezyl",
             "storyPublicId": "b90c0192-27e3-4ef5-aab7-b42628d2070c",
             "title": "OpenAI Voyager 计划：GPT-Ada 定向开放",
@@ -122,7 +145,7 @@
             "latestAt": "2026-12-23T05:23:58.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "id": "jd7xtj2mddfjxncwuyd84k4kh",
             "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
             "title": "Meta 推出 Muse Network 与共享空间",
@@ -147,7 +170,7 @@
             "latestAt": "2026-12-22T15:45:15.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "ua4ccbe4zgy6yw8qhb0064w9x",
             "storyPublicId": "362805a5-0e9a-4b9c-a8ce-e83001a9b260",
             "title": "美团上线小美App，集成生活Agent与AI钱包",
@@ -170,7 +193,7 @@
             "latestAt": "2026-12-23T10:24:45.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "x3yoce3wedp30mnpuqjvkcm5s",
             "storyPublicId": "ca2a6eea-d5a4-4d3f-97bf-873e42ae6671",
             "title": "阿里联合浙江黄龙岛推出“Token自由岛”",
@@ -195,7 +218,7 @@
             "latestAt": "2026-12-22T03:53:28.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "gjc9eius2lwjolltdmaqn07me",
             "storyPublicId": "88b41aad-5ac8-43ff-bbca-f4b4004a103c",
             "title": "苹果推送 iOS 27.4 Beta 1 修订版",
@@ -217,7 +240,7 @@
             "latestAt": "2026-12-23T19:45:07.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "mjdqwe5zdgi01fcknb6zjogha",
             "storyPublicId": "9f8bbb33-c526-480b-bdb0-6642a9bd54ec",
             "title": "World Labs发布3D世界模型Martel：单图1分钟生成可编辑场景",
@@ -238,32 +261,9 @@
               "量子位"
             ],
             "latestAt": "2026-12-23T05:04:41.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "h61dxc63vwfccon021odiu68p",
-            "storyPublicId": "87044c5d-4f68-46fd-bd88-70c5fb99b022",
-            "title": "OpenAI releases GPT-6.2 Cyber model",
-            "source": {
-              "name": "The New Stack"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/h61dxc63vwfccon021odiu68p",
-              "original": "https://thenewstack.io/gpt62-cyber-binary-scanning/",
-              "story": "http://localhost:3000/story/87044c5d-4f68-46fd-bd88-70c5fb99b022"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "The Decoder",
-              "TechCrunch · AI"
-            ],
-            "latestAt": "2026-12-23T05:53:08.000Z"
           }
         ],
-        "syncedAt": "2026-12-23T20:30:36.902Z"
+        "syncedAt": "2026-12-23T20:45:37.261Z"
       }
     },
     "selected": {
@@ -321,12 +321,12 @@
     }
   },
   "retained": [
-    "data/v/6a50ad61/hot.json",
+    "data/v/9b154eb2/hot.json",
     "data/v/b4365c0b/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
+    "data/v/6a50ad61/hot.json",
     "data/v/81dc20f3/hot.json",
-    "data/v/4cfe7126/hot.json",
     "data/v/11b1b010/selected.json",
     "data/v/c1e573dd/selected.json",
     "data/v/6f0714ba/freeModels.json",
