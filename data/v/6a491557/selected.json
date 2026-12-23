@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 88,
+  "count": 87,
   "items": [
+    {
+      "id": "glj4iez4u7fep8nzrjwh7hyf5",
+      "title": "GreenPT 发布 Honey：编码智能体 Token 压缩工具，实测 26 模型成本降 20%+",
+      "originalTitle": "Honey (I Shrunk the AI)",
+      "summary": "GreenPT 推出 Honey，包含写代码技能、命令输出压缩器和 CLI 诊断工具三部分。技能让智能体少写代码、少说废话、用紧凑格式交接，在 Opus 5.5 上输出 token 减 40%、代码行数减 52%、测试全过。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/glj4iez4u7fep8nzrjwh7hyf5",
+        "original": "https://github.com/Green-PT/honey-for-devs"
+      },
+      "publishedAt": "2026-12-23T09:16:52.000Z",
+      "discoveredAt": "2026-12-23T10:01:15.284Z",
+      "category": "ai-products",
+      "score": 83,
+      "selected": true,
+      "reason": "实测在 26 个模型上压缩输出与命令输出，编码智能体 token 成本降低 20% 以上且不损正确率。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/glj4iez4u7fep8nzrjwh7hyf5"
+      }
+    },
     {
       "id": "eeeplwc9lr9j063d82txytjbz",
       "title": "实测 Claude Opus 5.6 与 Sonnet 5.6，15 个案例未能复刻 GPT-6.3 Astra 的奇迹",
@@ -1936,52 +1959,6 @@
       }
     },
     {
-      "id": "lry0c1kf0a31sud6ha1ktyemd",
-      "title": "Anthropic 内部研究：简单 AI 智能体在检测软件逻辑漏洞上胜过复杂分析工具",
-      "originalTitle": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
-      "summary": "Anthropic 安全研究人员在一项内部研究中发现，简单的 AI 智能体在找出软件中的逻辑漏洞方面明显优于复杂的分析工具。团队采用这一方法，在 macOS、Linux、Rust 编译器和芯片开源安全组件 Caliptra 中发现了多个此前未知的漏洞，但并非全部属于安全漏洞。",
-      "source": {
-        "name": "The Decoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/lry0c1kf0a31sud6ha1ktyemd",
-        "original": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/"
-      },
-      "publishedAt": "2026-12-20T10:00:20.000Z",
-      "discoveredAt": "2026-12-20T10:28:01.263Z",
-      "category": "paper",
-      "score": 78,
-      "selected": true,
-      "reason": "逻辑漏洞很少引发崩溃、以往依赖人工审查，这份内部研究给出了简单智能体在 macOS、Linux 和 Rust 编译器等代码中找出未知漏洞的案例。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/lry0c1kf0a31sud6ha1ktyemd"
-      }
-    },
-    {
-      "id": "n6d5tuvr560eevggg8srcr3i5",
-      "title": "开源社区推出 MIT+NO CLAUDE 许可证，800+ 仓库已采用",
-      "originalTitle": "开源社区反击Anthropic!「MIT+No Claude」许可证爆火，800+仓库已采用",
-      "summary": "开源社区于 12 月 19 日在 GitHub 发布 MIT+NO CLAUDE（MITNC）许可证，保留 MIT 的宽松授权，但把 Anthropic 及其关联方、Claude 系列产品和爬虫排除在外，不到一天获得近 5k Stars。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/n6d5tuvr560eevggg8srcr3i5",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081774&idx=1&sn=d0bb97f7dfed1cb73419d20dab70a830&chksm=8505cdca16627f763047f15682ce5a2a0cdb149d5d90554f5e58854f84ad19fedf60ae86ba2e&xtrack=1"
-      },
-      "publishedAt": "2026-12-20T08:27:00.000Z",
-      "discoveredAt": "2026-12-20T08:47:01.022Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "从许可证条款到 800+ 仓库的采用数据，这篇报道呈现了开发者对模型厂商研究限制的一次具体反制。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/n6d5tuvr560eevggg8srcr3i5"
-      }
-    },
-    {
       "id": "kmid278esnzhq5p16sh8z3ad4",
       "title": "GPT-6.3 真能看穿你的马赛克，不必紧张",
       "originalTitle": null,
@@ -2028,5 +2005,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-23T08:30:21.145Z"
+  "syncedAt": "2026-12-23T10:45:20.762Z"
 }
