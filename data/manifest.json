@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "88a3b427",
-  "updatedAt": "2026-12-23T20:45:37.261Z",
+  "version": "7c671d45",
+  "updatedAt": "2026-12-23T21:30:38.097Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-23T20:45:37.261Z",
-      "hash": "9b154eb2",
-      "file": "data/v/9b154eb2/hot.json",
+      "syncedAt": "2026-12-23T21:30:38.097Z",
+      "hash": "143948cc",
+      "file": "data/v/143948cc/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -131,16 +131,15 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122785&idx=1&sn=b3dc3d044bde9ab4ec9f5e6214f636bb&chksm=bc61541aeea73a5c58c5a523240ab5c63551236a9b76ba3a45f6bdcaa6ec7f20880df9255786&xtrack=1",
               "story": "http://localhost:3000/story/b90c0192-27e3-4ef5-aab7-b42628d2070c"
             },
-            "sourceCount": 6,
+            "sourceCount": 5,
             "signalCount": 0,
-            "participantCount": 6,
+            "participantCount": 5,
             "sourceNames": [
               "IT之家·人工智能",
               "机器之心",
               "爱范儿",
               "新智元",
-              "APPSO",
-              "JackCui"
+              "APPSO"
             ],
             "latestAt": "2026-12-23T05:23:58.000Z"
           },
@@ -263,7 +262,7 @@
             "latestAt": "2026-12-23T05:04:41.000Z"
           }
         ],
-        "syncedAt": "2026-12-23T20:45:37.261Z"
+        "syncedAt": "2026-12-23T21:30:38.097Z"
       }
     },
     "selected": {
@@ -321,12 +320,12 @@
     }
   },
   "retained": [
-    "data/v/9b154eb2/hot.json",
+    "data/v/143948cc/hot.json",
     "data/v/b4365c0b/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
+    "data/v/9b154eb2/hot.json",
     "data/v/6a50ad61/hot.json",
-    "data/v/81dc20f3/hot.json",
     "data/v/11b1b010/selected.json",
     "data/v/c1e573dd/selected.json",
     "data/v/6f0714ba/freeModels.json",
