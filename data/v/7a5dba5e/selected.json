@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 88,
+  "count": 91,
   "items": [
+    {
+      "id": "pxqk9y8f71ei9xn0l9kgmakhy",
+      "title": "vLLM 为 GLM-5.4 提供 Day-0 支持并给出 GB300 部署配置",
+      "originalTitle": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
+      "summary": "vLLM 宣布为 Z.ai 的 GLM-5.4 提供 Day-0 支持，该模型是 754B 总参数、约 32B 激活的多模态 MoE，支持 1M token 上下文。",
+      "source": {
+        "name": "vLLM Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/pxqk9y8f71ei9xn0l9kgmakhy",
+        "original": "https://vllm.ai/blog/2026-12-23-glm54-day0"
+      },
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "discoveredAt": "2026-12-23T14:33:00.546Z",
+      "category": "ai-products",
+      "score": 79,
+      "selected": true,
+      "reason": "文章给出 GLM-5.4 在 vLLM 上的启动参数与 GB300 实测吞吐，可据此估算长上下文智能体场景的部署取舍。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/pxqk9y8f71ei9xn0l9kgmakhy"
+      }
+    },
+    {
+      "id": "y2o2tonjrcigz1cdgvyr74gqe",
+      "title": "海马云开源 RH-H3 Infinite 实时音画引擎，8 张消费级 RTX 5090 跑通 330 亿参数模型实时生成",
+      "originalTitle": "中国队打下实时互动视频门槛！消费级GPU跑通SOTA模型，海马云开源砸穿底价",
+      "summary": "海马云旗下 RunningHub 开源实时音画引擎 RH-H3 Infinite，同步开放技术论文、推理代码与预量化权重。该引擎基于 330 亿参数 MiniMax-H3，在 8 张仅靠 PCIe 互联的消费级 RTX 5090 上完成 768×1344、24fps 立体声的 10 分钟端到端 1:1 连续生成，实时因子低至 0.9932。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/y2o2tonjrcigz1cdgvyr74gqe",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751246&idx=1&sn=e1e8c25956bc56515591ea6b8801ddd4&chksm=f069ce790734353e0dbc69eb72b9e32ee90e8aea3d09991088fc1f2e8d4d5e24abac8cc11837&xtrack=1"
+      },
+      "publishedAt": "2026-12-23T11:52:05.000Z",
+      "discoveredAt": "2026-12-23T11:57:10.000Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "开源代码与权重配合论文中的跨卡通信改造细节，可供评估消费级显卡跑实时音画流的可行性。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/y2o2tonjrcigz1cdgvyr74gqe"
+      }
+    },
+    {
+      "id": "zcm5o6dv8xbty66327pb6hiu7",
+      "title": "SpaceX 计划 2027 年采购约 2500 亿美元英伟达 AI 芯片",
+      "originalTitle": "SpaceX 计划 2027 年采购约 2500 亿美元英伟达芯片，占后者预期销售额约三分之一",
+      "summary": "据《纽约时报》报道，SpaceX 计划 2027 年采购价值约 2,500 亿美元的英伟达 AI 芯片，规模约相当于英伟达预计 7,000 亿美元年度销售额的三分之一。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/zcm5o6dv8xbty66327pb6hiu7",
+        "original": "https://www.ithome.com/1/046/455.htm"
+      },
+      "publishedAt": "2026-12-23T10:17:10.000Z",
+      "discoveredAt": "2026-12-23T10:34:00.660Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "报道给出这笔采购在英伟达预期销售额中的占比和返利安排细节，可看出马斯克系算力扩张对英伟达芯片的依赖程度。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/zcm5o6dv8xbty66327pb6hiu7"
+      }
+    },
     {
       "id": "fqdxydnyfc5fl9xzrlk6kk1fp",
       "title": "报道称特朗普警告美国AI芯片出口限制或引发大规模贸易战",
@@ -2028,5 +2097,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-23T11:15:19.997Z"
+  "syncedAt": "2026-12-23T14:45:23.875Z"
 }
