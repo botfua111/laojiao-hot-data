@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "c17903ac",
-  "updatedAt": "2026-12-23T23:15:43.728Z",
+  "version": "87360b24",
+  "updatedAt": "2026-12-23T23:30:40.003Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-23T23:15:43.728Z",
-      "hash": "22ca11ee",
-      "file": "data/v/22ca11ee/hot.json",
+      "syncedAt": "2026-12-23T23:30:40.003Z",
+      "hash": "ff84b0da",
+      "file": "data/v/ff84b0da/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,9 +27,9 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122821&idx=1&sn=5e714df8612fbf8d8a7e7a03c750e2bf&chksm=bcfecc8b377f3ceb72b7f90cc34c3a1eaf37af60e6e0855151d6d49419a6d9535ba554001d0a&xtrack=1",
               "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
             },
-            "sourceCount": 13,
+            "sourceCount": 12,
             "signalCount": 0,
-            "participantCount": 13,
+            "participantCount": 12,
             "sourceNames": [
               "The Verge · AI",
               "IT之家·人工智能",
@@ -145,6 +145,28 @@
           },
           {
             "rank": 6,
+            "id": "mjawvh8g2uw0jbq7r019gcmqd",
+            "storyPublicId": "db2ff2f2-2596-43a6-89e2-f84af6e5f74b",
+            "title": "METR 评估揭示 Anthropic 智能体监控盲区与内部协作现状",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/mjawvh8g2uw0jbq7r019gcmqd",
+              "original": "https://www.ithome.com/1/046/089.htm",
+              "story": "http://localhost:3000/story/db2ff2f2-2596-43a6-89e2-f84af6e5f74b"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "新智元",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-23T23:05:56.000Z"
+          },
+          {
+            "rank": 7,
             "id": "z7bmprh6p9coltb88l4uf3c91",
             "storyPublicId": "8d29173c-6f99-41ac-b604-ea6449bb6819",
             "title": "加州提议对 Waymo 罚款 250 万美元，Waymo 拟抗辩",
@@ -166,7 +188,7 @@
             "latestAt": "2026-12-23T21:41:55.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "ua4ccbe4zgy6yw8qhb0064w9x",
             "storyPublicId": "362805a5-0e9a-4b9c-a8ce-e83001a9b260",
             "title": "美团上线小美App，集成生活Agent与AI钱包",
@@ -189,7 +211,7 @@
             "latestAt": "2026-12-23T10:24:45.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "x3yoce3wedp30mnpuqjvkcm5s",
             "storyPublicId": "ca2a6eea-d5a4-4d3f-97bf-873e42ae6671",
             "title": "阿里联合浙江黄龙岛推出“Token自由岛”",
@@ -214,7 +236,7 @@
             "latestAt": "2026-12-22T03:53:28.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "gjc9eius2lwjolltdmaqn07me",
             "storyPublicId": "88b41aad-5ac8-43ff-bbca-f4b4004a103c",
             "title": "苹果推送 iOS 27.4 Beta 1 修订版",
@@ -234,32 +256,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-23T19:45:07.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "mjdqwe5zdgi01fcknb6zjogha",
-            "storyPublicId": "9f8bbb33-c526-480b-bdb0-6642a9bd54ec",
-            "title": "World Labs发布3D世界模型Martel：单图1分钟生成可编辑场景",
-            "source": {
-              "name": "APPSO"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/mjdqwe5zdgi01fcknb6zjogha",
-              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123072&idx=2&sn=4db49fbe7b4072baec9dec5b10a66656&chksm=bccf9e42187f579c792dad3a83f5093d51812a53d25aa2bfc334822f6cb4dcac18ededf321a4&xtrack=1",
-              "story": "http://localhost:3000/story/9f8bbb33-c526-480b-bdb0-6642a9bd54ec"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "APPSO",
-              "量子位"
-            ],
-            "latestAt": "2026-12-23T05:04:41.000Z"
           }
         ],
-        "syncedAt": "2026-12-23T23:15:43.728Z"
+        "syncedAt": "2026-12-23T23:30:40.003Z"
       }
     },
     "selected": {
@@ -317,13 +316,13 @@
     }
   },
   "retained": [
-    "data/v/22ca11ee/hot.json",
+    "data/v/ff84b0da/hot.json",
     "data/v/f777e0e3/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/27cb58c1/freeModels.json",
+    "data/v/22ca11ee/hot.json",
     "data/v/f9701e54/hot.json",
     "data/v/0603dced/selected.json",
-    "data/v/22a7ba63/hot.json",
     "data/v/1061c8c1/selected.json",
     "data/v/131bd2f8/freeModels.json",
     "data/v/6f0714ba/freeModels.json",
