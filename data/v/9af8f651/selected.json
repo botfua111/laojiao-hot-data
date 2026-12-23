@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 86,
+  "count": 89,
   "items": [
+    {
+      "id": "zcm5o6dv8xbty66327pb6hiu7",
+      "title": "SpaceX 计划 2027 年采购约 2500 亿美元英伟达 AI 芯片",
+      "originalTitle": "SpaceX 计划 2027 年采购约 2500 亿美元英伟达芯片，占后者预期销售额约三分之一",
+      "summary": "据《纽约时报》报道，SpaceX 计划 2027 年采购价值约 2,500 亿美元的英伟达 AI 芯片，规模约相当于英伟达预计 7,000 亿美元年度销售额的三分之一。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/zcm5o6dv8xbty66327pb6hiu7",
+        "original": "https://www.ithome.com/1/046/455.htm"
+      },
+      "publishedAt": "2026-12-23T10:17:10.000Z",
+      "discoveredAt": "2026-12-23T10:34:00.660Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "报道给出这笔采购在英伟达预期销售额中的占比和返利安排细节，可看出马斯克系算力扩张对英伟达芯片的依赖程度。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/zcm5o6dv8xbty66327pb6hiu7"
+      }
+    },
+    {
+      "id": "fqdxydnyfc5fl9xzrlk6kk1fp",
+      "title": "报道称特朗普警告美国AI芯片出口限制或引发大规模贸易战",
+      "originalTitle": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+      "summary": "据《华尔街日报》报道，美国总统特朗普警告，美国国会本周通过的限制对华先进AI芯片出口的立法可能引发大规模贸易战。众议院周一通过了参议院已批准的新限制措施，芯片股周二随之下跌；特朗普称，该法案还可能打击美国芯片行业、压低股价。路透社周三报道，中国正考虑新增包括全面禁令在内的稀土出口限制，以作反制。",
+      "source": {
+        "name": "CNBC Technology"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/fqdxydnyfc5fl9xzrlk6kk1fp",
+        "original": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+      },
+      "publishedAt": "2026-12-23T09:57:33.000Z",
+      "discoveredAt": "2026-12-23T10:24:00.827Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "报道呈现了美国芯片出口新限制与中方稀土反制之间的联动，可用于理解芯片股波动的政策背景。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/fqdxydnyfc5fl9xzrlk6kk1fp"
+      }
+    },
+    {
+      "id": "glj4iez4u7fep8nzrjwh7hyf5",
+      "title": "GreenPT 发布 Honey：编码智能体 Token 压缩工具，实测 26 模型成本降 20%+",
+      "originalTitle": "Honey (I Shrunk the AI)",
+      "summary": "GreenPT 推出 Honey，包含写代码技能、命令输出压缩器和 CLI 诊断工具三部分。技能让智能体少写代码、少说废话、用紧凑格式交接，在 Opus 5.5 上输出 token 减 40%、代码行数减 52%、测试全过。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/glj4iez4u7fep8nzrjwh7hyf5",
+        "original": "https://github.com/Green-PT/honey-for-devs"
+      },
+      "publishedAt": "2026-12-23T09:16:52.000Z",
+      "discoveredAt": "2026-12-23T10:01:15.284Z",
+      "category": "ai-products",
+      "score": 83,
+      "selected": true,
+      "reason": "实测在 26 个模型上压缩输出与命令输出，编码智能体 token 成本降低 20% 以上且不损正确率。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/glj4iez4u7fep8nzrjwh7hyf5"
+      }
+    },
     {
       "id": "eeeplwc9lr9j063d82txytjbz",
       "title": "实测 Claude Opus 5.6 与 Sonnet 5.6，15 个案例未能复刻 GPT-6.3 Astra 的奇迹",
@@ -1982,5 +2051,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-23T10:30:19.421Z"
+  "syncedAt": "2026-12-23T11:30:20.304Z"
 }
