@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "4d3e9d54",
-  "updatedAt": "2026-12-23T09:00:35.228Z",
+  "version": "6f45687c",
+  "updatedAt": "2026-12-23T09:15:34.977Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-23T09:00:35.228Z",
-      "hash": "34231b97",
-      "file": "data/v/34231b97/hot.json",
+      "syncedAt": "2026-12-23T09:15:34.977Z",
+      "hash": "025abe12",
+      "file": "data/v/025abe12/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -249,29 +249,28 @@
           },
           {
             "rank": 10,
-            "id": "mk6hl0fkpfu7c8mfy42x9sf1o",
-            "storyPublicId": "27e44e63-11da-4b27-8f1e-99a4c1fa9331",
-            "title": "Boris Cherny 称软件奇点已到来",
+            "id": "ifah1p5u67d95j269kzxnppy1",
+            "storyPublicId": "e65feb8f-70e5-4002-a8d3-a2cb66f6f59d",
+            "title": "凌迪科技升级Newton求解器，新增刚体-柔体耦合",
             "source": {
-              "name": "IT之家·人工智能"
+              "name": "量子位"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/mk6hl0fkpfu7c8mfy42x9sf1o",
-              "original": "https://www.ithome.com/1/045/889.htm",
-              "story": "http://localhost:3000/story/27e44e63-11da-4b27-8f1e-99a4c1fa9331"
+              "laojiao-hot": "http://localhost:3000/items/ifah1p5u67d95j269kzxnppy1",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=1&sn=4dec861a9bb8bb4789dcdad38e5ebd4d&chksm=e9d2669f3181f5d58834f1becf80fb0b9c4b5009d2108eb380a7250697131314ad2847f1db71&xtrack=1",
+              "story": "http://localhost:3000/story/e65feb8f-70e5-4002-a8d3-a2cb66f6f59d"
             },
-            "sourceCount": 3,
+            "sourceCount": 2,
             "signalCount": 0,
-            "participantCount": 3,
+            "participantCount": 2,
             "sourceNames": [
-              "量子位",
-              "IT之家·人工智能",
-              "The Decoder"
+              "雷峰网",
+              "量子位"
             ],
-            "latestAt": "2026-12-22T23:34:23.000Z"
+            "latestAt": "2026-12-23T06:37:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-23T09:00:35.228Z"
+        "syncedAt": "2026-12-23T09:15:34.977Z"
       }
     },
     "selected": {
@@ -329,14 +328,14 @@
     }
   },
   "retained": [
-    "data/v/34231b97/hot.json",
+    "data/v/025abe12/hot.json",
     "data/v/720b2872/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
+    "data/v/34231b97/hot.json",
     "data/v/18e131d5/hot.json",
     "data/v/18bcaf9b/selected.json",
     "data/v/db6c0223/selected.json",
-    "data/v/e0539a1f/hot.json",
     "data/v/6f0714ba/freeModels.json",
     "data/v/e1888402/catalog.json",
     "data/v/b9844939/freeModels.json",
