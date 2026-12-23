@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "41e5b83d",
-  "updatedAt": "2026-12-23T11:30:20.304Z",
+  "version": "a65d18b2",
+  "updatedAt": "2026-12-23T11:45:26.502Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-23T11:00:26.454Z",
-      "hash": "9bed71b9",
-      "file": "data/v/9bed71b9/hot.json",
+      "syncedAt": "2026-12-23T11:45:26.502Z",
+      "hash": "58bb025a",
+      "file": "data/v/58bb025a/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,9 +27,9 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122821&idx=1&sn=5e714df8612fbf8d8a7e7a03c750e2bf&chksm=bcfecc8b377f3ceb72b7f90cc34c3a1eaf37af60e6e0855151d6d49419a6d9535ba554001d0a&xtrack=1",
               "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
             },
-            "sourceCount": 18,
+            "sourceCount": 17,
             "signalCount": 0,
-            "participantCount": 18,
+            "participantCount": 17,
             "sourceNames": [
               "IT之家·人工智能",
               "CNET",
@@ -126,6 +126,30 @@
           },
           {
             "rank": 5,
+            "id": "mk6hl0fkpfu7c8mfy42x9sf1o",
+            "storyPublicId": "27e44e63-11da-4b27-8f1e-99a4c1fa9331",
+            "title": "Claude Code作者称软件奇点已至：Anthropic内部代码近100%由AI生成",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/mk6hl0fkpfu7c8mfy42x9sf1o",
+              "original": "https://www.ithome.com/1/045/889.htm",
+              "story": "http://localhost:3000/story/27e44e63-11da-4b27-8f1e-99a4c1fa9331"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "Simon Willison",
+              "量子位",
+              "IT之家·人工智能",
+              "The Decoder"
+            ],
+            "latestAt": "2026-12-23T10:29:47.000Z"
+          },
+          {
+            "rank": 6,
             "id": "h61dxc63vwfccon021odiu68p",
             "storyPublicId": "87044c5d-4f68-46fd-bd88-70c5fb99b022",
             "title": "OpenAI releases GPT-6.2 Cyber model",
@@ -149,7 +173,7 @@
             "latestAt": "2026-12-23T05:53:08.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "ua4ccbe4zgy6yw8qhb0064w9x",
             "storyPublicId": "362805a5-0e9a-4b9c-a8ce-e83001a9b260",
             "title": "美团上线小美App，集成生活Agent与AI钱包",
@@ -172,7 +196,7 @@
             "latestAt": "2026-12-23T10:24:45.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "x3yoce3wedp30mnpuqjvkcm5s",
             "storyPublicId": "ca2a6eea-d5a4-4d3f-97bf-873e42ae6671",
             "title": "阿里联合浙江黄龙岛推出“Token自由岛”",
@@ -197,7 +221,7 @@
             "latestAt": "2026-12-22T03:53:28.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "mjdqwe5zdgi01fcknb6zjogha",
             "storyPublicId": "9f8bbb33-c526-480b-bdb0-6642a9bd54ec",
             "title": "World Labs发布3D世界模型Martel：单图1分钟生成可编辑场景",
@@ -220,7 +244,7 @@
             "latestAt": "2026-12-23T05:04:41.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "gd60fvwuzou7hy5hn4bqp9t5j",
             "storyPublicId": "0ba16ddb-34a7-4092-abf4-77623dcf9866",
             "title": "亚马逊授权 Instinct 接入 AI 购物服务",
@@ -244,31 +268,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-21T23:58:03.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "ifah1p5u67d95j269kzxnppy1",
-            "storyPublicId": "e65feb8f-70e5-4002-a8d3-a2cb66f6f59d",
-            "title": "凌迪科技升级Newton求解器，新增刚体-柔体耦合",
-            "source": {
-              "name": "量子位"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/ifah1p5u67d95j269kzxnppy1",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=1&sn=4dec861a9bb8bb4789dcdad38e5ebd4d&chksm=e9d2669f3181f5d58834f1becf80fb0b9c4b5009d2108eb380a7250697131314ad2847f1db71&xtrack=1",
-              "story": "http://localhost:3000/story/e65feb8f-70e5-4002-a8d3-a2cb66f6f59d"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "雷峰网",
-              "量子位"
-            ],
-            "latestAt": "2026-12-23T06:37:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-23T11:00:26.454Z"
+        "syncedAt": "2026-12-23T11:45:26.502Z"
       }
     },
     "selected": {
@@ -326,14 +328,14 @@
     }
   },
   "retained": [
-    "data/v/9bed71b9/hot.json",
+    "data/v/58bb025a/hot.json",
     "data/v/9af8f651/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
+    "data/v/9bed71b9/hot.json",
     "data/v/b552b772/selected.json",
     "data/v/6a491557/selected.json",
     "data/v/a47958b9/hot.json",
-    "data/v/025abe12/hot.json",
     "data/v/6f0714ba/freeModels.json",
     "data/v/e1888402/catalog.json",
     "data/v/b9844939/freeModels.json",
