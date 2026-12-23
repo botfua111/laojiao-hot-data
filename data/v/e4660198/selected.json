@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 90,
+  "count": 91,
   "items": [
+    {
+      "id": "pxqk9y8f71ei9xn0l9kgmakhy",
+      "title": "vLLM 为 GLM-5.4 提供 Day-0 支持并给出 GB300 部署配置",
+      "originalTitle": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
+      "summary": "vLLM 宣布为 Z.ai 的 GLM-5.4 提供 Day-0 支持，该模型是 754B 总参数、约 32B 激活的多模态 MoE，支持 1M token 上下文。",
+      "source": {
+        "name": "vLLM Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/pxqk9y8f71ei9xn0l9kgmakhy",
+        "original": "https://vllm.ai/blog/2026-12-23-glm54-day0"
+      },
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "discoveredAt": "2026-12-23T14:33:00.546Z",
+      "category": "ai-products",
+      "score": 79,
+      "selected": true,
+      "reason": "文章给出 GLM-5.4 在 vLLM 上的启动参数与 GB300 实测吞吐，可据此估算长上下文智能体场景的部署取舍。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/pxqk9y8f71ei9xn0l9kgmakhy"
+      }
+    },
+    {
+      "id": "j2fs3py5p1hg3usvcskwothuz",
+      "title": "SemiAnalysis 深度解析 S. 6088 出口管制法案：美国国会正滑向中国战争",
+      "originalTitle": "Congress Is Sleepwalking Into War With China",
+      "summary": "SemiAnalysis 深度解析 S. 6088 出口管制法案，指出其将 MATCH、Super RASA 等限制立法化，远超原 Remote Access Security Act 强度。文章援引历史案例警示贸易管制可能升级为热战，并预判中国或针对半导体供应链实施反制，半导体设备商面临直接合规冲击。",
+      "source": {
+        "name": "SemiAnalysis"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/j2fs3py5p1hg3usvcskwothuz",
+        "original": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war"
+      },
+      "publishedAt": "2026-12-23T14:03:11.000Z",
+      "discoveredAt": "2026-12-23T14:25:03.342Z",
+      "category": "industry",
+      "score": 92,
+      "selected": true,
+      "reason": "通过梳理立法细节并引入鸦片战争等历史案例，为评估美出口管制升级的潜在地缘冲突风险提供了独特的分析框架。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/j2fs3py5p1hg3usvcskwothuz"
+      }
+    },
     {
       "id": "y2o2tonjrcigz1cdgvyr74gqe",
       "title": "海马云开源 RH-H3 Infinite 实时音画引擎，8 张消费级 RTX 5090 跑通 330 亿参数模型实时生成",
@@ -2005,29 +2051,6 @@
       }
     },
     {
-      "id": "hzp4diup95ixld4s466amitkl",
-      "title": "OpenAI 面临贷款方缩短贷款期限和加强条款的要求",
-      "originalTitle": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
-      "summary": "据报道，OpenAI 的贷款方在谈判中要求将贷款期限从五年缩短至三年，并要求在租约到期前全额偿还债务，这反映了外界对其偿债能力的疑虑。由于缺乏主要评级机构的信用评级，OpenAI 无法发行企业债券，只能依赖成本更高的贷款。",
-      "source": {
-        "name": "The Decoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/hzp4diup95ixld4s466amitkl",
-        "original": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/"
-      },
-      "publishedAt": "2026-12-20T16:03:37.000Z",
-      "discoveredAt": "2026-12-20T16:18:03.623Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "原文梳理了贷款期限、债务偿付、资本烧钱及IPO等资金面压力，读者可借此理解OpenAI当前的融资约束与竞争劣势。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/hzp4diup95ixld4s466amitkl"
-      }
-    },
-    {
       "id": "kmid278esnzhq5p16sh8z3ad4",
       "title": "GPT-6.3 真能看穿你的马赛克，不必紧张",
       "originalTitle": null,
@@ -2074,5 +2097,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-23T12:15:21.300Z"
+  "syncedAt": "2026-12-23T18:30:27.083Z"
 }
