@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "5e607e85",
-  "updatedAt": "2026-12-23T20:00:34.347Z",
+  "version": "5e2e1f56",
+  "updatedAt": "2026-12-23T20:30:36.902Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-23T20:00:34.347Z",
-      "hash": "81dc20f3",
-      "file": "data/v/81dc20f3/hot.json",
+      "syncedAt": "2026-12-23T20:30:36.902Z",
+      "hash": "6a50ad61",
+      "file": "data/v/6a50ad61/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -97,33 +97,6 @@
           },
           {
             "rank": 4,
-            "id": "jd7xtj2mddfjxncwuyd84k4kh",
-            "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
-            "title": "Meta 推出 Muse Network 与共享空间",
-            "source": {
-              "name": "9to5Mac"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/jd7xtj2mddfjxncwuyd84k4kh",
-              "original": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
-              "story": "http://localhost:3000/story/273cbdb1-f412-4a84-a6bb-8c089484b1ad"
-            },
-            "sourceCount": 7,
-            "signalCount": 0,
-            "participantCount": 7,
-            "sourceNames": [
-              "TechCrunch · AI",
-              "The Verge · AI",
-              "蓝点网",
-              "t3n",
-              "IT之家·人工智能",
-              "9to5Mac",
-              "Meta Newsroom"
-            ],
-            "latestAt": "2026-12-22T15:45:15.000Z"
-          },
-          {
-            "rank": 5,
             "id": "qmfrs8ags6hkxfb6a8wm5ezyl",
             "storyPublicId": "b90c0192-27e3-4ef5-aab7-b42628d2070c",
             "title": "OpenAI Voyager 计划：GPT-Ada 定向开放",
@@ -149,31 +122,32 @@
             "latestAt": "2026-12-23T05:23:58.000Z"
           },
           {
-            "rank": 6,
-            "id": "h61dxc63vwfccon021odiu68p",
-            "storyPublicId": "87044c5d-4f68-46fd-bd88-70c5fb99b022",
-            "title": "OpenAI releases GPT-6.2 Cyber model",
+            "rank": 5,
+            "id": "jd7xtj2mddfjxncwuyd84k4kh",
+            "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
+            "title": "Meta 推出 Muse Network 与共享空间",
             "source": {
-              "name": "The New Stack"
+              "name": "9to5Mac"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/h61dxc63vwfccon021odiu68p",
-              "original": "https://thenewstack.io/gpt62-cyber-binary-scanning/",
-              "story": "http://localhost:3000/story/87044c5d-4f68-46fd-bd88-70c5fb99b022"
+              "laojiao-hot": "http://localhost:3000/items/jd7xtj2mddfjxncwuyd84k4kh",
+              "original": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
+              "story": "http://localhost:3000/story/273cbdb1-f412-4a84-a6bb-8c089484b1ad"
             },
-            "sourceCount": 4,
+            "sourceCount": 5,
             "signalCount": 0,
-            "participantCount": 4,
+            "participantCount": 5,
             "sourceNames": [
-              "IT之家·人工智能",
-              "The Decoder",
               "TechCrunch · AI",
-              "The New Stack"
+              "The Verge · AI",
+              "蓝点网",
+              "t3n",
+              "IT之家·人工智能"
             ],
-            "latestAt": "2026-12-23T05:53:08.000Z"
+            "latestAt": "2026-12-22T15:45:15.000Z"
           },
           {
-            "rank": 7,
+            "rank": 6,
             "id": "ua4ccbe4zgy6yw8qhb0064w9x",
             "storyPublicId": "362805a5-0e9a-4b9c-a8ce-e83001a9b260",
             "title": "美团上线小美App，集成生活Agent与AI钱包",
@@ -196,7 +170,7 @@
             "latestAt": "2026-12-23T10:24:45.000Z"
           },
           {
-            "rank": 8,
+            "rank": 7,
             "id": "x3yoce3wedp30mnpuqjvkcm5s",
             "storyPublicId": "ca2a6eea-d5a4-4d3f-97bf-873e42ae6671",
             "title": "阿里联合浙江黄龙岛推出“Token自由岛”",
@@ -221,7 +195,7 @@
             "latestAt": "2026-12-22T03:53:28.000Z"
           },
           {
-            "rank": 9,
+            "rank": 8,
             "id": "gjc9eius2lwjolltdmaqn07me",
             "storyPublicId": "88b41aad-5ac8-43ff-bbca-f4b4004a103c",
             "title": "苹果推送 iOS 27.4 Beta 1 修订版",
@@ -243,7 +217,7 @@
             "latestAt": "2026-12-23T19:45:07.000Z"
           },
           {
-            "rank": 10,
+            "rank": 9,
             "id": "mjdqwe5zdgi01fcknb6zjogha",
             "storyPublicId": "9f8bbb33-c526-480b-bdb0-6642a9bd54ec",
             "title": "World Labs发布3D世界模型Martel：单图1分钟生成可编辑场景",
@@ -264,9 +238,32 @@
               "量子位"
             ],
             "latestAt": "2026-12-23T05:04:41.000Z"
+          },
+          {
+            "rank": 10,
+            "id": "h61dxc63vwfccon021odiu68p",
+            "storyPublicId": "87044c5d-4f68-46fd-bd88-70c5fb99b022",
+            "title": "OpenAI releases GPT-6.2 Cyber model",
+            "source": {
+              "name": "The New Stack"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/h61dxc63vwfccon021odiu68p",
+              "original": "https://thenewstack.io/gpt62-cyber-binary-scanning/",
+              "story": "http://localhost:3000/story/87044c5d-4f68-46fd-bd88-70c5fb99b022"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "The Decoder",
+              "TechCrunch · AI"
+            ],
+            "latestAt": "2026-12-23T05:53:08.000Z"
           }
         ],
-        "syncedAt": "2026-12-23T20:00:34.347Z"
+        "syncedAt": "2026-12-23T20:30:36.902Z"
       }
     },
     "selected": {
@@ -324,12 +321,12 @@
     }
   },
   "retained": [
-    "data/v/81dc20f3/hot.json",
+    "data/v/6a50ad61/hot.json",
     "data/v/b4365c0b/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
+    "data/v/81dc20f3/hot.json",
     "data/v/4cfe7126/hot.json",
-    "data/v/3f8d9773/hot.json",
     "data/v/11b1b010/selected.json",
     "data/v/c1e573dd/selected.json",
     "data/v/6f0714ba/freeModels.json",
