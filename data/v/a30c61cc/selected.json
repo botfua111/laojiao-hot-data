@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 89,
+  "count": 90,
   "items": [
+    {
+      "id": "pxqk9y8f71ei9xn0l9kgmakhy",
+      "title": "vLLM 为 GLM-5.4 提供 Day-0 支持并给出 GB300 部署配置",
+      "originalTitle": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
+      "summary": "vLLM 宣布为 Z.ai 的 GLM-5.4 提供 Day-0 支持，该模型是 754B 总参数、约 32B 激活的多模态 MoE，支持 1M token 上下文。",
+      "source": {
+        "name": "vLLM Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/pxqk9y8f71ei9xn0l9kgmakhy",
+        "original": "https://vllm.ai/blog/2026-12-23-glm54-day0"
+      },
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "discoveredAt": "2026-12-23T14:33:00.546Z",
+      "category": "ai-products",
+      "score": 79,
+      "selected": true,
+      "reason": "文章给出 GLM-5.4 在 vLLM 上的启动参数与 GB300 实测吞吐，可据此估算长上下文智能体场景的部署取舍。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/pxqk9y8f71ei9xn0l9kgmakhy"
+      }
+    },
+    {
+      "id": "y2o2tonjrcigz1cdgvyr74gqe",
+      "title": "海马云开源 RH-H3 Infinite 实时音画引擎，8 张消费级 RTX 5090 跑通 330 亿参数模型实时生成",
+      "originalTitle": "中国队打下实时互动视频门槛！消费级GPU跑通SOTA模型，海马云开源砸穿底价",
+      "summary": "海马云旗下 RunningHub 开源实时音画引擎 RH-H3 Infinite，同步开放技术论文、推理代码与预量化权重。该引擎基于 330 亿参数 MiniMax-H3，在 8 张仅靠 PCIe 互联的消费级 RTX 5090 上完成 768×1344、24fps 立体声的 10 分钟端到端 1:1 连续生成，实时因子低至 0.9932。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/y2o2tonjrcigz1cdgvyr74gqe",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751246&idx=1&sn=e1e8c25956bc56515591ea6b8801ddd4&chksm=f069ce790734353e0dbc69eb72b9e32ee90e8aea3d09991088fc1f2e8d4d5e24abac8cc11837&xtrack=1"
+      },
+      "publishedAt": "2026-12-23T11:52:05.000Z",
+      "discoveredAt": "2026-12-23T11:57:10.000Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "开源代码与权重配合论文中的跨卡通信改造细节，可供评估消费级显卡跑实时音画流的可行性。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/y2o2tonjrcigz1cdgvyr74gqe"
+      }
+    },
     {
       "id": "zcm5o6dv8xbty66327pb6hiu7",
       "title": "SpaceX 计划 2027 年采购约 2500 亿美元英伟达 AI 芯片",
@@ -1982,29 +2028,6 @@
       }
     },
     {
-      "id": "hzp4diup95ixld4s466amitkl",
-      "title": "OpenAI 面临贷款方缩短贷款期限和加强条款的要求",
-      "originalTitle": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
-      "summary": "据报道，OpenAI 的贷款方在谈判中要求将贷款期限从五年缩短至三年，并要求在租约到期前全额偿还债务，这反映了外界对其偿债能力的疑虑。由于缺乏主要评级机构的信用评级，OpenAI 无法发行企业债券，只能依赖成本更高的贷款。",
-      "source": {
-        "name": "The Decoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/hzp4diup95ixld4s466amitkl",
-        "original": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/"
-      },
-      "publishedAt": "2026-12-20T16:03:37.000Z",
-      "discoveredAt": "2026-12-20T16:18:03.623Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "原文梳理了贷款期限、债务偿付、资本烧钱及IPO等资金面压力，读者可借此理解OpenAI当前的融资约束与竞争劣势。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/hzp4diup95ixld4s466amitkl"
-      }
-    },
-    {
       "id": "kmid278esnzhq5p16sh8z3ad4",
       "title": "GPT-6.3 真能看穿你的马赛克，不必紧张",
       "originalTitle": null,
@@ -2051,5 +2074,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-23T11:30:20.304Z"
+  "syncedAt": "2026-12-23T16:30:25.154Z"
 }
