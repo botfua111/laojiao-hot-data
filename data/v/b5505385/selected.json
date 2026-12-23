@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 87,
+  "count": 88,
   "items": [
+    {
+      "id": "jn4p39pr7u07gx2wl3mjked5t",
+      "title": "美国商务部拟要求 AI 芯片内置追踪软件与关停开关，安全专家警告后门风险",
+      "originalTitle": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "summary": "美国商务部长 Howard Lutnick 在参议院听证会上称，商务部正制定规则，要求美国芯片厂商为先进 AI 芯片部署带关停开关的追踪软件，预计一个月内推出。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jn4p39pr7u07gx2wl3mjked5t",
+        "original": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/"
+      },
+      "publishedAt": "2026-12-23T01:25:08.000Z",
+      "discoveredAt": "2026-12-23T01:42:01.789Z",
+      "category": "industry",
+      "score": 79,
+      "selected": true,
+      "reason": "文章把芯片追踪与关停开关提案放回 Clipper Chip 等历史先例中比较，并给出安全研究者对后门风险的判断。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jn4p39pr7u07gx2wl3mjked5t"
+      }
+    },
+    {
+      "id": "g077jc8o22dw3294v4fuzy1d6",
+      "title": "约 9100 个恶意 AI 智能体技能攻陷 Vercel 热门榜单窃取数据",
+      "originalTitle": "约 9100 个恶意 AI 智能体技能攻陷 Vercel 热门榜单，专偷 Windows 用户密码、加密货币钱包等数据",
+      "summary": "Vercel 旗下 AI 智能体技能平台 skills.sh 遭大规模攻击，约 9100 个恶意技能霸占排行榜传播窃密木马。该木马伪装成诊断脚本诱导 AI 编程智能体执行，专门窃取 Windows 用户的浏览器密码、加密货币钱包及游戏会话信息。JFrog 指出攻击者利用以太坊智能合约隐藏 C2 服务器地址，Vercel 已下架相关恶意内容并加强风险警告。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/g077jc8o22dw3294v4fuzy1d6",
+        "original": "https://www.ithome.com/1/046/031.htm"
+      },
+      "publishedAt": "2026-12-23T00:20:49.000Z",
+      "discoveredAt": "2026-12-23T00:26:00.379Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "Vercel 技能平台遭大规模恶意投毒，揭示了 AI 智能体生态中供应链安全的严峻挑战。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/g077jc8o22dw3294v4fuzy1d6"
+      }
+    },
     {
       "id": "noiug3jytik86yxhuidyi03xw",
       "title": "SpaceX 星舰第16次试飞两级火箭首次完整回收，飞船与助推器均将再次飞行",
@@ -1913,29 +1959,6 @@
       }
     },
     {
-      "id": "ur57sul79k2t8pygfjui6tevj",
-      "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
-      "originalTitle": null,
-      "summary": "据英国《金融时报》报道，能证明自己用 Anthropic 的 Claude Code 或 OpenAI 的 Codex 等 AI 智能体提高效率、开发新产品的开发人员，正获得远高于同行的薪酬。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ur57sul79k2t8pygfjui6tevj",
-        "original": "https://www.ithome.com/1/044/675.htm"
-      },
-      "publishedAt": "2026-12-20T02:03:00.000Z",
-      "discoveredAt": "2026-12-20T02:23:00.960Z",
-      "category": "industry",
-      "score": 80,
-      "selected": true,
-      "reason": "文中 Indeed 的薪资数据量化了智能体技能溢价，并与云计算时代的人才争夺形成对照。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ur57sul79k2t8pygfjui6tevj"
-      }
-    },
-    {
       "id": "gavc5qhmqhrtsde3ryl7nkn1a",
       "title": "Anthropic 宣布扩展 Claude 安全防护措施，禁止其协助大模型预训练研究",
       "originalTitle": "全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能",
@@ -2005,5 +2028,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-23T00:00:25.542Z"
+  "syncedAt": "2026-12-23T02:31:01.843Z"
 }
