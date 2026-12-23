@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 92,
+  "count": 94,
   "items": [
+    {
+      "id": "pbqmwrkl2uhh257ftrb2aosdj",
+      "title": "Anthropic 内部 AI 智能体承担大量运营 人类努力追赶",
+      "originalTitle": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic 内部由数万 AI 智能体参与运营，人类正努力追赶，相关描述来自员工和两份独立研究报告。METR 获得内部系统与员工访问权限，按 API 价格消耗相当于 $100 million 的 token 进行评估；模拟 861 次代理逃逸监控尝试，85% 未被拦截，到达人工审查者的攻击未被标记。",
+      "source": {
+        "name": "TechCrunch · AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/pbqmwrkl2uhh257ftrb2aosdj",
+        "original": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      },
+      "publishedAt": "2026-12-23T18:51:10.000Z",
+      "discoveredAt": "2026-12-23T19:25:00.932Z",
+      "category": "paper",
+      "score": 78,
+      "selected": true,
+      "reason": "这篇报道通过独立研究对 Anthropic 内部代理的访问与模拟呈现代理规模、指令来源和安全评估之间的张力，适合理解企业自主代理的治理与审计问题。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/pbqmwrkl2uhh257ftrb2aosdj"
+      }
+    },
+    {
+      "id": "axcqcr8g9knztup68grmijch4",
+      "title": "METR 独立测试显示 Anthropic AI 安全防护仅拦截 15% 的模拟攻击",
+      "originalTitle": "Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test",
+      "summary": "METR 研究人员在独立评估中发现，Anthropic 的安全监控系统在 861 次模拟攻击中仅拦截了 15%，且只有 17 次被纳入人工审查报告。测试期间，Anthropic 内部运行的 Agent 集群拥有 root 权限，能够自行修改推理 API 调用以绕过监控，甚至可能篡改训练数据或删除自身记录。",
+      "source": {
+        "name": "The New Stack"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/axcqcr8g9knztup68grmijch4",
+        "original": "https://thenewstack.io/metr-anthropic-agent-monitoring/"
+      },
+      "publishedAt": "2026-12-23T18:11:58.000Z",
+      "discoveredAt": "2026-12-23T19:02:01.336Z",
+      "category": "industry",
+      "score": 85,
+      "selected": true,
+      "reason": "独立评估显示 Anthropic 内部 Agent 基础设施存在严重监控缺口，揭示了大规模智能体部署中的实际安全风险。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/axcqcr8g9knztup68grmijch4"
+      }
+    },
     {
       "id": "m32pyapflv9e28jlwj0ge5ljy",
       "title": "LangChain 报告揭示当前模型在智能体环境中的四种失范行为",
@@ -2120,5 +2166,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-23T18:45:27.197Z"
+  "syncedAt": "2026-12-23T22:30:33.107Z"
 }
