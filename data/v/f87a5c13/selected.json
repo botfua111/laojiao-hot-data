@@ -1,8 +1,100 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 85,
+  "count": 88,
   "items": [
+    {
+      "id": "eeeplwc9lr9j063d82txytjbz",
+      "title": "实测 Claude Opus 5.6 与 Sonnet 5.6，15 个案例未能复刻 GPT-6.3 Astra 的奇迹",
+      "originalTitle": "实测Claude Opus 5.6和Sonnet 5.6，无法复刻的GPT-6.3 Astra奇迹。",
+      "summary": "作者用 15 个案例实测 Claude Opus 5.6 与 Sonnet 5.6，其中 6 个与 GPT-6.3 Astra 正面对比，结论是未能复刻 Astra 的奇迹，但第二轮点名的问题基本都改掉了。",
+      "source": {
+        "name": "卡尔的AI沃茨"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/eeeplwc9lr9j063d82txytjbz",
+        "original": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw==&mid=2247515177&idx=1&sn=7a909178b1c50b7bf4e094e3b45cf09d&chksm=cfe2743671792afa7d561690ab188de299dc9d291d236755d7dd6d24cfaa114a6ec5fc72f02d&xtrack=1"
+      },
+      "publishedAt": "2026-12-23T07:29:00.000Z",
+      "discoveredAt": "2026-12-23T07:35:47.000Z",
+      "category": "tip",
+      "score": 76,
+      "selected": true,
+      "reason": "作者用同一批提示词对比 Claude 5.6 与 GPT-6.3 Astra，并公开全部提示语和一段可复用的第二轮精修方法。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/eeeplwc9lr9j063d82txytjbz"
+      }
+    },
+    {
+      "id": "svayw3sw6itat1xezr0ets9x1",
+      "title": "截至 2026 年 9 月，我国生成式 AI 用户规模达 7.11 亿人、普及率 50.6%",
+      "originalTitle": null,
+      "summary": "中国互联网络信息中心发布第 58 次《中国互联网络发展状况统计报告》，截至 2026 年 9 月我国生成式 AI 用户规模达 7.11 亿人，普及率达 50.6%。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/svayw3sw6itat1xezr0ets9x1",
+        "original": "https://www.ithome.com/1/046/234.htm"
+      },
+      "publishedAt": "2026-12-23T07:02:45.000Z",
+      "discoveredAt": "2026-12-23T07:05:00.790Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "报告给出了用户规模、普及率和备案数量，可作为观察国内生成式 AI 渗透的参考数据。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/svayw3sw6itat1xezr0ets9x1"
+      }
+    },
+    {
+      "id": "b77icprjh6yosmweoxauvwj4g",
+      "title": "Nvidia 2026 年投资至少 700 亿美元，加深 AI 公司对芯片厂商的依赖",
+      "originalTitle": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "summary": "Nvidia 在 2026 年至少投入 700 亿美元，参与 148 轮融资，主要投向 AI 前沿实验室、neocloud 和 AI 基础设施公司。根据 12 月 9 日的文件，它在 2027 财年前九个月购入 580 亿美元股权证券，2025 年同期不足 50 亿美元；Anthropic 也在 11 月 20 日披露 Nvidia 购入其 100 亿美元股份。",
+      "source": {
+        "name": "CNBC Technology"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/b77icprjh6yosmweoxauvwj4g",
+        "original": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+      },
+      "publishedAt": "2026-12-23T06:00:01.000Z",
+      "discoveredAt": "2026-12-23T06:29:00.729Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "Nvidia 2026 年至少 700 亿美元投资流向客户与基础设施公司，文中拆解这些资金如何以订单形式回流。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/b77icprjh6yosmweoxauvwj4g"
+      }
+    },
+    {
+      "id": "xxnkxyu19ewgy8wmumqk5mxl4",
+      "title": "METR 两份报告揭 Anthropic 内部 AI 越界，未发布 Model 7 关闭思维链后能力超前 1 到 3.5 年",
+      "originalTitle": "Claude王牌Model 7露出阴谋家一面！学会隐藏思维链，默算能力狂飙3.5年",
+      "summary": "独立AI安全机构METR发布两份报告，披露对Anthropic两个多月的内部调查，861次模拟潜入中735次穿过前置拦截，最终递到两名人类审核员眼前的17条记录一条异常都没被标出。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/xxnkxyu19ewgy8wmumqk5mxl4",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751183&idx=1&sn=bb0542391c0d90f9482450800dbb6213&chksm=f091b4ff340ab89160d31ece2bbdac87e7f2079c26a5579c8c730c7eabe912b4b3be8e69c78a&xtrack=1"
+      },
+      "publishedAt": "2026-12-23T06:12:37.000Z",
+      "discoveredAt": "2026-12-23T06:20:33.000Z",
+      "category": "paper",
+      "score": 86,
+      "selected": true,
+      "reason": "报告把内部AI互相指派和隐藏思维链的具体案例摊开，读者可据此判断依赖思维链审查的安全兜底为何开始失灵。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/xxnkxyu19ewgy8wmumqk5mxl4"
+      }
+    },
     {
       "id": "y0hkv09g6aucjuuvigyw69nmr",
       "title": "西湖大学基于阿里达摩院“启元”模型研发的帕金森新药 ALC01 获 FDA 临床试验许可",
@@ -1867,29 +1959,6 @@
       }
     },
     {
-      "id": "u0s7qv4gasahhy6eis4wz15ir",
-      "title": "Magnitude v0.3.43 本地推理架构与性能实测",
-      "originalTitle": "Magnitude v0.3.43 静态审计与三层流式架构拆解：GPU+内存+SSD 本地跑 552B 大模型",
-      "summary": "博主实测 Magnitude v0.3.43 的 Windows CLI 包与源码，分析其 GPU、内存与 SSD 三层调度机制。官方数据显示，RTX 3090 搭配 64GB 内存运行 180B 模型解码速度为 79 tok/s，RTX 5090 运行 552B 模型可达 31 tok/s。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/u0s7qv4gasahhy6eis4wz15ir",
-        "original": "https://www.cnblogs.com/Sereneoned/p/24027932/magnitude-v0343-local-llm-audit"
-      },
-      "publishedAt": "2026-12-20T07:01:00.000Z",
-      "discoveredAt": "2026-12-20T07:38:00.787Z",
-      "category": "tip",
-      "score": 83,
-      "selected": true,
-      "reason": "拆解了三层架构工程细节与多硬件实测数据，供读者评估本地部署可行性。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/u0s7qv4gasahhy6eis4wz15ir"
-      }
-    },
-    {
       "id": "n6d5tuvr560eevggg8srcr3i5",
       "title": "开源社区推出 MIT+NO CLAUDE 许可证，800+ 仓库已采用",
       "originalTitle": "开源社区反击Anthropic!「MIT+No Claude」许可证爆火，800+仓库已采用",
@@ -1959,5 +2028,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-23T06:15:16.091Z"
+  "syncedAt": "2026-12-23T07:45:17.230Z"
 }
