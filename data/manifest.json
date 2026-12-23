@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "ec49aec3",
-  "updatedAt": "2026-12-23T16:30:37.057Z",
+  "version": "87da3918",
+  "updatedAt": "2026-12-23T16:45:31.255Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-23T16:30:37.057Z",
-      "hash": "ac9a504b",
-      "file": "data/v/ac9a504b/hot.json",
+      "syncedAt": "2026-12-23T16:45:31.255Z",
+      "hash": "f289356c",
+      "file": "data/v/f289356c/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -31,14 +31,14 @@
             "signalCount": 0,
             "participantCount": 17,
             "sourceNames": [
+              "The Verge · AI",
               "IT之家·人工智能",
               "CNET",
               "Datawhale",
               "The Decoder",
               "t3n",
               "蓝点网",
-              "新智元",
-              "Latent Space"
+              "新智元"
             ],
             "latestAt": "2026-12-23T15:13:22.000Z"
           },
@@ -267,7 +267,7 @@
             "latestAt": "2026-12-23T11:38:49.000Z"
           }
         ],
-        "syncedAt": "2026-12-23T16:30:37.057Z"
+        "syncedAt": "2026-12-23T16:45:31.255Z"
       }
     },
     "selected": {
@@ -325,13 +325,13 @@
     }
   },
   "retained": [
-    "data/v/ac9a504b/hot.json",
+    "data/v/f289356c/hot.json",
     "data/v/a30c61cc/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
+    "data/v/ac9a504b/hot.json",
     "data/v/61c86923/hot.json",
     "data/v/7a5dba5e/selected.json",
-    "data/v/bdadeca1/hot.json",
     "data/v/3abef6a1/selected.json",
     "data/v/6f0714ba/freeModels.json",
     "data/v/e1888402/catalog.json",
