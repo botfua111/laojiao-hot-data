@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "489d40c8",
-  "updatedAt": "2026-12-23T10:45:20.762Z",
+  "version": "f896828d",
+  "updatedAt": "2026-12-23T11:00:26.454Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-23T10:30:31.630Z",
-      "hash": "a47958b9",
-      "file": "data/v/a47958b9/hot.json",
+      "syncedAt": "2026-12-23T11:00:26.454Z",
+      "hash": "9bed71b9",
+      "file": "data/v/9bed71b9/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -221,31 +221,6 @@
           },
           {
             "rank": 9,
-            "id": "n6bdrv40yjuski99v4vyf903e",
-            "storyPublicId": "a4b76717-ac4c-489c-8cd7-fe3c69f56e8b",
-            "title": "纳德拉警告AI攻防失衡，批实验室制造危机又牟利",
-            "source": {
-              "name": "The Decoder"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/n6bdrv40yjuski99v4vyf903e",
-              "original": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
-              "story": "http://localhost:3000/story/a4b76717-ac4c-489c-8cd7-fe3c69f56e8b"
-            },
-            "sourceCount": 5,
-            "signalCount": 0,
-            "participantCount": 5,
-            "sourceNames": [
-              "t3n",
-              "蓝点网",
-              "TechCrunch · AI",
-              "Hacker News AI",
-              "CNBC Technology"
-            ],
-            "latestAt": "2026-12-22T13:30:28.000Z"
-          },
-          {
-            "rank": 10,
             "id": "gd60fvwuzou7hy5hn4bqp9t5j",
             "storyPublicId": "0ba16ddb-34a7-4092-abf4-77623dcf9866",
             "title": "亚马逊授权 Instinct 接入 AI 购物服务",
@@ -269,9 +244,31 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-21T23:58:03.000Z"
+          },
+          {
+            "rank": 10,
+            "id": "ifah1p5u67d95j269kzxnppy1",
+            "storyPublicId": "e65feb8f-70e5-4002-a8d3-a2cb66f6f59d",
+            "title": "凌迪科技升级Newton求解器，新增刚体-柔体耦合",
+            "source": {
+              "name": "量子位"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ifah1p5u67d95j269kzxnppy1",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=1&sn=4dec861a9bb8bb4789dcdad38e5ebd4d&chksm=e9d2669f3181f5d58834f1becf80fb0b9c4b5009d2108eb380a7250697131314ad2847f1db71&xtrack=1",
+              "story": "http://localhost:3000/story/e65feb8f-70e5-4002-a8d3-a2cb66f6f59d"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "雷峰网",
+              "量子位"
+            ],
+            "latestAt": "2026-12-23T06:37:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-23T10:30:31.630Z"
+        "syncedAt": "2026-12-23T11:00:26.454Z"
       }
     },
     "selected": {
@@ -329,14 +326,14 @@
     }
   },
   "retained": [
-    "data/v/a47958b9/hot.json",
+    "data/v/9bed71b9/hot.json",
     "data/v/6a491557/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
+    "data/v/a47958b9/hot.json",
     "data/v/a31df42a/selected.json",
     "data/v/025abe12/hot.json",
     "data/v/720b2872/selected.json",
-    "data/v/34231b97/hot.json",
     "data/v/6f0714ba/freeModels.json",
     "data/v/e1888402/catalog.json",
     "data/v/b9844939/freeModels.json",
