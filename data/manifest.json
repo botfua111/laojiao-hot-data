@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "89046793",
-  "updatedAt": "2026-12-23T23:00:33.560Z",
+  "version": "01c49875",
+  "updatedAt": "2026-12-23T23:00:45.895Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-23T22:45:39.356Z",
-      "hash": "22a7ba63",
-      "file": "data/v/22a7ba63/hot.json",
+      "syncedAt": "2026-12-23T23:00:45.895Z",
+      "hash": "f9701e54",
+      "file": "data/v/f9701e54/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -145,27 +145,25 @@
           },
           {
             "rank": 6,
-            "id": "qmfrs8ags6hkxfb6a8wm5ezyl",
-            "storyPublicId": "b90c0192-27e3-4ef5-aab7-b42628d2070c",
-            "title": "OpenAI Voyager 计划：GPT-Ada 定向开放",
+            "id": "z7bmprh6p9coltb88l4uf3c91",
+            "storyPublicId": "8d29173c-6f99-41ac-b604-ea6449bb6819",
+            "title": "加州监管机构提议对 Waymo 罚款 250 万美元",
             "source": {
-              "name": "APPSO"
+              "name": "CNET"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/qmfrs8ags6hkxfb6a8wm5ezyl",
-              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122785&idx=1&sn=b3dc3d044bde9ab4ec9f5e6214f636bb&chksm=bc61541aeea73a5c58c5a523240ab5c63551236a9b76ba3a45f6bdcaa6ec7f20880df9255786&xtrack=1",
-              "story": "http://localhost:3000/story/b90c0192-27e3-4ef5-aab7-b42628d2070c"
+              "laojiao-hot": "http://localhost:3000/items/z7bmprh6p9coltb88l4uf3c91",
+              "original": "https://www.cnet.com/roadshow/automobiles/california-proposed-waymo-fine-transporting-minors-in-robotaxi/",
+              "story": "http://localhost:3000/story/8d29173c-6f99-41ac-b604-ea6449bb6819"
             },
-            "sourceCount": 4,
+            "sourceCount": 2,
             "signalCount": 0,
-            "participantCount": 4,
+            "participantCount": 2,
             "sourceNames": [
-              "IT之家·人工智能",
-              "机器之心",
-              "爱范儿",
-              "新智元"
+              "CNET",
+              "IT之家·人工智能"
             ],
-            "latestAt": "2026-12-23T05:23:58.000Z"
+            "latestAt": "2026-12-23T21:41:55.000Z"
           },
           {
             "rank": 7,
@@ -261,7 +259,7 @@
             "latestAt": "2026-12-23T05:04:41.000Z"
           }
         ],
-        "syncedAt": "2026-12-23T22:45:39.356Z"
+        "syncedAt": "2026-12-23T23:00:45.895Z"
       }
     },
     "selected": {
@@ -319,14 +317,14 @@
     }
   },
   "retained": [
-    "data/v/22a7ba63/hot.json",
+    "data/v/f9701e54/hot.json",
     "data/v/0603dced/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/27cb58c1/freeModels.json",
+    "data/v/22a7ba63/hot.json",
     "data/v/1061c8c1/selected.json",
     "data/v/10505b19/hot.json",
     "data/v/b4365c0b/selected.json",
-    "data/v/143948cc/hot.json",
     "data/v/131bd2f8/freeModels.json",
     "data/v/6f0714ba/freeModels.json",
     "data/v/e1888402/catalog.json",
