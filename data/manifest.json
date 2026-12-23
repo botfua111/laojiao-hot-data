@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "d1fa2f8c",
-  "updatedAt": "2026-12-23T19:45:34.182Z",
+  "version": "5e607e85",
+  "updatedAt": "2026-12-23T20:00:34.347Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-23T19:45:34.182Z",
-      "hash": "4cfe7126",
-      "file": "data/v/4cfe7126/hot.json",
+      "syncedAt": "2026-12-23T20:00:34.347Z",
+      "hash": "81dc20f3",
+      "file": "data/v/81dc20f3/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -222,6 +222,28 @@
           },
           {
             "rank": 9,
+            "id": "gjc9eius2lwjolltdmaqn07me",
+            "storyPublicId": "88b41aad-5ac8-43ff-bbca-f4b4004a103c",
+            "title": "苹果推送 iOS 27.4 Beta 1 修订版",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/gjc9eius2lwjolltdmaqn07me",
+              "original": "https://www.ithome.com/1/046/005.htm",
+              "story": "http://localhost:3000/story/88b41aad-5ac8-43ff-bbca-f4b4004a103c"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "9to5Mac",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-23T19:45:07.000Z"
+          },
+          {
+            "rank": 10,
             "id": "mjdqwe5zdgi01fcknb6zjogha",
             "storyPublicId": "9f8bbb33-c526-480b-bdb0-6642a9bd54ec",
             "title": "World Labs发布3D世界模型Martel：单图1分钟生成可编辑场景",
@@ -242,31 +264,9 @@
               "量子位"
             ],
             "latestAt": "2026-12-23T05:04:41.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "gvbu3y8btj8rjaoqu5nv44n4i",
-            "storyPublicId": "98d76dfc-6203-4410-b586-b5ec51d7952a",
-            "title": "Anthropic发布Claude生物学猜想与亿元验证资助，哈佛学者反驳其中第163号",
-            "source": {
-              "name": "新智元"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/gvbu3y8btj8rjaoqu5nv44n4i",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749669&idx=1&sn=95277f59fac5960bda539921cd55e39a&chksm=f0ad814867022238f006925db6420d62-b",
-              "story": "http://localhost:3000/story/98d76dfc-6203-4410-b586-b5ec51d7952a"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "Hacker News AI",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-23T11:38:49.000Z"
           }
         ],
-        "syncedAt": "2026-12-23T19:45:34.182Z"
+        "syncedAt": "2026-12-23T20:00:34.347Z"
       }
     },
     "selected": {
@@ -324,12 +324,12 @@
     }
   },
   "retained": [
-    "data/v/4cfe7126/hot.json",
+    "data/v/81dc20f3/hot.json",
     "data/v/b4365c0b/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
+    "data/v/4cfe7126/hot.json",
     "data/v/3f8d9773/hot.json",
-    "data/v/c3705b0b/hot.json",
     "data/v/11b1b010/selected.json",
     "data/v/c1e573dd/selected.json",
     "data/v/6f0714ba/freeModels.json",
