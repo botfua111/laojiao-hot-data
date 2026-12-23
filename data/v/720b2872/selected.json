@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 88,
+  "count": 87,
   "items": [
     {
       "id": "eeeplwc9lr9j063d82txytjbz",
@@ -24,29 +24,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/eeeplwc9lr9j063d82txytjbz"
-      }
-    },
-    {
-      "id": "svayw3sw6itat1xezr0ets9x1",
-      "title": "截至 2026 年 9 月，我国生成式 AI 用户规模达 7.11 亿人、普及率 50.6%",
-      "originalTitle": null,
-      "summary": "中国互联网络信息中心发布第 58 次《中国互联网络发展状况统计报告》，截至 2026 年 9 月我国生成式 AI 用户规模达 7.11 亿人，普及率达 50.6%。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/svayw3sw6itat1xezr0ets9x1",
-        "original": "https://www.ithome.com/1/046/234.htm"
-      },
-      "publishedAt": "2026-12-23T07:02:45.000Z",
-      "discoveredAt": "2026-12-23T07:05:00.790Z",
-      "category": "industry",
-      "score": 76,
-      "selected": true,
-      "reason": "报告给出了用户规模、普及率和备案数量，可作为观察国内生成式 AI 渗透的参考数据。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/svayw3sw6itat1xezr0ets9x1"
       }
     },
     {
@@ -93,6 +70,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/xxnkxyu19ewgy8wmumqk5mxl4"
+      }
+    },
+    {
+      "id": "vb45cv0adw88eej34yocxfsi4",
+      "title": "Buck Shlegeris 谈 METR 对 Anthropic 模型对齐评估的个人看法",
+      "originalTitle": "My personal takes on METR’s alignment assessment of Anthropic models",
+      "summary": "Buck Shlegeris 发文评论 METR 当天发布的 Anthropic 对齐与控制报告，表示在模型对齐问题上更认同 METR 而非 Anthropic 的判断。",
+      "source": {
+        "name": "Redwood Research"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/vb45cv0adw88eej34yocxfsi4",
+        "original": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment"
+      },
+      "publishedAt": "2026-12-23T03:38:26.000Z",
+      "discoveredAt": "2026-12-23T05:24:03.076Z",
+      "category": "opinion",
+      "score": 77,
+      "selected": true,
+      "reason": "作者把 METR 的调查结果与 Anthropic 已撤回的对齐说法对照，读者能看清双方分歧究竟落在哪些具体证据上。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/vb45cv0adw88eej34yocxfsi4"
       }
     },
     {
@@ -1959,29 +1959,6 @@
       }
     },
     {
-      "id": "n6d5tuvr560eevggg8srcr3i5",
-      "title": "开源社区推出 MIT+NO CLAUDE 许可证，800+ 仓库已采用",
-      "originalTitle": "开源社区反击Anthropic!「MIT+No Claude」许可证爆火，800+仓库已采用",
-      "summary": "开源社区于 12 月 19 日在 GitHub 发布 MIT+NO CLAUDE（MITNC）许可证，保留 MIT 的宽松授权，但把 Anthropic 及其关联方、Claude 系列产品和爬虫排除在外，不到一天获得近 5k Stars。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/n6d5tuvr560eevggg8srcr3i5",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081774&idx=1&sn=d0bb97f7dfed1cb73419d20dab70a830&chksm=8505cdca16627f763047f15682ce5a2a0cdb149d5d90554f5e58854f84ad19fedf60ae86ba2e&xtrack=1"
-      },
-      "publishedAt": "2026-12-20T08:27:00.000Z",
-      "discoveredAt": "2026-12-20T08:47:01.022Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "从许可证条款到 800+ 仓库的采用数据，这篇报道呈现了开发者对模型厂商研究限制的一次具体反制。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/n6d5tuvr560eevggg8srcr3i5"
-      }
-    },
-    {
       "id": "kmid278esnzhq5p16sh8z3ad4",
       "title": "GPT-6.3 真能看穿你的马赛克，不必紧张",
       "originalTitle": null,
@@ -2028,5 +2005,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-23T07:45:17.230Z"
+  "syncedAt": "2026-12-23T09:00:19.622Z"
 }
