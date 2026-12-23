@@ -4,26 +4,26 @@
   "count": 88,
   "items": [
     {
-      "id": "svayw3sw6itat1xezr0ets9x1",
-      "title": "截至 2026 年 9 月，我国生成式 AI 用户规模达 7.11 亿人、普及率 50.6%",
-      "originalTitle": null,
-      "summary": "中国互联网络信息中心发布第 58 次《中国互联网络发展状况统计报告》，截至 2026 年 9 月我国生成式 AI 用户规模达 7.11 亿人，普及率达 50.6%。",
+      "id": "eeeplwc9lr9j063d82txytjbz",
+      "title": "实测 Claude Opus 5.6 与 Sonnet 5.6，15 个案例未能复刻 GPT-6.3 Astra 的奇迹",
+      "originalTitle": "实测Claude Opus 5.6和Sonnet 5.6，无法复刻的GPT-6.3 Astra奇迹。",
+      "summary": "作者用 15 个案例实测 Claude Opus 5.6 与 Sonnet 5.6，其中 6 个与 GPT-6.3 Astra 正面对比，结论是未能复刻 Astra 的奇迹，但第二轮点名的问题基本都改掉了。",
       "source": {
-        "name": "IT之家·人工智能"
+        "name": "卡尔的AI沃茨"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/svayw3sw6itat1xezr0ets9x1",
-        "original": "https://www.ithome.com/1/046/234.htm"
+        "laojiao-hot": "http://localhost:3000/items/eeeplwc9lr9j063d82txytjbz",
+        "original": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw==&mid=2247515177&idx=1&sn=7a909178b1c50b7bf4e094e3b45cf09d&chksm=cfe2743671792afa7d561690ab188de299dc9d291d236755d7dd6d24cfaa114a6ec5fc72f02d&xtrack=1"
       },
-      "publishedAt": "2026-12-23T07:02:45.000Z",
-      "discoveredAt": "2026-12-23T07:05:00.790Z",
-      "category": "industry",
+      "publishedAt": "2026-12-23T07:29:00.000Z",
+      "discoveredAt": "2026-12-23T07:35:47.000Z",
+      "category": "tip",
       "score": 76,
       "selected": true,
-      "reason": "报告给出了用户规模、普及率和备案数量，可作为观察国内生成式 AI 渗透的参考数据。",
+      "reason": "作者用同一批提示词对比 Claude 5.6 与 GPT-6.3 Astra，并公开全部提示语和一段可复用的第二轮精修方法。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/svayw3sw6itat1xezr0ets9x1"
+        "url": "http://localhost:3000/items/eeeplwc9lr9j063d82txytjbz"
       }
     },
     {
@@ -70,6 +70,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/xxnkxyu19ewgy8wmumqk5mxl4"
+      }
+    },
+    {
+      "id": "vb45cv0adw88eej34yocxfsi4",
+      "title": "Buck Shlegeris 谈 METR 对 Anthropic 模型对齐评估的个人看法",
+      "originalTitle": "My personal takes on METR’s alignment assessment of Anthropic models",
+      "summary": "Buck Shlegeris 发文评论 METR 当天发布的 Anthropic 对齐与控制报告，表示在模型对齐问题上更认同 METR 而非 Anthropic 的判断。",
+      "source": {
+        "name": "Redwood Research"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/vb45cv0adw88eej34yocxfsi4",
+        "original": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment"
+      },
+      "publishedAt": "2026-12-23T03:38:26.000Z",
+      "discoveredAt": "2026-12-23T05:24:03.076Z",
+      "category": "opinion",
+      "score": 77,
+      "selected": true,
+      "reason": "作者把 METR 的调查结果与 Anthropic 已撤回的对齐说法对照，读者能看清双方分歧究竟落在哪些具体证据上。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/vb45cv0adw88eej34yocxfsi4"
       }
     },
     {
@@ -1936,29 +1959,6 @@
       }
     },
     {
-      "id": "u0s7qv4gasahhy6eis4wz15ir",
-      "title": "Magnitude v0.3.43 本地推理架构与性能实测",
-      "originalTitle": "Magnitude v0.3.43 静态审计与三层流式架构拆解：GPU+内存+SSD 本地跑 552B 大模型",
-      "summary": "博主实测 Magnitude v0.3.43 的 Windows CLI 包与源码，分析其 GPU、内存与 SSD 三层调度机制。官方数据显示，RTX 3090 搭配 64GB 内存运行 180B 模型解码速度为 79 tok/s，RTX 5090 运行 552B 模型可达 31 tok/s。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/u0s7qv4gasahhy6eis4wz15ir",
-        "original": "https://www.cnblogs.com/Sereneoned/p/24027932/magnitude-v0343-local-llm-audit"
-      },
-      "publishedAt": "2026-12-20T07:01:00.000Z",
-      "discoveredAt": "2026-12-20T07:38:00.787Z",
-      "category": "tip",
-      "score": 83,
-      "selected": true,
-      "reason": "拆解了三层架构工程细节与多硬件实测数据，供读者评估本地部署可行性。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/u0s7qv4gasahhy6eis4wz15ir"
-      }
-    },
-    {
       "id": "n6d5tuvr560eevggg8srcr3i5",
       "title": "开源社区推出 MIT+NO CLAUDE 许可证，800+ 仓库已采用",
       "originalTitle": "开源社区反击Anthropic!「MIT+No Claude」许可证爆火，800+仓库已采用",
@@ -2028,5 +2028,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-23T07:15:19.516Z"
+  "syncedAt": "2026-12-23T08:30:21.145Z"
 }
