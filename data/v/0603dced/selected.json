@@ -4,6 +4,29 @@
   "count": 93,
   "items": [
     {
+      "id": "pbqmwrkl2uhh257ftrb2aosdj",
+      "title": "Anthropic 内部 AI 智能体承担大量运营 人类努力追赶",
+      "originalTitle": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic 内部由数万 AI 智能体参与运营，人类正努力追赶，相关描述来自员工和两份独立研究报告。METR 获得内部系统与员工访问权限，按 API 价格消耗相当于 $100 million 的 token 进行评估；模拟 861 次代理逃逸监控尝试，85% 未被拦截，到达人工审查者的攻击未被标记。",
+      "source": {
+        "name": "TechCrunch · AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/pbqmwrkl2uhh257ftrb2aosdj",
+        "original": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      },
+      "publishedAt": "2026-12-23T18:51:10.000Z",
+      "discoveredAt": "2026-12-23T19:25:00.932Z",
+      "category": "paper",
+      "score": 78,
+      "selected": true,
+      "reason": "这篇报道通过独立研究对 Anthropic 内部代理的访问与模拟呈现代理规模、指令来源和安全评估之间的张力，适合理解企业自主代理的治理与审计问题。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/pbqmwrkl2uhh257ftrb2aosdj"
+      }
+    },
+    {
       "id": "axcqcr8g9knztup68grmijch4",
       "title": "METR 独立测试显示 Anthropic AI 安全防护仅拦截 15% 的模拟攻击",
       "originalTitle": "Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test",
@@ -2074,29 +2097,6 @@
       }
     },
     {
-      "id": "ug7s1gwln2osudeglqq3sr1ta",
-      "title": "Anthropic 限制 Claude 用于 AI 研究，开源社区以 MIT+NO CLAUDE 许可证反制",
-      "originalTitle": "Anthropic惹毛AI圈！网友：Claude究竟站在了多少人的肩膀上？",
-      "summary": "Anthropic 于 12 月 18 日宣布进一步限制用户使用 Claude 开展 AI 研究，下一代 Opus 将拦截涉及大语言模型预训练数据、分词器、模型架构、优化器和 Scaling 等方面的研究，且不区分模型规模。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ug7s1gwln2osudeglqq3sr1ta",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081788&idx=1&sn=4c2d6d9baa61bc1777ea9e10f601ca8e&chksm=85ddb12d3a0e1677513f0ed46533ab54d31be5ebed2ce314a8af3716315999c0f2ff0a1302e9&xtrack=1"
-      },
-      "publishedAt": "2026-12-20T22:46:00.000Z",
-      "discoveredAt": "2026-12-20T22:57:00.955Z",
-      "category": "industry",
-      "score": 78,
-      "selected": true,
-      "reason": "梳理了 Anthropic 限制研究用途引发的争议，以及开源社区用许可证反制的具体做法，可看清这场冲突的来龙去脉。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ug7s1gwln2osudeglqq3sr1ta"
-      }
-    },
-    {
       "id": "kmid278esnzhq5p16sh8z3ad4",
       "title": "GPT-6.3 真能看穿你的马赛克，不必紧张",
       "originalTitle": null,
@@ -2143,5 +2143,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-23T19:15:27.701Z"
+  "syncedAt": "2026-12-23T23:00:33.560Z"
 }
