@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "5492b7ea",
-  "updatedAt": "2026-12-23T08:00:16.892Z",
+  "version": "c5145ce1",
+  "updatedAt": "2026-12-23T08:00:26.672Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-23T07:15:36.133Z",
-      "hash": "e0539a1f",
-      "file": "data/v/e0539a1f/hot.json",
+      "syncedAt": "2026-12-23T08:00:26.672Z",
+      "hash": "18e131d5",
+      "file": "data/v/18e131d5/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -18,7 +18,7 @@
             "rank": 1,
             "id": "oz6x2v53z2e6216ds800atv77",
             "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
-            "title": "Anthropic 限制 Claude 预训练研究，社区推出 MITNC 反制",
+            "title": "Anthropic 5.6 模型封锁外部 LLM 研究，社区推出 MITNC 反制",
             "source": {
               "name": "APPSO"
             },
@@ -31,16 +31,16 @@
             "signalCount": 0,
             "participantCount": 18,
             "sourceNames": [
+              "IT之家·人工智能",
               "CNET",
               "Datawhale",
               "The Decoder",
               "t3n",
               "蓝点网",
               "新智元",
-              "Latent Space",
-              "爱范儿"
+              "Latent Space"
             ],
-            "latestAt": "2026-12-22T20:31:25.000Z"
+            "latestAt": "2026-12-23T07:27:45.000Z"
           },
           {
             "rank": 2,
@@ -271,7 +271,7 @@
             "latestAt": "2026-12-22T23:34:23.000Z"
           }
         ],
-        "syncedAt": "2026-12-23T07:15:36.133Z"
+        "syncedAt": "2026-12-23T08:00:26.672Z"
       }
     },
     "selected": {
@@ -329,14 +329,14 @@
     }
   },
   "retained": [
-    "data/v/e0539a1f/hot.json",
+    "data/v/18e131d5/hot.json",
     "data/v/db6c0223/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
+    "data/v/e0539a1f/hot.json",
     "data/v/f87a5c13/selected.json",
     "data/v/ac3b561a/selected.json",
     "data/v/e6c4849f/hot.json",
-    "data/v/72610dfb/hot.json",
     "data/v/6f0714ba/freeModels.json",
     "data/v/e1888402/catalog.json",
     "data/v/b9844939/freeModels.json",
