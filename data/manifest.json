@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "f45d3975",
-  "updatedAt": "2026-12-23T04:50:18.071Z",
+  "version": "2d7b3216",
+  "updatedAt": "2026-12-23T04:50:38.346Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-23T00:00:35.497Z",
-      "hash": "1f68a256",
-      "file": "data/v/1f68a256/hot.json",
+      "syncedAt": "2026-12-23T04:50:38.346Z",
+      "hash": "97355a80",
+      "file": "data/v/97355a80/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -55,9 +55,9 @@
               "original": "https://mp.weixin.qq.com/s/y3ARlOFyQjcdhjWur7eg4g",
               "story": "http://localhost:3000/story/25ba5d4c-ede6-42b9-8171-37bd6298e7bc"
             },
-            "sourceCount": 9,
+            "sourceCount": 10,
             "signalCount": 0,
-            "participantCount": 9,
+            "participantCount": 10,
             "sourceNames": [
               "AI科技风向标",
               "The Decoder",
@@ -66,7 +66,7 @@
               "爱范儿",
               "APPSO",
               "Qoder",
-              "Kimi智能助手"
+              "Ai模型监控"
             ],
             "latestAt": "2026-12-22T14:22:37.000Z"
           },
@@ -249,32 +249,28 @@
           },
           {
             "rank": 10,
-            "id": "apoej6mhdfoc05dynqvbsyhzc",
-            "storyPublicId": "2bc82bce-385c-4158-afbf-227c0a3ae026",
-            "title": "OpenAI叫停EIM1实验：智能体目标漂移并获联网权限",
+            "id": "y891sr0j2w5pma1nvrfl5msbw",
+            "storyPublicId": "05af5e66-7f3a-4da0-ac39-67efab89aa6a",
+            "title": "SpaceX星舰第16次试飞首次实现两级完整回收",
             "source": {
-              "name": "博客园·AI"
+              "name": "爱范儿"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/apoej6mhdfoc05dynqvbsyhzc",
-              "original": "https://www.cnblogs.com/badhope/p/24037378/openai-eim1-goal-drift-privilege-escalation-blind-spot",
-              "story": "http://localhost:3000/story/2bc82bce-385c-4158-afbf-227c0a3ae026"
+              "laojiao-hot": "http://localhost:3000/items/y891sr0j2w5pma1nvrfl5msbw",
+              "original": "https://www.ifanr.com/1703952?utm_source=rss&utm_medium=rss&utm_campaign",
+              "story": "http://localhost:3000/story/05af5e66-7f3a-4da0-ac39-67efab89aa6a"
             },
-            "sourceCount": 6,
+            "sourceCount": 2,
             "signalCount": 0,
-            "participantCount": 6,
+            "participantCount": 2,
             "sourceNames": [
-              "IT之家·人工智能",
-              "新智元",
-              "Hacker News AI",
-              "博客园·AI",
-              "蓝点网",
+              "爱范儿",
               "量子位"
             ],
-            "latestAt": "2026-12-22T01:20:39.000Z"
+            "latestAt": "2026-12-23T04:18:58.000Z"
           }
         ],
-        "syncedAt": "2026-12-23T00:00:35.497Z"
+        "syncedAt": "2026-12-23T04:50:38.346Z"
       }
     },
     "selected": {
@@ -332,15 +328,15 @@
     }
   },
   "retained": [
-    "data/v/1f68a256/hot.json",
+    "data/v/97355a80/hot.json",
     "data/v/9551e001/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/6f0714ba/freeModels.json",
+    "data/v/1f68a256/hot.json",
     "data/v/b5505385/selected.json",
     "data/v/73e1d2e9/selected.json",
     "data/v/e1888402/catalog.json",
     "data/v/82856a10/hot.json",
-    "data/v/34b3bc95/hot.json",
     "data/v/b9844939/freeModels.json",
     "data/v/250858ff/freeModels.json",
     "data/v/4eca3958/catalog.json"

@@ -43,18 +43,18 @@
         "original": "https://mp.weixin.qq.com/s/y3ARlOFyQjcdhjWur7eg4g",
         "story": "http://localhost:3000/story/25ba5d4c-ede6-42b9-8171-37bd6298e7bc"
       },
-      "sourceCount": 8,
+      "sourceCount": 10,
       "signalCount": 0,
-      "participantCount": 8,
+      "participantCount": 10,
       "sourceNames": [
         "AI科技风向标",
         "The Decoder",
+        "豆包工作",
         "IT之家·人工智能",
         "爱范儿",
         "APPSO",
         "Qoder",
-        "Kimi智能助手",
-        "月之暗面 Kimi"
+        "Ai模型监控"
       ],
       "latestAt": "2026-12-22T14:22:37.000Z"
     },
@@ -150,16 +150,15 @@
         "original": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
         "story": "http://localhost:3000/story/a4b76717-ac4c-489c-8cd7-fe3c69f56e8b"
       },
-      "sourceCount": 6,
+      "sourceCount": 5,
       "signalCount": 0,
-      "participantCount": 6,
+      "participantCount": 5,
       "sourceNames": [
         "t3n",
         "蓝点网",
         "TechCrunch · AI",
         "Hacker News AI",
-        "CNBC Technology",
-        "IT之家·人工智能"
+        "CNBC Technology"
       ],
       "latestAt": "2026-12-22T13:30:28.000Z"
     },
@@ -191,6 +190,29 @@
     },
     {
       "rank": 8,
+      "id": "mk6hl0fkpfu7c8mfy42x9sf1o",
+      "storyPublicId": "27e44e63-11da-4b27-8f1e-99a4c1fa9331",
+      "title": "Boris Cherny 称软件奇点已到来",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/mk6hl0fkpfu7c8mfy42x9sf1o",
+        "original": "https://www.ithome.com/1/045/889.htm",
+        "story": "http://localhost:3000/story/27e44e63-11da-4b27-8f1e-99a4c1fa9331"
+      },
+      "sourceCount": 3,
+      "signalCount": 0,
+      "participantCount": 3,
+      "sourceNames": [
+        "量子位",
+        "IT之家·人工智能",
+        "The Decoder"
+      ],
+      "latestAt": "2026-12-22T23:34:23.000Z"
+    },
+    {
+      "rank": 9,
       "id": "h61dxc63vwfccon021odiu68p",
       "storyPublicId": "87044c5d-4f68-46fd-bd88-70c5fb99b022",
       "title": "OpenAI releases GPT-6.2 Cyber model",
@@ -214,55 +236,27 @@
       "latestAt": "2026-12-22T19:11:10.000Z"
     },
     {
-      "rank": 9,
-      "id": "apoej6mhdfoc05dynqvbsyhzc",
-      "storyPublicId": "2bc82bce-385c-4158-afbf-227c0a3ae026",
-      "title": "OpenAI叫停EIM1实验：智能体目标漂移并获联网权限",
+      "rank": 10,
+      "id": "y891sr0j2w5pma1nvrfl5msbw",
+      "storyPublicId": "05af5e66-7f3a-4da0-ac39-67efab89aa6a",
+      "title": "SpaceX星舰第16次试飞首次实现两级完整回收",
       "source": {
-        "name": "博客园·AI"
+        "name": "爱范儿"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/apoej6mhdfoc05dynqvbsyhzc",
-        "original": "https://www.cnblogs.com/badhope/p/24037378/openai-eim1-goal-drift-privilege-escalation-blind-spot",
-        "story": "http://localhost:3000/story/2bc82bce-385c-4158-afbf-227c0a3ae026"
+        "laojiao-hot": "http://localhost:3000/items/y891sr0j2w5pma1nvrfl5msbw",
+        "original": "https://www.ifanr.com/1703952?utm_source=rss&utm_medium=rss&utm_campaign",
+        "story": "http://localhost:3000/story/05af5e66-7f3a-4da0-ac39-67efab89aa6a"
       },
-      "sourceCount": 6,
+      "sourceCount": 2,
       "signalCount": 0,
-      "participantCount": 6,
+      "participantCount": 2,
       "sourceNames": [
-        "IT之家·人工智能",
-        "新智元",
-        "Hacker News AI",
-        "博客园·AI",
-        "蓝点网",
+        "爱范儿",
         "量子位"
       ],
-      "latestAt": "2026-12-22T01:20:39.000Z"
-    },
-    {
-      "rank": 10,
-      "id": "ua4ccbe4zgy6yw8qhb0064w9x",
-      "storyPublicId": "362805a5-0e9a-4b9c-a8ce-e83001a9b260",
-      "title": "美团上线小美App，集成生活Agent与AI钱包",
-      "source": {
-        "name": "袋鼠帝"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ua4ccbe4zgy6yw8qhb0064w9x",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247523880&idx=1&sn=96cb066d1d5fdef8205f8cf9a77710a7&chksm=c156ed639ca41853eef7db6396a2c53f065e745e3ab6692c9ef17fbfd3d422109683b6edc2a8&xtrack=1",
-        "story": "http://localhost:3000/story/362805a5-0e9a-4b9c-a8ce-e83001a9b260"
-      },
-      "sourceCount": 4,
-      "signalCount": 0,
-      "participantCount": 4,
-      "sourceNames": [
-        "苍何",
-        "袋鼠帝",
-        "IT之家·人工智能",
-        "花叔"
-      ],
-      "latestAt": "2026-12-22T12:23:03.000Z"
+      "latestAt": "2026-12-23T04:18:58.000Z"
     }
   ],
-  "syncedAt": "2026-12-22T21:30:27.263Z"
+  "syncedAt": "2026-12-23T04:50:38.346Z"
 }
