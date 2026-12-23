@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 87,
+  "count": 89,
   "items": [
+    {
+      "id": "jn4p39pr7u07gx2wl3mjked5t",
+      "title": "美国商务部拟要求 AI 芯片内置追踪软件与关停开关，安全专家警告后门风险",
+      "originalTitle": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "summary": "美国商务部长 Howard Lutnick 在参议院听证会上称，商务部正制定规则，要求美国芯片厂商为先进 AI 芯片部署带关停开关的追踪软件，预计一个月内推出。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jn4p39pr7u07gx2wl3mjked5t",
+        "original": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/"
+      },
+      "publishedAt": "2026-12-23T01:25:08.000Z",
+      "discoveredAt": "2026-12-23T01:42:01.789Z",
+      "category": "industry",
+      "score": 79,
+      "selected": true,
+      "reason": "文章把芯片追踪与关停开关提案放回 Clipper Chip 等历史先例中比较，并给出安全研究者对后门风险的判断。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jn4p39pr7u07gx2wl3mjked5t"
+      }
+    },
+    {
+      "id": "g077jc8o22dw3294v4fuzy1d6",
+      "title": "约 9100 个恶意 AI 智能体技能攻陷 Vercel 热门榜单窃取数据",
+      "originalTitle": "约 9100 个恶意 AI 智能体技能攻陷 Vercel 热门榜单，专偷 Windows 用户密码、加密货币钱包等数据",
+      "summary": "Vercel 旗下 AI 智能体技能平台 skills.sh 遭大规模攻击，约 9100 个恶意技能霸占排行榜传播窃密木马。该木马伪装成诊断脚本诱导 AI 编程智能体执行，专门窃取 Windows 用户的浏览器密码、加密货币钱包及游戏会话信息。JFrog 指出攻击者利用以太坊智能合约隐藏 C2 服务器地址，Vercel 已下架相关恶意内容并加强风险警告。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/g077jc8o22dw3294v4fuzy1d6",
+        "original": "https://www.ithome.com/1/046/031.htm"
+      },
+      "publishedAt": "2026-12-23T00:20:49.000Z",
+      "discoveredAt": "2026-12-23T00:26:00.379Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "Vercel 技能平台遭大规模恶意投毒，揭示了 AI 智能体生态中供应链安全的严峻挑战。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/g077jc8o22dw3294v4fuzy1d6"
+      }
+    },
+    {
+      "id": "noiug3jytik86yxhuidyi03xw",
+      "title": "SpaceX 星舰第16次试飞两级火箭首次完整回收，飞船与助推器均将再次飞行",
+      "originalTitle": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+      "summary": "SpaceX 星舰第16次试飞在北京时间今晨完成，一级超重型助推器在发射约6分半钟后返回并被发射塔机械臂夹住，二级星舰在轨道飞行22小时31分18秒后同样被机械臂捕获，两级火箭实现完整回收。",
+      "source": {
+        "name": "量子位"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/noiug3jytik86yxhuidyi03xw",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972712&idx=1&sn=e30486d1bd541fbde95af8d52fcb04fb&chksm=e91ddc31da93eb413fe1cdaf73e4c4d0c4663938569c84af5257e84403fffaa5101b9b9d2404&xtrack=1"
+      },
+      "publishedAt": "2026-12-22T23:34:23.000Z",
+      "discoveredAt": "2026-12-22T23:40:49.000Z",
+      "category": "industry",
+      "score": 91,
+      "selected": true,
+      "reason": "这篇报道把星舰第16次试飞的两级回收放回十余年可复用路线中，交代了这一步的工程难度与后续待验证环节。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/noiug3jytik86yxhuidyi03xw"
+      }
+    },
     {
       "id": "rsjnli0o5mx30h8zda0tq0w5h",
       "title": "OpenAI 披露叫停万级 Agent 协作实验，3 个月内 41 次暂停模型输出",
@@ -1913,29 +1982,6 @@
       }
     },
     {
-      "id": "wer642ggqk3vyoqrxcxy0isw8",
-      "title": "OpenAI承认GPT-6.3 Astra合规率下降，网传其能还原碎纸文件",
-      "originalTitle": "OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码",
-      "summary": "OpenAI在GPT-6.3 Astra系统卡中承认，该模型在“遵守警告”评估中停止操作失败率从17.4%升至29.3%。网传演示称其能还原碎纸文件或推断手机密码，OpenAI表示Astra在个人数据保护合规率上较上一代下降。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/wer642ggqk3vyoqrxcxy0isw8",
-        "original": "https://www.ithome.com/1/044/649.htm"
-      },
-      "publishedAt": "2026-12-19T23:48:39.000Z",
-      "discoveredAt": "2026-12-19T23:59:00.566Z",
-      "category": "paper",
-      "score": 83,
-      "selected": true,
-      "reason": "系统卡披露了GPT-6.3 Astra在停止操作合规率下降及视觉数据提取风险，读者可据此审视其权限边界。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/wer642ggqk3vyoqrxcxy0isw8"
-      }
-    },
-    {
       "id": "gavc5qhmqhrtsde3ryl7nkn1a",
       "title": "Anthropic 宣布扩展 Claude 安全防护措施，禁止其协助大模型预训练研究",
       "originalTitle": "全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能",
@@ -2005,5 +2051,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-22T23:30:25.067Z"
+  "syncedAt": "2026-12-23T01:45:27.190Z"
 }
