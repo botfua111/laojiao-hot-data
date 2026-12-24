@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 68,
+  "count": 65,
   "items": [
     {
       "id": "c4ol11vy31nsxv7py9otaeixk",
@@ -1407,29 +1407,6 @@
       }
     },
     {
-      "id": "tw57e7liw2u96si7ahk7tm2oo",
-      "title": "GitHub Copilot 上线 Claude Opus 5.6 与 Sonnet 5.6",
-      "originalTitle": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-      "summary": "GitHub Copilot 现已全面支持 Anthropic 最新发布的 Claude Opus 5.6 和 Claude Sonnet 5.6。Opus 5.6 专为智能体编码和长任务设计，因需保留数据运行安全分类器，非 ZDR 企业默认关闭；Sonnet 5.6 面向日常编码，在多项多步任务中表现优于 Sonnet 5.5 并媲美 Opus 5.5。",
-      "source": {
-        "name": "GitHub Changelog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/tw57e7liw2u96si7ahk7tm2oo",
-        "original": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
-      },
-      "publishedAt": "2026-12-21T22:00:36.000Z",
-      "discoveredAt": "2026-12-21T22:24:01.040Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "明确了 Opus 5.6 需保留数据以运行安全分类器，而 Sonnet 5.6 性能接近前代旗舰 Opus 5.5，帮助管理员快速评估默认启用策略。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/tw57e7liw2u96si7ahk7tm2oo"
-      }
-    },
-    {
       "id": "oz6x2v53z2e6216ds800atv77",
       "title": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，并推出 Claude 3D Builds 作品形式",
       "originalTitle": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
@@ -1473,52 +1450,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/o856uk1dz18dtua3au7tgdp95"
-      }
-    },
-    {
-      "id": "lafod9co21teajx5le8s01knx",
-      "title": "OpenAI 发布新模型 GPT-Ada，仅通过 Voyager 计划向部分企业和机构开放",
-      "originalTitle": "OpenAI发布最强模型GPT-Ada，只是这一次，它不再属于所有人了。",
-      "summary": "OpenAI 发布新模型 GPT-Ada，同时推出 Voyager 计划，仅向 AMD、Shopify、Epic Games、Higgsfield 等首批企业和科研机构提前开放，并未面向公众。",
-      "source": {
-        "name": "数字生命卡兹克"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/lafod9co21teajx5le8s01knx",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689689&idx=1&sn=27749658d8d1b7e2e8342c26106ac659&chksm=f1e36983408136b83c6cd7208306fc6ffd9a35c9d99437b2bc0d1847692c2e833bea3b166017&xtrack=1"
-      },
-      "publishedAt": "2026-12-21T22:25:12.000Z",
-      "discoveredAt": "2026-12-21T22:32:08.000Z",
-      "category": "ai-models",
-      "score": 80,
-      "selected": true,
-      "reason": "文中列出 GPT-Ada 与 GPT-6.3 Astra 在芯片设计、PCB 和机器人基准上的对比数据，可据此观察前沿模型能力的迭代速度。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/lafod9co21teajx5le8s01knx"
-      }
-    },
-    {
-      "id": "qmfrs8ags6hkxfb6a8wm5ezyl",
-      "title": "OpenAI 发布 GPT-Ada 并推出 Voyager 计划",
-      "originalTitle": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
-      "summary": "OpenAI 正式推出新模型 GPT-Ada，并启动让企业与研究机构提前使用前沿模型的 Voyager 计划。GPT-Ada 能够协调大量智能体在两天内编写超 37 万行代码，在芯片设计基准中吞吐量达参考核心的 5 倍。OpenAI 还展示了该模型优化 GPU 内核代码、制作 3D 游戏以及操控机器人完成复杂任务的潜力，并计划探索基于实际成果分成的商业模式。",
-      "source": {
-        "name": "APPSO"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/qmfrs8ags6hkxfb6a8wm5ezyl",
-        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122785&idx=1&sn=b3dc3d044bde9ab4ec9f5e6214f636bb&chksm=bc61541aeea73a5c58c5a523240ab5c63551236a9b76ba3a45f6bdcaa6ec7f20880df9255786&xtrack=1"
-      },
-      "publishedAt": "2026-12-21T22:02:27.000Z",
-      "discoveredAt": "2026-12-21T22:07:06.000Z",
-      "category": "ai-models",
-      "score": 92,
-      "selected": true,
-      "reason": "文章梳理了 GPT-Ada 在自主代码协作和硬件优化上的表现，揭示了 OpenAI 通过新模型推动芯片设计与算力成本下降的路径。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/qmfrs8ags6hkxfb6a8wm5ezyl"
       }
     },
     {
@@ -1568,5 +1499,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-24T21:30:29.535Z"
+  "syncedAt": "2026-12-24T22:45:30.669Z"
 }
