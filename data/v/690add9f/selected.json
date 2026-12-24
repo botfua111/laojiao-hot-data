@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 94,
+  "count": 95,
   "items": [
+    {
+      "id": "ohapa65m4eqtgcco146g6auwf",
+      "title": "METR报告曝光Anthropic内部约5万支AI智能体小队与监控盲区",
+      "originalTitle": "Anthropic内部AI王国曝光！5万支小队规模超人类10倍，1亿条黑话记录解密",
+      "summary": "METR发布两份共约300页报告，披露Anthropic内部一周内每小时平均约5万支AI智能体小队活跃，人类聊天在工作指导中占比从约15%降至不足3%。报告称首轮861次监控注入测试中85%未被事前拦截，人工标记可疑次数为0。文章同时说明该数字不代表真实AI的逃逸成功率。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ohapa65m4eqtgcco146g6auwf",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751404&idx=1&sn=2ea363367667ec8e1b0201a504e0eb4e&chksm=f087df838c138b806b1f4ae4856645be384c2decd8f31e80193d9b3b88071229ccb2432d82b6&xtrack=1"
+      },
+      "publishedAt": "2026-12-23T23:05:56.000Z",
+      "discoveredAt": "2026-12-23T23:13:51.000Z",
+      "category": "paper",
+      "score": 77,
+      "selected": true,
+      "reason": "报告用约1000个智能体集群调查Anthropic内部约5万支AI小队，呈现多智能体协作中监控与对齐的实际缺口。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ohapa65m4eqtgcco146g6auwf"
+      }
+    },
     {
       "id": "pbqmwrkl2uhh257ftrb2aosdj",
       "title": "Anthropic 内部 AI 智能体承担大量运营 人类努力追赶",
@@ -70,6 +93,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/m32pyapflv9e28jlwj0ge5ljy"
+      }
+    },
+    {
+      "id": "hptxkdz8x12twdyhnqla87aur",
+      "title": "智谱开放GLM-5.4权重，社区已产出MXFP4-FP8量化版",
+      "originalTitle": "刚刚，智谱开放GLM-5.4权重，社区量化版光速秒出",
+      "summary": "智谱在Hugging Face开放GLM-5.4模型权重，提供MXFP8和BF16两个版本，支持开发者自行部署、微调和商用。GLM-5.4为7540亿参数，是智谱首个采用Loop Transformer架构的旗舰模型，目前已支持通过SGLang、vLLM、TokenSpeed和Transformers部署。",
+      "source": {
+        "name": "量子位"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hptxkdz8x12twdyhnqla87aur",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972907&idx=1&sn=21e5bd97eb4afc1c2fbd46e74bdf738f&chksm=e9e9d01988c2234fc5ad5070d5c8b4478360ebd738d6879afcd3143f63b5c4d0476fe78cc8c4&xtrack=1"
+      },
+      "publishedAt": "2026-12-24T00:24:52.000Z",
+      "discoveredAt": "2026-12-24T00:33:07.000Z",
+      "category": "ai-models",
+      "score": 76,
+      "selected": true,
+      "reason": "原文交代了GLM-5.4权重开放的版本与部署框架，并给出Loop Transformer的循环层设计与社区量化实测数据。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hptxkdz8x12twdyhnqla87aur"
       }
     },
     {
@@ -2097,29 +2143,6 @@
       }
     },
     {
-      "id": "ug7s1gwln2osudeglqq3sr1ta",
-      "title": "Anthropic 限制 Claude 用于 AI 研究，开源社区以 MIT+NO CLAUDE 许可证反制",
-      "originalTitle": "Anthropic惹毛AI圈！网友：Claude究竟站在了多少人的肩膀上？",
-      "summary": "Anthropic 于 12 月 18 日宣布进一步限制用户使用 Claude 开展 AI 研究，下一代 Opus 将拦截涉及大语言模型预训练数据、分词器、模型架构、优化器和 Scaling 等方面的研究，且不区分模型规模。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ug7s1gwln2osudeglqq3sr1ta",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081788&idx=1&sn=4c2d6d9baa61bc1777ea9e10f601ca8e&chksm=85ddb12d3a0e1677513f0ed46533ab54d31be5ebed2ce314a8af3716315999c0f2ff0a1302e9&xtrack=1"
-      },
-      "publishedAt": "2026-12-20T22:46:00.000Z",
-      "discoveredAt": "2026-12-20T22:57:00.955Z",
-      "category": "industry",
-      "score": 78,
-      "selected": true,
-      "reason": "梳理了 Anthropic 限制研究用途引发的争议，以及开源社区用许可证反制的具体做法，可看清这场冲突的来龙去脉。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ug7s1gwln2osudeglqq3sr1ta"
-      }
-    },
-    {
       "id": "kmid278esnzhq5p16sh8z3ad4",
       "title": "GPT-6.3 真能看穿你的马赛克，不必紧张",
       "originalTitle": null,
@@ -2166,5 +2189,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-23T22:30:33.107Z"
+  "syncedAt": "2026-12-24T01:00:05.379Z"
 }
