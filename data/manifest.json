@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "15808e7c",
-  "updatedAt": "2026-12-24T04:15:08.640Z",
+  "version": "1c9acdef",
+  "updatedAt": "2026-12-24T04:15:20.871Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-24T04:00:21.514Z",
-      "hash": "03ddf38c",
-      "file": "data/v/03ddf38c/hot.json",
+      "syncedAt": "2026-12-24T04:15:20.871Z",
+      "hash": "516c20b9",
+      "file": "data/v/516c20b9/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -122,6 +122,28 @@
           },
           {
             "rank": 5,
+            "id": "yhwbk7jcvx5bkr70x3lotspsg",
+            "storyPublicId": "274f42eb-d1d6-4cf0-b430-fe2aaffd9051",
+            "title": "物原科技发布通用物理基础模型 TensorAxiom",
+            "source": {
+              "name": "APPSO"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/yhwbk7jcvx5bkr70x3lotspsg",
+              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123276&idx=1&sn=5c290146eca4308f2b2868af518317bf&chksm=bc1f185b4071e336886bc2b44e1c600b3a3efcabf7ddca26b01acf21edc11953bb30fe7dd9dc&xtrack=1",
+              "story": "http://localhost:3000/story/274f42eb-d1d6-4cf0-b430-fe2aaffd9051"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "爱范儿",
+              "APPSO"
+            ],
+            "latestAt": "2026-12-24T04:00:46.000Z"
+          },
+          {
+            "rank": 6,
             "id": "g7cxfsvezphorsrqd7xntkiqn",
             "storyPublicId": "8b619f22-50c5-4af8-97af-c6f8a5a0ae4b",
             "title": "Friend 吊坠改做 AI 智能体，月费最高 999 美元",
@@ -144,7 +166,7 @@
             "latestAt": "2026-12-23T19:41:22.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "qc07cnyx0uklhn9htdb7qlrm0",
             "storyPublicId": "cddc49c7-4492-498c-864e-fe8b432d9707",
             "title": "上汽大众联合浪潮信息部署ADAS测试用例生成Agent",
@@ -167,7 +189,7 @@
             "latestAt": "2026-12-24T03:37:57.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "ohapa65m4eqtgcco146g6auwf",
             "storyPublicId": "db2ff2f2-2596-43a6-89e2-f84af6e5f74b",
             "title": "METR 评估揭示 Anthropic 智能体监控盲区与内部协作现状",
@@ -189,7 +211,7 @@
             "latestAt": "2026-12-23T23:14:09.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "d7l8sjku75jg64wl2dfwir842",
             "storyPublicId": "b14a07ea-ab11-478e-8a3b-ac1688ccec5f",
             "title": "OpenAI 宣布 2027 年 1 月 15 日终止 Intel Mac 官方支持",
@@ -211,7 +233,7 @@
             "latestAt": "2026-12-23T22:51:15.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "hptxkdz8x12twdyhnqla87aur",
             "storyPublicId": "740a8ce4-2250-4941-bf4b-aa16749621dc",
             "title": "智谱GLM-5.4发布、上架词元所并开源，ZCode发免费额度",
@@ -231,31 +253,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-24T00:24:52.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "goo9i08kwa3e9odmwwb6sdyh3",
-            "storyPublicId": "a549257c-9713-4446-8e49-a034a7d45c3d",
-            "title": "Windows 11画图记事本AI功能设登录付费门槛",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/goo9i08kwa3e9odmwwb6sdyh3",
-              "original": "https://www.ithome.com/1/046/197.htm",
-              "story": "http://localhost:3000/story/a549257c-9713-4446-8e49-a034a7d45c3d"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "蓝点网",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-24T01:00:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-24T04:00:21.514Z"
+        "syncedAt": "2026-12-24T04:15:20.871Z"
       }
     },
     "selected": {
@@ -313,14 +313,14 @@
     }
   },
   "retained": [
-    "data/v/03ddf38c/hot.json",
+    "data/v/516c20b9/hot.json",
     "data/v/c137dd41/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/27cb58c1/freeModels.json",
+    "data/v/03ddf38c/hot.json",
     "data/v/3885eeea/selected.json",
     "data/v/ea4b2e18/hot.json",
     "data/v/45fe5f7a/selected.json",
-    "data/v/0f37ef8a/hot.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
     "data/v/6f0714ba/freeModels.json",
