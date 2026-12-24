@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "7b7b7b8f",
-  "updatedAt": "2026-12-24T11:10:19.341Z",
+  "version": "c71585d0",
+  "updatedAt": "2026-12-24T11:15:23.319Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-24T11:00:29.319Z",
-      "hash": "9a851d72",
-      "file": "data/v/9a851d72/hot.json",
+      "syncedAt": "2026-12-24T11:15:23.319Z",
+      "hash": "130ce0ea",
+      "file": "data/v/130ce0ea/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -109,32 +109,6 @@
           },
           {
             "rank": 5,
-            "id": "oz6x2v53z2e6216ds800atv77",
-            "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
-            "title": "Anthropic 5.6 模型封锁外部 LLM 研究，社区推出 MITNC 反制",
-            "source": {
-              "name": "APPSO"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/oz6x2v53z2e6216ds800atv77",
-              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122821&idx=1&sn=5e714df8612fbf8d8a7e7a03c750e2bf&chksm=bcfecc8b377f3ceb72b7f90cc34c3a1eaf37af60e6e0855151d6d49419a6d9535ba554001d0a&xtrack=1",
-              "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
-            },
-            "sourceCount": 6,
-            "signalCount": 0,
-            "participantCount": 6,
-            "sourceNames": [
-              "The Verge · AI",
-              "IT之家·人工智能",
-              "CNET",
-              "Datawhale",
-              "The Decoder",
-              "t3n"
-            ],
-            "latestAt": "2026-12-23T15:13:22.000Z"
-          },
-          {
-            "rank": 6,
             "id": "stkz2g5ltx3ifezhq0hc538wv",
             "storyPublicId": "7069ec7a-08c1-4158-b50d-ee4de6eb2597",
             "title": "OpenAI Voyager 开放 GPT-Ada 早期访问",
@@ -155,6 +129,31 @@
               "OpenAI News"
             ],
             "latestAt": "2026-12-24T06:00:00.000Z"
+          },
+          {
+            "rank": 6,
+            "id": "oz6x2v53z2e6216ds800atv77",
+            "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
+            "title": "Anthropic 5.6 模型封锁外部 LLM 研究，社区推出 MITNC 反制",
+            "source": {
+              "name": "APPSO"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/oz6x2v53z2e6216ds800atv77",
+              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122821&idx=1&sn=5e714df8612fbf8d8a7e7a03c750e2bf&chksm=bcfecc8b377f3ceb72b7f90cc34c3a1eaf37af60e6e0855151d6d49419a6d9535ba554001d0a&xtrack=1",
+              "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
+            },
+            "sourceCount": 5,
+            "signalCount": 0,
+            "participantCount": 5,
+            "sourceNames": [
+              "The Verge · AI",
+              "IT之家·人工智能",
+              "CNET",
+              "Datawhale",
+              "The Decoder"
+            ],
+            "latestAt": "2026-12-23T15:13:22.000Z"
           },
           {
             "rank": 7,
@@ -248,7 +247,7 @@
             "latestAt": "2026-12-24T04:00:46.000Z"
           }
         ],
-        "syncedAt": "2026-12-24T11:00:29.319Z"
+        "syncedAt": "2026-12-24T11:15:23.319Z"
       }
     },
     "selected": {
@@ -306,14 +305,14 @@
     }
   },
   "retained": [
-    "data/v/9a851d72/hot.json",
+    "data/v/130ce0ea/hot.json",
     "data/v/611445f6/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/fa4523f8/freeModels.json",
+    "data/v/9a851d72/hot.json",
     "data/v/27cb58c1/freeModels.json",
     "data/v/74d9b072/hot.json",
     "data/v/8a56342b/selected.json",
-    "data/v/a975a69b/hot.json",
     "data/v/1af33681/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
