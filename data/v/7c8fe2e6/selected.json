@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 91,
+  "count": 89,
   "items": [
+    {
+      "id": "xr1emjeapmpz8djibh4vgayia",
+      "title": "自变量机器人开源XR-Harness，DeepSeek仿真成绩反超GPT-6 Astra",
+      "originalTitle": "国产具身Harness出手，DeepSeek仿真成绩反超GPT-6 Astra",
+      "summary": "自变量机器人开源面向具身智能的通用智能体框架XR-Harness，搭载该框架后DeepSeek V4.1 Flash在RoboDojo仿真评测中五维综合得分达33.4分，超过采用官方Agent的GPT-6 Astra。",
+      "source": {
+        "name": "机器之心"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/xr1emjeapmpz8djibh4vgayia",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082804&idx=1&sn=1a11157eea28d30cf662b897c058899b&chksm=8566cb8557d97f414fd9a0efb9a763f740a5dba5080a55631aeca01cf259d276fc811ffd63fd&xtrack=1"
+      },
+      "publishedAt": "2026-12-24T08:00:30.000Z",
+      "discoveredAt": "2026-12-24T08:05:04.000Z",
+      "category": "ai-products",
+      "score": 88,
+      "selected": true,
+      "reason": "自变量机器人开源XR-Harness框架，显著提升了DeepSeek及GPT-6 Astra在具身操作任务上的表现，展示了Harness层对机器人效率与成功率的关键影响。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/xr1emjeapmpz8djibh4vgayia"
+      }
+    },
     {
       "id": "wbcqq3tdl0uutrd0gkkom0lk9",
       "title": "构建生产级 AI Agent：模型与结果之间的 7 层指南",
@@ -211,26 +234,26 @@
       }
     },
     {
-      "id": "hptxkdz8x12twdyhnqla87aur",
-      "title": "智谱开放GLM-5.4权重，社区已产出MXFP4-FP8量化版",
-      "originalTitle": "刚刚，智谱开放GLM-5.4权重，社区量化版光速秒出",
-      "summary": "智谱在Hugging Face开放GLM-5.4模型权重，提供MXFP8和BF16两个版本，支持开发者自行部署、微调和商用。GLM-5.4为7540亿参数，是智谱首个采用Loop Transformer架构的旗舰模型，目前已支持通过SGLang、vLLM、TokenSpeed和Transformers部署。",
+      "id": "och6ewvld4w4v738cvga6anud",
+      "title": "智谱开源GLM-5.4，支持百万上下文及Loop Transformer架构",
+      "originalTitle": "GLM-5.4开源！智谱首款 Loop Transformer 旗舰，支持百万 token 上下文",
+      "summary": "智谱开源多模态模型GLM-5.4，采用Loop Transformer架构，总参数约754B，支持100万token上下文。第三方评测显示Max档在综合能力指数得37分。模型在魔搭提供MXFP8、BF16和FP8权重，可通过vLLM或SGLang部署。",
       "source": {
-        "name": "量子位"
+        "name": "魔搭ModelScope社区"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/hptxkdz8x12twdyhnqla87aur",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972907&idx=1&sn=21e5bd97eb4afc1c2fbd46e74bdf738f&chksm=e9e9d01988c2234fc5ad5070d5c8b4478360ebd738d6879afcd3143f63b5c4d0476fe78cc8c4&xtrack=1"
+        "laojiao-hot": "http://localhost:3000/items/och6ewvld4w4v738cvga6anud",
+        "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517181&idx=1&sn=cf4211af3ffc178b689dc5264f14d918&chksm=c51e9e4d5cd2d6a5e6871fbe8b6ea0ce0ee0e5345e63b25dac87720ef40e7553349a2c0c1dd8&xtrack=1"
       },
-      "publishedAt": "2026-12-24T00:24:52.000Z",
-      "discoveredAt": "2026-12-24T00:33:07.000Z",
+      "publishedAt": "2026-12-24T07:25:27.000Z",
+      "discoveredAt": "2026-12-24T07:29:59.000Z",
       "category": "ai-models",
-      "score": 76,
+      "score": 82,
       "selected": true,
-      "reason": "原文交代了GLM-5.4权重开放的版本与部署框架，并给出Loop Transformer的循环层设计与社区量化实测数据。",
+      "reason": "智谱开源GLM-5.4并公开Loop Transformer架构细节，为本地部署提供三种权重和推理参数配置。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/hptxkdz8x12twdyhnqla87aur"
+        "url": "http://localhost:3000/items/och6ewvld4w4v738cvga6anud"
       }
     },
     {
@@ -1959,52 +1982,6 @@
       }
     },
     {
-      "id": "entl4474vc8alsnbtdxpvbtey",
-      "title": "OpenAI 公布 896 页 BSD 猜想证明",
-      "originalTitle": "「大睡理论」火到数学界！OpenAI 896页攻克BSD猜想",
-      "summary": "OpenAI 发布 896 页 BSD 秩猜想证明，包含 4 篇数论文稿及 2.36 万个 Lean 验证文件，MIT 数学家验证通过。",
-      "source": {
-        "name": "量子位"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/entl4474vc8alsnbtdxpvbtey",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971634&idx=2&sn=c79cf084d4cbe8a65120ddb5d23d00e2&chksm=e97e2fe7d79b30b0d6068b3a3d90b4fcc4ace45f170dcf832e1159fe3a4ee6c2c357bf40f0ac&xtrack=1"
-      },
-      "publishedAt": "2026-12-21T07:32:25.000Z",
-      "discoveredAt": "2026-12-21T07:39:00.000Z",
-      "category": "ai-models",
-      "score": 96,
-      "selected": true,
-      "reason": "OpenAI 公布 BSD 猜想证明细节，展示 AI 在高等数论中的实际进展。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/entl4474vc8alsnbtdxpvbtey"
-      }
-    },
-    {
-      "id": "kdu4mjbd89e2s9jf4bqikljq9",
-      "title": "地平线技术生态大会发布 HoloWorld 具身智能技术栈及黎曼 BPU 架构",
-      "originalTitle": "「你需要爱因斯坦给你倒咖啡吗？」地平线押注端侧具身智能",
-      "summary": "地平线在技术生态大会上发布面向机器人的 HoloWorld 技术栈，涵盖视觉基座模型 LoFT、全身运控基座 HoloMotion-2、通用操作模型 HoloBrain-0.5、世界模型 HWM-0 及智能体框架 HoloAgent-1。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/kdu4mjbd89e2s9jf4bqikljq9",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081942&idx=1&sn=2660d781be942e92459808cb396a41ac&chksm=851978f5ae969674019cb46da67d2853cbe8f4f160ffe2de6fc62728af86dc2477fac4566c92&xtrack=1"
-      },
-      "publishedAt": "2026-12-21T07:27:15.000Z",
-      "discoveredAt": "2026-12-21T07:32:01.000Z",
-      "category": "ai-products",
-      "score": 79,
-      "selected": true,
-      "reason": "原文完整展示了地平线 HoloWorld 技术栈的架构细节及真机演示数据，为评估端侧具身智能的实际落地能力提供了直接参考。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/kdu4mjbd89e2s9jf4bqikljq9"
-      }
-    },
-    {
       "id": "ua4ccbe4zgy6yw8qhb0064w9x",
       "title": "美团全新小美 Personal Agent 上线，打通二十余项生活业务并推出独立 AI 钱包",
       "originalTitle": "美团出手了！彻底入局Personal Agent，App危！",
@@ -2072,30 +2049,7 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/kmid278esnzhq5p16sh8z3ad4"
       }
-    },
-    {
-      "id": "vbxmvzxiieulh82gpxwnuy6gv",
-      "title": "MCP 与 Function Calling 协作机制及多语言接口实现指南",
-      "originalTitle": "MCP 与 Function Calling",
-      "summary": "本文以查询模拟天气为例，解释了 MCP 协议如何统一应用与外部工具的通信，以及 Agent 如何结合 Function Calling 协调模型执行调用。文章详细演示了 OpenAI Chat Completions、OpenAI Responses 和 Anthropic Messages 三种 API 中工具定义的格式差异及结果回填方式。",
-      "source": {
-        "name": "掘金 AI 分类"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/vbxmvzxiieulh82gpxwnuy6gv",
-        "original": "https://juejin.cn/post/7720065857040891945"
-      },
-      "publishedAt": "2026-12-17T07:25:27.000Z",
-      "discoveredAt": "2026-12-21T11:00:02.148Z",
-      "category": "tip",
-      "score": 80,
-      "selected": true,
-      "reason": "通过模拟天气场景拆解 MCP 与 Function Calling 的协作流程，对比 OpenAI 与 Anthropic 接口差异，提供可直接运行的 Python 和 Java 测试代码。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/vbxmvzxiieulh82gpxwnuy6gv"
-      }
     }
   ],
-  "syncedAt": "2026-12-24T07:00:27.371Z"
+  "syncedAt": "2026-12-24T08:15:14.292Z"
 }
