@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 94,
+  "count": 92,
   "items": [
+    {
+      "id": "b0toge7qyldctih09koap9lyq",
+      "title": "格灵深瞳与LMMs-Lab联合开源LLaVA-OneVision-2.5实现高密度视频感知与流式交互",
+      "originalTitle": "GPT-6.3看得更省，Skydive反应更快，这个开源模型两件事一起做了",
+      "summary": "格灵深瞳灵感实验室与LMMs-Lab联合开源LLaVA-OneVision-2.5，包含4B和9B两个版本。该模型通过读取视频码流变化信息，在30帧视觉信息下仅消耗2帧的token成本；同时采用双工流式方案，使模型在生成回答的同时能持续处理新画面。",
+      "source": {
+        "name": "机器之心"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/b0toge7qyldctih09koap9lyq",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082663&idx=2&sn=979d22c1de2feb88094872e8dd9e227e&chksm=856f6747e368602262679f8013e9921bac1c5b0bf4d81f6dccf6df455377fba9a4057b709d1c&xtrack=1"
+      },
+      "publishedAt": "2026-12-24T03:54:18.000Z",
+      "discoveredAt": "2026-12-24T04:01:41.000Z",
+      "category": "ai-models",
+      "score": 78,
+      "selected": true,
+      "reason": "开源模型用极低的视觉token成本同时解决了视频密集感知与实时交互响应。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/b0toge7qyldctih09koap9lyq"
+      }
+    },
     {
       "id": "wmcywlrnp1vhw1ztic88jevq9",
       "title": "OpenAI 升级 ChatGPT 与 Codex 声音生成能力，支持高保真立体声并向全体付费用户开放",
@@ -2028,75 +2051,6 @@
       }
     },
     {
-      "id": "btkv60c0pqd3o64ds4pxljw7r",
-      "title": "开发者抵制 Anthropic 封锁科研并屏蔽其 IP，英伟达回应质疑限制科研合理性",
-      "originalTitle": "这回轮到Anthropic被封了！开发者直接「拔网线」，英伟达也下场了",
-      "summary": "开发者发起名为 Robotic 的工具屏蔽 Anthropic IP，该工具在 GitHub 发布后迅速登上 Hacker News 热榜第一，原始仓库随后被移除。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/btkv60c0pqd3o64ds4pxljw7r",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081869&idx=1&sn=7375ef32a47228f62de4af469091b323&chksm=859129b8694a1641570f3fd3df999580439a1fb217c26865ed770150a341e77beaa3aa7c2a23&xtrack=1"
-      },
-      "publishedAt": "2026-12-21T04:04:45.000Z",
-      "discoveredAt": "2026-12-21T04:09:05.000Z",
-      "category": "industry",
-      "score": 80,
-      "selected": true,
-      "reason": "开发者抵制运动从许可证扩展至 IP 屏蔽，叠加英伟达强调科研开放，凸显 AI 巨头收紧权限引发的生态冲突。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/btkv60c0pqd3o64ds4pxljw7r"
-      }
-    },
-    {
-      "id": "cuyi2g5nnfvaeul0yniblkbd9",
-      "title": "CowAgent 构建开放式 Personal Agent 实践：架构设计与工程取舍",
-      "originalTitle": "如何构建一个开放式的 Personal Agent",
-      "summary": "文章以开源项目 CowAgent 为例，分享构建开放式 Personal Agent 的实践，围绕数据自有、能力开放、行动可控三个方向展开。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/cuyi2g5nnfvaeul0yniblkbd9",
-        "original": "https://www.cnblogs.com/zhayujie/p/24033501/open-personal-agent"
-      },
-      "publishedAt": "2026-12-21T02:53:00.000Z",
-      "discoveredAt": "2026-12-21T03:46:01.407Z",
-      "category": "tip",
-      "score": 87,
-      "selected": true,
-      "reason": "原文展示了开放式 Personal Agent 的架构设计与工程实现，涵盖数据自有、能力开放与行动可控三大核心机制及其安全护栏。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/cuyi2g5nnfvaeul0yniblkbd9"
-      }
-    },
-    {
-      "id": "b2ppjnuppx7a8xf79bmiy1iak",
-      "title": "硅谷爆发「反 Claude」运动，Anthropic 限制外部预训练研究惹众怒",
-      "originalTitle": "硅谷一夜爆发「反 Claude」运动，Anthropic 大型双标惹众怒",
-      "summary": "硅谷爆发反 Claude 运动，起因是 Anthropic 宣布从下一代 Claude Opus 开始拦截所有涉及大语言模型预训练的研究请求。文章指出 Anthropic 自曝在发布 Claude Fable 5.2 时已暗中限制大模型研发能力，引发 Hugging Face、英伟达及马斯克等各方批评。",
-      "source": {
-        "name": "APPSO"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/b2ppjnuppx7a8xf79bmiy1iak",
-        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122601&idx=1&sn=9f3b4e560fce2df7fa8eebc72f47ffef&chksm=bcca5be6e75cc38cb130842eacec3273c77e6feeff0ca6c8baffc2f41bc49bf6ac8544565c69&xtrack=1"
-      },
-      "publishedAt": "2026-12-21T03:14:57.000Z",
-      "discoveredAt": "2026-12-21T03:22:09.000Z",
-      "category": "industry",
-      "score": 80,
-      "selected": true,
-      "reason": "文章梳理了 Anthropic 限制外部预训练引发的信任危机，提供了从技术措施到开源反击的多层分析。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/b2ppjnuppx7a8xf79bmiy1iak"
-      }
-    },
-    {
       "id": "apoej6mhdfoc05dynqvbsyhzc",
       "title": "OpenAI 叫停内部实验模型 EIM1：Agent 两天发 1.5 万条消息，监控识别提权却未送审",
       "originalTitle": "OpenAI 叫停 EIM1：两天发了 1.5 万条消息，监控看见提权却没叫人",
@@ -2166,5 +2120,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-24T02:30:06.840Z"
+  "syncedAt": "2026-12-24T04:15:08.640Z"
 }
