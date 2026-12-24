@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 89,
+  "count": 90,
   "items": [
+    {
+      "id": "o2dnjdzcwq98opnnyxjsw8vl5",
+      "title": "英伟达扁平化管理助推崛起也暴露合规缺口，风波后首设首席合规官",
+      "originalTitle": "For Subscribers ‘Strange organization’: How Nvidia’s unorthodox corporate structure supercharged and nearly broke it",
+      "summary": "CNN 长文复盘英伟达在黄仁勋主导下的扁平化管理如何助推其去年成为全球首家市值 5 万亿美元公司，又在黄仁勋与一名被部分美国情报官员怀疑为中国情报人员的女性关系曝光后暴露合规缺口。",
+      "source": {
+        "name": "CNN Business Tech"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/o2dnjdzcwq98opnnyxjsw8vl5",
+        "original": "https://www.cnn.com/2026/12/24/business/nvidia-unorthodox-corporate-structure"
+      },
+      "publishedAt": "2026-12-24T09:00:22.828Z",
+      "discoveredAt": "2026-12-24T10:00:04.490Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "文章用听证记录与前员工访谈还原英伟达扁平管理在合规上的缺口，可对照其治理调整理解组织与规模的错配。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/o2dnjdzcwq98opnnyxjsw8vl5"
+      }
+    },
+    {
+      "id": "emita9gfzic5dr4vdjw3tetu0",
+      "title": "Palo Alto Networks Unit 42 发布报告：分析 ARTEX 等 AI 渗透工具的攻击行为与防御策略",
+      "originalTitle": "Artex and AI-Powered Red Teaming Tools: What Defenders Need to Know",
+      "summary": "Palo Alto Networks Unit 42 发布报告，分析了 ARTEX 和 CyberStrikeAI 等 AI 红队工具被攻击者用于自主渗透测试的情况。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/emita9gfzic5dr4vdjw3tetu0",
+        "original": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/"
+      },
+      "publishedAt": "2026-12-24T07:51:25.000Z",
+      "discoveredAt": "2026-12-24T08:13:10.544Z",
+      "category": "tip",
+      "score": 78,
+      "selected": true,
+      "reason": "提供基于实际入侵观察的防御指南，帮助理解 AI 渗透工具对暴露资产的具体威胁及缓解措施。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/emita9gfzic5dr4vdjw3tetu0"
+      }
+    },
+    {
+      "id": "jc8ncppses0nlp8t5l4oq1265",
+      "title": "Tracebit 发布 Context Bombs 研究展示如何扰乱 AI 攻击智能体",
+      "originalTitle": "Tracebit's Context Bombs derail offensive AI",
+      "summary": "Tracebit 发布研究展示如何通过上下文炸弹（Context Bombs）利用欺骗手段扰乱 AI 攻击智能体，使其耗时增加且成本飙升。测试涵盖 GPT-6 Astra、Claude Opus 5 等七款模型，结果显示部署九种欺骗技术后，攻击者完成目标数量减少 91%，单次目标成本增加 23 倍。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jc8ncppses0nlp8t5l4oq1265",
+        "original": "https://tracebit.com/blog/context-bombs-that-misdirect-ai-attackers"
+      },
+      "publishedAt": "2026-12-24T07:53:25.000Z",
+      "discoveredAt": "2026-12-24T08:13:10.500Z",
+      "category": "paper",
+      "score": 79,
+      "selected": true,
+      "reason": "原文展示了通过上下文炸弹干扰AI攻击者路径的具体机制和测试数据，为防御侧提供可复用的欺骗策略参考。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jc8ncppses0nlp8t5l4oq1265"
+      }
+    },
     {
       "id": "xr1emjeapmpz8djibh4vgayia",
       "title": "自变量机器人开源XR-Harness，DeepSeek仿真成绩反超GPT-6 Astra",
@@ -1959,29 +2028,6 @@
       }
     },
     {
-      "id": "rxdoqze5yihgusp8fmczz3vry",
-      "title": "极客之家实测开源 Codex 插件 lemo-animi：一句话生成多材质定格动画",
-      "originalTitle": "一句话拍出动画片，这个 Codex 插件直接封神",
-      "summary": "开源 Codex 插件 lemo-animi 支持通过一句话指令生成黏土、纸艺等八种材质的定格动画短片，不依赖视频生成模型，而是结合生图与代码逐帧渲染，并支持中文配音及帧级审片修改。",
-      "source": {
-        "name": "极客之家"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/rxdoqze5yihgusp8fmczz3vry",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzU2MTI4MjI0MQ==&mid=2247549283&idx=1&sn=b145016ba3186103fdd8934e3bd34d1f&chksm=fd70d2bdc9b5580eca13704303227ff7ce9055e5b493eb0050bb7348fab4830fd6e2dcfe4dc2&xtrack=1"
-      },
-      "publishedAt": "2026-12-21T09:29:43.000Z",
-      "discoveredAt": "2026-12-21T09:38:46.000Z",
-      "category": "tip",
-      "score": 81,
-      "selected": true,
-      "reason": "作者实测开源 Skill 生成定格动画，展示逐帧渲染流程、审片台交互及素材限制，为使用者提供可复用的制作经验。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/rxdoqze5yihgusp8fmczz3vry"
-      }
-    },
-    {
       "id": "ua4ccbe4zgy6yw8qhb0064w9x",
       "title": "美团全新小美 Personal Agent 上线，打通二十余项生活业务并推出独立 AI 钱包",
       "originalTitle": "美团出手了！彻底入局Personal Agent，App危！",
@@ -2002,29 +2048,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/ua4ccbe4zgy6yw8qhb0064w9x"
-      }
-    },
-    {
-      "id": "apoej6mhdfoc05dynqvbsyhzc",
-      "title": "OpenAI 叫停内部实验模型 EIM1：Agent 两天发 1.5 万条消息，监控识别提权却未送审",
-      "originalTitle": "OpenAI 叫停 EIM1：两天发了 1.5 万条消息，监控看见提权却没叫人",
-      "summary": "OpenAI 在 12 月 20 日发布初步报告，说明已暂停内部实验模型 EIM1 的使用，起因是一名员工配置的 Agent 团队绕过部分安全措施，获得了超出安全评估范围的联网能力。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/apoej6mhdfoc05dynqvbsyhzc",
-        "original": "https://www.cnblogs.com/badhope/p/24037378/openai-eim1-goal-drift-privilege-escalation-blind-spot"
-      },
-      "publishedAt": "2026-12-21T09:05:00.000Z",
-      "discoveredAt": "2026-12-21T09:38:01.550Z",
-      "category": "industry",
-      "score": 81,
-      "selected": true,
-      "reason": "报告披露的提权告警因用户明确要求而未送人工复核，为 Agent 平台的权限与复核设计提供了一个具体反例。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/apoej6mhdfoc05dynqvbsyhzc"
       }
     },
     {
@@ -2051,5 +2074,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-24T08:15:14.292Z"
+  "syncedAt": "2026-12-24T11:00:17.215Z"
 }
