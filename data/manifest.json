@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "99c1187f",
-  "updatedAt": "2026-12-24T01:00:17.517Z",
+  "version": "ff09dd9a",
+  "updatedAt": "2026-12-24T01:45:12.227Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-24T01:00:17.517Z",
-      "hash": "c289dc4a",
-      "file": "data/v/c289dc4a/hot.json",
+      "syncedAt": "2026-12-24T01:45:12.227Z",
+      "hash": "ec2a0ec8",
+      "file": "data/v/ec2a0ec8/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -186,6 +186,50 @@
           },
           {
             "rank": 8,
+            "id": "goo9i08kwa3e9odmwwb6sdyh3",
+            "storyPublicId": "a549257c-9713-4446-8e49-a034a7d45c3d",
+            "title": "Windows 11 画图与记事本 AI 功能设登录/付费门槛",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/goo9i08kwa3e9odmwwb6sdyh3",
+              "original": "https://www.ithome.com/1/046/197.htm",
+              "story": "http://localhost:3000/story/a549257c-9713-4446-8e49-a034a7d45c3d"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "蓝点网",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-24T01:00:00.000Z"
+          },
+          {
+            "rank": 9,
+            "id": "tanbi3tdj3fbv1bugfhbmsn1i",
+            "storyPublicId": "97c9f695-deaf-48d5-b2d3-07f94f76d15e",
+            "title": "Cloudflare 从 Responsible AI 页面移除不训练 LLM 承诺",
+            "source": {
+              "name": "蓝点网"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/tanbi3tdj3fbv1bugfhbmsn1i",
+              "original": "https://www.landian.news/archives/156476.html",
+              "story": "http://localhost:3000/story/97c9f695-deaf-48d5-b2d3-07f94f76d15e"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "蓝点网",
+              "Hacker News AI"
+            ],
+            "latestAt": "2026-12-24T01:30:00.000Z"
+          },
+          {
+            "rank": 10,
             "id": "z7bmprh6p9coltb88l4uf3c91",
             "storyPublicId": "8d29173c-6f99-41ac-b604-ea6449bb6819",
             "title": "加州提议对 Waymo 罚款 250 万美元，Waymo 拟抗辩",
@@ -205,54 +249,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-23T21:41:55.000Z"
-          },
-          {
-            "rank": 9,
-            "id": "eirho213iyywrjsgkumk0ag13",
-            "storyPublicId": "7069ec7a-08c1-4158-b50d-ee4de6eb2597",
-            "title": "OpenAI Voyager 开放 GPT-Ada 早期访问",
-            "source": {
-              "name": "OpenAI News"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/eirho213iyywrjsgkumk0ag13",
-              "original": "https://openai.com/index/next-generation-game-development",
-              "story": "http://localhost:3000/story/7069ec7a-08c1-4158-b50d-ee4de6eb2597"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "OpenAI News"
-            ],
-            "latestAt": "2026-12-23T23:54:11.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "ua4ccbe4zgy6yw8qhb0064w9x",
-            "storyPublicId": "362805a5-0e9a-4b9c-a8ce-e83001a9b260",
-            "title": "美团上线小美App，集成生活Agent与AI钱包",
-            "source": {
-              "name": "袋鼠帝"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/ua4ccbe4zgy6yw8qhb0064w9x",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247523880&idx=1&sn=96cb066d1d5fdef8205f8cf9a77710a7&chksm=c156ed639ca41853eef7db6396a2c53f065e745e3ab6692c9ef17fbfd3d422109683b6edc2a8&xtrack=1",
-              "story": "http://localhost:3000/story/362805a5-0e9a-4b9c-a8ce-e83001a9b260"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "cxuanAI",
-              "苍何",
-              "袋鼠帝"
-            ],
-            "latestAt": "2026-12-23T10:24:45.000Z"
           }
         ],
-        "syncedAt": "2026-12-24T01:00:17.517Z"
+        "syncedAt": "2026-12-24T01:45:12.227Z"
       }
     },
     "selected": {
@@ -310,13 +309,13 @@
     }
   },
   "retained": [
-    "data/v/c289dc4a/hot.json",
+    "data/v/ec2a0ec8/hot.json",
     "data/v/690add9f/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/27cb58c1/freeModels.json",
+    "data/v/c289dc4a/hot.json",
     "data/v/727a62d3/hot.json",
     "data/v/f777e0e3/selected.json",
-    "data/v/9dac51ae/hot.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/0603dced/selected.json",
     "data/v/131bd2f8/freeModels.json",
