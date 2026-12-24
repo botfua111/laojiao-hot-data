@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "31a5e44c",
-  "updatedAt": "2026-12-24T09:45:26.008Z",
+  "version": "c287c855",
+  "updatedAt": "2026-12-24T10:10:16.296Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-24T09:45:26.008Z",
-      "hash": "c50d2480",
-      "file": "data/v/c50d2480/hot.json",
+      "syncedAt": "2026-12-24T10:10:16.296Z",
+      "hash": "a975a69b",
+      "file": "data/v/a975a69b/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -40,34 +40,6 @@
           },
           {
             "rank": 2,
-            "id": "gssurktl0ddbsojvzwwcmsw01",
-            "storyPublicId": "25ba5d4c-ede6-42b9-8171-37bd6298e7bc",
-            "title": "月之暗面发布首款Flash模型Kimi K3.2 Flash",
-            "source": {
-              "name": "月之暗面 Kimi"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/gssurktl0ddbsojvzwwcmsw01",
-              "original": "https://mp.weixin.qq.com/s/y3ARlOFyQjcdhjWur7eg4g",
-              "story": "http://localhost:3000/story/25ba5d4c-ede6-42b9-8171-37bd6298e7bc"
-            },
-            "sourceCount": 8,
-            "signalCount": 0,
-            "participantCount": 8,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "腾讯WorkBuddy",
-              "AI科技风向标",
-              "The Decoder",
-              "豆包工作",
-              "爱范儿",
-              "APPSO",
-              "Qoder"
-            ],
-            "latestAt": "2026-12-23T15:15:34.000Z"
-          },
-          {
-            "rank": 3,
             "id": "lme67v2cvz6int76ong9ejyfu",
             "storyPublicId": "a5aa49cc-ae7c-4fce-becf-f38e4a7cb1f8",
             "title": "Immortal Protocols推出$99 Violet",
@@ -90,7 +62,7 @@
             "latestAt": "2026-12-24T07:49:27.000Z"
           },
           {
-            "rank": 4,
+            "rank": 3,
             "id": "och6ewvld4w4v738cvga6anud",
             "storyPublicId": "740a8ce4-2250-4941-bf4b-aa16749621dc",
             "title": "智谱GLM-5.4发布、上架词元所并开源，ZCode发免费额度",
@@ -113,7 +85,7 @@
             "latestAt": "2026-12-24T07:25:27.000Z"
           },
           {
-            "rank": 5,
+            "rank": 4,
             "id": "oz6x2v53z2e6216ds800atv77",
             "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
             "title": "Anthropic 5.6 模型封锁外部 LLM 研究，社区推出 MITNC 反制",
@@ -139,7 +111,7 @@
             "latestAt": "2026-12-23T15:13:22.000Z"
           },
           {
-            "rank": 6,
+            "rank": 5,
             "id": "stkz2g5ltx3ifezhq0hc538wv",
             "storyPublicId": "7069ec7a-08c1-4158-b50d-ee4de6eb2597",
             "title": "OpenAI Voyager 开放 GPT-Ada 早期访问",
@@ -160,6 +132,31 @@
               "OpenAI News"
             ],
             "latestAt": "2026-12-24T06:00:00.000Z"
+          },
+          {
+            "rank": 6,
+            "id": "gssurktl0ddbsojvzwwcmsw01",
+            "storyPublicId": "25ba5d4c-ede6-42b9-8171-37bd6298e7bc",
+            "title": "月之暗面发布首款Flash模型Kimi K3.2 Flash",
+            "source": {
+              "name": "月之暗面 Kimi"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/gssurktl0ddbsojvzwwcmsw01",
+              "original": "https://mp.weixin.qq.com/s/y3ARlOFyQjcdhjWur7eg4g",
+              "story": "http://localhost:3000/story/25ba5d4c-ede6-42b9-8171-37bd6298e7bc"
+            },
+            "sourceCount": 5,
+            "signalCount": 0,
+            "participantCount": 5,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "腾讯WorkBuddy",
+              "AI科技风向标",
+              "The Decoder",
+              "豆包工作"
+            ],
+            "latestAt": "2026-12-23T15:15:34.000Z"
           },
           {
             "rank": 7,
@@ -250,7 +247,7 @@
             "latestAt": "2026-12-24T06:26:56.000Z"
           }
         ],
-        "syncedAt": "2026-12-24T09:45:26.008Z"
+        "syncedAt": "2026-12-24T10:10:16.296Z"
       }
     },
     "selected": {
@@ -308,13 +305,13 @@
     }
   },
   "retained": [
-    "data/v/c50d2480/hot.json",
+    "data/v/a975a69b/hot.json",
     "data/v/8a56342b/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/27cb58c1/freeModels.json",
+    "data/v/c50d2480/hot.json",
     "data/v/97d2dc80/hot.json",
     "data/v/1af33681/selected.json",
-    "data/v/c6741619/hot.json",
     "data/v/7c8fe2e6/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
