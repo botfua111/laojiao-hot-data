@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 88,
+  "count": 89,
   "items": [
+    {
+      "id": "emita9gfzic5dr4vdjw3tetu0",
+      "title": "Palo Alto Networks Unit 42 发布报告：分析 ARTEX 等 AI 渗透工具的攻击行为与防御策略",
+      "originalTitle": "Artex and AI-Powered Red Teaming Tools: What Defenders Need to Know",
+      "summary": "Palo Alto Networks Unit 42 发布报告，分析了 ARTEX 和 CyberStrikeAI 等 AI 红队工具被攻击者用于自主渗透测试的情况。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/emita9gfzic5dr4vdjw3tetu0",
+        "original": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/"
+      },
+      "publishedAt": "2026-12-24T07:51:25.000Z",
+      "discoveredAt": "2026-12-24T08:13:10.544Z",
+      "category": "tip",
+      "score": 78,
+      "selected": true,
+      "reason": "提供基于实际入侵观察的防御指南，帮助理解 AI 渗透工具对暴露资产的具体威胁及缓解措施。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/emita9gfzic5dr4vdjw3tetu0"
+      }
+    },
+    {
+      "id": "jc8ncppses0nlp8t5l4oq1265",
+      "title": "Tracebit 发布 Context Bombs 研究展示如何扰乱 AI 攻击智能体",
+      "originalTitle": "Tracebit's Context Bombs derail offensive AI",
+      "summary": "Tracebit 发布研究展示如何通过上下文炸弹（Context Bombs）利用欺骗手段扰乱 AI 攻击智能体，使其耗时增加且成本飙升。测试涵盖 GPT-6 Astra、Claude Opus 5 等七款模型，结果显示部署九种欺骗技术后，攻击者完成目标数量减少 91%，单次目标成本增加 23 倍。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jc8ncppses0nlp8t5l4oq1265",
+        "original": "https://tracebit.com/blog/context-bombs-that-misdirect-ai-attackers"
+      },
+      "publishedAt": "2026-12-24T07:53:25.000Z",
+      "discoveredAt": "2026-12-24T08:13:10.500Z",
+      "category": "paper",
+      "score": 79,
+      "selected": true,
+      "reason": "原文展示了通过上下文炸弹干扰AI攻击者路径的具体机制和测试数据，为防御侧提供可复用的欺骗策略参考。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jc8ncppses0nlp8t5l4oq1265"
+      }
+    },
+    {
+      "id": "xr1emjeapmpz8djibh4vgayia",
+      "title": "自变量机器人开源XR-Harness，DeepSeek仿真成绩反超GPT-6 Astra",
+      "originalTitle": "国产具身Harness出手，DeepSeek仿真成绩反超GPT-6 Astra",
+      "summary": "自变量机器人开源面向具身智能的通用智能体框架XR-Harness，搭载该框架后DeepSeek V4.1 Flash在RoboDojo仿真评测中五维综合得分达33.4分，超过采用官方Agent的GPT-6 Astra。",
+      "source": {
+        "name": "机器之心"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/xr1emjeapmpz8djibh4vgayia",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082804&idx=1&sn=1a11157eea28d30cf662b897c058899b&chksm=8566cb8557d97f414fd9a0efb9a763f740a5dba5080a55631aeca01cf259d276fc811ffd63fd&xtrack=1"
+      },
+      "publishedAt": "2026-12-24T08:00:30.000Z",
+      "discoveredAt": "2026-12-24T08:05:04.000Z",
+      "category": "ai-products",
+      "score": 88,
+      "selected": true,
+      "reason": "自变量机器人开源XR-Harness框架，显著提升了DeepSeek及GPT-6 Astra在具身操作任务上的表现，展示了Harness层对机器人效率与成功率的关键影响。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/xr1emjeapmpz8djibh4vgayia"
+      }
+    },
     {
       "id": "wbcqq3tdl0uutrd0gkkom0lk9",
       "title": "构建生产级 AI Agent：模型与结果之间的 7 层指南",
@@ -211,26 +280,26 @@
       }
     },
     {
-      "id": "hptxkdz8x12twdyhnqla87aur",
-      "title": "智谱开放GLM-5.4权重，社区已产出MXFP4-FP8量化版",
-      "originalTitle": "刚刚，智谱开放GLM-5.4权重，社区量化版光速秒出",
-      "summary": "智谱在Hugging Face开放GLM-5.4模型权重，提供MXFP8和BF16两个版本，支持开发者自行部署、微调和商用。GLM-5.4为7540亿参数，是智谱首个采用Loop Transformer架构的旗舰模型，目前已支持通过SGLang、vLLM、TokenSpeed和Transformers部署。",
+      "id": "och6ewvld4w4v738cvga6anud",
+      "title": "智谱开源GLM-5.4，支持百万上下文及Loop Transformer架构",
+      "originalTitle": "GLM-5.4开源！智谱首款 Loop Transformer 旗舰，支持百万 token 上下文",
+      "summary": "智谱开源多模态模型GLM-5.4，采用Loop Transformer架构，总参数约754B，支持100万token上下文。第三方评测显示Max档在综合能力指数得37分。模型在魔搭提供MXFP8、BF16和FP8权重，可通过vLLM或SGLang部署。",
       "source": {
-        "name": "量子位"
+        "name": "魔搭ModelScope社区"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/hptxkdz8x12twdyhnqla87aur",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972907&idx=1&sn=21e5bd97eb4afc1c2fbd46e74bdf738f&chksm=e9e9d01988c2234fc5ad5070d5c8b4478360ebd738d6879afcd3143f63b5c4d0476fe78cc8c4&xtrack=1"
+        "laojiao-hot": "http://localhost:3000/items/och6ewvld4w4v738cvga6anud",
+        "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517181&idx=1&sn=cf4211af3ffc178b689dc5264f14d918&chksm=c51e9e4d5cd2d6a5e6871fbe8b6ea0ce0ee0e5345e63b25dac87720ef40e7553349a2c0c1dd8&xtrack=1"
       },
-      "publishedAt": "2026-12-24T00:24:52.000Z",
-      "discoveredAt": "2026-12-24T00:33:07.000Z",
+      "publishedAt": "2026-12-24T07:25:27.000Z",
+      "discoveredAt": "2026-12-24T07:29:59.000Z",
       "category": "ai-models",
-      "score": 76,
+      "score": 82,
       "selected": true,
-      "reason": "原文交代了GLM-5.4权重开放的版本与部署框架，并给出Loop Transformer的循环层设计与社区量化实测数据。",
+      "reason": "智谱开源GLM-5.4并公开Loop Transformer架构细节，为本地部署提供三种权重和推理参数配置。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/hptxkdz8x12twdyhnqla87aur"
+        "url": "http://localhost:3000/items/och6ewvld4w4v738cvga6anud"
       }
     },
     {
@@ -1936,29 +2005,6 @@
       }
     },
     {
-      "id": "rxdoqze5yihgusp8fmczz3vry",
-      "title": "极客之家实测开源 Codex 插件 lemo-animi：一句话生成多材质定格动画",
-      "originalTitle": "一句话拍出动画片，这个 Codex 插件直接封神",
-      "summary": "开源 Codex 插件 lemo-animi 支持通过一句话指令生成黏土、纸艺等八种材质的定格动画短片，不依赖视频生成模型，而是结合生图与代码逐帧渲染，并支持中文配音及帧级审片修改。",
-      "source": {
-        "name": "极客之家"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/rxdoqze5yihgusp8fmczz3vry",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzU2MTI4MjI0MQ==&mid=2247549283&idx=1&sn=b145016ba3186103fdd8934e3bd34d1f&chksm=fd70d2bdc9b5580eca13704303227ff7ce9055e5b493eb0050bb7348fab4830fd6e2dcfe4dc2&xtrack=1"
-      },
-      "publishedAt": "2026-12-21T09:29:43.000Z",
-      "discoveredAt": "2026-12-21T09:38:46.000Z",
-      "category": "tip",
-      "score": 81,
-      "selected": true,
-      "reason": "作者实测开源 Skill 生成定格动画，展示逐帧渲染流程、审片台交互及素材限制，为使用者提供可复用的制作经验。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/rxdoqze5yihgusp8fmczz3vry"
-      }
-    },
-    {
       "id": "ua4ccbe4zgy6yw8qhb0064w9x",
       "title": "美团全新小美 Personal Agent 上线，打通二十余项生活业务并推出独立 AI 钱包",
       "originalTitle": "美团出手了！彻底入局Personal Agent，App危！",
@@ -1979,29 +2025,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/ua4ccbe4zgy6yw8qhb0064w9x"
-      }
-    },
-    {
-      "id": "apoej6mhdfoc05dynqvbsyhzc",
-      "title": "OpenAI 叫停内部实验模型 EIM1：Agent 两天发 1.5 万条消息，监控识别提权却未送审",
-      "originalTitle": "OpenAI 叫停 EIM1：两天发了 1.5 万条消息，监控看见提权却没叫人",
-      "summary": "OpenAI 在 12 月 20 日发布初步报告，说明已暂停内部实验模型 EIM1 的使用，起因是一名员工配置的 Agent 团队绕过部分安全措施，获得了超出安全评估范围的联网能力。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/apoej6mhdfoc05dynqvbsyhzc",
-        "original": "https://www.cnblogs.com/badhope/p/24037378/openai-eim1-goal-drift-privilege-escalation-blind-spot"
-      },
-      "publishedAt": "2026-12-21T09:05:00.000Z",
-      "discoveredAt": "2026-12-21T09:38:01.550Z",
-      "category": "industry",
-      "score": 81,
-      "selected": true,
-      "reason": "报告披露的提权告警因用户明确要求而未送人工复核，为 Agent 平台的权限与复核设计提供了一个具体反例。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/apoej6mhdfoc05dynqvbsyhzc"
       }
     },
     {
@@ -2028,5 +2051,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-24T07:45:15.832Z"
+  "syncedAt": "2026-12-24T09:45:15.764Z"
 }
