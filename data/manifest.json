@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "db129641",
-  "updatedAt": "2026-12-24T20:45:28.908Z",
+  "version": "f98567c5",
+  "updatedAt": "2026-12-24T20:45:40.787Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-24T13:30:31.423Z",
-      "hash": "6f406d20",
-      "file": "data/v/6f406d20/hot.json",
+      "syncedAt": "2026-12-24T20:45:40.787Z",
+      "hash": "0609245a",
+      "file": "data/v/0609245a/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -221,30 +221,28 @@
           },
           {
             "rank": 10,
-            "id": "oz6x2v53z2e6216ds800atv77",
-            "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
-            "title": "Anthropic 5.6 模型封锁外部 LLM 研究，社区推出 MITNC 反制",
+            "id": "yhwbk7jcvx5bkr70x3lotspsg",
+            "storyPublicId": "274f42eb-d1d6-4cf0-b430-fe2aaffd9051",
+            "title": "物原科技发布通用物理基础模型 TensorAxiom",
             "source": {
               "name": "APPSO"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/oz6x2v53z2e6216ds800atv77",
-              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122821&idx=1&sn=5e714df8612fbf8d8a7e7a03c750e2bf&chksm=bcfecc8b377f3ceb72b7f90cc34c3a1eaf37af60e6e0855151d6d49419a6d9535ba554001d0a&xtrack=1",
-              "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
+              "laojiao-hot": "http://localhost:3000/items/yhwbk7jcvx5bkr70x3lotspsg",
+              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123276&idx=1&sn=5c290146eca4308f2b2868af518317bf&chksm=bc1f185b4071e336886bc2b44e1c600b3a3efcabf7ddca26b01acf21edc11953bb30fe7dd9dc&xtrack=1",
+              "story": "http://localhost:3000/story/274f42eb-d1d6-4cf0-b430-fe2aaffd9051"
             },
-            "sourceCount": 4,
+            "sourceCount": 2,
             "signalCount": 0,
-            "participantCount": 4,
+            "participantCount": 2,
             "sourceNames": [
-              "The Verge · AI",
-              "IT之家·人工智能",
-              "CNET",
-              "Datawhale"
+              "爱范儿",
+              "APPSO"
             ],
-            "latestAt": "2026-12-23T15:13:22.000Z"
+            "latestAt": "2026-12-24T04:00:46.000Z"
           }
         ],
-        "syncedAt": "2026-12-24T13:30:31.423Z"
+        "syncedAt": "2026-12-24T20:45:40.787Z"
       }
     },
     "selected": {
@@ -302,14 +300,14 @@
     }
   },
   "retained": [
-    "data/v/6f406d20/hot.json",
+    "data/v/0609245a/hot.json",
     "data/v/3c993678/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/fa4523f8/freeModels.json",
+    "data/v/6f406d20/hot.json",
     "data/v/7f1f2ba8/selected.json",
     "data/v/93653d59/hot.json",
     "data/v/1c2a46ad/selected.json",
-    "data/v/d8206e3e/hot.json",
     "data/v/27cb58c1/freeModels.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
