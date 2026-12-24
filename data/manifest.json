@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "3d3256f0",
-  "updatedAt": "2026-12-24T09:45:15.764Z",
+  "version": "31a5e44c",
+  "updatedAt": "2026-12-24T09:45:26.008Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-24T09:30:21.803Z",
-      "hash": "97d2dc80",
-      "file": "data/v/97d2dc80/hot.json",
+      "syncedAt": "2026-12-24T09:45:26.008Z",
+      "hash": "c50d2480",
+      "file": "data/v/c50d2480/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -163,31 +163,6 @@
           },
           {
             "rank": 7,
-            "id": "mk6hl0fkpfu7c8mfy42x9sf1o",
-            "storyPublicId": "27e44e63-11da-4b27-8f1e-99a4c1fa9331",
-            "title": "Claude Code作者称软件奇点已至：Anthropic内部代码近100%由AI生成",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/mk6hl0fkpfu7c8mfy42x9sf1o",
-              "original": "https://www.ithome.com/1/045/889.htm",
-              "story": "http://localhost:3000/story/27e44e63-11da-4b27-8f1e-99a4c1fa9331"
-            },
-            "sourceCount": 5,
-            "signalCount": 0,
-            "participantCount": 5,
-            "sourceNames": [
-              "新智元",
-              "Simon Willison",
-              "量子位",
-              "IT之家·人工智能",
-              "The Decoder"
-            ],
-            "latestAt": "2026-12-23T11:52:05.000Z"
-          },
-          {
-            "rank": 8,
             "id": "wmcywlrnp1vhw1ztic88jevq9",
             "storyPublicId": "4935d0c3-b326-4e7e-a7aa-44e7334589c7",
             "title": "ChatGPT 与 Codex 新增立体声分层音频生成",
@@ -209,7 +184,7 @@
             "latestAt": "2026-12-24T08:50:06.000Z"
           },
           {
-            "rank": 9,
+            "rank": 8,
             "id": "finlemqwoyd0g7jt3r8gy77o2",
             "storyPublicId": "0e2e714d-b706-49ce-9a40-640baf83fab5",
             "title": "腾讯混元开源 Hy4.1 flash 模型，API 上线并限免",
@@ -231,7 +206,7 @@
             "latestAt": "2026-12-24T04:37:14.000Z"
           },
           {
-            "rank": 10,
+            "rank": 9,
             "id": "yhwbk7jcvx5bkr70x3lotspsg",
             "storyPublicId": "274f42eb-d1d6-4cf0-b430-fe2aaffd9051",
             "title": "物原科技发布通用物理基础模型 TensorAxiom",
@@ -251,9 +226,31 @@
               "APPSO"
             ],
             "latestAt": "2026-12-24T04:00:46.000Z"
+          },
+          {
+            "rank": 10,
+            "id": "x6l6uofh6s47a50sdrt9dfl49",
+            "storyPublicId": "b27ce802-0465-4a87-823d-e98935628538",
+            "title": "元宝搜索开放 Agent 接入：架构与计费",
+            "source": {
+              "name": "苍何"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/x6l6uofh6s47a50sdrt9dfl49",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA==&mid=2247501689&idx=1&sn=1da0b282a85c6870fd7126603e6cc4df&chksm=fcddf3978a31254a3b175d1afa00188b37a8c923a1a6fc835d422dc876bd3b74e5896bf6148d&xtrack=1",
+              "story": "http://localhost:3000/story/b27ce802-0465-4a87-823d-e98935628538"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "阮一峰的网络日志",
+              "苍何"
+            ],
+            "latestAt": "2026-12-24T06:26:56.000Z"
           }
         ],
-        "syncedAt": "2026-12-24T09:30:21.803Z"
+        "syncedAt": "2026-12-24T09:45:26.008Z"
       }
     },
     "selected": {
@@ -311,14 +308,14 @@
     }
   },
   "retained": [
-    "data/v/97d2dc80/hot.json",
+    "data/v/c50d2480/hot.json",
     "data/v/8a56342b/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/27cb58c1/freeModels.json",
+    "data/v/97d2dc80/hot.json",
     "data/v/1af33681/selected.json",
     "data/v/c6741619/hot.json",
     "data/v/7c8fe2e6/selected.json",
-    "data/v/ed645219/hot.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
     "data/v/6f0714ba/freeModels.json",
