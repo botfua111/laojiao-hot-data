@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "5f9d1891",
-  "updatedAt": "2026-12-24T05:15:09.802Z",
+  "version": "07144d40",
+  "updatedAt": "2026-12-24T05:15:21.801Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-24T05:00:16.273Z",
-      "hash": "f5299bc4",
-      "file": "data/v/f5299bc4/hot.json",
+      "syncedAt": "2026-12-24T05:15:21.801Z",
+      "hash": "14eacb3c",
+      "file": "data/v/14eacb3c/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -211,6 +211,28 @@
           },
           {
             "rank": 9,
+            "id": "sr3jr8z801ym2ucjh28522xk2",
+            "storyPublicId": "a5d1a70c-7a75-48d5-b7d7-c470a2fdc0bd",
+            "title": "特斯拉交付首辆私人版 Cybercab",
+            "source": {
+              "name": "车东西"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/sr3jr8z801ym2ucjh28522xk2",
+              "original": "https://chedongxi.com/p/382066.html",
+              "story": "http://localhost:3000/story/a5d1a70c-7a75-48d5-b7d7-c470a2fdc0bd"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "车东西",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-24T03:06:41.000Z"
+          },
+          {
+            "rank": 10,
             "id": "qc07cnyx0uklhn9htdb7qlrm0",
             "storyPublicId": "cddc49c7-4492-498c-864e-fe8b432d9707",
             "title": "上汽大众联合浪潮信息部署ADAS测试用例生成Agent",
@@ -231,31 +253,9 @@
               "车东西"
             ],
             "latestAt": "2026-12-24T03:37:57.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "nhnrp7sc8ek0gpl3wk34bpmn2",
-            "storyPublicId": "bb8428d5-9482-4402-871b-5b486c9b3b59",
-            "title": "Palo Alto Networks 以 5.5 亿美元收购 Terra Security 应对 AI 威胁",
-            "source": {
-              "name": "Hacker News AI"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/nhnrp7sc8ek0gpl3wk34bpmn2",
-              "original": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
-              "story": "http://localhost:3000/story/bb8428d5-9482-4402-871b-5b486c9b3b59"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "Hacker News AI",
-              "TechCrunch · AI"
-            ],
-            "latestAt": "2026-12-24T04:08:19.000Z"
           }
         ],
-        "syncedAt": "2026-12-24T05:00:16.273Z"
+        "syncedAt": "2026-12-24T05:15:21.801Z"
       }
     },
     "selected": {
@@ -313,13 +313,13 @@
     }
   },
   "retained": [
-    "data/v/f5299bc4/hot.json",
+    "data/v/14eacb3c/hot.json",
     "data/v/12998d7e/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/27cb58c1/freeModels.json",
+    "data/v/f5299bc4/hot.json",
     "data/v/94636899/selected.json",
     "data/v/d0c0c899/hot.json",
-    "data/v/cab391bf/hot.json",
     "data/v/c137dd41/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
