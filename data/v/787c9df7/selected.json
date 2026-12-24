@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 65,
+  "count": 62,
   "items": [
     {
       "id": "c4ol11vy31nsxv7py9otaeixk",
@@ -1361,75 +1361,6 @@
       }
     },
     {
-      "id": "le97ssa11ey9nmteka691jprb",
-      "title": "Nvidia 丑闻后美国国会通过三项芯片出口管制法案并送交总统",
-      "originalTitle": "Nvidia scandal propels Congress to crack down on chip exports",
-      "summary": "美国众议院以331比0通过 AI OVERWATCH Act、MATCH Act 和 Chip Security Act 三项芯片出口管制法案，并送交总统特朗普签署。法案将加强国会对芯片出口的监督、收紧芯片制造设备限制，并要求先进芯片在出口前具备位置核查机制。这批法案在 Nvidia 安全丑闻后加速推进，Nvidia 上月已表示将要求美国境外的 neocloud 客户使用追踪工具。",
-      "source": {
-        "name": "The Verge · AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/le97ssa11ey9nmteka691jprb",
-        "original": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
-      },
-      "publishedAt": "2026-12-21T23:05:26.000Z",
-      "discoveredAt": "2026-12-21T23:42:00.718Z",
-      "category": "industry",
-      "score": 82,
-      "selected": true,
-      "reason": "众议院以331比0通过三项芯片出口管制法案，可据此观察美国对AI芯片外流的立法收紧。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/le97ssa11ey9nmteka691jprb"
-      }
-    },
-    {
-      "id": "dpkzapifss4vcdtdsdullodbu",
-      "title": "SpaceX收购Cursor后更名Grok Build并剥离VS Code底座",
-      "originalTitle": "Cursor彻底没了！马斯克买下4个月除名，前员工反手吞掉老东家",
-      "summary": "SpaceX收购的Cursor本月正式更名为Grok Build，并完成了底层架构从VS Code的剥离。新架构支持多Agent并行运行，Agent对话切换速度提升10倍，界面渲染速度提升3倍。",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/dpkzapifss4vcdtdsdullodbu",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750794&idx=3&sn=0dd8655ab2d4b833f066aa5bb4a8e3d6&chksm=f05fdd042211bced62b27606163ae6ffd1df552e0fc081ed89775b5b78e5fb2f92bbb0d6040c&xtrack=1"
-      },
-      "publishedAt": "2026-12-21T22:57:54.000Z",
-      "discoveredAt": "2026-12-21T23:10:32.000Z",
-      "category": "industry",
-      "score": 94,
-      "selected": true,
-      "reason": "Cursor更名并剥离VS Code底座，转向多Agent并行架构，展示了编码工具从独立应用向算力密集形态转变的路径。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/dpkzapifss4vcdtdsdullodbu"
-      }
-    },
-    {
-      "id": "oz6x2v53z2e6216ds800atv77",
-      "title": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，并推出 Claude 3D Builds 作品形式",
-      "originalTitle": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
-      "summary": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，两款模型在编程、分析和设计上大幅升级，API 定价维持不变，并推出 Claude 3D Builds 作品形式。",
-      "source": {
-        "name": "APPSO"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/oz6x2v53z2e6216ds800atv77",
-        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122821&idx=1&sn=5e714df8612fbf8d8a7e7a03c750e2bf&chksm=bcfecc8b377f3ceb72b7f90cc34c3a1eaf37af60e6e0855151d6d49419a6d9535ba554001d0a&xtrack=1"
-      },
-      "publishedAt": "2026-12-21T23:24:03.000Z",
-      "discoveredAt": "2026-12-21T23:27:14.000Z",
-      "category": "ai-models",
-      "score": 94,
-      "selected": true,
-      "reason": "文章将 Opus 5.6 的能力提升与成本变化并列，读者可据此评估其在现有开发流中的位置。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/oz6x2v53z2e6216ds800atv77"
-      }
-    },
-    {
       "id": "o856uk1dz18dtua3au7tgdp95",
       "title": "Liquid AI 发布 LFM3-DFlash2 草稿模型，边缘设备推测解码提速 3.4-4.5 倍",
       "originalTitle": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -1499,5 +1430,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-24T22:45:30.669Z"
+  "syncedAt": "2026-12-24T23:45:31.648Z"
 }
