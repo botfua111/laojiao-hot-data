@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "6ce60486",
-  "updatedAt": "2026-12-24T04:45:24.550Z",
+  "version": "9fefc811",
+  "updatedAt": "2026-12-24T05:00:16.273Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-24T04:45:24.550Z",
-      "hash": "d0c0c899",
-      "file": "data/v/d0c0c899/hot.json",
+      "syncedAt": "2026-12-24T05:00:16.273Z",
+      "hash": "f5299bc4",
+      "file": "data/v/f5299bc4/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -122,9 +122,31 @@
           },
           {
             "rank": 5,
+            "id": "tq96bbjgzcz3k1ozovjb9esdl",
+            "storyPublicId": "195fcffd-b159-41f7-9700-99c64c4d60a0",
+            "title": "腾讯混元发布并开源 Hy4.1 flash 模型",
+            "source": {
+              "name": "腾讯混元"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/tq96bbjgzcz3k1ozovjb9esdl",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499447&idx=1&sn=f80569c8d661463a04f36a4466bd6d95&chksm=c1a6971a4b3a4d716924d85a80a76859d8d64c9a71b803b31e43680f732a6e116c6978cebfaf&xtrack=1",
+              "story": "http://localhost:3000/story/195fcffd-b159-41f7-9700-99c64c4d60a0"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "腾讯混元"
+            ],
+            "latestAt": "2026-12-24T04:49:39.000Z"
+          },
+          {
+            "rank": 6,
             "id": "finlemqwoyd0g7jt3r8gy77o2",
             "storyPublicId": "0e2e714d-b706-49ce-9a40-640baf83fab5",
-            "title": "腾讯混元开放 Hy4.1 flash 轻量模型公测申请",
+            "title": "腾讯混元开源 Hy4.1 flash 模型，API 上线并限免",
             "source": {
               "name": "腾讯混元"
             },
@@ -143,7 +165,7 @@
             "latestAt": "2026-12-24T04:37:14.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "yhwbk7jcvx5bkr70x3lotspsg",
             "storyPublicId": "274f42eb-d1d6-4cf0-b430-fe2aaffd9051",
             "title": "物原科技发布通用物理基础模型 TensorAxiom",
@@ -165,7 +187,7 @@
             "latestAt": "2026-12-24T04:00:46.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "g7cxfsvezphorsrqd7xntkiqn",
             "storyPublicId": "8b619f22-50c5-4af8-97af-c6f8a5a0ae4b",
             "title": "Friend 吊坠改做 AI 智能体，月费最高 999 美元",
@@ -188,7 +210,7 @@
             "latestAt": "2026-12-23T19:41:22.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "qc07cnyx0uklhn9htdb7qlrm0",
             "storyPublicId": "cddc49c7-4492-498c-864e-fe8b432d9707",
             "title": "上汽大众联合浪潮信息部署ADAS测试用例生成Agent",
@@ -211,7 +233,7 @@
             "latestAt": "2026-12-24T03:37:57.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "nhnrp7sc8ek0gpl3wk34bpmn2",
             "storyPublicId": "bb8428d5-9482-4402-871b-5b486c9b3b59",
             "title": "Palo Alto Networks 以 5.5 亿美元收购 Terra Security 应对 AI 威胁",
@@ -231,31 +253,9 @@
               "TechCrunch · AI"
             ],
             "latestAt": "2026-12-24T04:08:19.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "ohapa65m4eqtgcco146g6auwf",
-            "storyPublicId": "db2ff2f2-2596-43a6-89e2-f84af6e5f74b",
-            "title": "METR 评估揭示 Anthropic 智能体监控盲区与内部协作现状",
-            "source": {
-              "name": "新智元"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/ohapa65m4eqtgcco146g6auwf",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751404&idx=1&sn=2ea363367667ec8e1b0201a504e0eb4e&chksm=f087df838c138b806b1f4ae4856645be384c2decd8f31e80193d9b3b88071229ccb2432d82b6&xtrack=1",
-              "story": "http://localhost:3000/story/db2ff2f2-2596-43a6-89e2-f84af6e5f74b"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "新智元"
-            ],
-            "latestAt": "2026-12-23T23:14:09.000Z"
           }
         ],
-        "syncedAt": "2026-12-24T04:45:24.550Z"
+        "syncedAt": "2026-12-24T05:00:16.273Z"
       }
     },
     "selected": {
@@ -313,13 +313,13 @@
     }
   },
   "retained": [
-    "data/v/d0c0c899/hot.json",
+    "data/v/f5299bc4/hot.json",
     "data/v/94636899/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/27cb58c1/freeModels.json",
+    "data/v/d0c0c899/hot.json",
     "data/v/cab391bf/hot.json",
     "data/v/c137dd41/selected.json",
-    "data/v/516c20b9/hot.json",
     "data/v/3885eeea/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
