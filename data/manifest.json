@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "b77569d0",
-  "updatedAt": "2026-12-24T12:00:30.055Z",
+  "version": "c5cc9e2d",
+  "updatedAt": "2026-12-24T13:15:25.229Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-24T12:00:30.055Z",
-      "hash": "d8206e3e",
-      "file": "data/v/d8206e3e/hot.json",
+      "syncedAt": "2026-12-24T13:15:25.229Z",
+      "hash": "93653d59",
+      "file": "data/v/93653d59/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -155,6 +155,28 @@
           },
           {
             "rank": 7,
+            "id": "ydnml5t0rmfef3swjhdzbam42",
+            "storyPublicId": "98b90ae7-03db-4f85-8d90-120cad8c7f3e",
+            "title": "介绍 MemoraX W1 长期记忆写入模型技术报告",
+            "source": {
+              "name": "cxuanAI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ydnml5t0rmfef3swjhdzbam42",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI0ODk2NDIyMQ==&mid=2247511263&idx=1&sn=14658de1848f47c1917802ee99b6dde2&chksm=e85724aaba68f45e23b58858adf073b912f394a171b54805b58ece067c25c05b019a5003db65&xtrack=1",
+              "story": "http://localhost:3000/story/98b90ae7-03db-4f85-8d90-120cad8c7f3e"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "Hacker News AI",
+              "cxuanAI"
+            ],
+            "latestAt": "2026-12-24T12:48:52.000Z"
+          },
+          {
+            "rank": 8,
             "id": "yf0p8gs4uzxwiws4x0e1v41pe",
             "storyPublicId": "68607a78-d5bb-4b32-bd1b-f91c3b29a335",
             "title": "Claude Code 支持项目间互发消息",
@@ -176,7 +198,7 @@
             "latestAt": "2026-12-24T11:16:07.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "wmcywlrnp1vhw1ztic88jevq9",
             "storyPublicId": "4935d0c3-b326-4e7e-a7aa-44e7334589c7",
             "title": "ChatGPT 与 Codex 新增立体声分层音频生成",
@@ -198,7 +220,7 @@
             "latestAt": "2026-12-24T08:50:06.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "oz6x2v53z2e6216ds800atv77",
             "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
             "title": "Anthropic 5.6 模型封锁外部 LLM 研究，社区推出 MITNC 反制",
@@ -220,31 +242,9 @@
               "Datawhale"
             ],
             "latestAt": "2026-12-23T15:13:22.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "yhwbk7jcvx5bkr70x3lotspsg",
-            "storyPublicId": "274f42eb-d1d6-4cf0-b430-fe2aaffd9051",
-            "title": "物原科技发布通用物理基础模型 TensorAxiom",
-            "source": {
-              "name": "APPSO"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/yhwbk7jcvx5bkr70x3lotspsg",
-              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123276&idx=1&sn=5c290146eca4308f2b2868af518317bf&chksm=bc1f185b4071e336886bc2b44e1c600b3a3efcabf7ddca26b01acf21edc11953bb30fe7dd9dc&xtrack=1",
-              "story": "http://localhost:3000/story/274f42eb-d1d6-4cf0-b430-fe2aaffd9051"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "爱范儿",
-              "APPSO"
-            ],
-            "latestAt": "2026-12-24T04:00:46.000Z"
           }
         ],
-        "syncedAt": "2026-12-24T12:00:30.055Z"
+        "syncedAt": "2026-12-24T13:15:25.229Z"
       }
     },
     "selected": {
@@ -302,13 +302,13 @@
     }
   },
   "retained": [
-    "data/v/d8206e3e/hot.json",
+    "data/v/93653d59/hot.json",
     "data/v/1c2a46ad/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/fa4523f8/freeModels.json",
+    "data/v/d8206e3e/hot.json",
     "data/v/f7003fd0/hot.json",
     "data/v/611445f6/selected.json",
-    "data/v/94aa3ad3/hot.json",
     "data/v/27cb58c1/freeModels.json",
     "data/v/8a56342b/selected.json",
     "data/v/973ddbb7/catalog.json",
