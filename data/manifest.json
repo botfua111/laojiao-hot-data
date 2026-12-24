@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "0701ed2e",
-  "updatedAt": "2026-12-24T02:00:18.430Z",
+  "version": "6fb203d3",
+  "updatedAt": "2026-12-24T02:15:12.670Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-24T02:00:18.430Z",
-      "hash": "31cbb41c",
-      "file": "data/v/31cbb41c/hot.json",
+      "syncedAt": "2026-12-24T02:15:12.670Z",
+      "hash": "0f37ef8a",
+      "file": "data/v/0f37ef8a/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,9 +27,9 @@
               "original": "https://mp.weixin.qq.com/s/y3ARlOFyQjcdhjWur7eg4g",
               "story": "http://localhost:3000/story/25ba5d4c-ede6-42b9-8171-37bd6298e7bc"
             },
-            "sourceCount": 11,
+            "sourceCount": 10,
             "signalCount": 0,
-            "participantCount": 11,
+            "participantCount": 10,
             "sourceNames": [
               "IT之家·人工智能",
               "腾讯WorkBuddy",
@@ -97,6 +97,31 @@
           },
           {
             "rank": 4,
+            "id": "jd7xtj2mddfjxncwuyd84k4kh",
+            "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
+            "title": "Meta 推出 Muse Network 与共享空间",
+            "source": {
+              "name": "9to5Mac"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/jd7xtj2mddfjxncwuyd84k4kh",
+              "original": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
+              "story": "http://localhost:3000/story/273cbdb1-f412-4a84-a6bb-8c089484b1ad"
+            },
+            "sourceCount": 5,
+            "signalCount": 0,
+            "participantCount": 5,
+            "sourceNames": [
+              "APPSO",
+              "TechCrunch · AI",
+              "The Verge · AI",
+              "蓝点网",
+              "t3n"
+            ],
+            "latestAt": "2026-12-24T01:59:00.000Z"
+          },
+          {
+            "rank": 5,
             "id": "g7cxfsvezphorsrqd7xntkiqn",
             "storyPublicId": "8b619f22-50c5-4af8-97af-c6f8a5a0ae4b",
             "title": "Friend 吊坠改做 AI 智能体，月费最高 999 美元",
@@ -119,7 +144,7 @@
             "latestAt": "2026-12-23T19:41:22.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "id": "ohapa65m4eqtgcco146g6auwf",
             "storyPublicId": "db2ff2f2-2596-43a6-89e2-f84af6e5f74b",
             "title": "METR 评估揭示 Anthropic 智能体监控盲区与内部协作现状",
@@ -141,7 +166,7 @@
             "latestAt": "2026-12-23T23:14:09.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "d7l8sjku75jg64wl2dfwir842",
             "storyPublicId": "b14a07ea-ab11-478e-8a3b-ac1688ccec5f",
             "title": "OpenAI 宣布 2027 年 1 月 15 日终止 Intel Mac 官方支持",
@@ -163,7 +188,7 @@
             "latestAt": "2026-12-23T22:51:15.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "hptxkdz8x12twdyhnqla87aur",
             "storyPublicId": "740a8ce4-2250-4941-bf4b-aa16749621dc",
             "title": "智谱GLM-5.4发布、上架词元所并开源，ZCode发免费额度",
@@ -185,7 +210,7 @@
             "latestAt": "2026-12-24T00:24:52.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "goo9i08kwa3e9odmwwb6sdyh3",
             "storyPublicId": "a549257c-9713-4446-8e49-a034a7d45c3d",
             "title": "Windows 11画图记事本AI功能设登录付费门槛",
@@ -207,7 +232,7 @@
             "latestAt": "2026-12-24T01:00:00.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "tanbi3tdj3fbv1bugfhbmsn1i",
             "storyPublicId": "97c9f695-deaf-48d5-b2d3-07f94f76d15e",
             "title": "Cloudflare 移除不训练 LLM 承诺",
@@ -227,31 +252,9 @@
               "Hacker News AI"
             ],
             "latestAt": "2026-12-24T01:30:00.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "z7bmprh6p9coltb88l4uf3c91",
-            "storyPublicId": "8d29173c-6f99-41ac-b604-ea6449bb6819",
-            "title": "加州提议对 Waymo 罚款 250 万美元，Waymo 拟抗辩",
-            "source": {
-              "name": "CNET"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/z7bmprh6p9coltb88l4uf3c91",
-              "original": "https://www.cnet.com/roadshow/automobiles/california-proposed-waymo-fine-transporting-minors-in-robotaxi/",
-              "story": "http://localhost:3000/story/8d29173c-6f99-41ac-b604-ea6449bb6819"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "CNET",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-23T21:41:55.000Z"
           }
         ],
-        "syncedAt": "2026-12-24T02:00:18.430Z"
+        "syncedAt": "2026-12-24T02:15:12.670Z"
       }
     },
     "selected": {
@@ -309,13 +312,13 @@
     }
   },
   "retained": [
-    "data/v/31cbb41c/hot.json",
+    "data/v/0f37ef8a/hot.json",
     "data/v/350c849d/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/27cb58c1/freeModels.json",
+    "data/v/31cbb41c/hot.json",
     "data/v/ec2a0ec8/hot.json",
     "data/v/690add9f/selected.json",
-    "data/v/c289dc4a/hot.json",
     "data/v/f777e0e3/selected.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
