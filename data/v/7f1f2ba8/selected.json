@@ -4,6 +4,29 @@
   "count": 89,
   "items": [
     {
+      "id": "o2dnjdzcwq98opnnyxjsw8vl5",
+      "title": "英伟达扁平化管理助推崛起也暴露合规缺口，风波后首设首席合规官",
+      "originalTitle": "For Subscribers ‘Strange organization’: How Nvidia’s unorthodox corporate structure supercharged and nearly broke it",
+      "summary": "CNN 长文复盘英伟达在黄仁勋主导下的扁平化管理如何助推其去年成为全球首家市值 5 万亿美元公司，又在黄仁勋与一名被部分美国情报官员怀疑为中国情报人员的女性关系曝光后暴露合规缺口。",
+      "source": {
+        "name": "CNN Business Tech"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/o2dnjdzcwq98opnnyxjsw8vl5",
+        "original": "https://www.cnn.com/2026/12/24/business/nvidia-unorthodox-corporate-structure"
+      },
+      "publishedAt": "2026-12-24T09:00:22.828Z",
+      "discoveredAt": "2026-12-24T10:00:04.490Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "文章用听证记录与前员工访谈还原英伟达扁平管理在合规上的缺口，可对照其治理调整理解组织与规模的错配。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/o2dnjdzcwq98opnnyxjsw8vl5"
+      }
+    },
+    {
       "id": "emita9gfzic5dr4vdjw3tetu0",
       "title": "Palo Alto Networks Unit 42 发布报告：分析 ARTEX 等 AI 渗透工具的攻击行为与防御策略",
       "originalTitle": "Artex and AI-Powered Red Teaming Tools: What Defenders Need to Know",
@@ -93,6 +116,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/wbcqq3tdl0uutrd0gkkom0lk9"
+      }
+    },
+    {
+      "id": "vf0leun27954k4tuh6k53php0",
+      "title": "腾讯开源混元 Hy4.1 flash，API 价格不变并提升办公与前端编程能力",
+      "originalTitle": "刚刚，腾讯开源Hy4.1 flash！更快更强",
+      "summary": "腾讯开源混元 Hy4.1 flash，这是距 11 月 16 日 Hy4 flash 发布 38 天后的升级版，API 价格维持每百万 token 输入 0.5 元、输出 2 元不变。",
+      "source": {
+        "name": "机器之心"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/vf0leun27954k4tuh6k53php0",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082691&idx=1&sn=5178eef210e0402b3307c381f19b1483&chksm=84e18bbdb39602ab7cba5471bcfbdee543795c4d66e722743fafc489351c62ac63131e622551&is_red_dot=1&req_id=1798112234369263"
+      },
+      "publishedAt": "2026-12-24T05:08:44.000Z",
+      "discoveredAt": "2026-12-24T11:43:06.000Z",
+      "category": "ai-models",
+      "score": 77,
+      "selected": true,
+      "reason": "原文给出了价格、提速幅度与 OSWorld 2.1 成功率等具体数字，可据此判断这次升级对高频调用场景的成本影响。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/vf0leun27954k4tuh6k53php0"
       }
     },
     {
@@ -1959,52 +2005,6 @@
       }
     },
     {
-      "id": "qmf3p5u5xhu3n63to426ysw3n",
-      "title": "OpenAI Skydive 演示惊艳但实用性与安全性遭质疑",
-      "originalTitle": "OpenAI’s Skydive ‘gives great demo’ on iPhone and Mac, as Steve might have said",
-      "summary": "OpenAI 的 Skydive 将 Mac 和 iPhone 变成智能体，展示了高速自动化能力，但被评价为演示效果极佳而实际不实用且危险。早期用户发现其在后台持续听音会导致 token 消耗过快，甚至耗尽高额订阅额度；此外，该工具在操作期间需要频繁审批权限，且执行速度过快，难以监控和审查，带来了显著的安全隐患。",
-      "source": {
-        "name": "9to5Mac"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/qmf3p5u5xhu3n63to426ysw3n",
-        "original": "https://9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said/"
-      },
-      "publishedAt": "2026-12-21T13:21:59.000Z",
-      "discoveredAt": "2026-12-21T13:29:01.006Z",
-      "category": "opinion",
-      "score": 86,
-      "selected": true,
-      "reason": "文章将 Skydive 定位为演示效果极佳但实际不实用且危险的功能，并列举了高昂订阅费用与 token 消耗风险。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/qmf3p5u5xhu3n63to426ysw3n"
-      }
-    },
-    {
-      "id": "brabcmhr8urnnr1m3fn93h32b",
-      "title": "Gemini 三位技术负责人全部离职，布林借算力分配重掌谷歌 AI",
-      "originalTitle": "一场周六的算力会议后，Gemini 三位技术负责人都走了",
-      "summary": "据英国《金融时报》12 月 17 日报道，Gemini 的三位技术负责人 Jeff Dean、Noam Shazeer 和 Oriol Vinyals 已相继离开谷歌，Shazeer 加入 OpenAI，Dean 与 Vinyals 等人创办 Discovery Loop。",
-      "source": {
-        "name": "雷峰网"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/brabcmhr8urnnr1m3fn93h32b",
-        "original": "https://www.leiphone.com/category/ai/4fBejWZ3l4kpvyZh.html"
-      },
-      "publishedAt": "2026-12-21T09:20:00.000Z",
-      "discoveredAt": "2026-12-21T11:54:18.766Z",
-      "category": "industry",
-      "score": 81,
-      "selected": true,
-      "reason": "以三位 Gemini 技术负责人相继离职为线索，梳理布林重掌谷歌 AI 后算力分配与人事震荡的内部逻辑。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/brabcmhr8urnnr1m3fn93h32b"
-      }
-    },
-    {
       "id": "ua4ccbe4zgy6yw8qhb0064w9x",
       "title": "美团全新小美 Personal Agent 上线，打通二十余项生活业务并推出独立 AI 钱包",
       "originalTitle": "美团出手了！彻底入局Personal Agent，App危！",
@@ -2051,5 +2051,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-24T09:45:15.764Z"
+  "syncedAt": "2026-12-24T13:30:19.452Z"
 }
