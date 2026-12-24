@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "266ec4bb",
-  "updatedAt": "2026-12-24T03:30:07.946Z",
+  "version": "1330d9f2",
+  "updatedAt": "2026-12-24T03:30:19.973Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-24T02:15:12.670Z",
-      "hash": "0f37ef8a",
-      "file": "data/v/0f37ef8a/hot.json",
+      "syncedAt": "2026-12-24T03:30:19.973Z",
+      "hash": "ea4b2e18",
+      "file": "data/v/ea4b2e18/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -55,9 +55,9 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122821&idx=1&sn=5e714df8612fbf8d8a7e7a03c750e2bf&chksm=bcfecc8b377f3ceb72b7f90cc34c3a1eaf37af60e6e0855151d6d49419a6d9535ba554001d0a&xtrack=1",
               "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
             },
-            "sourceCount": 9,
+            "sourceCount": 8,
             "signalCount": 0,
-            "participantCount": 9,
+            "participantCount": 8,
             "sourceNames": [
               "The Verge · AI",
               "IT之家·人工智能",
@@ -254,7 +254,7 @@
             "latestAt": "2026-12-24T01:30:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-24T02:15:12.670Z"
+        "syncedAt": "2026-12-24T03:30:19.973Z"
       }
     },
     "selected": {
@@ -312,14 +312,14 @@
     }
   },
   "retained": [
-    "data/v/0f37ef8a/hot.json",
+    "data/v/ea4b2e18/hot.json",
     "data/v/45fe5f7a/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/27cb58c1/freeModels.json",
+    "data/v/0f37ef8a/hot.json",
     "data/v/f0ee75fe/selected.json",
     "data/v/350c849d/selected.json",
     "data/v/31cbb41c/hot.json",
-    "data/v/ec2a0ec8/hot.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/131bd2f8/freeModels.json",
     "data/v/6f0714ba/freeModels.json",
