@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "29b4701c",
-  "updatedAt": "2026-12-24T06:15:19.000Z",
+  "version": "eecb691e",
+  "updatedAt": "2026-12-24T06:30:13.415Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-24T06:15:19.000Z",
-      "hash": "7ddf35b2",
-      "file": "data/v/7ddf35b2/hot.json",
+      "syncedAt": "2026-12-24T06:30:13.415Z",
+      "hash": "3d894ed0",
+      "file": "data/v/3d894ed0/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -44,6 +44,29 @@
           },
           {
             "rank": 2,
+            "id": "tq96bbjgzcz3k1ozovjb9esdl",
+            "storyPublicId": "195fcffd-b159-41f7-9700-99c64c4d60a0",
+            "title": "腾讯混元发布并开源 Hy4.1 flash 模型",
+            "source": {
+              "name": "腾讯混元"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/tq96bbjgzcz3k1ozovjb9esdl",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499447&idx=1&sn=f80569c8d661463a04f36a4466bd6d95&chksm=c1a6971a4b3a4d716924d85a80a76859d8d64c9a71b803b31e43680f732a6e116c6978cebfaf&xtrack=1",
+              "story": "http://localhost:3000/story/195fcffd-b159-41f7-9700-99c64c4d60a0"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "腾讯WorkBuddy",
+              "IT之家·人工智能",
+              "腾讯混元"
+            ],
+            "latestAt": "2026-12-24T06:18:28.000Z"
+          },
+          {
+            "rank": 3,
             "id": "oz6x2v53z2e6216ds800atv77",
             "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
             "title": "Anthropic 5.6 模型封锁外部 LLM 研究，社区推出 MITNC 反制",
@@ -55,22 +78,21 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122821&idx=1&sn=5e714df8612fbf8d8a7e7a03c750e2bf&chksm=bcfecc8b377f3ceb72b7f90cc34c3a1eaf37af60e6e0855151d6d49419a6d9535ba554001d0a&xtrack=1",
               "story": "http://localhost:3000/story/8d707f2d-7f2c-46fb-a641-33a622a8f8a6"
             },
-            "sourceCount": 7,
+            "sourceCount": 6,
             "signalCount": 0,
-            "participantCount": 7,
+            "participantCount": 6,
             "sourceNames": [
               "The Verge · AI",
               "IT之家·人工智能",
               "CNET",
               "Datawhale",
               "The Decoder",
-              "t3n",
-              "蓝点网"
+              "t3n"
             ],
             "latestAt": "2026-12-23T15:13:22.000Z"
           },
           {
-            "rank": 3,
+            "rank": 4,
             "id": "stkz2g5ltx3ifezhq0hc538wv",
             "storyPublicId": "7069ec7a-08c1-4158-b50d-ee4de6eb2597",
             "title": "OpenAI Voyager 开放 GPT-Ada 早期访问",
@@ -93,7 +115,7 @@
             "latestAt": "2026-12-24T06:00:00.000Z"
           },
           {
-            "rank": 4,
+            "rank": 5,
             "id": "mk6hl0fkpfu7c8mfy42x9sf1o",
             "storyPublicId": "27e44e63-11da-4b27-8f1e-99a4c1fa9331",
             "title": "Claude Code作者称软件奇点已至：Anthropic内部代码近100%由AI生成",
@@ -118,7 +140,7 @@
             "latestAt": "2026-12-23T11:52:05.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "id": "jd7xtj2mddfjxncwuyd84k4kh",
             "storyPublicId": "273cbdb1-f412-4a84-a6bb-8c089484b1ad",
             "title": "Meta 推出 Muse Network 与共享空间",
@@ -141,28 +163,6 @@
               "t3n"
             ],
             "latestAt": "2026-12-24T01:59:00.000Z"
-          },
-          {
-            "rank": 6,
-            "id": "tq96bbjgzcz3k1ozovjb9esdl",
-            "storyPublicId": "195fcffd-b159-41f7-9700-99c64c4d60a0",
-            "title": "腾讯混元发布并开源 Hy4.1 flash 模型",
-            "source": {
-              "name": "腾讯混元"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/tq96bbjgzcz3k1ozovjb9esdl",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499447&idx=1&sn=f80569c8d661463a04f36a4466bd6d95&chksm=c1a6971a4b3a4d716924d85a80a76859d8d64c9a71b803b31e43680f732a6e116c6978cebfaf&xtrack=1",
-              "story": "http://localhost:3000/story/195fcffd-b159-41f7-9700-99c64c4d60a0"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "腾讯混元"
-            ],
-            "latestAt": "2026-12-24T04:49:39.000Z"
           },
           {
             "rank": 7,
@@ -212,7 +212,7 @@
             "rank": 9,
             "id": "b5r8l9jswp8gvwa5jlihfiftx",
             "storyPublicId": "5e5083ad-bc45-435e-a86c-d081c64551fc",
-            "title": "OpenAI CEO奥尔特曼提议设立联邦AI监管机构",
+            "title": "奥尔特曼提议设立联邦AI监管机构",
             "source": {
               "name": "新智元"
             },
@@ -254,7 +254,7 @@
             "latestAt": "2026-12-23T19:41:22.000Z"
           }
         ],
-        "syncedAt": "2026-12-24T06:15:19.000Z"
+        "syncedAt": "2026-12-24T06:30:13.415Z"
       }
     },
     "selected": {
@@ -312,12 +312,12 @@
     }
   },
   "retained": [
-    "data/v/7ddf35b2/hot.json",
+    "data/v/3d894ed0/hot.json",
     "data/v/12998d7e/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/27cb58c1/freeModels.json",
+    "data/v/7ddf35b2/hot.json",
     "data/v/6a93a98a/hot.json",
-    "data/v/14eacb3c/hot.json",
     "data/v/94636899/selected.json",
     "data/v/c137dd41/selected.json",
     "data/v/973ddbb7/catalog.json",
