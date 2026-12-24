@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 91,
+  "count": 88,
   "items": [
     {
       "id": "wbcqq3tdl0uutrd0gkkom0lk9",
@@ -235,9 +235,9 @@
     },
     {
       "id": "pxqk9y8f71ei9xn0l9kgmakhy",
-      "title": "vLLM 为 GLM-5.4 提供 Day-0 支持并给出 GB300 部署配置",
+      "title": "vLLM 发布 GLM-5.4 循环架构模型 Day-0 支持方案",
       "originalTitle": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
-      "summary": "vLLM 宣布为 Z.ai 的 GLM-5.4 提供 Day-0 支持，该模型是 754B 总参数、约 32B 激活的多模态 MoE，支持 1M token 上下文。",
+      "summary": "vLLM 团队发布对 GLM-5.4 的 Day-0 支持，通过槽位调度将 78 层存储层展开为 106 层执行槽，配合双银行稀疏注意力实现高效推理。在 GB300 硬件上，单会话 P90 吞吐达 465 tokens/s，高并发场景下达到 65.6K tokens/s/GPU，且支持 NVIDIA 与 AMD 平台的 MXFP8 量化部署。",
       "source": {
         "name": "vLLM Blog"
       },
@@ -250,7 +250,7 @@
       "category": "ai-products",
       "score": 79,
       "selected": true,
-      "reason": "文章给出 GLM-5.4 在 vLLM 上的启动参数与 GB300 实测吞吐，可据此估算长上下文智能体场景的部署取舍。",
+      "reason": "vLLM 团队给出了 GLM-5.4 在 vLLM 上的 day-0 部署方案与实测数据，读者可直接复用其循环架构优化逻辑与多平台配置指南。",
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/pxqk9y8f71ei9xn0l9kgmakhy"
@@ -1959,52 +1959,6 @@
       }
     },
     {
-      "id": "entl4474vc8alsnbtdxpvbtey",
-      "title": "OpenAI 公布 896 页 BSD 猜想证明",
-      "originalTitle": "「大睡理论」火到数学界！OpenAI 896页攻克BSD猜想",
-      "summary": "OpenAI 发布 896 页 BSD 秩猜想证明，包含 4 篇数论文稿及 2.36 万个 Lean 验证文件，MIT 数学家验证通过。",
-      "source": {
-        "name": "量子位"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/entl4474vc8alsnbtdxpvbtey",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971634&idx=2&sn=c79cf084d4cbe8a65120ddb5d23d00e2&chksm=e97e2fe7d79b30b0d6068b3a3d90b4fcc4ace45f170dcf832e1159fe3a4ee6c2c357bf40f0ac&xtrack=1"
-      },
-      "publishedAt": "2026-12-21T07:32:25.000Z",
-      "discoveredAt": "2026-12-21T07:39:00.000Z",
-      "category": "ai-models",
-      "score": 96,
-      "selected": true,
-      "reason": "OpenAI 公布 BSD 猜想证明细节，展示 AI 在高等数论中的实际进展。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/entl4474vc8alsnbtdxpvbtey"
-      }
-    },
-    {
-      "id": "kdu4mjbd89e2s9jf4bqikljq9",
-      "title": "地平线技术生态大会发布 HoloWorld 具身智能技术栈及黎曼 BPU 架构",
-      "originalTitle": "「你需要爱因斯坦给你倒咖啡吗？」地平线押注端侧具身智能",
-      "summary": "地平线在技术生态大会上发布面向机器人的 HoloWorld 技术栈，涵盖视觉基座模型 LoFT、全身运控基座 HoloMotion-2、通用操作模型 HoloBrain-0.5、世界模型 HWM-0 及智能体框架 HoloAgent-1。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/kdu4mjbd89e2s9jf4bqikljq9",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081942&idx=1&sn=2660d781be942e92459808cb396a41ac&chksm=851978f5ae969674019cb46da67d2853cbe8f4f160ffe2de6fc62728af86dc2477fac4566c92&xtrack=1"
-      },
-      "publishedAt": "2026-12-21T07:27:15.000Z",
-      "discoveredAt": "2026-12-21T07:32:01.000Z",
-      "category": "ai-products",
-      "score": 79,
-      "selected": true,
-      "reason": "原文完整展示了地平线 HoloWorld 技术栈的架构细节及真机演示数据，为评估端侧具身智能的实际落地能力提供了直接参考。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/kdu4mjbd89e2s9jf4bqikljq9"
-      }
-    },
-    {
       "id": "ua4ccbe4zgy6yw8qhb0064w9x",
       "title": "美团全新小美 Personal Agent 上线，打通二十余项生活业务并推出独立 AI 钱包",
       "originalTitle": "美团出手了！彻底入局Personal Agent，App危！",
@@ -2072,30 +2026,7 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/kmid278esnzhq5p16sh8z3ad4"
       }
-    },
-    {
-      "id": "vbxmvzxiieulh82gpxwnuy6gv",
-      "title": "MCP 与 Function Calling 协作机制及多语言接口实现指南",
-      "originalTitle": "MCP 与 Function Calling",
-      "summary": "本文以查询模拟天气为例，解释了 MCP 协议如何统一应用与外部工具的通信，以及 Agent 如何结合 Function Calling 协调模型执行调用。文章详细演示了 OpenAI Chat Completions、OpenAI Responses 和 Anthropic Messages 三种 API 中工具定义的格式差异及结果回填方式。",
-      "source": {
-        "name": "掘金 AI 分类"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/vbxmvzxiieulh82gpxwnuy6gv",
-        "original": "https://juejin.cn/post/7720065857040891945"
-      },
-      "publishedAt": "2026-12-17T07:25:27.000Z",
-      "discoveredAt": "2026-12-21T11:00:02.148Z",
-      "category": "tip",
-      "score": 80,
-      "selected": true,
-      "reason": "通过模拟天气场景拆解 MCP 与 Function Calling 的协作流程，对比 OpenAI 与 Anthropic 接口差异，提供可直接运行的 Python 和 Java 测试代码。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/vbxmvzxiieulh82gpxwnuy6gv"
-      }
     }
   ],
-  "syncedAt": "2026-12-24T06:45:12.710Z"
+  "syncedAt": "2026-12-24T07:45:15.832Z"
 }
