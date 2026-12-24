@@ -6,6 +6,48 @@
     "count": 7,
     "items": [
       {
+        "date": "2026-12-24",
+        "generatedAt": "2026-12-24T00:00:00.971Z",
+        "leadTitle": "英伟达暂停向中国出货多款符合美国出口管制的 AI 芯片",
+        "leadParagraph": "英伟达已通知中国客户，暂停出货数款符合美国出口管制要求的 AI 芯片，暂停范围涉及四款产品，包括 L20、RTX Pro 5000 和 RTX Pro 6000D。",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/daily/2026-12-24"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/daily/2026-12-24"
+        },
+        "file": "data/reports/daily/2026-12-24.json"
+      },
+      {
+        "date": "2026-12-23",
+        "generatedAt": "2026-12-23T00:00:00.315Z",
+        "leadTitle": "Kimi K3.2 Flash：月之暗面首个 Flash 模型发布",
+        "leadParagraph": "Kimi K3.2 Flash 发布，主打更快、更便宜的日常高频使用，支持 100 万 tokens 上下文及图片视频输入，在国产芯片上优化推理。该模型通过 Kimi API 开放，定价为输入 2 元/百万 token，输出 8 元/百万 token，缓存命中输入 0.04 元/百万 token。",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/daily/2026-12-23"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/daily/2026-12-23"
+        },
+        "file": "data/reports/daily/2026-12-23.json"
+      },
+      {
+        "date": "2026-12-22",
+        "generatedAt": "2026-12-22T00:00:00.220Z",
+        "leadTitle": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，并推出 Claude 3D Builds 作品形式",
+        "leadParagraph": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，两款模型在编程、分析和设计上大幅升级，API 定价维持不变，并推出 Claude 3D Builds 作品形式。",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/daily/2026-12-22"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/daily/2026-12-22"
+        },
+        "file": "data/reports/daily/2026-12-22.json"
+      },
+      {
         "date": "2026-12-21",
         "generatedAt": "2026-12-21T00:00:00.171Z",
         "leadTitle": "Magnitude v0.3.43 本地推理架构与性能实测",
@@ -60,51 +102,9 @@
           "url": "http://localhost:3000/daily/2026-12-18"
         },
         "file": "data/reports/daily/2026-12-18.json"
-      },
-      {
-        "date": "2026-12-17",
-        "generatedAt": "2026-12-17T00:00:00.308Z",
-        "leadTitle": "美国四州总检察长起诉 OpenAI、Anthropic、Meta 等公司忽视 AI 安全",
-        "leadParagraph": "美国罗德岛、肯塔基、新墨西哥和新罕布什尔四州总检察长向罗德岛联邦地区法院起诉 OpenAI、Anthropic、Meta、SpaceX、Google 及其母公司 Alphabet，以及阿里巴巴、DeepSeek、Moonshot AI 和 Z.ai，指其竞相开发更强模型却未解决既有安全问题。",
-        "links": {
-          "laojiao-hot": "http://localhost:3000/daily/2026-12-17"
-        },
-        "attribution": {
-          "name": "老角Hot",
-          "url": "http://localhost:3000/daily/2026-12-17"
-        },
-        "file": "data/reports/daily/2026-12-17.json"
-      },
-      {
-        "date": "2026-12-16",
-        "generatedAt": "2026-12-16T00:00:19.733Z",
-        "leadTitle": "Google DeepMind 发布 Lyria 4 音乐生成模型，支持协作式创作",
-        "leadParagraph": "Google DeepMind 发布 Lyria 4 音乐生成模型，支持基于音频参考的创作、分节与分轨编辑以及流派转换。Lyria 4 可先规划带时间戳的歌曲结构再生成，最长 5 分钟、48kHz 输出，支持歌词翻译（英、西、法、意、葡、日）并带 SynthID 水印。",
-        "links": {
-          "laojiao-hot": "http://localhost:3000/daily/2026-12-16"
-        },
-        "attribution": {
-          "name": "老角Hot",
-          "url": "http://localhost:3000/daily/2026-12-16"
-        },
-        "file": "data/reports/daily/2026-12-16.json"
-      },
-      {
-        "date": "2026-12-15",
-        "generatedAt": "2026-12-15T00:00:20.727Z",
-        "leadTitle": "OpenAI 在 ChatGPT macOS 桌面端推出 Skydive 电脑操作界面",
-        "leadParagraph": "OpenAI 在 ChatGPT macOS 桌面应用中推出 Skydive，用户可通过语音或文字让它在电脑上点击、输入和导航，速度比现有 computer use 能力快 10 倍以上。",
-        "links": {
-          "laojiao-hot": "http://localhost:3000/daily/2026-12-15"
-        },
-        "attribution": {
-          "name": "老角Hot",
-          "url": "http://localhost:3000/daily/2026-12-15"
-        },
-        "file": "data/reports/daily/2026-12-15.json"
       }
     ],
-    "syncedAt": "2026-12-21T00:10:06.464Z"
+    "syncedAt": "2026-12-24T00:10:12.705Z"
   },
   "weekly": {
     "schemaVersion": 1,
@@ -166,5 +166,5 @@
     "items": [],
     "syncedAt": "2026-12-19T06:44:52.599Z"
   },
-  "syncedAt": "2026-12-21T02:20:06.497Z"
+  "syncedAt": "2026-12-24T00:10:12.734Z"
 }
