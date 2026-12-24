@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 67,
+  "count": 64,
   "items": [
     {
       "id": "c4ol11vy31nsxv7py9otaeixk",
@@ -1384,52 +1384,6 @@
       }
     },
     {
-      "id": "dpkzapifss4vcdtdsdullodbu",
-      "title": "SpaceX收购Cursor后更名Grok Build并剥离VS Code底座",
-      "originalTitle": "Cursor彻底没了！马斯克买下4个月除名，前员工反手吞掉老东家",
-      "summary": "SpaceX收购的Cursor本月正式更名为Grok Build，并完成了底层架构从VS Code的剥离。新架构支持多Agent并行运行，Agent对话切换速度提升10倍，界面渲染速度提升3倍。",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/dpkzapifss4vcdtdsdullodbu",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750794&idx=3&sn=0dd8655ab2d4b833f066aa5bb4a8e3d6&chksm=f05fdd042211bced62b27606163ae6ffd1df552e0fc081ed89775b5b78e5fb2f92bbb0d6040c&xtrack=1"
-      },
-      "publishedAt": "2026-12-21T22:57:54.000Z",
-      "discoveredAt": "2026-12-21T23:10:32.000Z",
-      "category": "industry",
-      "score": 94,
-      "selected": true,
-      "reason": "Cursor更名并剥离VS Code底座，转向多Agent并行架构，展示了编码工具从独立应用向算力密集形态转变的路径。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/dpkzapifss4vcdtdsdullodbu"
-      }
-    },
-    {
-      "id": "tw57e7liw2u96si7ahk7tm2oo",
-      "title": "GitHub Copilot 上线 Claude Opus 5.6 与 Sonnet 5.6",
-      "originalTitle": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-      "summary": "GitHub Copilot 现已全面支持 Anthropic 最新发布的 Claude Opus 5.6 和 Claude Sonnet 5.6。Opus 5.6 专为智能体编码和长任务设计，因需保留数据运行安全分类器，非 ZDR 企业默认关闭；Sonnet 5.6 面向日常编码，在多项多步任务中表现优于 Sonnet 5.5 并媲美 Opus 5.5。",
-      "source": {
-        "name": "GitHub Changelog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/tw57e7liw2u96si7ahk7tm2oo",
-        "original": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
-      },
-      "publishedAt": "2026-12-21T22:00:36.000Z",
-      "discoveredAt": "2026-12-21T22:24:01.040Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "明确了 Opus 5.6 需保留数据以运行安全分类器，而 Sonnet 5.6 性能接近前代旗舰 Opus 5.5，帮助管理员快速评估默认启用策略。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/tw57e7liw2u96si7ahk7tm2oo"
-      }
-    },
-    {
       "id": "oz6x2v53z2e6216ds800atv77",
       "title": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，并推出 Claude 3D Builds 作品形式",
       "originalTitle": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
@@ -1473,29 +1427,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/o856uk1dz18dtua3au7tgdp95"
-      }
-    },
-    {
-      "id": "lafod9co21teajx5le8s01knx",
-      "title": "OpenAI 发布新模型 GPT-Ada，仅通过 Voyager 计划向部分企业和机构开放",
-      "originalTitle": "OpenAI发布最强模型GPT-Ada，只是这一次，它不再属于所有人了。",
-      "summary": "OpenAI 发布新模型 GPT-Ada，同时推出 Voyager 计划，仅向 AMD、Shopify、Epic Games、Higgsfield 等首批企业和科研机构提前开放，并未面向公众。",
-      "source": {
-        "name": "数字生命卡兹克"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/lafod9co21teajx5le8s01knx",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689689&idx=1&sn=27749658d8d1b7e2e8342c26106ac659&chksm=f1e36983408136b83c6cd7208306fc6ffd9a35c9d99437b2bc0d1847692c2e833bea3b166017&xtrack=1"
-      },
-      "publishedAt": "2026-12-21T22:25:12.000Z",
-      "discoveredAt": "2026-12-21T22:32:08.000Z",
-      "category": "ai-models",
-      "score": 80,
-      "selected": true,
-      "reason": "文中列出 GPT-Ada 与 GPT-6.3 Astra 在芯片设计、PCB 和机器人基准上的对比数据，可据此观察前沿模型能力的迭代速度。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/lafod9co21teajx5le8s01knx"
       }
     },
     {
@@ -1545,5 +1476,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-24T22:15:30.200Z"
+  "syncedAt": "2026-12-24T23:15:31.087Z"
 }
