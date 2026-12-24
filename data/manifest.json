@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "c71585d0",
-  "updatedAt": "2026-12-24T11:15:23.319Z",
+  "version": "2f6dad6a",
+  "updatedAt": "2026-12-24T11:30:23.865Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-24T11:15:23.319Z",
-      "hash": "130ce0ea",
-      "file": "data/v/130ce0ea/hot.json",
+      "syncedAt": "2026-12-24T11:30:23.865Z",
+      "hash": "94aa3ad3",
+      "file": "data/v/94aa3ad3/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -132,6 +132,28 @@
           },
           {
             "rank": 6,
+            "id": "yf0p8gs4uzxwiws4x0e1v41pe",
+            "storyPublicId": "68607a78-d5bb-4b32-bd1b-f91c3b29a335",
+            "title": "Claude Code 跨项目通信功能上线",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/yf0p8gs4uzxwiws4x0e1v41pe",
+              "original": "https://www.ithome.com/1/046/942.htm",
+              "story": "http://localhost:3000/story/68607a78-d5bb-4b32-bd1b-f91c3b29a335"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "新智元",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-24T11:16:07.000Z"
+          },
+          {
+            "rank": 7,
             "id": "oz6x2v53z2e6216ds800atv77",
             "storyPublicId": "8d707f2d-7f2c-46fb-a641-33a622a8f8a6",
             "title": "Anthropic 5.6 模型封锁外部 LLM 研究，社区推出 MITNC 反制",
@@ -156,7 +178,7 @@
             "latestAt": "2026-12-23T15:13:22.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "gssurktl0ddbsojvzwwcmsw01",
             "storyPublicId": "25ba5d4c-ede6-42b9-8171-37bd6298e7bc",
             "title": "月之暗面发布首款Flash模型Kimi K3.2 Flash",
@@ -181,7 +203,7 @@
             "latestAt": "2026-12-23T15:15:34.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "wmcywlrnp1vhw1ztic88jevq9",
             "storyPublicId": "4935d0c3-b326-4e7e-a7aa-44e7334589c7",
             "title": "ChatGPT 与 Codex 新增立体声分层音频生成",
@@ -203,7 +225,7 @@
             "latestAt": "2026-12-24T08:50:06.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "finlemqwoyd0g7jt3r8gy77o2",
             "storyPublicId": "0e2e714d-b706-49ce-9a40-640baf83fab5",
             "title": "腾讯混元开源 Hy4.1 flash 模型，API 上线并限免",
@@ -223,31 +245,9 @@
               "腾讯云"
             ],
             "latestAt": "2026-12-24T04:37:14.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "yhwbk7jcvx5bkr70x3lotspsg",
-            "storyPublicId": "274f42eb-d1d6-4cf0-b430-fe2aaffd9051",
-            "title": "物原科技发布通用物理基础模型 TensorAxiom",
-            "source": {
-              "name": "APPSO"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/yhwbk7jcvx5bkr70x3lotspsg",
-              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123276&idx=1&sn=5c290146eca4308f2b2868af518317bf&chksm=bc1f185b4071e336886bc2b44e1c600b3a3efcabf7ddca26b01acf21edc11953bb30fe7dd9dc&xtrack=1",
-              "story": "http://localhost:3000/story/274f42eb-d1d6-4cf0-b430-fe2aaffd9051"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "爱范儿",
-              "APPSO"
-            ],
-            "latestAt": "2026-12-24T04:00:46.000Z"
           }
         ],
-        "syncedAt": "2026-12-24T11:15:23.319Z"
+        "syncedAt": "2026-12-24T11:30:23.865Z"
       }
     },
     "selected": {
@@ -305,13 +305,13 @@
     }
   },
   "retained": [
-    "data/v/130ce0ea/hot.json",
+    "data/v/94aa3ad3/hot.json",
     "data/v/611445f6/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/fa4523f8/freeModels.json",
+    "data/v/130ce0ea/hot.json",
     "data/v/9a851d72/hot.json",
     "data/v/27cb58c1/freeModels.json",
-    "data/v/74d9b072/hot.json",
     "data/v/8a56342b/selected.json",
     "data/v/1af33681/selected.json",
     "data/v/973ddbb7/catalog.json",
