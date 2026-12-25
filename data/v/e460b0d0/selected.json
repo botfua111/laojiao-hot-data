@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 52,
+  "count": 50,
   "items": [
     {
-      "id": "n3oi1bgin0tgxopdeovx44qel",
-      "title": "阿里快乐虾米2.0发布，AI音乐从抽卡走向精编",
+      "id": "kl115ktdgr3ttttt0i9jm5oom",
+      "title": "阿里快乐虾米2.0发布，支持人声模仿与10分钟长曲生成",
       "originalTitle": "阿里快乐虾米2.0发布， AI音乐从抽卡走向精编",
-      "summary": "阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）正式发布2.0版本，带来人声精准模仿、全能参考、精细化编辑、10分钟长曲生成四大核心能力。用户可用自然语言描述心情和故事创作完整歌曲，并对音色、旋律、歌词进行精细化编辑与组合。即日起，HappyShrimp 2.0在国内同步上线PC网页端（www.happyshrimp.cn）与安卓端APP版（快乐虾米），同时开放API调用服务。",
+      "summary": "阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四项核心能力。用户可用自然语言指定翻唱音色、融合最多三段参考音频的旋律或曲风，并只修改指定片段的歌词或旋律。即日起在国内上线PC网页端与安卓端APP，同时开放API调用服务。",
       "source": {
-        "name": "阿里云"
+        "name": "千问AI平台"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/n3oi1bgin0tgxopdeovx44qel",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA4NjI4MzM4MQ==&mid=2660264412&idx=1&sn=365b80b016b44d89596ec3b531a41d58&chksm=85965c556b6baf086e53abbf5a611a3149fa4470b2b9438de5fdceefca9a69cccf781a07248c&xtrack=1"
+        "laojiao-hot": "http://localhost:3000/items/kl115ktdgr3ttttt0i9jm5oom",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563069&idx=1&sn=19252361b9954bc1360d604d40aef16f&chksm=e8981c63c2c1c5f638aa8604d25194a067662e717c10c7c9b77ff13c4862a65beb9cb8bba809&xtrack=1"
       },
-      "publishedAt": "2026-12-25T08:40:48.000Z",
-      "discoveredAt": "2026-12-25T08:49:20.000Z",
+      "publishedAt": "2026-12-25T09:55:29.000Z",
+      "discoveredAt": "2026-12-25T09:58:46.000Z",
       "category": "ai-models",
-      "score": 77,
+      "score": 60,
       "selected": true,
-      "reason": "原文给出了四大核心能力与开放入口，读者可以据此判断它如何改变现有音乐创作流程。",
+      "reason": "原文列出人声模仿、全能参考、精细编辑和10分钟长曲四项能力，并给出具体提示词示例，可据此判断AI音乐从随机生成转向可控编辑的路径。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/n3oi1bgin0tgxopdeovx44qel"
+        "url": "http://localhost:3000/items/kl115ktdgr3ttttt0i9jm5oom"
       }
     },
     {
@@ -878,6 +878,29 @@
       }
     },
     {
+      "id": "qfytqvrre0lm8dnoq9uqqo6rg",
+      "title": "Figure 首次公开 The Loop：400 台人形机器人 7×24 小时真实世界强化学习设施",
+      "originalTitle": "Figure首次公开全球最大真机强化学习基地！400台人形机器人24小时扎堆洗碗",
+      "summary": "Figure 首次公开 The Loop，号称全球最大规模的真实世界人形机器人强化学习研究设施，400 台 Figure 03 在 7×24 小时不间断执行洗碗任务。每台机器人运行 Helix 模型，经验每约 5 分钟汇总到服务器，用于微调模型并通过 OTA 将更新策略同步回全部机器人。相同厨房布局是为了在相似物理环境下并行测试不同强化学习算法与奖励方案，把大规模对照实验搬进真实世界。",
+      "source": {
+        "name": "量子位"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/qfytqvrre0lm8dnoq9uqqo6rg",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973403&idx=2&sn=a3be0e00d0427af8e197ecb69d24da26&chksm=e91d31d334c2575ec8d300970a08df04c2af3a02e237cd32c394b5f5e6c93fd0564200f227db&xtrack=1"
+      },
+      "publishedAt": "2026-12-25T09:37:29.000Z",
+      "discoveredAt": "2026-12-25T09:44:06.000Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "400台机器人以相同厨房环境并行试错，把强化学习对照实验搬进真实物理世界，为理解其训练方法提供了具体样本。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/qfytqvrre0lm8dnoq9uqqo6rg"
+      }
+    },
+    {
       "id": "ir4tny4k2z7ex8gwy3pzz7id8",
       "title": "APPSO 实测 Claude Opus 5.6：生成「AI 味」视频与复杂 3D 场景",
       "originalTitle": "一手实测 Claude Opus 5.6， 我让它拍了一条史上 「AI 味」最冲的视频",
@@ -1039,29 +1062,6 @@
       }
     },
     {
-      "id": "kvl2uppac3220ec0y3l5e6iuu",
-      "title": "Kimi K3.2 Flash 实测：用低算力完成 3D 场景与视频代码创作",
-      "originalTitle": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
-      "summary": "APPSO 实测 Kimi K3.2 Flash，确认该模型在 3D 场景与视频代码生成上具备接近旗舰模型的能力。在 Kimi Code 中，K3.2 Flash 耗时 42 分钟完成《千里江山图》3D 网页，15 分钟完成曾侯乙编钟虚拟展厅，并成功复刻 Spotify 年度总结网页；其 API 输入定价为 2 元/百万 Token，一个耗时约 1 小时的复杂 3D 动画项目总成本约 6 元。",
-      "source": {
-        "name": "APPSO"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/kvl2uppac3220ec0y3l5e6iuu",
-        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122957&idx=1&sn=c1b38a123a924dbece9fb9eda0781fbc&chksm=bcbb5cdbb517a16087eaf35af58e9c8425da9519407058de2bfba8ea0c85dd181adaf130625e&xtrack=1"
-      },
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "discoveredAt": "2026-12-22T10:33:39.000Z",
-      "category": "ai-models",
-      "score": 78,
-      "selected": true,
-      "reason": "作者将此前由旗舰模型主导的3D代码创作、视频生成和网页复刻任务交给 Flash 实测，展示了其作为高频日常工作工具的可用性与成本优势。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/kvl2uppac3220ec0y3l5e6iuu"
-      }
-    },
-    {
       "id": "mjdqwe5zdgi01fcknb6zjogha",
       "title": "World Labs发布世界模型Martel：原生3D生成技术直接构建可编辑三维世界",
       "originalTitle": "AI圈神仙打架！李飞飞甩出3D王炸：像盖房子一样直接造世界",
@@ -1085,29 +1085,6 @@
       }
     },
     {
-      "id": "lqfkm64cael6xhwz00yaptqdo",
-      "title": "Qoder 平台首发 Kimi K3.2 Flash 模型",
-      "originalTitle": "Qoder 同步首发 Kimi K3.2 Flash",
-      "summary": "Kimi 首款 Flash 模型 Kimi K3.2 Flash 正式上线 Qoder 和 Qoder CN 全系产品。该模型支持 1M 上下文及图片和视频输入，Credits 消耗系数为 0.1×，旨在性能、速度与成本间取得平衡，适用于探索代码库、修改代码及运行测试等日常开发任务。",
-      "source": {
-        "name": "Qoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/lqfkm64cael6xhwz00yaptqdo",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzE5ODI2NzI5Nw==&mid=2247495914&idx=1&sn=262385c30d6053b88bab59578c79d096&chksm=969ce824a1eb6132315aae895b80def423678160da341700fe5cbf636b254546a0c0ac230275&is_red_dot=1"
-      },
-      "publishedAt": "2026-12-22T09:52:57.000Z",
-      "discoveredAt": "2026-12-22T10:28:06.000Z",
-      "category": "ai-products",
-      "score": 69,
-      "selected": true,
-      "reason": "Kimi K3.2 Flash 在 Qoder 全系产品上线，提供 1M 上下文与 0.1× 消耗系数，适合日常高频开发场景。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/lqfkm64cael6xhwz00yaptqdo"
-      }
-    },
-    {
       "id": "mk6hl0fkpfu7c8mfy42x9sf1o",
       "title": "Claude Code 开发者称“软件奇点”已到来，Anthropic 代码几乎全由 AI 生成",
       "originalTitle": "Claude Code 开发者称“软件奇点”已到来，Anthropic 几乎全部代码已由 AI 生成",
@@ -1128,29 +1105,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/mk6hl0fkpfu7c8mfy42x9sf1o"
-      }
-    },
-    {
-      "id": "xha78xxrfh9mydx9hz3w9gbyf",
-      "title": "手把手拆解 5 层只读安全 SQLite/SQL MCP 网关设计与对抗边界",
-      "originalTitle": "别让 AI Agent 裸连生产数据库：手把手拆解 5 层只读安全 SQLite/SQL MCP 网关设计与对抗边界",
-      "summary": "作者基于纯 Python 3 标准库构建了 5 层纵深防御的只读 SQLite/SQL MCP 网关，原生兼容 MCP 协议 2025-03-26。该方案在词法扫描与物理只读锁之外，集成了自动 PII 脱敏与结构化审计日志，并公开了 28 项核心红队对抗测试用例及迁移至 PostgreSQL、MySQL 的实施路径。",
-      "source": {
-        "name": "掘金 AI 分类"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/xha78xxrfh9mydx9hz3w9gbyf",
-        "original": "https://juejin.cn/post/7721669814129967119"
-      },
-      "publishedAt": "2026-12-22T04:31:42.000Z",
-      "discoveredAt": "2026-12-22T09:35:01.128Z",
-      "category": "tip",
-      "score": 80,
-      "selected": true,
-      "reason": "文章拆解了5层纵深防御架构，提供了纯Python实现的SQL网关代码与红队对抗测试案例，便于直接复用构建安全读入口。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/xha78xxrfh9mydx9hz3w9gbyf"
       }
     },
     {
@@ -1200,5 +1154,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-25T09:00:27.038Z"
+  "syncedAt": "2026-12-25T10:40:41.908Z"
 }
