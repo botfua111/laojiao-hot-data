@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "bb6d7eaf",
-  "updatedAt": "2026-12-25T02:45:13.237Z",
+  "version": "ce7e7d07",
+  "updatedAt": "2026-12-25T03:15:14.897Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-25T02:45:13.237Z",
-      "hash": "29e45354",
-      "file": "data/v/29e45354/hot.json",
+      "syncedAt": "2026-12-25T03:15:14.897Z",
+      "hash": "238977e2",
+      "file": "data/v/238977e2/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -222,28 +222,28 @@
           },
           {
             "rank": 10,
-            "id": "ydnml5t0rmfef3swjhdzbam42",
-            "storyPublicId": "98b90ae7-03db-4f85-8d90-120cad8c7f3e",
-            "title": "MemoraX W1：基于Qwen3.5-9B的记忆写入模型技术报告",
+            "id": "rtcccr4gvhg52976g385fltc7",
+            "storyPublicId": "4ce446b2-54d9-428b-9473-d9ede9660748",
+            "title": "豆包输入法 iOS 更新语音免跳转",
             "source": {
-              "name": "cxuanAI"
+              "name": "IT之家·人工智能"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/ydnml5t0rmfef3swjhdzbam42",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzI0ODk2NDIyMQ==&mid=2247511263&idx=1&sn=14658de1848f47c1917802ee99b6dde2&chksm=e85724aaba68f45e23b58858adf073b912f394a171b54805b58ece067c25c05b019a5003db65&xtrack=1",
-              "story": "http://localhost:3000/story/98b90ae7-03db-4f85-8d90-120cad8c7f3e"
+              "laojiao-hot": "http://localhost:3000/items/rtcccr4gvhg52976g385fltc7",
+              "original": "https://www.ithome.com/1/046/354.htm",
+              "story": "http://localhost:3000/story/4ce446b2-54d9-428b-9473-d9ede9660748"
             },
             "sourceCount": 2,
             "signalCount": 0,
             "participantCount": 2,
             "sourceNames": [
-              "Hacker News AI",
-              "cxuanAI"
+              "量子位",
+              "IT之家·人工智能"
             ],
-            "latestAt": "2026-12-24T12:48:52.000Z"
+            "latestAt": "2026-12-25T03:06:04.000Z"
           }
         ],
-        "syncedAt": "2026-12-25T02:45:13.237Z"
+        "syncedAt": "2026-12-25T03:15:14.897Z"
       }
     },
     "selected": {
@@ -301,13 +301,13 @@
     }
   },
   "retained": [
-    "data/v/29e45354/hot.json",
+    "data/v/238977e2/hot.json",
     "data/v/d26fcd4d/selected.json",
     "data/v/c0b0b3b2/catalog.json",
     "data/v/637d834a/freeModels.json",
+    "data/v/29e45354/hot.json",
     "data/v/8f456a49/hot.json",
     "data/v/a7b379f5/selected.json",
-    "data/v/e62792e3/hot.json",
     "data/v/53e40d6d/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/fa4523f8/freeModels.json",
