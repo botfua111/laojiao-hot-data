@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "7ef7476b",
-  "updatedAt": "2026-12-25T02:15:06.747Z",
+  "version": "bb6d7eaf",
+  "updatedAt": "2026-12-25T02:45:13.237Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-25T01:45:18.637Z",
-      "hash": "8f456a49",
-      "file": "data/v/8f456a49/hot.json",
+      "syncedAt": "2026-12-25T02:45:13.237Z",
+      "hash": "29e45354",
+      "file": "data/v/29e45354/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -40,6 +40,29 @@
           },
           {
             "rank": 2,
+            "id": "mvgntgxrrs3qrurhuwaszsdg7",
+            "storyPublicId": "274f42eb-d1d6-4cf0-b430-fe2aaffd9051",
+            "title": "物原科技发布通用物理基础模型 TensorAxiom",
+            "source": {
+              "name": "新智元"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/mvgntgxrrs3qrurhuwaszsdg7",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752132&idx=1&sn=56e0eee5d295a37b6559d8072eb13682&chksm=f02c3dee86385bc58f7a93d6b251bc95102ee5a0d4300db4d5a543ea2a58cdc9e31cee663318&xtrack=1",
+              "story": "http://localhost:3000/story/274f42eb-d1d6-4cf0-b430-fe2aaffd9051"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "新智元",
+              "爱范儿",
+              "APPSO"
+            ],
+            "latestAt": "2026-12-25T02:33:00.000Z"
+          },
+          {
+            "rank": 3,
             "id": "d7l8sjku75jg64wl2dfwir842",
             "storyPublicId": "b14a07ea-ab11-478e-8a3b-ac1688ccec5f",
             "title": "OpenAI 宣布 2027 年 1 月 15 日终止 Intel Mac 官方支持",
@@ -62,7 +85,7 @@
             "latestAt": "2026-12-25T00:30:00.000Z"
           },
           {
-            "rank": 3,
+            "rank": 4,
             "id": "finlemqwoyd0g7jt3r8gy77o2",
             "storyPublicId": "0e2e714d-b706-49ce-9a40-640baf83fab5",
             "title": "腾讯混元开源 Hy4.1 flash 模型，API 上线并限免",
@@ -85,7 +108,7 @@
             "latestAt": "2026-12-24T05:08:44.000Z"
           },
           {
-            "rank": 4,
+            "rank": 5,
             "id": "ohapa65m4eqtgcco146g6auwf",
             "storyPublicId": "db2ff2f2-2596-43a6-89e2-f84af6e5f74b",
             "title": "METR 评估揭示 Anthropic 智能体监控盲区与内部协作现状",
@@ -108,7 +131,7 @@
             "latestAt": "2026-12-24T09:04:46.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "id": "lme67v2cvz6int76ong9ejyfu",
             "storyPublicId": "a5aa49cc-ae7c-4fce-becf-f38e4a7cb1f8",
             "title": "Immortal Protocols 推出 $99 Violet Phone，主打 AI 自建应用",
@@ -131,7 +154,7 @@
             "latestAt": "2026-12-24T07:49:27.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "apoej6mhdfoc05dynqvbsyhzc",
             "storyPublicId": "2bc82bce-385c-4158-afbf-227c0a3ae026",
             "title": "OpenAI叫停EIM1实验并限制条件重启",
@@ -153,7 +176,7 @@
             "latestAt": "2026-12-25T01:18:11.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "sr3jr8z801ym2ucjh28522xk2",
             "storyPublicId": "a5d1a70c-7a75-48d5-b7d7-c470a2fdc0bd",
             "title": "特斯拉交付首辆私人版 Cybercab",
@@ -175,7 +198,7 @@
             "latestAt": "2026-12-25T00:32:12.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "och6ewvld4w4v738cvga6anud",
             "storyPublicId": "740a8ce4-2250-4941-bf4b-aa16749621dc",
             "title": "智谱GLM-5.4发布、上架词元所并开源，ZCode发免费额度",
@@ -198,7 +221,7 @@
             "latestAt": "2026-12-24T07:25:27.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "ydnml5t0rmfef3swjhdzbam42",
             "storyPublicId": "98b90ae7-03db-4f85-8d90-120cad8c7f3e",
             "title": "MemoraX W1：基于Qwen3.5-9B的记忆写入模型技术报告",
@@ -218,31 +241,9 @@
               "cxuanAI"
             ],
             "latestAt": "2026-12-24T12:48:52.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "yf0p8gs4uzxwiws4x0e1v41pe",
-            "storyPublicId": "68607a78-d5bb-4b32-bd1b-f91c3b29a335",
-            "title": "Claude Code 支持项目间互发消息",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/yf0p8gs4uzxwiws4x0e1v41pe",
-              "original": "https://www.ithome.com/1/046/942.htm",
-              "story": "http://localhost:3000/story/68607a78-d5bb-4b32-bd1b-f91c3b29a335"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "新智元",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-24T11:16:07.000Z"
           }
         ],
-        "syncedAt": "2026-12-25T01:45:18.637Z"
+        "syncedAt": "2026-12-25T02:45:13.237Z"
       }
     },
     "selected": {
@@ -300,14 +301,14 @@
     }
   },
   "retained": [
-    "data/v/8f456a49/hot.json",
+    "data/v/29e45354/hot.json",
     "data/v/d26fcd4d/selected.json",
     "data/v/c0b0b3b2/catalog.json",
     "data/v/637d834a/freeModels.json",
+    "data/v/8f456a49/hot.json",
     "data/v/a7b379f5/selected.json",
     "data/v/e62792e3/hot.json",
     "data/v/53e40d6d/selected.json",
-    "data/v/17a760ab/hot.json",
     "data/v/ad115228/catalog.json",
     "data/v/fa4523f8/freeModels.json",
     "data/v/27cb58c1/freeModels.json",
