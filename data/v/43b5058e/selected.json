@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 42,
+  "count": 38,
   "items": [
     {
       "id": "kl115ktdgr3ttttt0i9jm5oom",
@@ -855,29 +855,6 @@
       }
     },
     {
-      "id": "w9o673l66ujfzhr9kzv7ciayi",
-      "title": "METR 独立评估 Anthropic 智能体控制与监控系统",
-      "originalTitle": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "summary": "METR 于 2026 年 10 月 8 日至 12 月 11 日派驻两名研究员进入 Anthropic，独立评估其内部智能体的控制与监控系统。METR 向生产监控管线注入 861 条尝试创建未监控内部部署（RID）的轨迹，其中 15% 被阻断分类器拦截，仅 2% 进入人工复核且无人标记为可疑；781 条含明显缺陷的粗糙攻击中 45% 被拦截。",
-      "source": {
-        "name": "METR"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/w9o673l66ujfzhr9kzv7ciayi",
-        "original": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
-      },
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "discoveredAt": "2026-12-22T19:06:04.606Z",
-      "category": "paper",
-      "score": 82,
-      "selected": true,
-      "reason": "METR 向 Anthropic 生产监控管线注入 861 条攻击轨迹，仅 2% 进入人工复核，可作为评估智能体监控有效性的参照。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/w9o673l66ujfzhr9kzv7ciayi"
-      }
-    },
-    {
       "id": "qfytqvrre0lm8dnoq9uqqo6rg",
       "title": "Figure 首次公开 The Loop：400 台人形机器人 7×24 小时真实世界强化学习设施",
       "originalTitle": "Figure首次公开全球最大真机强化学习基地！400台人形机器人24小时扎堆洗碗",
@@ -899,76 +876,7 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/qfytqvrre0lm8dnoq9uqqo6rg"
       }
-    },
-    {
-      "id": "ir4tny4k2z7ex8gwy3pzz7id8",
-      "title": "APPSO 实测 Claude Opus 5.6：生成「AI 味」视频与复杂 3D 场景",
-      "originalTitle": "一手实测 Claude Opus 5.6， 我让它拍了一条史上 「AI 味」最冲的视频",
-      "summary": "APPSO 实测 Claude Opus 5.6，让它编写代码生成带有明显「AI 味」的宣传片和复杂的 3D 场景，如应县木塔和微缩重庆。在 3D 能力上，Opus 5.6 表现强劲，能根据文字描述生成可交互的 3D 模型；但在人脸生成上仍有短板。文章还对比了 GPT-Ada 的表现，探讨了模型快速迭代下用户对 AI 工作流边界的判断。",
-      "source": {
-        "name": "APPSO"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ir4tny4k2z7ex8gwy3pzz7id8",
-        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123072&idx=1&sn=b544e26211c8c724a1008f456249164d&chksm=bc2a722b53fb93cb3e3c738fe2b302182bd9aecfebac132bf1b8fd99bd59bfb6b656"
-      },
-      "publishedAt": "2026-12-22T16:01:00.000Z",
-      "discoveredAt": "2026-12-22T16:05:24.000Z",
-      "category": "tip",
-      "score": 83,
-      "selected": true,
-      "reason": "作者实测了 Claude Opus 5.6 生成视频和 3D 场景的能力，并对比了 GPT-Ada 表现。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ir4tny4k2z7ex8gwy3pzz7id8"
-      }
-    },
-    {
-      "id": "ltvtsu5sqjzmkvuaym9ewndzq",
-      "title": "ProdBench 审计 6 个 AI 编码工具生成的 36 个应用，安全修复后仅 1 个通过",
-      "originalTitle": "I audited 36 apps from 6 AI coding tools; 1 passed after security checks",
-      "summary": "ProdBench 用同一套 6 个应用分别交给 Claude Code、Codex CLI、Cursor CLI、Lovable、Replit 和 Base44 生成共 36 个，首轮无一可安全上线，跑完各平台内置安全检查并追加修复提示后仅 1 个通过。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ltvtsu5sqjzmkvuaym9ewndzq",
-        "original": "https://davidgu.dev/prodbench/"
-      },
-      "publishedAt": "2026-12-22T15:40:17.000Z",
-      "discoveredAt": "2026-12-22T15:51:01.913Z",
-      "category": "paper",
-      "score": 82,
-      "selected": true,
-      "reason": "作者用同一套 6 个应用横评 6 个 AI 编码工具，并公开每个遗留缺陷对应的源码，可据此判断内置安全扫描的可信度。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ltvtsu5sqjzmkvuaym9ewndzq"
-      }
-    },
-    {
-      "id": "mjdqwe5zdgi01fcknb6zjogha",
-      "title": "World Labs发布世界模型Martel：原生3D生成技术直接构建可编辑三维世界",
-      "originalTitle": "AI圈神仙打架！李飞飞甩出3D王炸：像盖房子一样直接造世界",
-      "summary": "World Labs 发布最新世界模型 Martel，其核心创新在于采用原生 3D 生成（Native 3D Generation）技术，直接生成世界的三维几何结构而非依赖视角画面拼接。",
-      "source": {
-        "name": "APPSO"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/mjdqwe5zdgi01fcknb6zjogha",
-        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123072&idx=2&sn=4db49fbe7b4072baec9dec5b10a66656&chksm=bccf9e42187f579c792dad3a83f5093d51812a53d25aa2bfc334822f6cb4dcac18ededf321a4&xtrack=1"
-      },
-      "publishedAt": "2026-12-22T16:01:00.000Z",
-      "discoveredAt": "2026-12-22T16:06:38.000Z",
-      "category": "paper",
-      "score": 87,
-      "selected": true,
-      "reason": "李飞飞团队提出原生3D生成方法，通过直接生成三维几何结构解决了视角生成中的一致性问题。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/mjdqwe5zdgi01fcknb6zjogha"
-      }
     }
   ],
-  "syncedAt": "2026-12-25T14:15:06.788Z"
+  "syncedAt": "2026-12-25T19:15:19.768Z"
 }
