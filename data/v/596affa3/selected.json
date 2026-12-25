@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 52,
+  "count": 47,
   "items": [
     {
       "id": "kl115ktdgr3ttttt0i9jm5oom",
@@ -1016,75 +1016,6 @@
       }
     },
     {
-      "id": "jcgl3gkqvsrwjrq5kqbsvrqer",
-      "title": "Lovable 预览环境全面迁移至 Rust 开发服务器 OJ",
-      "originalTitle": "Every Lovable preview now runs on OJ",
-      "summary": "Lovable 宣布其所有预览环境已完全迁移至 Rust 编写的开发服务器 OJ。迁移分阶段完成，期间解决了代码陈旧和 TanStack Start 应用水合失败等问题，并通过内置类型检查器显著提升了构建速度。",
-      "source": {
-        "name": "Lovable Blog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/jcgl3gkqvsrwjrq5kqbsvrqer",
-        "original": "https://lovable.dev/blog/every-preview-runs-on-oj"
-      },
-      "publishedAt": "2026-12-22T12:00:00.000Z",
-      "discoveredAt": "2026-12-22T12:02:00.884Z",
-      "category": "ai-products",
-      "score": 81,
-      "selected": true,
-      "reason": "展示了用 Rust 替换 JavaScript 开发服务器在冷启动和内存占用上的具体性能差异。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/jcgl3gkqvsrwjrq5kqbsvrqer"
-      }
-    },
-    {
-      "id": "k759zx5srcmbrjiqvbeu0j00b",
-      "title": "Anthropic发布Claude Opus 5.6提示词指南：优化测试、多Agent协作与视觉输出技巧",
-      "originalTitle": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
-      "summary": "Anthropic发布针对Claude Opus 5.6的官方提示词指南，建议通过给模型设定明确验证标准来减少冗余测试，并增加“独立思考，不盲从其他机器人”的指令以防止多Agent任务中的过度干预。",
-      "source": {
-        "name": "The Decoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/k759zx5srcmbrjiqvbeu0j00b",
-        "original": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/"
-      },
-      "publishedAt": "2026-12-22T11:47:55.000Z",
-      "discoveredAt": "2026-12-22T12:01:01.245Z",
-      "category": "tip",
-      "score": 80,
-      "selected": true,
-      "reason": "结合Anthropic最新指南，提供了抑制过度测试、减少Agent干扰及优化视觉输出的具体Prompt技巧。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/k759zx5srcmbrjiqvbeu0j00b"
-      }
-    },
-    {
-      "id": "kvl2uppac3220ec0y3l5e6iuu",
-      "title": "Kimi K3.2 Flash 实测：用低算力完成 3D 场景与视频代码创作",
-      "originalTitle": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
-      "summary": "APPSO 实测 Kimi K3.2 Flash，确认该模型在 3D 场景与视频代码生成上具备接近旗舰模型的能力。在 Kimi Code 中，K3.2 Flash 耗时 42 分钟完成《千里江山图》3D 网页，15 分钟完成曾侯乙编钟虚拟展厅，并成功复刻 Spotify 年度总结网页；其 API 输入定价为 2 元/百万 Token，一个耗时约 1 小时的复杂 3D 动画项目总成本约 6 元。",
-      "source": {
-        "name": "APPSO"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/kvl2uppac3220ec0y3l5e6iuu",
-        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122957&idx=1&sn=c1b38a123a924dbece9fb9eda0781fbc&chksm=bcbb5cdbb517a16087eaf35af58e9c8425da9519407058de2bfba8ea0c85dd181adaf130625e&xtrack=1"
-      },
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "discoveredAt": "2026-12-22T10:33:39.000Z",
-      "category": "ai-models",
-      "score": 78,
-      "selected": true,
-      "reason": "作者将此前由旗舰模型主导的3D代码创作、视频生成和网页复刻任务交给 Flash 实测，展示了其作为高频日常工作工具的可用性与成本优势。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/kvl2uppac3220ec0y3l5e6iuu"
-      }
-    },
-    {
       "id": "mjdqwe5zdgi01fcknb6zjogha",
       "title": "World Labs发布世界模型Martel：原生3D生成技术直接构建可编辑三维世界",
       "originalTitle": "AI圈神仙打架！李飞飞甩出3D王炸：像盖房子一样直接造世界",
@@ -1105,52 +1036,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/mjdqwe5zdgi01fcknb6zjogha"
-      }
-    },
-    {
-      "id": "lqfkm64cael6xhwz00yaptqdo",
-      "title": "Qoder 平台首发 Kimi K3.2 Flash 模型",
-      "originalTitle": "Qoder 同步首发 Kimi K3.2 Flash",
-      "summary": "Kimi 首款 Flash 模型 Kimi K3.2 Flash 正式上线 Qoder 和 Qoder CN 全系产品。该模型支持 1M 上下文及图片和视频输入，Credits 消耗系数为 0.1×，旨在性能、速度与成本间取得平衡，适用于探索代码库、修改代码及运行测试等日常开发任务。",
-      "source": {
-        "name": "Qoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/lqfkm64cael6xhwz00yaptqdo",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzE5ODI2NzI5Nw==&mid=2247495914&idx=1&sn=262385c30d6053b88bab59578c79d096&chksm=969ce824a1eb6132315aae895b80def423678160da341700fe5cbf636b254546a0c0ac230275&is_red_dot=1"
-      },
-      "publishedAt": "2026-12-22T09:52:57.000Z",
-      "discoveredAt": "2026-12-22T10:28:06.000Z",
-      "category": "ai-products",
-      "score": 69,
-      "selected": true,
-      "reason": "Kimi K3.2 Flash 在 Qoder 全系产品上线，提供 1M 上下文与 0.1× 消耗系数，适合日常高频开发场景。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/lqfkm64cael6xhwz00yaptqdo"
-      }
-    },
-    {
-      "id": "mk6hl0fkpfu7c8mfy42x9sf1o",
-      "title": "Claude Code 开发者称“软件奇点”已到来，Anthropic 代码几乎全由 AI 生成",
-      "originalTitle": "Claude Code 开发者称“软件奇点”已到来，Anthropic 几乎全部代码已由 AI 生成",
-      "summary": "Claude Code 创建者 Boris Cherny 提出“软件奇点”概念，认为 AI 生成软件的速度已超过人类决策速度。数据显示 Anthropic 内部 AI 编写代码比例已从 2025 年 2 月的个位数百分比升至目前的接近 100%。Cherny 指出团队已放弃传统长期路线图，改为以自然语言描述需求由 AI 执行，主要瓶颈转变为人类构思下一步方向的能力。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/mk6hl0fkpfu7c8mfy42x9sf1o",
-        "original": "https://www.ithome.com/1/045/889.htm"
-      },
-      "publishedAt": "2026-12-22T10:28:03.000Z",
-      "discoveredAt": "2026-12-22T10:41:01.798Z",
-      "category": "opinion",
-      "score": 76,
-      "selected": true,
-      "reason": "作者提供了 Anthropic 内部 AI 代码占比的具体数据和时间线，揭示了软件开发现状从写码向规划决策转移的趋势。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/mk6hl0fkpfu7c8mfy42x9sf1o"
       }
     },
     {
@@ -1200,5 +1085,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-25T10:10:37.691Z"
+  "syncedAt": "2026-12-25T12:15:33.514Z"
 }
