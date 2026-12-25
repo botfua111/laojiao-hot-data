@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 58,
+  "count": 54,
   "items": [
     {
       "id": "c4ol11vy31nsxv7py9otaeixk",
@@ -1200,98 +1200,6 @@
       }
     },
     {
-      "id": "jcbzhweuwwzadtknr1uwi4w0x",
-      "title": "43,000 个 agent 对 5,300 名员工：Anthropic 把 agent 团队扩展做成了可测量的工程",
-      "originalTitle": null,
-      "summary": "汇智网编译的 The Anthropic Institute 技术报告《Evidence from scaling agents at Anthropic》全文显示，2026 年 10 月 Anthropic 最常用内部平台同时运行约 43,000 个 agent，而员工约 5,300 人。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/jcbzhweuwwzadtknr1uwi4w0x",
-        "original": "https://www.cnblogs.com/tiaforge/p/24044801"
-      },
-      "publishedAt": "2026-12-22T04:38:00.000Z",
-      "discoveredAt": "2026-12-22T05:05:01.380Z",
-      "category": "paper",
-      "score": 78,
-      "selected": true,
-      "reason": "原文用 Anthropic 内部八个月数据给出团队扩展因子等可复用度量，读者可据此判断多 agent 团队的收益边界。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/jcbzhweuwwzadtknr1uwi4w0x"
-      }
-    },
-    {
-      "id": "ly354zubggm40bg208v0des3e",
-      "title": "Meilisearch 用 360 场对话实测 MCP 服务器设计，API 包装器答对 67%、容错搜索工具达 99%",
-      "originalTitle": "360 场对话实测 MCP 服务器：把 REST API 包成工具答对 67%，一个容错搜索工具到 99%",
-      "summary": "Meilisearch 在生产数据上跑了 360 场 agent 对话，用 Claude Opus 5.5、Sonnet 5.5 和 GPT-5.4 对比三种 MCP 服务器设计，把 REST API 逐端点包成 37 个工具的方案答对 67%、每题读 172k 输入 token，而以容错搜索为核心的方案达到 99%、21k token。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ly354zubggm40bg208v0des3e",
-        "original": "https://www.cnblogs.com/tiaforge/p/24044803"
-      },
-      "publishedAt": "2026-12-22T04:40:00.000Z",
-      "discoveredAt": "2026-12-22T05:05:01.362Z",
-      "category": "tip",
-      "score": 78,
-      "selected": true,
-      "reason": "三种 MCP 设计的同题对比给出了正确率与 token 消耗的具体差距，可作为设计自家 MCP 服务器时的参照。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ly354zubggm40bg208v0des3e"
-      }
-    },
-    {
-      "id": "xtjb4gkgby1u8ugg2fzse6o98",
-      "title": "Claude Opus 5.6 与 Sonnet 5.6 首批实测：代码生成三维场景与物理交互",
-      "originalTitle": "Claude 5.6首批全网实测炸了！把物理定律按在地上摩擦",
-      "summary": "Anthropic 公开 Claude Opus 5.6 与 Sonnet 5.6，文章汇总首批社区演示和自测，重点展示纯代码生成三维场景、物理仿真与交互原型。案例包括手写物理流体、Blender 建模、机械臂博弈和电路板探针自检；免费版 Sonnet 5.6 在多米诺骨牌测试中用 66.5 秒一次直出成品，而 Opus 5.6 默认状态消耗 1.6 万个推理 token 未输出代码。",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/xtjb4gkgby1u8ugg2fzse6o98",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750935&idx=3&sn=2a4c70265b9b8a8c7bf2b7abbac271b0&chksm=f0e6ae8343679328f6425ac8ccaaef26ccdc08e0c9b3fe45c06f4423407eaa662899cba5e07d&xtrack=1"
-      },
-      "publishedAt": "2026-12-22T04:31:41.000Z",
-      "discoveredAt": "2026-12-22T04:39:01.000Z",
-      "category": "ai-models",
-      "score": 77,
-      "selected": true,
-      "reason": "文章把 Claude Opus 5.6 与 Sonnet 5.6 的社区演示和自测放在一起，便于比较代码生成、三维交互与物理仿真中的实际表现。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/xtjb4gkgby1u8ugg2fzse6o98"
-      }
-    },
-    {
-      "id": "quzz29dwbf3bj1lapmaczbvry",
-      "title": "伯克利数学系教授用ChatGPT Astra抢发博士生课题，双方论文仅差19小时上线",
-      "originalTitle": "教授用Astra抢发博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-      "summary": "伯克利数学系副教授Vivek Shende及其博士后利用ChatGPT Astra在周末证明了系内博士生Josephine Hlavinka花一年多时间证明的数学问题，并在11月9日早于博士生约19小时将论文挂上arXiv。",
-      "source": {
-        "name": "量子位"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/quzz29dwbf3bj1lapmaczbvry",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972383&idx=2&sn=4fb302f7231b45ccec39d7eff46d0bc7&chksm=e96b1a0c5f69d9e0e5fbd98ba2c997ab76454ea7ae500cd02245963e8c681ccb8db645fa4b4b&xtrack=1"
-      },
-      "publishedAt": "2026-12-22T02:27:58.000Z",
-      "discoveredAt": "2026-12-22T03:31:36.000Z",
-      "category": "industry",
-      "score": 76,
-      "selected": true,
-      "reason": "原文披露了伯克利数学系师生使用ChatGPT Astra抢先证明同一课题并发表论文的完整经过，展现了AI加速数学研究引发的新伦理困境。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/quzz29dwbf3bj1lapmaczbvry"
-      }
-    },
-    {
       "id": "o856uk1dz18dtua3au7tgdp95",
       "title": "Liquid AI 发布 LFM3-DFlash2 草稿模型，边缘设备推测解码提速 3.4-4.5 倍",
       "originalTitle": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -1338,5 +1246,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-25T02:15:06.747Z"
+  "syncedAt": "2026-12-25T05:15:21.745Z"
 }
