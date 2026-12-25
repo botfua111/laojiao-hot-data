@@ -4,6 +4,29 @@
   "count": 37,
   "items": [
     {
+      "id": "plar96klx2kyjfo1nff15zmrr",
+      "title": "暴露服务器记录揭示 AI agent 对 51 个美国政府机构的攻击细节",
+      "originalTitle": "Exposed servers reveal how AI agents are going after the US government",
+      "summary": "SOCRadar 基于 5 台攻击者暴露服务器的完整日志发布研究，记录了 5 轮 AI agent 使用 ARTEX 框架对 51 个美国政府机构及国防供应商的自动化渗透，操作者选定目标后由 agent 完成扫描、利用和文档记录。11 月 4 日搜索发现 1,852 个暴露的 ARTEX 控制台，12 月 21 日全网络计数为 23,755 个主机分布于 103 个国家。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/plar96klx2kyjfo1nff15zmrr",
+        "original": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"
+      },
+      "publishedAt": "2026-12-25T20:52:23.000Z",
+      "discoveredAt": "2026-12-25T21:07:02.777Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "SOCRadar 基于 5 台暴露服务器公开了完整 agent 日志，记录了 51 个美国政府机构的多轮自动化渗透路径及 1,852 个暴露控制台的规模。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/plar96klx2kyjfo1nff15zmrr"
+      }
+    },
+    {
       "id": "kl115ktdgr3ttttt0i9jm5oom",
       "title": "阿里快乐虾米2.0发布，支持人声模仿与10分钟长曲生成",
       "originalTitle": "阿里快乐虾米2.0发布， AI音乐从抽卡走向精编",
@@ -809,29 +832,6 @@
       }
     },
     {
-      "id": "juh6rkzb9lxr4bdwzskt1ot7n",
-      "title": "OpenAI 为 Microsoft Office 插件带来共享 ChatGPT 历史记录",
-      "originalTitle": "OpenAI brings shared ChatGPT history to Microsoft Office",
-      "summary": "OpenAI 更新 ChatGPT for Microsoft Office，让用户在 iPhone 上开始的对话可在 Mac 的 Word、Excel 或 PowerPoint 中接续，也支持反向操作。",
-      "source": {
-        "name": "9to5Mac"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/juh6rkzb9lxr4bdwzskt1ot7n",
-        "original": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/"
-      },
-      "publishedAt": "2026-12-22T20:27:02.000Z",
-      "discoveredAt": "2026-12-22T20:36:00.388Z",
-      "category": "ai-products",
-      "score": 76,
-      "selected": true,
-      "reason": "原文给出跨设备接续办公与金融服务更新的具体细节，便于读者判断 ChatGPT 在不同办公和投研流程中的实际落点。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/juh6rkzb9lxr4bdwzskt1ot7n"
-      }
-    },
-    {
       "id": "qfytqvrre0lm8dnoq9uqqo6rg",
       "title": "Figure 首次公开 The Loop：400 台人形机器人 7×24 小时真实世界强化学习设施",
       "originalTitle": "Figure首次公开全球最大真机强化学习基地！400台人形机器人24小时扎堆洗碗",
@@ -855,5 +855,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-25T19:45:20.485Z"
+  "syncedAt": "2026-12-25T21:45:24.875Z"
 }
