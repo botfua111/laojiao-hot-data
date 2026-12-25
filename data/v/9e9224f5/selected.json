@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 51,
+  "count": 52,
   "items": [
+    {
+      "id": "n3oi1bgin0tgxopdeovx44qel",
+      "title": "阿里快乐虾米2.0发布，AI音乐从抽卡走向精编",
+      "originalTitle": "阿里快乐虾米2.0发布， AI音乐从抽卡走向精编",
+      "summary": "阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）正式发布2.0版本，带来人声精准模仿、全能参考、精细化编辑、10分钟长曲生成四大核心能力。用户可用自然语言描述心情和故事创作完整歌曲，并对音色、旋律、歌词进行精细化编辑与组合。即日起，HappyShrimp 2.0在国内同步上线PC网页端（www.happyshrimp.cn）与安卓端APP版（快乐虾米），同时开放API调用服务。",
+      "source": {
+        "name": "阿里云"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/n3oi1bgin0tgxopdeovx44qel",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA4NjI4MzM4MQ==&mid=2660264412&idx=1&sn=365b80b016b44d89596ec3b531a41d58&chksm=85965c556b6baf086e53abbf5a611a3149fa4470b2b9438de5fdceefca9a69cccf781a07248c&xtrack=1"
+      },
+      "publishedAt": "2026-12-25T08:40:48.000Z",
+      "discoveredAt": "2026-12-25T08:49:20.000Z",
+      "category": "ai-models",
+      "score": 77,
+      "selected": true,
+      "reason": "原文给出了四大核心能力与开放入口，读者可以据此判断它如何改变现有音乐创作流程。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/n3oi1bgin0tgxopdeovx44qel"
+      }
+    },
+    {
+      "id": "defjfnanqrxuq8nj1u76kagcs",
+      "title": "抖音一周200万播放：我用 TRAE 在终端养了一只“奶蛙”",
+      "originalTitle": null,
+      "summary": "社区用户 NaN 用 TRAE 制作了约 17 秒的控制台字符动画《奶蛙的眼泪》，该视频在抖音的播放量一周突破 200 万。文章给出提示词建模与参考视频抠像两种做法及实际提示词，并拆出从造型、字符上色到单文件播放的流程，该系列已更新至第 4 集。",
+      "source": {
+        "name": "TRAE.ai"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/defjfnanqrxuq8nj1u76kagcs",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzkxMTY4NTAyNQ==&mid=2247525004&idx=1&sn=1943118a41752dfb176d59f98491a6ee&chksm=c0cb519cff774ee51b20d7299be6c080c2895f4917179cc44c5ca59f3555f4e8080ba11f884c&xtrack=1"
+      },
+      "publishedAt": "2026-12-25T08:00:00.000Z",
+      "discoveredAt": "2026-12-25T08:08:35.000Z",
+      "category": "tip",
+      "score": 73,
+      "selected": true,
+      "reason": "文中对比了提示词建模与参考视频抠像两条路线，并拆出从造型、字符上色到单文件播放的完整步骤。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/defjfnanqrxuq8nj1u76kagcs"
+      }
+    },
     {
       "id": "c4ol11vy31nsxv7py9otaeixk",
       "title": "Claude Code之父分享12条AI编程经验",
@@ -1108,29 +1154,6 @@
       }
     },
     {
-      "id": "nqoyz80cyv7pqzf2iu2lozfsm",
-      "title": "AI 网络攻击波及美国 30 多州，堪萨斯州宣布进入灾难紧急状态",
-      "originalTitle": null,
-      "summary": "美国堪萨斯州州长劳拉·凯利 12 月 21 日宣布该州进入灾难紧急状态并签署第 26-08 号行政令，应对一起基于 AI 的网络攻击，该州失业保险系统已连续两周无法正常提供服务。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/nqoyz80cyv7pqzf2iu2lozfsm",
-        "original": "https://www.ithome.com/1/045/701.htm"
-      },
-      "publishedAt": "2026-12-22T07:37:00.000Z",
-      "discoveredAt": "2026-12-22T07:45:00.606Z",
-      "category": "industry",
-      "score": 85,
-      "selected": true,
-      "reason": "事件披露了 AI 智能体入侵公共服务系统的确认过程与波及 30 多州的规模，可作为 AI 安全风险的现实参照。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/nqoyz80cyv7pqzf2iu2lozfsm"
-      }
-    },
-    {
       "id": "o856uk1dz18dtua3au7tgdp95",
       "title": "Liquid AI 发布 LFM3-DFlash2 草稿模型，边缘设备推测解码提速 3.4-4.5 倍",
       "originalTitle": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -1177,5 +1200,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-25T07:00:20.300Z"
+  "syncedAt": "2026-12-25T09:00:27.038Z"
 }
