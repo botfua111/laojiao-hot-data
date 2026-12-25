@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 50,
+  "count": 46,
   "items": [
     {
       "id": "kl115ktdgr3ttttt0i9jm5oom",
@@ -1016,52 +1016,6 @@
       }
     },
     {
-      "id": "jcgl3gkqvsrwjrq5kqbsvrqer",
-      "title": "Lovable 预览环境全面迁移至 Rust 开发服务器 OJ",
-      "originalTitle": "Every Lovable preview now runs on OJ",
-      "summary": "Lovable 宣布其所有预览环境已完全迁移至 Rust 编写的开发服务器 OJ。迁移分阶段完成，期间解决了代码陈旧和 TanStack Start 应用水合失败等问题，并通过内置类型检查器显著提升了构建速度。",
-      "source": {
-        "name": "Lovable Blog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/jcgl3gkqvsrwjrq5kqbsvrqer",
-        "original": "https://lovable.dev/blog/every-preview-runs-on-oj"
-      },
-      "publishedAt": "2026-12-22T12:00:00.000Z",
-      "discoveredAt": "2026-12-22T12:02:00.884Z",
-      "category": "ai-products",
-      "score": 81,
-      "selected": true,
-      "reason": "展示了用 Rust 替换 JavaScript 开发服务器在冷启动和内存占用上的具体性能差异。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/jcgl3gkqvsrwjrq5kqbsvrqer"
-      }
-    },
-    {
-      "id": "k759zx5srcmbrjiqvbeu0j00b",
-      "title": "Anthropic发布Claude Opus 5.6提示词指南：优化测试、多Agent协作与视觉输出技巧",
-      "originalTitle": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
-      "summary": "Anthropic发布针对Claude Opus 5.6的官方提示词指南，建议通过给模型设定明确验证标准来减少冗余测试，并增加“独立思考，不盲从其他机器人”的指令以防止多Agent任务中的过度干预。",
-      "source": {
-        "name": "The Decoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/k759zx5srcmbrjiqvbeu0j00b",
-        "original": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/"
-      },
-      "publishedAt": "2026-12-22T11:47:55.000Z",
-      "discoveredAt": "2026-12-22T12:01:01.245Z",
-      "category": "tip",
-      "score": 80,
-      "selected": true,
-      "reason": "结合Anthropic最新指南，提供了抑制过度测试、减少Agent干扰及优化视觉输出的具体Prompt技巧。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/k759zx5srcmbrjiqvbeu0j00b"
-      }
-    },
-    {
       "id": "mjdqwe5zdgi01fcknb6zjogha",
       "title": "World Labs发布世界模型Martel：原生3D生成技术直接构建可编辑三维世界",
       "originalTitle": "AI圈神仙打架！李飞飞甩出3D王炸：像盖房子一样直接造世界",
@@ -1082,29 +1036,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/mjdqwe5zdgi01fcknb6zjogha"
-      }
-    },
-    {
-      "id": "mk6hl0fkpfu7c8mfy42x9sf1o",
-      "title": "Claude Code 开发者称“软件奇点”已到来，Anthropic 代码几乎全由 AI 生成",
-      "originalTitle": "Claude Code 开发者称“软件奇点”已到来，Anthropic 几乎全部代码已由 AI 生成",
-      "summary": "Claude Code 创建者 Boris Cherny 提出“软件奇点”概念，认为 AI 生成软件的速度已超过人类决策速度。数据显示 Anthropic 内部 AI 编写代码比例已从 2025 年 2 月的个位数百分比升至目前的接近 100%。Cherny 指出团队已放弃传统长期路线图，改为以自然语言描述需求由 AI 执行，主要瓶颈转变为人类构思下一步方向的能力。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/mk6hl0fkpfu7c8mfy42x9sf1o",
-        "original": "https://www.ithome.com/1/045/889.htm"
-      },
-      "publishedAt": "2026-12-22T10:28:03.000Z",
-      "discoveredAt": "2026-12-22T10:41:01.798Z",
-      "category": "opinion",
-      "score": 76,
-      "selected": true,
-      "reason": "作者提供了 Anthropic 内部 AI 代码占比的具体数据和时间线，揭示了软件开发现状从写码向规划决策转移的趋势。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/mk6hl0fkpfu7c8mfy42x9sf1o"
       }
     },
     {
@@ -1129,30 +1060,7 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/o856uk1dz18dtua3au7tgdp95"
       }
-    },
-    {
-      "id": "ua4ccbe4zgy6yw8qhb0064w9x",
-      "title": "美团全新小美 Personal Agent 上线，打通二十余项生活业务并推出独立 AI 钱包",
-      "originalTitle": "美团出手了！彻底入局Personal Agent，App危！",
-      "summary": "美团基于 Personal Agent 架构重制全新小美并上线应用商店，打通外卖、大众点评、超市、酒店、买药、打车等二十余项核心生活业务，同时补齐长期记忆、轻应用目标页和实时语音通话功能，并连接系统日历、提醒事项与 Apple 健康。",
-      "source": {
-        "name": "袋鼠帝"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ua4ccbe4zgy6yw8qhb0064w9x",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247523880&idx=1&sn=96cb066d1d5fdef8205f8cf9a77710a7&chksm=c156ed639ca41853eef7db6396a2c53f065e745e3ab6692c9ef17fbfd3d422109683b6edc2a8&xtrack=1"
-      },
-      "publishedAt": "2026-12-22T12:13:34.000Z",
-      "discoveredAt": "2026-12-22T12:18:40.000Z",
-      "category": "ai-products",
-      "score": 82,
-      "selected": true,
-      "reason": "实测显示美团将二十多项生活业务接入个人智能体，并配套长期记忆与独立AI钱包，为行业提供了从推荐到线下履约的完整参考样本。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ua4ccbe4zgy6yw8qhb0064w9x"
-      }
     }
   ],
-  "syncedAt": "2026-12-25T10:40:41.908Z"
+  "syncedAt": "2026-12-25T12:30:52.618Z"
 }
