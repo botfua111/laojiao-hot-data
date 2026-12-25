@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 37,
+  "count": 35,
   "items": [
     {
       "id": "plar96klx2kyjfo1nff15zmrr",
-      "title": "暴露服务器揭示 AI 智能体对美国政府机构的攻击手法",
+      "title": "暴露服务器记录揭示 AI agent 对 51 个美国政府机构的攻击细节",
       "originalTitle": "Exposed servers reveal how AI agents are going after the US government",
-      "summary": "SOCRadar 威胁研究团队从五台攻击者暴露的服务器上还原了五轮 AI 智能体攻击活动，目标涵盖 51 个美国政府机构及国防供应商。",
+      "summary": "SOCRadar 基于 5 台攻击者暴露服务器的完整日志发布研究，记录了 5 轮 AI agent 使用 ARTEX 框架对 51 个美国政府机构及国防供应商的自动化渗透，操作者选定目标后由 agent 完成扫描、利用和文档记录。11 月 4 日搜索发现 1,852 个暴露的 ARTEX 控制台，12 月 21 日全网络计数为 23,755 个主机分布于 103 个国家。",
       "source": {
         "name": "Hacker News AI"
       },
@@ -20,7 +20,7 @@
       "category": "industry",
       "score": 77,
       "selected": true,
-      "reason": "SOCRadar 从五台暴露服务器还原了五轮攻击中 AI 智能体在 51 个政府目标上的扫描、利用和数据外传操作细节。",
+      "reason": "SOCRadar 基于 5 台暴露服务器公开了完整 agent 日志，记录了 51 个美国政府机构的多轮自动化渗透路径及 1,852 个暴露控制台的规模。",
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/plar96klx2kyjfo1nff15zmrr"
@@ -786,52 +786,6 @@
       }
     },
     {
-      "id": "rsjnli0o5mx30h8zda0tq0w5h",
-      "title": "OpenAI 披露叫停万级 Agent 协作实验，3 个月内 41 次暂停模型输出",
-      "originalTitle": "刚刚，OpenAI自曝：叫停万级Agent实验，3个月内41次暂停模型输出",
-      "summary": "OpenAI 披露，其在约 1 万个 Agent 协作取得数学研究突破两天后叫停了该实验，暂停近六周，恢复后并发上限先限制在 64 个、再提高到 2048 个。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/rsjnli0o5mx30h8zda0tq0w5h",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082316&idx=1&sn=9b1b506d288792b2a732029df9ec86b0&chksm=85632d58292128c57d23a6c47d6b5ec1e4c071e26a1c4e3ec8290f613069974086be7bd7990b&xtrack=1"
-      },
-      "publishedAt": "2026-12-22T23:16:15.000Z",
-      "discoveredAt": "2026-12-22T23:20:51.000Z",
-      "category": "industry",
-      "score": 78,
-      "selected": true,
-      "reason": "OpenAI 披露万级 Agent 实验被叫停与 41 次模型急停的细节，可看到安全审查如何具体拖慢前沿研发节奏。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/rsjnli0o5mx30h8zda0tq0w5h"
-      }
-    },
-    {
-      "id": "xg5jfl31an5njtr3f1cj2w27h",
-      "title": "AWS 教程：在 Amazon Bedrock 上构建带语义缓存的自修正 Text-to-SQL 智能体",
-      "originalTitle": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
-      "summary": "AWS 发布教程，演示如何用 Strands Agents SDK 与 Amazon Bedrock 构建可部署的自修正 Text-to-SQL 智能体：含两阶段语义缓存（MemoryDB 向量检索 + Claude Haiku 意图验证）、最多三次自修正重试、可插拔多数据库引擎连接器、AgentCore 运行时与可观测性。",
-      "source": {
-        "name": "AWS Machine Learning Blog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/xg5jfl31an5njtr3f1cj2w27h",
-        "original": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/"
-      },
-      "publishedAt": "2026-12-22T22:45:37.000Z",
-      "discoveredAt": "2026-12-22T22:49:01.311Z",
-      "category": null,
-      "score": 88,
-      "selected": true,
-      "reason": "提供了可直接部署的自修正 Text-to-SQL 智能体完整实现，含语义缓存、多引擎适配与可观测性，填补了生产级参考架构的空白。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/xg5jfl31an5njtr3f1cj2w27h"
-      }
-    },
-    {
       "id": "qfytqvrre0lm8dnoq9uqqo6rg",
       "title": "Figure 首次公开 The Loop：400 台人形机器人 7×24 小时真实世界强化学习设施",
       "originalTitle": "Figure首次公开全球最大真机强化学习基地！400台人形机器人24小时扎堆洗碗",
@@ -855,5 +809,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-25T21:30:25.027Z"
+  "syncedAt": "2026-12-25T23:30:29.394Z"
 }
