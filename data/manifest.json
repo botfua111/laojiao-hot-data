@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "4597cdd6",
-  "updatedAt": "2026-12-25T00:45:05.294Z",
+  "version": "4cebc1db",
+  "updatedAt": "2026-12-25T00:45:15.683Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-25T00:00:10.865Z",
-      "hash": "17a760ab",
-      "file": "data/v/17a760ab/hot.json",
+      "syncedAt": "2026-12-25T00:45:15.683Z",
+      "hash": "e62792e3",
+      "file": "data/v/e62792e3/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -40,6 +40,29 @@
           },
           {
             "rank": 2,
+            "id": "d7l8sjku75jg64wl2dfwir842",
+            "storyPublicId": "b14a07ea-ab11-478e-8a3b-ac1688ccec5f",
+            "title": "OpenAI 宣布 2027 年 1 月 15 日终止 Intel Mac 官方支持",
+            "source": {
+              "name": "9to5Mac"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/d7l8sjku75jg64wl2dfwir842",
+              "original": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
+              "story": "http://localhost:3000/story/b14a07ea-ab11-478e-8a3b-ac1688ccec5f"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "蓝点网",
+              "IT之家·人工智能",
+              "9to5Mac"
+            ],
+            "latestAt": "2026-12-25T00:30:00.000Z"
+          },
+          {
+            "rank": 3,
             "id": "finlemqwoyd0g7jt3r8gy77o2",
             "storyPublicId": "0e2e714d-b706-49ce-9a40-640baf83fab5",
             "title": "腾讯混元开源 Hy4.1 flash 模型，API 上线并限免",
@@ -62,7 +85,7 @@
             "latestAt": "2026-12-24T05:08:44.000Z"
           },
           {
-            "rank": 3,
+            "rank": 4,
             "id": "ohapa65m4eqtgcco146g6auwf",
             "storyPublicId": "db2ff2f2-2596-43a6-89e2-f84af6e5f74b",
             "title": "METR 评估揭示 Anthropic 智能体监控盲区与内部协作现状",
@@ -85,7 +108,7 @@
             "latestAt": "2026-12-24T09:04:46.000Z"
           },
           {
-            "rank": 4,
+            "rank": 5,
             "id": "lme67v2cvz6int76ong9ejyfu",
             "storyPublicId": "a5aa49cc-ae7c-4fce-becf-f38e4a7cb1f8",
             "title": "Immortal Protocols 推出 $99 Violet Phone，主打 AI 自建应用",
@@ -108,7 +131,29 @@
             "latestAt": "2026-12-24T07:49:27.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
+            "id": "sr3jr8z801ym2ucjh28522xk2",
+            "storyPublicId": "a5d1a70c-7a75-48d5-b7d7-c470a2fdc0bd",
+            "title": "特斯拉交付首辆私人版 Cybercab",
+            "source": {
+              "name": "车东西"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/sr3jr8z801ym2ucjh28522xk2",
+              "original": "https://chedongxi.com/p/382066.html",
+              "story": "http://localhost:3000/story/a5d1a70c-7a75-48d5-b7d7-c470a2fdc0bd"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "车东西"
+            ],
+            "latestAt": "2026-12-25T00:32:12.000Z"
+          },
+          {
+            "rank": 7,
             "id": "och6ewvld4w4v738cvga6anud",
             "storyPublicId": "740a8ce4-2250-4941-bf4b-aa16749621dc",
             "title": "智谱GLM-5.4发布、上架词元所并开源，ZCode发免费额度",
@@ -131,7 +176,7 @@
             "latestAt": "2026-12-24T07:25:27.000Z"
           },
           {
-            "rank": 6,
+            "rank": 8,
             "id": "ydnml5t0rmfef3swjhdzbam42",
             "storyPublicId": "98b90ae7-03db-4f85-8d90-120cad8c7f3e",
             "title": "MemoraX W1：基于Qwen3.5-9B的记忆写入模型技术报告",
@@ -153,7 +198,7 @@
             "latestAt": "2026-12-24T12:48:52.000Z"
           },
           {
-            "rank": 7,
+            "rank": 9,
             "id": "yf0p8gs4uzxwiws4x0e1v41pe",
             "storyPublicId": "68607a78-d5bb-4b32-bd1b-f91c3b29a335",
             "title": "Claude Code 支持项目间互发消息",
@@ -175,7 +220,7 @@
             "latestAt": "2026-12-24T11:16:07.000Z"
           },
           {
-            "rank": 8,
+            "rank": 10,
             "id": "wmcywlrnp1vhw1ztic88jevq9",
             "storyPublicId": "4935d0c3-b326-4e7e-a7aa-44e7334589c7",
             "title": "ChatGPT 与 Codex 新增立体声分层音频生成",
@@ -195,53 +240,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-24T08:50:06.000Z"
-          },
-          {
-            "rank": 9,
-            "id": "yhwbk7jcvx5bkr70x3lotspsg",
-            "storyPublicId": "274f42eb-d1d6-4cf0-b430-fe2aaffd9051",
-            "title": "物原科技发布通用物理基础模型 TensorAxiom",
-            "source": {
-              "name": "APPSO"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/yhwbk7jcvx5bkr70x3lotspsg",
-              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123276&idx=1&sn=5c290146eca4308f2b2868af518317bf&chksm=bc1f185b4071e336886bc2b44e1c600b3a3efcabf7ddca26b01acf21edc11953bb30fe7dd9dc&xtrack=1",
-              "story": "http://localhost:3000/story/274f42eb-d1d6-4cf0-b430-fe2aaffd9051"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "爱范儿",
-              "APPSO"
-            ],
-            "latestAt": "2026-12-24T04:00:46.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "x6l6uofh6s47a50sdrt9dfl49",
-            "storyPublicId": "b27ce802-0465-4a87-823d-e98935628538",
-            "title": "元宝搜索开放 Agent 接入：架构与计费",
-            "source": {
-              "name": "苍何"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/x6l6uofh6s47a50sdrt9dfl49",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA==&mid=2247501689&idx=1&sn=1da0b282a85c6870fd7126603e6cc4df&chksm=fcddf3978a31254a3b175d1afa00188b37a8c923a1a6fc835d422dc876bd3b74e5896bf6148d&xtrack=1",
-              "story": "http://localhost:3000/story/b27ce802-0465-4a87-823d-e98935628538"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "阮一峰的网络日志",
-              "苍何"
-            ],
-            "latestAt": "2026-12-24T06:26:56.000Z"
           }
         ],
-        "syncedAt": "2026-12-25T00:00:10.865Z"
+        "syncedAt": "2026-12-25T00:45:15.683Z"
       }
     },
     "selected": {
@@ -299,16 +300,16 @@
     }
   },
   "retained": [
-    "data/v/17a760ab/hot.json",
+    "data/v/e62792e3/hot.json",
     "data/v/602fb940/selected.json",
     "data/v/c0b0b3b2/catalog.json",
     "data/v/637d834a/freeModels.json",
+    "data/v/17a760ab/hot.json",
     "data/v/67d34647/selected.json",
     "data/v/787c9df7/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/0609245a/hot.json",
     "data/v/fa4523f8/freeModels.json",
-    "data/v/6f406d20/hot.json",
     "data/v/27cb58c1/freeModels.json",
     "data/v/973ddbb7/catalog.json"
   ]
