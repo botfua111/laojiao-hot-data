@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "b65edd31",
-  "updatedAt": "2026-12-25T19:45:20.485Z",
+  "version": "44359c03",
+  "updatedAt": "2026-12-25T19:45:31.194Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-25T15:00:15.192Z",
-      "hash": "3067f899",
-      "file": "data/v/3067f899/hot.json",
+      "syncedAt": "2026-12-25T19:45:31.194Z",
+      "hash": "18072d3d",
+      "file": "data/v/18072d3d/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -62,6 +62,28 @@
           },
           {
             "rank": 3,
+            "id": "zsohii4ayg8ansveos0nqkt1t",
+            "storyPublicId": "3cc0e338-ddc2-44da-b1e3-51db65923711",
+            "title": "CMU 团队发布 FlashCUA 实现单卡实时电脑操作",
+            "source": {
+              "name": "The Decoder"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/zsohii4ayg8ansveos0nqkt1t",
+              "original": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+              "story": "http://localhost:3000/story/3cc0e338-ddc2-44da-b1e3-51db65923711"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "The Decoder",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-25T19:35:47.000Z"
+          },
+          {
+            "rank": 4,
             "id": "f67xksh0kqp9snzb3sii6h0ft",
             "storyPublicId": "f214eb99-2b28-4d68-8122-250fd2a370aa",
             "title": "Qoder Decision Lite 1 登顶 JevBench 综合榜",
@@ -83,7 +105,7 @@
             "latestAt": "2026-12-25T04:47:19.000Z"
           },
           {
-            "rank": 4,
+            "rank": 5,
             "id": "nw11mpjlg8ujottqlr54tjzz9",
             "storyPublicId": "ea744baa-298e-4454-83c0-bf48cb6609f8",
             "title": "荷兰法院裁定 Meta 停售智能眼镜并停用摄像头",
@@ -105,7 +127,7 @@
             "latestAt": "2026-12-25T14:43:05.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "id": "mvgntgxrrs3qrurhuwaszsdg7",
             "storyPublicId": "274f42eb-d1d6-4cf0-b430-fe2aaffd9051",
             "title": "物原科技发布通用物理基础模型 TensorAxiom",
@@ -128,7 +150,7 @@
             "latestAt": "2026-12-25T02:33:00.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "c4ol11vy31nsxv7py9otaeixk",
             "storyPublicId": "11eadea1-6e90-4397-97bf-22628d217a95",
             "title": "Claude Code之父分享12条AI编程经验",
@@ -150,7 +172,7 @@
             "latestAt": "2026-12-25T10:12:00.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "qq6blp83mtz4a70orfcdib1q3",
             "storyPublicId": "2fb084d3-1f13-4c1f-8f24-2abb32923e01",
             "title": "Rabbit 为 R1 推送 OS3，将其变为 AI 智能体遥控器",
@@ -172,7 +194,7 @@
             "latestAt": "2026-12-25T04:43:52.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "d7l8sjku75jg64wl2dfwir842",
             "storyPublicId": "b14a07ea-ab11-478e-8a3b-ac1688ccec5f",
             "title": "OpenAI 宣布 2027 年 1 月 15 日终止 Intel Mac 官方支持",
@@ -195,7 +217,7 @@
             "latestAt": "2026-12-25T00:30:00.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "qfytqvrre0lm8dnoq9uqqo6rg",
             "storyPublicId": "2937208d-86b9-4c97-aea8-fc978161da84",
             "title": "Figure AI 推出 400 台机器人强化学习设施",
@@ -215,31 +237,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-25T09:37:29.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "xiv6rnmi5uuya080pwggmhudn",
-            "storyPublicId": "863b2e43-fc9c-4c69-b208-183758736434",
-            "title": "Transformer 核心作者 Lukasz Kaiser 确认离开 OpenAI",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/xiv6rnmi5uuya080pwggmhudn",
-              "original": "https://www.ithome.com/1/047/450.htm",
-              "story": "http://localhost:3000/story/863b2e43-fc9c-4c69-b208-183758736434"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "量子位"
-            ],
-            "latestAt": "2026-12-25T06:34:27.000Z"
           }
         ],
-        "syncedAt": "2026-12-25T15:00:15.192Z"
+        "syncedAt": "2026-12-25T19:45:31.194Z"
       }
     },
     "selected": {
@@ -297,15 +297,15 @@
     }
   },
   "retained": [
-    "data/v/3067f899/hot.json",
+    "data/v/18072d3d/hot.json",
     "data/v/210e5938/selected.json",
     "data/v/c0b0b3b2/catalog.json",
     "data/v/387262e2/freeModels.json",
+    "data/v/3067f899/hot.json",
     "data/v/43b5058e/selected.json",
     "data/v/3b3ebd33/selected.json",
     "data/v/0de2864a/hot.json",
     "data/v/637d834a/freeModels.json",
-    "data/v/c2144364/hot.json",
     "data/v/ad115228/catalog.json",
     "data/v/fa4523f8/freeModels.json",
     "data/v/973ddbb7/catalog.json"
