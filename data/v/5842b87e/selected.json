@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 38,
+  "count": 37,
   "items": [
+    {
+      "id": "plar96klx2kyjfo1nff15zmrr",
+      "title": "暴露服务器揭示 AI 智能体对美国政府机构的攻击手法",
+      "originalTitle": "Exposed servers reveal how AI agents are going after the US government",
+      "summary": "SOCRadar 威胁研究团队从五台攻击者暴露的服务器上还原了五轮 AI 智能体攻击活动，目标涵盖 51 个美国政府机构及国防供应商。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/plar96klx2kyjfo1nff15zmrr",
+        "original": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"
+      },
+      "publishedAt": "2026-12-25T20:52:23.000Z",
+      "discoveredAt": "2026-12-25T21:07:02.777Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "SOCRadar 从五台暴露服务器还原了五轮攻击中 AI 智能体在 51 个政府目标上的扫描、利用和数据外传操作细节。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/plar96klx2kyjfo1nff15zmrr"
+      }
+    },
     {
       "id": "kl115ktdgr3ttttt0i9jm5oom",
       "title": "阿里快乐虾米2.0发布，支持人声模仿与10分钟长曲生成",
@@ -809,52 +832,6 @@
       }
     },
     {
-      "id": "juh6rkzb9lxr4bdwzskt1ot7n",
-      "title": "OpenAI 为 Microsoft Office 插件带来共享 ChatGPT 历史记录",
-      "originalTitle": "OpenAI brings shared ChatGPT history to Microsoft Office",
-      "summary": "OpenAI 更新 ChatGPT for Microsoft Office，让用户在 iPhone 上开始的对话可在 Mac 的 Word、Excel 或 PowerPoint 中接续，也支持反向操作。",
-      "source": {
-        "name": "9to5Mac"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/juh6rkzb9lxr4bdwzskt1ot7n",
-        "original": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/"
-      },
-      "publishedAt": "2026-12-22T20:27:02.000Z",
-      "discoveredAt": "2026-12-22T20:36:00.388Z",
-      "category": "ai-products",
-      "score": 76,
-      "selected": true,
-      "reason": "原文给出跨设备接续办公与金融服务更新的具体细节，便于读者判断 ChatGPT 在不同办公和投研流程中的实际落点。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/juh6rkzb9lxr4bdwzskt1ot7n"
-      }
-    },
-    {
-      "id": "ivzu2l595tezgs4flhpq6f7z0",
-      "title": "OpenAI 更新安全案例做法，并公开 IM2 前沿 RL 训练的脱敏安全案例",
-      "originalTitle": "An update on OpenAI’s approach to safety cases",
-      "summary": "OpenAI 发文更新其安全案例（safety case）实践，并公开一份覆盖未发布模型 IM2 前沿强化学习训练的脱敏安全案例。",
-      "source": {
-        "name": "OpenAI News"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ivzu2l595tezgs4flhpq6f7z0",
-        "original": "https://openai.com/index/openai-safety-cases-update"
-      },
-      "publishedAt": "2026-12-22T12:00:00.000Z",
-      "discoveredAt": "2026-12-22T19:33:00.600Z",
-      "category": "paper",
-      "score": 65,
-      "selected": true,
-      "reason": "文中披露了安全案例的审批耗时、暂停规模与脱敏案例细节，可作为观察前沿训练风险治理落地的参照。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ivzu2l595tezgs4flhpq6f7z0"
-      }
-    },
-    {
       "id": "qfytqvrre0lm8dnoq9uqqo6rg",
       "title": "Figure 首次公开 The Loop：400 台人形机器人 7×24 小时真实世界强化学习设施",
       "originalTitle": "Figure首次公开全球最大真机强化学习基地！400台人形机器人24小时扎堆洗碗",
@@ -878,5 +855,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-25T19:15:19.768Z"
+  "syncedAt": "2026-12-25T21:30:25.027Z"
 }
