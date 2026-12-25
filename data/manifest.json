@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "93c856ea",
-  "updatedAt": "2026-12-25T08:15:35.595Z",
+  "version": "f205e8e3",
+  "updatedAt": "2026-12-25T08:45:33.256Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-25T08:15:35.595Z",
-      "hash": "26958e37",
-      "file": "data/v/26958e37/hot.json",
+      "syncedAt": "2026-12-25T08:45:33.256Z",
+      "hash": "92ec83e5",
+      "file": "data/v/92ec83e5/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -174,6 +174,28 @@
           },
           {
             "rank": 8,
+            "id": "j5dne9yfvnrxoygbwrbkqxx79",
+            "storyPublicId": "95411e14-d518-4c18-ac5b-fbd6ca00b062",
+            "title": "雷鸟CEO李宏伟称同行借专利诉讼做营销",
+            "source": {
+              "name": "雷峰网"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/j5dne9yfvnrxoygbwrbkqxx79",
+              "original": "https://www.leiphone.com/category/industrynews/L3DnJeN8q0KbjPhJ.html",
+              "story": "http://localhost:3000/story/95411e14-d518-4c18-ac5b-fbd6ca00b062"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "雷峰网"
+            ],
+            "latestAt": "2026-12-25T08:32:55.000Z"
+          },
+          {
+            "rank": 9,
             "id": "jwibmr3ky077c5jftwo0p1vew",
             "storyPublicId": "96aaa022-3564-4c95-a320-9011e197d194",
             "title": "Meta 版权案文件曝光员工承认分流出版商流量",
@@ -195,7 +217,7 @@
             "latestAt": "2026-12-25T03:40:04.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "txjrqnb91ib4t3co9twicju94",
             "storyPublicId": "ed4a2f7e-2d13-44e2-ace4-99fefab594ac",
             "title": "分子之心发布技术白皮书披露MMFold成绩",
@@ -215,32 +237,9 @@
               "量子位"
             ],
             "latestAt": "2026-12-25T04:30:00.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "finlemqwoyd0g7jt3r8gy77o2",
-            "storyPublicId": "0e2e714d-b706-49ce-9a40-640baf83fab5",
-            "title": "腾讯混元开源 Hy4.1 flash 模型，API 上线并限免",
-            "source": {
-              "name": "腾讯混元"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/finlemqwoyd0g7jt3r8gy77o2",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499348&idx=1&sn=588758393c1c34891c2fe23ca4b18b18&chksm=c1be8c8feb71d76ee0aafbf64aca3a56f1e0e6e8e5ba97071b59a92bc465db5a5c362eff1405&xtrack=1",
-              "story": "http://localhost:3000/story/0e2e714d-b706-49ce-9a40-640baf83fab5"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "机器之心",
-              "沃垠AI",
-              "腾讯云"
-            ],
-            "latestAt": "2026-12-24T05:08:44.000Z"
           }
         ],
-        "syncedAt": "2026-12-25T08:15:35.595Z"
+        "syncedAt": "2026-12-25T08:45:33.256Z"
       }
     },
     "selected": {
@@ -298,13 +297,13 @@
     }
   },
   "retained": [
-    "data/v/26958e37/hot.json",
+    "data/v/92ec83e5/hot.json",
     "data/v/d7c27364/selected.json",
     "data/v/c0b0b3b2/catalog.json",
     "data/v/637d834a/freeModels.json",
+    "data/v/26958e37/hot.json",
     "data/v/e184fb23/hot.json",
     "data/v/260555a7/selected.json",
-    "data/v/8ea5fd68/hot.json",
     "data/v/6c83c743/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/fa4523f8/freeModels.json",
