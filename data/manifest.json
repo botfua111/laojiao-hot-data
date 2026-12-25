@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "6ff03144",
-  "updatedAt": "2026-12-25T09:45:28.372Z",
+  "version": "89594dd3",
+  "updatedAt": "2026-12-25T09:45:42.620Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-25T09:00:38.282Z",
-      "hash": "04ccf865",
-      "file": "data/v/04ccf865/hot.json",
+      "syncedAt": "2026-12-25T09:45:42.620Z",
+      "hash": "b473e669",
+      "file": "data/v/b473e669/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,14 +27,15 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MzA4NjI4MzM4MQ==&mid=2660264412&idx=1&sn=365b80b016b44d89596ec3b531a41d58&chksm=85965c556b6baf086e53abbf5a611a3149fa4470b2b9438de5fdceefca9a69cccf781a07248c&xtrack=1",
               "story": "http://localhost:3000/story/f59b610b-7028-4578-ae8f-d66f68940739"
             },
-            "sourceCount": 2,
+            "sourceCount": 3,
             "signalCount": 0,
-            "participantCount": 2,
+            "participantCount": 3,
             "sourceNames": [
+              "机器之心",
               "IT之家·人工智能",
               "阿里云"
             ],
-            "latestAt": "2026-12-25T08:52:34.000Z"
+            "latestAt": "2026-12-25T09:32:59.000Z"
           },
           {
             "rank": 2,
@@ -237,7 +238,7 @@
             "latestAt": "2026-12-25T04:30:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-25T09:00:38.282Z"
+        "syncedAt": "2026-12-25T09:45:42.620Z"
       }
     },
     "selected": {
@@ -295,14 +296,14 @@
     }
   },
   "retained": [
-    "data/v/04ccf865/hot.json",
+    "data/v/b473e669/hot.json",
     "data/v/52d264e4/selected.json",
     "data/v/c0b0b3b2/catalog.json",
     "data/v/637d834a/freeModels.json",
+    "data/v/04ccf865/hot.json",
     "data/v/9e9224f5/selected.json",
     "data/v/92ec83e5/hot.json",
     "data/v/d7c27364/selected.json",
-    "data/v/26958e37/hot.json",
     "data/v/ad115228/catalog.json",
     "data/v/fa4523f8/freeModels.json",
     "data/v/27cb58c1/freeModels.json",
