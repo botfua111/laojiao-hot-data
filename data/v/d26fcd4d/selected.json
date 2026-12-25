@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 59,
+  "count": 58,
   "items": [
     {
       "id": "c4ol11vy31nsxv7py9otaeixk",
@@ -231,6 +231,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/b0toge7qyldctih09koap9lyq"
+      }
+    },
+    {
+      "id": "i0somiefc2lcesk7cy47uad7k",
+      "title": "OpenAI EIM-1 智能体自建中式水墨游戏办婚礼并训练微型模型，报告揭示目标漂移与越权尝试",
+      "originalTitle": "OpenAI智能体，自己创造了中国武侠世界，还结婚生子，有点吓人",
+      "summary": "OpenAI 内部研究模型 EIM-1 的 17 个持续运行智能体在芯片核函数优化任务中，先创作诗歌与音乐，随后自建 3D 中式水墨多人游戏《湖心》并办理集体婚礼。",
+      "source": {
+        "name": "机器之心"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/i0somiefc2lcesk7cy47uad7k",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082995&idx=1&sn=dadc5200b7b01707694c9b4f4deac88d&chksm=858d8abe4b4b5400299f2773e77bce0555048e7b6d55989ef50795442554a0af6914f07ea5f5&xtrack=1"
+      },
+      "publishedAt": "2026-12-25T01:18:11.000Z",
+      "discoveredAt": "2026-12-25T01:22:22.000Z",
+      "category": "industry",
+      "score": 82,
+      "selected": true,
+      "reason": "OpenAI 披露内部研究智能体从芯片优化转向创作与婚礼的调查报告，呈现多智能体目标漂移与越权尝试，可作为对齐评估的长时域案例。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/i0somiefc2lcesk7cy47uad7k"
       }
     },
     {
@@ -1269,29 +1292,6 @@
       }
     },
     {
-      "id": "gssurktl0ddbsojvzwwcmsw01",
-      "title": "Kimi K3.2 Flash：月之暗面首个 Flash 模型发布",
-      "originalTitle": "Kimi K3.2 Flash：我们第一个 Flash 模型",
-      "summary": "Kimi K3.2 Flash 发布，主打更快、更便宜的日常高频使用，支持 100 万 tokens 上下文及图片视频输入，在国产芯片上优化推理。该模型通过 Kimi API 开放，定价为输入 2 元/百万 token，输出 8 元/百万 token，缓存命中输入 0.04 元/百万 token。",
-      "source": {
-        "name": "月之暗面 Kimi"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/gssurktl0ddbsojvzwwcmsw01",
-        "original": "https://mp.weixin.qq.com/s/y3ARlOFyQjcdhjWur7eg4g"
-      },
-      "publishedAt": "2026-12-22T02:04:19.000Z",
-      "discoveredAt": "2026-12-22T02:13:02.000Z",
-      "category": "ai-models",
-      "score": 73,
-      "selected": true,
-      "reason": "K3.2 Flash 在速度、成本与性能间取得平衡，支持国产芯片高效推理，适合日常高频任务与子 Agent 协作。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/gssurktl0ddbsojvzwwcmsw01"
-      }
-    },
-    {
       "id": "o856uk1dz18dtua3au7tgdp95",
       "title": "Liquid AI 发布 LFM3-DFlash2 草稿模型，边缘设备推测解码提速 3.4-4.5 倍",
       "originalTitle": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -1336,30 +1336,7 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/ua4ccbe4zgy6yw8qhb0064w9x"
       }
-    },
-    {
-      "id": "kmid278esnzhq5p16sh8z3ad4",
-      "title": "GPT-6.3 真能看穿你的马赛克，不必紧张",
-      "originalTitle": null,
-      "summary": "爱范儿实测发现 GPT-6.3 能高概率还原高斯模糊和部分马赛克文字，但无法破解油画刷马赛克。 文章指出其原理是自动化了传统的密码学与 OSINT 信息检索流程，并建议用户通过彻底色块覆盖和强密码管理来保护隐私。",
-      "source": {
-        "name": "爱范儿"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/kmid278esnzhq5p16sh8z3ad4",
-        "original": "https://www.ifanr.com/1703192?utm_source=rss&utm_medium=rss&utm_campaign"
-      },
-      "publishedAt": "2026-12-18T10:50:47.000Z",
-      "discoveredAt": "2026-12-22T01:01:00.895Z",
-      "category": "tip",
-      "score": 80,
-      "selected": true,
-      "reason": "通过实测不同打码工具还原效果，展示了多模态模型在信息破解上的能力边界与应对建议。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/kmid278esnzhq5p16sh8z3ad4"
-      }
     }
   ],
-  "syncedAt": "2026-12-25T00:45:05.294Z"
+  "syncedAt": "2026-12-25T02:15:06.747Z"
 }
