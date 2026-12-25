@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "963e8664",
-  "updatedAt": "2026-12-25T03:45:08.153Z",
+  "version": "d46862ef",
+  "updatedAt": "2026-12-25T04:15:14.609Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-25T03:30:14.140Z",
-      "hash": "263eb9bb",
-      "file": "data/v/263eb9bb/hot.json",
+      "syncedAt": "2026-12-25T04:15:14.609Z",
+      "hash": "c3456007",
+      "file": "data/v/c3456007/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -86,6 +86,28 @@
           },
           {
             "rank": 4,
+            "id": "jwibmr3ky077c5jftwo0p1vew",
+            "storyPublicId": "96aaa022-3564-4c95-a320-9011e197d194",
+            "title": "Meta 版权诉讼未删节文件披露员工内部言论",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/jwibmr3ky077c5jftwo0p1vew",
+              "original": "https://www.ithome.com/1/047/376.htm",
+              "story": "http://localhost:3000/story/96aaa022-3564-4c95-a320-9011e197d194"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "The Verge · AI"
+            ],
+            "latestAt": "2026-12-25T03:40:04.000Z"
+          },
+          {
+            "rank": 5,
             "id": "finlemqwoyd0g7jt3r8gy77o2",
             "storyPublicId": "0e2e714d-b706-49ce-9a40-640baf83fab5",
             "title": "腾讯混元开源 Hy4.1 flash 模型，API 上线并限免",
@@ -108,7 +130,7 @@
             "latestAt": "2026-12-24T05:08:44.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "id": "ohapa65m4eqtgcco146g6auwf",
             "storyPublicId": "db2ff2f2-2596-43a6-89e2-f84af6e5f74b",
             "title": "METR 评估揭示 Anthropic 智能体监控盲区与内部协作现状",
@@ -131,7 +153,7 @@
             "latestAt": "2026-12-24T09:04:46.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "lme67v2cvz6int76ong9ejyfu",
             "storyPublicId": "a5aa49cc-ae7c-4fce-becf-f38e4a7cb1f8",
             "title": "Immortal Protocols 推出 $99 Violet Phone，主打 AI 自建应用",
@@ -154,7 +176,7 @@
             "latestAt": "2026-12-24T07:49:27.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "apoej6mhdfoc05dynqvbsyhzc",
             "storyPublicId": "2bc82bce-385c-4158-afbf-227c0a3ae026",
             "title": "OpenAI叫停EIM1实验并限制条件重启",
@@ -176,7 +198,7 @@
             "latestAt": "2026-12-25T01:18:11.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "sr3jr8z801ym2ucjh28522xk2",
             "storyPublicId": "a5d1a70c-7a75-48d5-b7d7-c470a2fdc0bd",
             "title": "特斯拉交付首辆私人版 Cybercab",
@@ -198,7 +220,7 @@
             "latestAt": "2026-12-25T00:32:12.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "och6ewvld4w4v738cvga6anud",
             "storyPublicId": "740a8ce4-2250-4941-bf4b-aa16749621dc",
             "title": "智谱GLM-5.4发布、上架词元所并开源，ZCode发免费额度",
@@ -219,31 +241,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-24T07:25:27.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "rtcccr4gvhg52976g385fltc7",
-            "storyPublicId": "4ce446b2-54d9-428b-9473-d9ede9660748",
-            "title": "豆包输入法更新：iOS免跳转语音输入与多项新功能",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/rtcccr4gvhg52976g385fltc7",
-              "original": "https://www.ithome.com/1/046/354.htm",
-              "story": "http://localhost:3000/story/4ce446b2-54d9-428b-9473-d9ede9660748"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "量子位",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-25T03:06:04.000Z"
           }
         ],
-        "syncedAt": "2026-12-25T03:30:14.140Z"
+        "syncedAt": "2026-12-25T04:15:14.609Z"
       }
     },
     "selected": {
@@ -301,13 +301,13 @@
     }
   },
   "retained": [
-    "data/v/263eb9bb/hot.json",
+    "data/v/c3456007/hot.json",
     "data/v/7e4f34c4/selected.json",
     "data/v/c0b0b3b2/catalog.json",
     "data/v/637d834a/freeModels.json",
+    "data/v/263eb9bb/hot.json",
     "data/v/d26fcd4d/selected.json",
     "data/v/238977e2/hot.json",
-    "data/v/29e45354/hot.json",
     "data/v/a7b379f5/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/fa4523f8/freeModels.json",
