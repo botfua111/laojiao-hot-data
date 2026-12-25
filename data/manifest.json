@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "dc70f90f",
-  "updatedAt": "2026-12-24T23:45:31.648Z",
+  "version": "e937f086",
+  "updatedAt": "2026-12-25T00:00:10.865Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-24T20:45:40.787Z",
-      "hash": "0609245a",
-      "file": "data/v/0609245a/hot.json",
+      "syncedAt": "2026-12-25T00:00:10.865Z",
+      "hash": "17a760ab",
+      "file": "data/v/17a760ab/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -132,29 +132,6 @@
           },
           {
             "rank": 6,
-            "id": "stkz2g5ltx3ifezhq0hc538wv",
-            "storyPublicId": "7069ec7a-08c1-4158-b50d-ee4de6eb2597",
-            "title": "OpenAI Voyager 开放 GPT-Ada 早期访问",
-            "source": {
-              "name": "新智元"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/stkz2g5ltx3ifezhq0hc538wv",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751532&idx=3&sn=bece947557de51bdef456c290b8a1441&chksm=f095e3373ab1eddf85682b919807059cb693822e36b77566954b9829d336b0e8f8d23ce06607&xtrack=1",
-              "story": "http://localhost:3000/story/7069ec7a-08c1-4158-b50d-ee4de6eb2597"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "新智元",
-              "IT之家·人工智能",
-              "OpenAI News"
-            ],
-            "latestAt": "2026-12-24T06:00:00.000Z"
-          },
-          {
-            "rank": 7,
             "id": "ydnml5t0rmfef3swjhdzbam42",
             "storyPublicId": "98b90ae7-03db-4f85-8d90-120cad8c7f3e",
             "title": "MemoraX W1：基于Qwen3.5-9B的记忆写入模型技术报告",
@@ -176,7 +153,7 @@
             "latestAt": "2026-12-24T12:48:52.000Z"
           },
           {
-            "rank": 8,
+            "rank": 7,
             "id": "yf0p8gs4uzxwiws4x0e1v41pe",
             "storyPublicId": "68607a78-d5bb-4b32-bd1b-f91c3b29a335",
             "title": "Claude Code 支持项目间互发消息",
@@ -198,7 +175,7 @@
             "latestAt": "2026-12-24T11:16:07.000Z"
           },
           {
-            "rank": 9,
+            "rank": 8,
             "id": "wmcywlrnp1vhw1ztic88jevq9",
             "storyPublicId": "4935d0c3-b326-4e7e-a7aa-44e7334589c7",
             "title": "ChatGPT 与 Codex 新增立体声分层音频生成",
@@ -220,7 +197,7 @@
             "latestAt": "2026-12-24T08:50:06.000Z"
           },
           {
-            "rank": 10,
+            "rank": 9,
             "id": "yhwbk7jcvx5bkr70x3lotspsg",
             "storyPublicId": "274f42eb-d1d6-4cf0-b430-fe2aaffd9051",
             "title": "物原科技发布通用物理基础模型 TensorAxiom",
@@ -240,9 +217,31 @@
               "APPSO"
             ],
             "latestAt": "2026-12-24T04:00:46.000Z"
+          },
+          {
+            "rank": 10,
+            "id": "x6l6uofh6s47a50sdrt9dfl49",
+            "storyPublicId": "b27ce802-0465-4a87-823d-e98935628538",
+            "title": "元宝搜索开放 Agent 接入：架构与计费",
+            "source": {
+              "name": "苍何"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/x6l6uofh6s47a50sdrt9dfl49",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA==&mid=2247501689&idx=1&sn=1da0b282a85c6870fd7126603e6cc4df&chksm=fcddf3978a31254a3b175d1afa00188b37a8c923a1a6fc835d422dc876bd3b74e5896bf6148d&xtrack=1",
+              "story": "http://localhost:3000/story/b27ce802-0465-4a87-823d-e98935628538"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "阮一峰的网络日志",
+              "苍何"
+            ],
+            "latestAt": "2026-12-24T06:26:56.000Z"
           }
         ],
-        "syncedAt": "2026-12-24T20:45:40.787Z"
+        "syncedAt": "2026-12-25T00:00:10.865Z"
       }
     },
     "selected": {
@@ -300,15 +299,15 @@
     }
   },
   "retained": [
-    "data/v/0609245a/hot.json",
+    "data/v/17a760ab/hot.json",
     "data/v/787c9df7/selected.json",
     "data/v/ad115228/catalog.json",
     "data/v/637d834a/freeModels.json",
+    "data/v/0609245a/hot.json",
     "data/v/32d44467/selected.json",
     "data/v/840015f8/selected.json",
     "data/v/fa4523f8/freeModels.json",
     "data/v/6f406d20/hot.json",
-    "data/v/93653d59/hot.json",
     "data/v/27cb58c1/freeModels.json",
     "data/v/973ddbb7/catalog.json",
     "data/v/e1888402/catalog.json"
