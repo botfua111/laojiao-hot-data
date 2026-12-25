@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 59,
+  "count": 56,
   "items": [
     {
       "id": "c4ol11vy31nsxv7py9otaeixk",
@@ -1246,75 +1246,6 @@
       }
     },
     {
-      "id": "xtjb4gkgby1u8ugg2fzse6o98",
-      "title": "Claude Opus 5.6 与 Sonnet 5.6 首批实测：代码生成三维场景与物理交互",
-      "originalTitle": "Claude 5.6首批全网实测炸了！把物理定律按在地上摩擦",
-      "summary": "Anthropic 公开 Claude Opus 5.6 与 Sonnet 5.6，文章汇总首批社区演示和自测，重点展示纯代码生成三维场景、物理仿真与交互原型。案例包括手写物理流体、Blender 建模、机械臂博弈和电路板探针自检；免费版 Sonnet 5.6 在多米诺骨牌测试中用 66.5 秒一次直出成品，而 Opus 5.6 默认状态消耗 1.6 万个推理 token 未输出代码。",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/xtjb4gkgby1u8ugg2fzse6o98",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750935&idx=3&sn=2a4c70265b9b8a8c7bf2b7abbac271b0&chksm=f0e6ae8343679328f6425ac8ccaaef26ccdc08e0c9b3fe45c06f4423407eaa662899cba5e07d&xtrack=1"
-      },
-      "publishedAt": "2026-12-22T04:31:41.000Z",
-      "discoveredAt": "2026-12-22T04:39:01.000Z",
-      "category": "ai-models",
-      "score": 77,
-      "selected": true,
-      "reason": "文章把 Claude Opus 5.6 与 Sonnet 5.6 的社区演示和自测放在一起，便于比较代码生成、三维交互与物理仿真中的实际表现。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/xtjb4gkgby1u8ugg2fzse6o98"
-      }
-    },
-    {
-      "id": "quzz29dwbf3bj1lapmaczbvry",
-      "title": "伯克利数学系教授用ChatGPT Astra抢发博士生课题，双方论文仅差19小时上线",
-      "originalTitle": "教授用Astra抢发博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-      "summary": "伯克利数学系副教授Vivek Shende及其博士后利用ChatGPT Astra在周末证明了系内博士生Josephine Hlavinka花一年多时间证明的数学问题，并在11月9日早于博士生约19小时将论文挂上arXiv。",
-      "source": {
-        "name": "量子位"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/quzz29dwbf3bj1lapmaczbvry",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972383&idx=2&sn=4fb302f7231b45ccec39d7eff46d0bc7&chksm=e96b1a0c5f69d9e0e5fbd98ba2c997ab76454ea7ae500cd02245963e8c681ccb8db645fa4b4b&xtrack=1"
-      },
-      "publishedAt": "2026-12-22T02:27:58.000Z",
-      "discoveredAt": "2026-12-22T03:31:36.000Z",
-      "category": "industry",
-      "score": 76,
-      "selected": true,
-      "reason": "原文披露了伯克利数学系师生使用ChatGPT Astra抢先证明同一课题并发表论文的完整经过，展现了AI加速数学研究引发的新伦理困境。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/quzz29dwbf3bj1lapmaczbvry"
-      }
-    },
-    {
-      "id": "gssurktl0ddbsojvzwwcmsw01",
-      "title": "Kimi K3.2 Flash：月之暗面首个 Flash 模型发布",
-      "originalTitle": "Kimi K3.2 Flash：我们第一个 Flash 模型",
-      "summary": "Kimi K3.2 Flash 发布，主打更快、更便宜的日常高频使用，支持 100 万 tokens 上下文及图片视频输入，在国产芯片上优化推理。该模型通过 Kimi API 开放，定价为输入 2 元/百万 token，输出 8 元/百万 token，缓存命中输入 0.04 元/百万 token。",
-      "source": {
-        "name": "月之暗面 Kimi"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/gssurktl0ddbsojvzwwcmsw01",
-        "original": "https://mp.weixin.qq.com/s/y3ARlOFyQjcdhjWur7eg4g"
-      },
-      "publishedAt": "2026-12-22T02:04:19.000Z",
-      "discoveredAt": "2026-12-22T02:13:02.000Z",
-      "category": "ai-models",
-      "score": 73,
-      "selected": true,
-      "reason": "K3.2 Flash 在速度、成本与性能间取得平衡，支持国产芯片高效推理，适合日常高频任务与子 Agent 协作。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/gssurktl0ddbsojvzwwcmsw01"
-      }
-    },
-    {
       "id": "o856uk1dz18dtua3au7tgdp95",
       "title": "Liquid AI 发布 LFM3-DFlash2 草稿模型，边缘设备推测解码提速 3.4-4.5 倍",
       "originalTitle": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -1361,5 +1292,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-25T01:45:06.374Z"
+  "syncedAt": "2026-12-25T04:45:09.233Z"
 }
