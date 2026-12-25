@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "9760e603",
-  "updatedAt": "2026-12-25T22:10:26.431Z",
+  "version": "c5cb808f",
+  "updatedAt": "2026-12-25T22:30:32.356Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-25T19:45:31.194Z",
-      "hash": "18072d3d",
-      "file": "data/v/18072d3d/hot.json",
+      "syncedAt": "2026-12-25T22:30:32.356Z",
+      "hash": "e3067634",
+      "file": "data/v/e3067634/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -195,29 +195,6 @@
           },
           {
             "rank": 9,
-            "id": "d7l8sjku75jg64wl2dfwir842",
-            "storyPublicId": "b14a07ea-ab11-478e-8a3b-ac1688ccec5f",
-            "title": "OpenAI 宣布 2027 年 1 月 15 日终止 Intel Mac 官方支持",
-            "source": {
-              "name": "9to5Mac"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/d7l8sjku75jg64wl2dfwir842",
-              "original": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
-              "story": "http://localhost:3000/story/b14a07ea-ab11-478e-8a3b-ac1688ccec5f"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "蓝点网",
-              "IT之家·人工智能",
-              "9to5Mac"
-            ],
-            "latestAt": "2026-12-25T00:30:00.000Z"
-          },
-          {
-            "rank": 10,
             "id": "qfytqvrre0lm8dnoq9uqqo6rg",
             "storyPublicId": "2937208d-86b9-4c97-aea8-fc978161da84",
             "title": "Figure AI 推出 400 台机器人强化学习设施",
@@ -237,9 +214,31 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-25T09:37:29.000Z"
+          },
+          {
+            "rank": 10,
+            "id": "xiv6rnmi5uuya080pwggmhudn",
+            "storyPublicId": "863b2e43-fc9c-4c69-b208-183758736434",
+            "title": "Transformer 核心作者 Lukasz Kaiser 确认离开 OpenAI",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/xiv6rnmi5uuya080pwggmhudn",
+              "original": "https://www.ithome.com/1/047/450.htm",
+              "story": "http://localhost:3000/story/863b2e43-fc9c-4c69-b208-183758736434"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "量子位"
+            ],
+            "latestAt": "2026-12-25T06:34:27.000Z"
           }
         ],
-        "syncedAt": "2026-12-25T19:45:31.194Z"
+        "syncedAt": "2026-12-25T22:30:32.356Z"
       }
     },
     "selected": {
@@ -297,15 +296,15 @@
     }
   },
   "retained": [
-    "data/v/18072d3d/hot.json",
+    "data/v/e3067634/hot.json",
     "data/v/ace153f0/selected.json",
     "data/v/c0b0b3b2/catalog.json",
     "data/v/a58459ba/freeModels.json",
+    "data/v/18072d3d/hot.json",
     "data/v/387262e2/freeModels.json",
     "data/v/5842b87e/selected.json",
     "data/v/5c414d7d/selected.json",
     "data/v/3067f899/hot.json",
-    "data/v/0de2864a/hot.json",
     "data/v/637d834a/freeModels.json",
     "data/v/ad115228/catalog.json",
     "data/v/973ddbb7/catalog.json"
