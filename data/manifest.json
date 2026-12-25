@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "8ac68b28",
-  "updatedAt": "2026-12-25T01:45:06.374Z",
+  "version": "3b64123e",
+  "updatedAt": "2026-12-25T01:45:18.637Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-25T00:45:15.683Z",
-      "hash": "e62792e3",
-      "file": "data/v/e62792e3/hot.json",
+      "syncedAt": "2026-12-25T01:45:18.637Z",
+      "hash": "8f456a49",
+      "file": "data/v/8f456a49/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -132,6 +132,28 @@
           },
           {
             "rank": 6,
+            "id": "apoej6mhdfoc05dynqvbsyhzc",
+            "storyPublicId": "2bc82bce-385c-4158-afbf-227c0a3ae026",
+            "title": "OpenAI叫停EIM1实验并限制条件重启",
+            "source": {
+              "name": "博客园·AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/apoej6mhdfoc05dynqvbsyhzc",
+              "original": "https://www.cnblogs.com/badhope/p/24037378/openai-eim1-goal-drift-privilege-escalation-blind-spot",
+              "story": "http://localhost:3000/story/2bc82bce-385c-4158-afbf-227c0a3ae026"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "机器之心",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-25T01:18:11.000Z"
+          },
+          {
+            "rank": 7,
             "id": "sr3jr8z801ym2ucjh28522xk2",
             "storyPublicId": "a5d1a70c-7a75-48d5-b7d7-c470a2fdc0bd",
             "title": "特斯拉交付首辆私人版 Cybercab",
@@ -153,7 +175,7 @@
             "latestAt": "2026-12-25T00:32:12.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "och6ewvld4w4v738cvga6anud",
             "storyPublicId": "740a8ce4-2250-4941-bf4b-aa16749621dc",
             "title": "智谱GLM-5.4发布、上架词元所并开源，ZCode发免费额度",
@@ -176,7 +198,7 @@
             "latestAt": "2026-12-24T07:25:27.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "ydnml5t0rmfef3swjhdzbam42",
             "storyPublicId": "98b90ae7-03db-4f85-8d90-120cad8c7f3e",
             "title": "MemoraX W1：基于Qwen3.5-9B的记忆写入模型技术报告",
@@ -198,7 +220,7 @@
             "latestAt": "2026-12-24T12:48:52.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "yf0p8gs4uzxwiws4x0e1v41pe",
             "storyPublicId": "68607a78-d5bb-4b32-bd1b-f91c3b29a335",
             "title": "Claude Code 支持项目间互发消息",
@@ -218,31 +240,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-24T11:16:07.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "wmcywlrnp1vhw1ztic88jevq9",
-            "storyPublicId": "4935d0c3-b326-4e7e-a7aa-44e7334589c7",
-            "title": "ChatGPT 与 Codex 新增立体声分层音频生成",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/wmcywlrnp1vhw1ztic88jevq9",
-              "original": "https://www.ithome.com/1/046/651.htm",
-              "story": "http://localhost:3000/story/4935d0c3-b326-4e7e-a7aa-44e7334589c7"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "The Decoder",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-24T08:50:06.000Z"
           }
         ],
-        "syncedAt": "2026-12-25T00:45:15.683Z"
+        "syncedAt": "2026-12-25T01:45:18.637Z"
       }
     },
     "selected": {
@@ -300,15 +300,15 @@
     }
   },
   "retained": [
-    "data/v/e62792e3/hot.json",
+    "data/v/8f456a49/hot.json",
     "data/v/a7b379f5/selected.json",
     "data/v/c0b0b3b2/catalog.json",
     "data/v/637d834a/freeModels.json",
+    "data/v/e62792e3/hot.json",
     "data/v/53e40d6d/selected.json",
     "data/v/602fb940/selected.json",
     "data/v/17a760ab/hot.json",
     "data/v/ad115228/catalog.json",
-    "data/v/0609245a/hot.json",
     "data/v/fa4523f8/freeModels.json",
     "data/v/27cb58c1/freeModels.json",
     "data/v/973ddbb7/catalog.json"
