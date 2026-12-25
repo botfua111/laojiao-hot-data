@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 47,
+  "count": 45,
   "items": [
+    {
+      "id": "d4c8yslajb037xjvm5nvgj55j",
+      "title": "Ephem：基于 Rust 的 Windows AI 代理监控与紧急开关工具",
+      "originalTitle": "Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
+      "summary": "Ephem 是一个 Windows AI 代理监控、审计与紧急开关工具，可跟踪 Claude Code、Codex、Aider 等代理的进程树、文件读写删除和网络连接，并支持一键冻结、终止或隔离；它基于 ETW 与动态 WFP，常驻内存约 22–32 MB，提供本地 JSONL 审计日志与规则热重载。项目地址：https://github.com/ZainYoussef/Ephem",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/d4c8yslajb037xjvm5nvgj55j",
+        "original": "https://github.com/ZainYoussef/Ephem"
+      },
+      "publishedAt": "2026-12-25T11:30:14.000Z",
+      "discoveredAt": "2026-12-25T11:51:05.206Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "它把 AI 编码代理的进程、文件和网络行为可视化，并提供冻结、终止和断网等应急控制。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/d4c8yslajb037xjvm5nvgj55j"
+      }
+    },
     {
       "id": "kl115ktdgr3ttttt0i9jm5oom",
       "title": "阿里快乐虾米2.0发布，支持人声模仿与10分钟长曲生成",
@@ -993,29 +1016,6 @@
       }
     },
     {
-      "id": "wioluzqp44mbsvxfhxfid4uy3",
-      "title": "AI攻击激增导致网络安全公司拒收新客户",
-      "originalTitle": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-      "summary": "网络安全行业因AI驱动的攻击激增而面临容量极限，多家机构10月事件量同比大增。路透调查显示，包括Sygnia、Wiz等在内的多家企业因过载而拒绝新客户，部分公司事件量同比暴增3至5倍。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/wioluzqp44mbsvxfhxfid4uy3",
-        "original": "https://www.businessinsurance.com/overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge/"
-      },
-      "publishedAt": "2026-12-22T12:36:25.000Z",
-      "discoveredAt": "2026-12-22T12:37:15.163Z",
-      "category": "industry",
-      "score": 81,
-      "selected": true,
-      "reason": "报道汇总了多起企业数据，揭示了AI赋能攻击导致网络安全行业出现容量危机及攻击者自身过载的罕见现象。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/wioluzqp44mbsvxfhxfid4uy3"
-      }
-    },
-    {
       "id": "mjdqwe5zdgi01fcknb6zjogha",
       "title": "World Labs发布世界模型Martel：原生3D生成技术直接构建可编辑三维世界",
       "originalTitle": "AI圈神仙打架！李飞飞甩出3D王炸：像盖房子一样直接造世界",
@@ -1037,53 +1037,7 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/mjdqwe5zdgi01fcknb6zjogha"
       }
-    },
-    {
-      "id": "o856uk1dz18dtua3au7tgdp95",
-      "title": "Liquid AI 发布 LFM3-DFlash2 草稿模型，边缘设备推测解码提速 3.4-4.5 倍",
-      "originalTitle": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "summary": "Liquid AI 发布 LFM3-1.7B-DFlash2 和 LFM3-VL-2B-DFlash2 两款推测解码草稿模型，配合硬件感知的树形验证机制，在 Apple M5 Max 上让 4-bit LFM3-1.7B 达到 1353 tokens/s（3.4 倍提速），在三星 Galaxy S26 Ultra 上达到 178 tokens/s（4.5 倍提速）。",
-      "source": {
-        "name": "Hugging Face Blog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/o856uk1dz18dtua3au7tgdp95",
-        "original": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
-      },
-      "publishedAt": "2026-12-21T18:12:39.000Z",
-      "discoveredAt": "2026-12-22T13:05:01.042Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "Liquid AI 发布 DFlash2 草稿模型，在 M5 Max 和 S26 Ultra 上让 4-bit LFM3 推理分别提速 3.4 倍和 4.5 倍，提供可直接下载的权重与 lfm3-metal 引擎。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/o856uk1dz18dtua3au7tgdp95"
-      }
-    },
-    {
-      "id": "ua4ccbe4zgy6yw8qhb0064w9x",
-      "title": "美团全新小美 Personal Agent 上线，打通二十余项生活业务并推出独立 AI 钱包",
-      "originalTitle": "美团出手了！彻底入局Personal Agent，App危！",
-      "summary": "美团基于 Personal Agent 架构重制全新小美并上线应用商店，打通外卖、大众点评、超市、酒店、买药、打车等二十余项核心生活业务，同时补齐长期记忆、轻应用目标页和实时语音通话功能，并连接系统日历、提醒事项与 Apple 健康。",
-      "source": {
-        "name": "袋鼠帝"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ua4ccbe4zgy6yw8qhb0064w9x",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247523880&idx=1&sn=96cb066d1d5fdef8205f8cf9a77710a7&chksm=c156ed639ca41853eef7db6396a2c53f065e745e3ab6692c9ef17fbfd3d422109683b6edc2a8&xtrack=1"
-      },
-      "publishedAt": "2026-12-22T12:13:34.000Z",
-      "discoveredAt": "2026-12-22T12:18:40.000Z",
-      "category": "ai-products",
-      "score": 82,
-      "selected": true,
-      "reason": "实测显示美团将二十多项生活业务接入个人智能体，并配套长期记忆与独立AI钱包，为行业提供了从推荐到线下履约的完整参考样本。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ua4ccbe4zgy6yw8qhb0064w9x"
-      }
     }
   ],
-  "syncedAt": "2026-12-25T12:15:33.514Z"
+  "syncedAt": "2026-12-25T13:15:06.469Z"
 }
