@@ -1,31 +1,8 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 45,
+  "count": 41,
   "items": [
-    {
-      "id": "d4c8yslajb037xjvm5nvgj55j",
-      "title": "Ephem：基于 Rust 的 Windows AI 代理监控与紧急开关工具",
-      "originalTitle": "Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
-      "summary": "Ephem 是一个 Windows AI 代理监控、审计与紧急开关工具，可跟踪 Claude Code、Codex、Aider 等代理的进程树、文件读写删除和网络连接，并支持一键冻结、终止或隔离；它基于 ETW 与动态 WFP，常驻内存约 22–32 MB，提供本地 JSONL 审计日志与规则热重载。项目地址：https://github.com/ZainYoussef/Ephem",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/d4c8yslajb037xjvm5nvgj55j",
-        "original": "https://github.com/ZainYoussef/Ephem"
-      },
-      "publishedAt": "2026-12-25T11:30:14.000Z",
-      "discoveredAt": "2026-12-25T11:51:05.206Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "它把 AI 编码代理的进程、文件和网络行为可视化，并提供冻结、终止和断网等应急控制。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/d4c8yslajb037xjvm5nvgj55j"
-      }
-    },
     {
       "id": "kl115ktdgr3ttttt0i9jm5oom",
       "title": "阿里快乐虾米2.0发布，支持人声模仿与10分钟长曲生成",
@@ -947,75 +924,6 @@
       }
     },
     {
-      "id": "ltvtsu5sqjzmkvuaym9ewndzq",
-      "title": "ProdBench 审计 6 个 AI 编码工具生成的 36 个应用，安全修复后仅 1 个通过",
-      "originalTitle": "I audited 36 apps from 6 AI coding tools; 1 passed after security checks",
-      "summary": "ProdBench 用同一套 6 个应用分别交给 Claude Code、Codex CLI、Cursor CLI、Lovable、Replit 和 Base44 生成共 36 个，首轮无一可安全上线，跑完各平台内置安全检查并追加修复提示后仅 1 个通过。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ltvtsu5sqjzmkvuaym9ewndzq",
-        "original": "https://davidgu.dev/prodbench/"
-      },
-      "publishedAt": "2026-12-22T15:40:17.000Z",
-      "discoveredAt": "2026-12-22T15:51:01.913Z",
-      "category": "paper",
-      "score": 82,
-      "selected": true,
-      "reason": "作者用同一套 6 个应用横评 6 个 AI 编码工具，并公开每个遗留缺陷对应的源码，可据此判断内置安全扫描的可信度。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ltvtsu5sqjzmkvuaym9ewndzq"
-      }
-    },
-    {
-      "id": "bol2mco4jyf4g0iuiu6oftbg9",
-      "title": "Google DeepMind 为 AI 智能体推出实时安全监督机制",
-      "originalTitle": "Bringing real-time security oversight to AI agents",
-      "summary": "Google DeepMind 公布内置安全监督智能体的早期评估并发布技术白皮书，该机制已在 Google 内部保护数千万次开发者操作，并开始在 Google Antigravity 的 Auto 模式与 Gemini 应用的代码执行中初步上线。",
-      "source": {
-        "name": "Google DeepMind"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/bol2mco4jyf4g0iuiu6oftbg9",
-        "original": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-      },
-      "publishedAt": "2026-12-22T14:02:46.000Z",
-      "discoveredAt": "2026-12-22T14:11:02.083Z",
-      "category": "ai-products",
-      "score": 69,
-      "selected": true,
-      "reason": "文中给出了与纯 AI 监控及第三方评测的对比数据，可据此判断执行时混合防御在真实工作流中的取舍。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/bol2mco4jyf4g0iuiu6oftbg9"
-      }
-    },
-    {
-      "id": "t6wpmxaq14fnpfrq2vt7qsdzk",
-      "title": "Mole：本地 OTLP 追踪器，SQLite 存储并支持 MCP 供 AI 智能体调试",
-      "originalTitle": "Show HN: Mole – Local OTLP Tracer in SQLite with MCP Server for AI Agents",
-      "summary": "Mole 是一个 MIT 许可的本地可观测性工具，为 AI 智能体提供 OTLP 追踪收集、SQLite 存储、隐私脱敏、MCP 接口供 Cursor/Claude Code 调试，以及多渠道告警。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/t6wpmxaq14fnpfrq2vt7qsdzk",
-        "original": "https://github.com/percius47/mole"
-      },
-      "publishedAt": "2026-12-22T13:16:44.000Z",
-      "discoveredAt": "2026-12-22T13:26:02.058Z",
-      "category": "ai-products",
-      "score": 81,
-      "selected": true,
-      "reason": "本地 OTLP 追踪+SQLite 落地+隐私脱敏+MCP 供 Cursor/Claude 调试+多渠道告警，给 AI 智能体开发者一套可自托管的可观测性方案。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/t6wpmxaq14fnpfrq2vt7qsdzk"
-      }
-    },
-    {
       "id": "mjdqwe5zdgi01fcknb6zjogha",
       "title": "World Labs发布世界模型Martel：原生3D生成技术直接构建可编辑三维世界",
       "originalTitle": "AI圈神仙打架！李飞飞甩出3D王炸：像盖房子一样直接造世界",
@@ -1039,5 +947,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-25T13:15:06.469Z"
+  "syncedAt": "2026-12-25T16:00:09.180Z"
 }
