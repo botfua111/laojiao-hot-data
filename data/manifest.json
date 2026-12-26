@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "eae57e7f",
-  "updatedAt": "2026-12-26T10:45:31.452Z",
+  "version": "cc74f1bc",
+  "updatedAt": "2026-12-26T11:45:21.868Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-26T10:45:31.452Z",
-      "hash": "75758855",
-      "file": "data/v/75758855/hot.json",
+      "syncedAt": "2026-12-26T11:45:21.868Z",
+      "hash": "9950450c",
+      "file": "data/v/9950450c/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -220,28 +220,28 @@
           },
           {
             "rank": 10,
-            "id": "nw11mpjlg8ujottqlr54tjzz9",
-            "storyPublicId": "ea744baa-298e-4454-83c0-bf48cb6609f8",
-            "title": "荷兰法院裁定 Meta 停售智能眼镜并停用摄像头",
+            "id": "qq6blp83mtz4a70orfcdib1q3",
+            "storyPublicId": "2fb084d3-1f13-4c1f-8f24-2abb32923e01",
+            "title": "Rabbit 为 R1 推送 OS3，将其变为 AI 智能体遥控器",
             "source": {
-              "name": "The Decoder"
+              "name": "The Verge · AI"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/nw11mpjlg8ujottqlr54tjzz9",
-              "original": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
-              "story": "http://localhost:3000/story/ea744baa-298e-4454-83c0-bf48cb6609f8"
+              "laojiao-hot": "http://localhost:3000/items/qq6blp83mtz4a70orfcdib1q3",
+              "original": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+              "story": "http://localhost:3000/story/2fb084d3-1f13-4c1f-8f24-2abb32923e01"
             },
             "sourceCount": 2,
             "signalCount": 0,
             "participantCount": 2,
             "sourceNames": [
-              "The Decoder",
-              "IT之家·人工智能"
+              "IT之家·人工智能",
+              "The Verge · AI"
             ],
-            "latestAt": "2026-12-25T14:43:05.000Z"
+            "latestAt": "2026-12-25T04:43:52.000Z"
           }
         ],
-        "syncedAt": "2026-12-26T10:45:31.452Z"
+        "syncedAt": "2026-12-26T11:45:21.868Z"
       }
     },
     "selected": {
@@ -299,15 +299,15 @@
     }
   },
   "retained": [
-    "data/v/75758855/hot.json",
+    "data/v/9950450c/hot.json",
     "data/v/82e6269b/selected.json",
     "data/v/f615213c/catalog.json",
     "data/v/430d49a0/freeModels.json",
+    "data/v/75758855/hot.json",
     "data/v/2e0f4d64/hot.json",
     "data/v/a97d2a18/selected.json",
     "data/v/1d6914c4/selected.json",
     "data/v/a58459ba/freeModels.json",
-    "data/v/c93acabd/hot.json",
     "data/v/c0b0b3b2/catalog.json",
     "data/v/387262e2/freeModels.json",
     "data/v/ad115228/catalog.json"
