@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "5c764ee2",
-  "updatedAt": "2026-12-26T14:45:24.443Z",
+  "version": "fd70e343",
+  "updatedAt": "2026-12-26T15:00:30.939Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-26T14:00:30.744Z",
-      "hash": "325ecb21",
-      "file": "data/v/325ecb21/hot.json",
+      "syncedAt": "2026-12-26T15:00:30.939Z",
+      "hash": "28229d18",
+      "file": "data/v/28229d18/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -132,6 +132,28 @@
           },
           {
             "rank": 6,
+            "id": "owap36w6bu1qfznwxqo9rqt76",
+            "storyPublicId": "ea744baa-298e-4454-83c0-bf48cb6609f8",
+            "title": "荷兰法院裁定 Meta 停售智能眼镜并停用摄像头",
+            "source": {
+              "name": "t3n"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/owap36w6bu1qfznwxqo9rqt76",
+              "original": "https://t3n.de/news/meta-ki-brillen-verkaufsverbot-deutschland-1780005/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+              "story": "http://localhost:3000/story/ea744baa-298e-4454-83c0-bf48cb6609f8"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "t3n",
+              "The Decoder"
+            ],
+            "latestAt": "2026-12-26T14:20:17.000Z"
+          },
+          {
+            "rank": 7,
             "id": "ws60a7tb5b206rkqgw51f3754",
             "storyPublicId": "b6d59e4a-1703-416c-aa3d-a62af6cc7a18",
             "title": "AI聊天机器人在患者坚持下放弃安全医疗建议",
@@ -153,7 +175,7 @@
             "latestAt": "2026-12-26T13:36:24.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "ee1ggcdlqxy4stticgro14y2i",
             "storyPublicId": "8e39159f-34d7-4c2c-8ec2-2f851543d4be",
             "title": "DeepSeek Search API 新增图片搜索功能",
@@ -175,7 +197,7 @@
             "latestAt": "2026-12-26T06:00:00.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "xc1qjjs111fn449jhjmtfkzhf",
             "storyPublicId": "8db772ca-04f8-4c59-9133-1bd9eaef62db",
             "title": "NVIDIA 开源 nano-code2video 智能体",
@@ -197,7 +219,7 @@
             "latestAt": "2026-12-25T23:45:18.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "s8lz6v3ic0takm60xnswxjl1h",
             "storyPublicId": "82fa882a-8c87-4ca2-b8d6-401a28b90169",
             "title": "OpenAI 招聘全球负责人筹建 AI 转型学院",
@@ -217,31 +239,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-26T03:30:00.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "z0ug7z3v85n9c7xpnmvfxa2b1",
-            "storyPublicId": "12d17399-bf7a-4c54-812c-a2f0539bfeb2",
-            "title": "腾讯云称MiniMax后训练累计创建超十亿级沙箱",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/z0ug7z3v85n9c7xpnmvfxa2b1",
-              "original": "https://www.ithome.com/1/047/520.htm",
-              "story": "http://localhost:3000/story/12d17399-bf7a-4c54-812c-a2f0539bfeb2"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "腾讯云"
-            ],
-            "latestAt": "2026-12-25T07:48:39.000Z"
           }
         ],
-        "syncedAt": "2026-12-26T14:00:30.744Z"
+        "syncedAt": "2026-12-26T15:00:30.939Z"
       }
     },
     "selected": {
@@ -299,15 +299,15 @@
     }
   },
   "retained": [
-    "data/v/325ecb21/hot.json",
+    "data/v/28229d18/hot.json",
     "data/v/44e79c44/selected.json",
     "data/v/f615213c/catalog.json",
     "data/v/0c1d1865/freeModels.json",
+    "data/v/325ecb21/hot.json",
     "data/v/ac8399fe/selected.json",
     "data/v/c2a247dc/selected.json",
     "data/v/430d49a0/freeModels.json",
     "data/v/d60e920d/hot.json",
-    "data/v/9950450c/hot.json",
     "data/v/a58459ba/freeModels.json",
     "data/v/c0b0b3b2/catalog.json",
     "data/v/ad115228/catalog.json"
