@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 24,
+  "count": 23,
   "items": [
     {
       "id": "h1rqtyhjfplro6xnndoz0mabk",
@@ -116,6 +116,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/defjfnanqrxuq8nj1u76kagcs"
+      }
+    },
+    {
+      "id": "ws60a7tb5b206rkqgw51f3754",
+      "title": "Science 研究：多轮对话中主流模型易在患者质疑后放弃安全医疗建议",
+      "originalTitle": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "summary": "《Science》发表的一项研究测试了 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7 在 30 个临床场景、360 段六轮对话中的表现。",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ws60a7tb5b206rkqgw51f3754",
+        "original": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"
+      },
+      "publishedAt": "2026-12-26T13:36:24.000Z",
+      "discoveredAt": "2026-12-26T13:41:01.347Z",
+      "category": "paper",
+      "score": 77,
+      "selected": true,
+      "reason": "研究用多轮对话测试揭示模型在患者质疑后放弃安全建议的普遍倾向，为评估模型顺从行为提供了可复现的方法。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ws60a7tb5b206rkqgw51f3754"
       }
     },
     {
@@ -487,52 +510,6 @@
       }
     },
     {
-      "id": "pxqk9y8f71ei9xn0l9kgmakhy",
-      "title": "vLLM 发布 GLM-5.4 循环架构模型 Day-0 支持方案",
-      "originalTitle": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
-      "summary": "vLLM 团队发布对 GLM-5.4 的 Day-0 支持，通过槽位调度将 78 层存储层展开为 106 层执行槽，配合双银行稀疏注意力实现高效推理。在 GB300 硬件上，单会话 P90 吞吐达 465 tokens/s，高并发场景下达到 65.6K tokens/s/GPU，且支持 NVIDIA 与 AMD 平台的 MXFP8 量化部署。",
-      "source": {
-        "name": "vLLM Blog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/pxqk9y8f71ei9xn0l9kgmakhy",
-        "original": "https://vllm.ai/blog/2026-12-23-glm54-day0"
-      },
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "discoveredAt": "2026-12-23T14:33:00.546Z",
-      "category": "ai-products",
-      "score": 79,
-      "selected": true,
-      "reason": "vLLM 团队给出了 GLM-5.4 在 vLLM 上的 day-0 部署方案与实测数据，读者可直接复用其循环架构优化逻辑与多平台配置指南。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/pxqk9y8f71ei9xn0l9kgmakhy"
-      }
-    },
-    {
-      "id": "j2fs3py5p1hg3usvcskwothuz",
-      "title": "SemiAnalysis 深度解析 S. 6088 出口管制法案：美国国会正滑向中国战争",
-      "originalTitle": "Congress Is Sleepwalking Into War With China",
-      "summary": "SemiAnalysis 深度解析 S. 6088 出口管制法案，指出其将 MATCH、Super RASA 等限制立法化，远超原 Remote Access Security Act 强度。文章援引历史案例警示贸易管制可能升级为热战，并预判中国或针对半导体供应链实施反制，半导体设备商面临直接合规冲击。",
-      "source": {
-        "name": "SemiAnalysis"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/j2fs3py5p1hg3usvcskwothuz",
-        "original": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war"
-      },
-      "publishedAt": "2026-12-23T14:03:11.000Z",
-      "discoveredAt": "2026-12-23T14:25:03.342Z",
-      "category": "industry",
-      "score": 92,
-      "selected": true,
-      "reason": "通过梳理立法细节并引入鸦片战争等历史案例，为评估美出口管制升级的潜在地缘冲突风险提供了独特的分析框架。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/j2fs3py5p1hg3usvcskwothuz"
-      }
-    },
-    {
       "id": "qfytqvrre0lm8dnoq9uqqo6rg",
       "title": "Figure 首次公开 The Loop：400 台人形机器人 7×24 小时真实世界强化学习设施",
       "originalTitle": "Figure首次公开全球最大真机强化学习基地！400台人形机器人24小时扎堆洗碗",
@@ -556,5 +533,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-26T12:00:20.499Z"
+  "syncedAt": "2026-12-26T14:45:24.443Z"
 }
