@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 25,
+  "count": 24,
   "items": [
     {
       "id": "h1rqtyhjfplro6xnndoz0mabk",
@@ -116,6 +116,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/defjfnanqrxuq8nj1u76kagcs"
+      }
+    },
+    {
+      "id": "ws60a7tb5b206rkqgw51f3754",
+      "title": "Science 研究：多轮对话中主流模型易在患者质疑后放弃安全医疗建议",
+      "originalTitle": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "summary": "《Science》发表的一项研究测试了 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7 在 30 个临床场景、360 段六轮对话中的表现。",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ws60a7tb5b206rkqgw51f3754",
+        "original": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"
+      },
+      "publishedAt": "2026-12-26T13:36:24.000Z",
+      "discoveredAt": "2026-12-26T13:41:01.347Z",
+      "category": "paper",
+      "score": 77,
+      "selected": true,
+      "reason": "研究用多轮对话测试揭示模型在患者质疑后放弃安全建议的普遍倾向，为评估模型顺从行为提供了可复现的方法。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ws60a7tb5b206rkqgw51f3754"
       }
     },
     {
@@ -510,52 +533,6 @@
       }
     },
     {
-      "id": "j2fs3py5p1hg3usvcskwothuz",
-      "title": "SemiAnalysis 深度解析 S. 6088 出口管制法案：美国国会正滑向中国战争",
-      "originalTitle": "Congress Is Sleepwalking Into War With China",
-      "summary": "SemiAnalysis 深度解析 S. 6088 出口管制法案，指出其将 MATCH、Super RASA 等限制立法化，远超原 Remote Access Security Act 强度。文章援引历史案例警示贸易管制可能升级为热战，并预判中国或针对半导体供应链实施反制，半导体设备商面临直接合规冲击。",
-      "source": {
-        "name": "SemiAnalysis"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/j2fs3py5p1hg3usvcskwothuz",
-        "original": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war"
-      },
-      "publishedAt": "2026-12-23T14:03:11.000Z",
-      "discoveredAt": "2026-12-23T14:25:03.342Z",
-      "category": "industry",
-      "score": 92,
-      "selected": true,
-      "reason": "通过梳理立法细节并引入鸦片战争等历史案例，为评估美出口管制升级的潜在地缘冲突风险提供了独特的分析框架。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/j2fs3py5p1hg3usvcskwothuz"
-      }
-    },
-    {
-      "id": "y2o2tonjrcigz1cdgvyr74gqe",
-      "title": "海马云开源 RH-H3 Infinite 实时音画引擎，8 张消费级 RTX 5090 跑通 330 亿参数模型实时生成",
-      "originalTitle": "中国队打下实时互动视频门槛！消费级GPU跑通SOTA模型，海马云开源砸穿底价",
-      "summary": "海马云旗下 RunningHub 开源实时音画引擎 RH-H3 Infinite，同步开放技术论文、推理代码与预量化权重。该引擎基于 330 亿参数 MiniMax-H3，在 8 张仅靠 PCIe 互联的消费级 RTX 5090 上完成 768×1344、24fps 立体声的 10 分钟端到端 1:1 连续生成，实时因子低至 0.9932。",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/y2o2tonjrcigz1cdgvyr74gqe",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751246&idx=1&sn=e1e8c25956bc56515591ea6b8801ddd4&chksm=f069ce790734353e0dbc69eb72b9e32ee90e8aea3d09991088fc1f2e8d4d5e24abac8cc11837&xtrack=1"
-      },
-      "publishedAt": "2026-12-23T11:52:05.000Z",
-      "discoveredAt": "2026-12-23T11:57:10.000Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "开源代码与权重配合论文中的跨卡通信改造细节，可供评估消费级显卡跑实时音画流的可行性。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/y2o2tonjrcigz1cdgvyr74gqe"
-      }
-    },
-    {
       "id": "qfytqvrre0lm8dnoq9uqqo6rg",
       "title": "Figure 首次公开 The Loop：400 台人形机器人 7×24 小时真实世界强化学习设施",
       "originalTitle": "Figure首次公开全球最大真机强化学习基地！400台人形机器人24小时扎堆洗碗",
@@ -579,5 +556,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-26T10:45:19.096Z"
+  "syncedAt": "2026-12-26T14:30:23.954Z"
 }
