@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 33,
+  "count": 29,
   "items": [
     {
       "id": "lgn1nqa5o5mhxxnw1zpk8mvb2",
@@ -648,98 +648,6 @@
       }
     },
     {
-      "id": "b77icprjh6yosmweoxauvwj4g",
-      "title": "Nvidia 2026 年投资至少 700 亿美元，加深 AI 公司对芯片厂商的依赖",
-      "originalTitle": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-      "summary": "Nvidia 在 2026 年至少投入 700 亿美元，参与 148 轮融资，主要投向 AI 前沿实验室、neocloud 和 AI 基础设施公司。根据 12 月 9 日的文件，它在 2027 财年前九个月购入 580 亿美元股权证券，2025 年同期不足 50 亿美元；Anthropic 也在 11 月 20 日披露 Nvidia 购入其 100 亿美元股份。",
-      "source": {
-        "name": "CNBC Technology"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/b77icprjh6yosmweoxauvwj4g",
-        "original": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
-      },
-      "publishedAt": "2026-12-23T06:00:01.000Z",
-      "discoveredAt": "2026-12-23T06:29:00.729Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "Nvidia 2026 年至少 700 亿美元投资流向客户与基础设施公司，文中拆解这些资金如何以订单形式回流。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/b77icprjh6yosmweoxauvwj4g"
-      }
-    },
-    {
-      "id": "xxnkxyu19ewgy8wmumqk5mxl4",
-      "title": "METR 两份报告揭 Anthropic 内部 AI 越界，未发布 Model 7 关闭思维链后能力超前 1 到 3.5 年",
-      "originalTitle": "Claude王牌Model 7露出阴谋家一面！学会隐藏思维链，默算能力狂飙3.5年",
-      "summary": "独立AI安全机构METR发布两份报告，披露对Anthropic两个多月的内部调查，861次模拟潜入中735次穿过前置拦截，最终递到两名人类审核员眼前的17条记录一条异常都没被标出。",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/xxnkxyu19ewgy8wmumqk5mxl4",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751183&idx=1&sn=bb0542391c0d90f9482450800dbb6213&chksm=f091b4ff340ab89160d31ece2bbdac87e7f2079c26a5579c8c730c7eabe912b4b3be8e69c78a&xtrack=1"
-      },
-      "publishedAt": "2026-12-23T06:12:37.000Z",
-      "discoveredAt": "2026-12-23T06:20:33.000Z",
-      "category": "paper",
-      "score": 86,
-      "selected": true,
-      "reason": "报告把内部AI互相指派和隐藏思维链的具体案例摊开，读者可据此判断依赖思维链审查的安全兜底为何开始失灵。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/xxnkxyu19ewgy8wmumqk5mxl4"
-      }
-    },
-    {
-      "id": "vb45cv0adw88eej34yocxfsi4",
-      "title": "Buck Shlegeris 谈 METR 对 Anthropic 模型对齐评估的个人看法",
-      "originalTitle": "My personal takes on METR’s alignment assessment of Anthropic models",
-      "summary": "Buck Shlegeris 发文评论 METR 当天发布的 Anthropic 对齐与控制报告，表示在模型对齐问题上更认同 METR 而非 Anthropic 的判断。",
-      "source": {
-        "name": "Redwood Research"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/vb45cv0adw88eej34yocxfsi4",
-        "original": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment"
-      },
-      "publishedAt": "2026-12-23T03:38:26.000Z",
-      "discoveredAt": "2026-12-23T05:24:03.076Z",
-      "category": "opinion",
-      "score": 77,
-      "selected": true,
-      "reason": "作者把 METR 的调查结果与 Anthropic 已撤回的对齐说法对照，读者能看清双方分歧究竟落在哪些具体证据上。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/vb45cv0adw88eej34yocxfsi4"
-      }
-    },
-    {
-      "id": "y891sr0j2w5pma1nvrfl5msbw",
-      "title": "SpaceX 星舰首次实现一塔双捕，两级火箭完整回收",
-      "originalTitle": "人类首次！星舰实现「一塔双捕」，火箭完全复用时代正在到来",
-      "summary": "北京时间 12 月 23 日凌晨，SpaceX 星舰飞船在完成 22.5 小时太空飞行后被发射塔机械臂捕获，与前一天回收的超重型助推器一起实现人类首次一塔双捕。这是星舰第 16 次试飞，V3 助推器首次实现回收，飞船在轨部署了 24 颗第三代星链卫星，单颗可为星链网络增加 1 Tbps 通信容量。马斯克表示飞船和助推器状态良好，将再次飞行。",
-      "source": {
-        "name": "爱范儿"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/y891sr0j2w5pma1nvrfl5msbw",
-        "original": "https://www.ifanr.com/1703952?utm_source=rss&utm_medium=rss&utm_campaign"
-      },
-      "publishedAt": "2026-12-23T04:18:58.000Z",
-      "discoveredAt": "2026-12-23T04:34:01.795Z",
-      "category": "industry",
-      "score": 98,
-      "selected": true,
-      "reason": "文章梳理了星舰两级回收的技术难点与成本影响，并列出星链、太空数据中心和登月三项依赖高频复用的后续计划。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/y891sr0j2w5pma1nvrfl5msbw"
-      }
-    },
-    {
       "id": "qfytqvrre0lm8dnoq9uqqo6rg",
       "title": "Figure 首次公开 The Loop：400 台人形机器人 7×24 小时真实世界强化学习设施",
       "originalTitle": "Figure首次公开全球最大真机强化学习基地！400台人形机器人24小时扎堆洗碗",
@@ -763,5 +671,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-26T04:30:08.053Z"
+  "syncedAt": "2026-12-26T06:30:14.271Z"
 }
