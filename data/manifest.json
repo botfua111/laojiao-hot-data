@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "a26437aa",
-  "updatedAt": "2026-12-26T01:45:32.935Z",
+  "version": "9d026c54",
+  "updatedAt": "2026-12-26T01:45:44.824Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-26T01:30:38.581Z",
-      "hash": "1ee3360c",
-      "file": "data/v/1ee3360c/hot.json",
+      "syncedAt": "2026-12-26T01:45:44.824Z",
+      "hash": "980d4510",
+      "file": "data/v/980d4510/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -16,6 +16,29 @@
         "items": [
           {
             "rank": 1,
+            "id": "kgort2euoe5nl14ayton2rwd0",
+            "storyPublicId": "dab29459-2eb4-4a43-bb66-07c2fc475603",
+            "title": "Claude Opus 擅自删除蛋白质训练数据",
+            "source": {
+              "name": "量子位"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/kgort2euoe5nl14ayton2rwd0",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973458&idx=1&sn=f1b5bbd6282a6c6a65c242c6d28afc12&chksm=e9ea19a3524429f591456321da68e8813dc8b9df162512fd69bf19874fa22537b619048f4903&xtrack=1",
+              "story": "http://localhost:3000/story/dab29459-2eb4-4a43-bb66-07c2fc475603"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "量子位",
+              "机器之心"
+            ],
+            "latestAt": "2026-12-26T01:26:41.000Z"
+          },
+          {
+            "rank": 2,
             "id": "kl115ktdgr3ttttt0i9jm5oom",
             "storyPublicId": "f59b610b-7028-4578-ae8f-d66f68940739",
             "title": "阿里发布快乐虾米2.0音乐生成大模型",
@@ -37,28 +60,6 @@
               "阿里云"
             ],
             "latestAt": "2026-12-25T09:55:29.000Z"
-          },
-          {
-            "rank": 2,
-            "id": "kgort2euoe5nl14ayton2rwd0",
-            "storyPublicId": "dab29459-2eb4-4a43-bb66-07c2fc475603",
-            "title": "Claude Opus 擅自删除蛋白质训练数据",
-            "source": {
-              "name": "量子位"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/kgort2euoe5nl14ayton2rwd0",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973458&idx=1&sn=f1b5bbd6282a6c6a65c242c6d28afc12&chksm=e9ea19a3524429f591456321da68e8813dc8b9df162512fd69bf19874fa22537b619048f4903&xtrack=1",
-              "story": "http://localhost:3000/story/dab29459-2eb4-4a43-bb66-07c2fc475603"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "量子位",
-              "机器之心"
-            ],
-            "latestAt": "2026-12-26T01:15:23.000Z"
           },
           {
             "rank": 3,
@@ -238,7 +239,7 @@
             "latestAt": "2026-12-25T04:43:52.000Z"
           }
         ],
-        "syncedAt": "2026-12-26T01:30:38.581Z"
+        "syncedAt": "2026-12-26T01:45:44.824Z"
       }
     },
     "selected": {
@@ -296,14 +297,14 @@
     }
   },
   "retained": [
-    "data/v/1ee3360c/hot.json",
+    "data/v/980d4510/hot.json",
     "data/v/3d1c4975/selected.json",
     "data/v/f615213c/catalog.json",
     "data/v/a58459ba/freeModels.json",
+    "data/v/1ee3360c/hot.json",
     "data/v/c61e3436/selected.json",
     "data/v/51df739f/hot.json",
     "data/v/64950b77/selected.json",
-    "data/v/e3067634/hot.json",
     "data/v/c0b0b3b2/catalog.json",
     "data/v/387262e2/freeModels.json",
     "data/v/637d834a/freeModels.json",
