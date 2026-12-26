@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 30,
+  "count": 26,
   "items": [
     {
       "id": "h1rqtyhjfplro6xnndoz0mabk",
@@ -139,29 +139,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/c4ol11vy31nsxv7py9otaeixk"
-      }
-    },
-    {
-      "id": "o2dnjdzcwq98opnnyxjsw8vl5",
-      "title": "英伟达的非正统公司架构如何助推它，又险些将其拖垮",
-      "originalTitle": "For Subscribers Nvidia’s unorthodox corporate structure supercharged and nearly broke it",
-      "summary": "CNN报道，英伟达CEO黄仁勋因与一名被部分美国情报官员担心可能是中国情报人员的女性存在恋情而短暂辞职，数周内公司市值蒸发约一万亿美元。",
-      "source": {
-        "name": "CNN Business Tech"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/o2dnjdzcwq98opnnyxjsw8vl5",
-        "original": "https://www.cnn.com/2026/12/24/business/nvidia-unorthodox-corporate-structure"
-      },
-      "publishedAt": "2026-12-24T09:00:22.828Z",
-      "discoveredAt": "2026-12-24T10:00:04.490Z",
-      "category": "industry",
-      "score": 80,
-      "selected": true,
-      "reason": "以黄仁勋短暂辞职为切口，复盘英伟达扁平化架构如何托起五万亿美元市值，也暴露合规体系的空档。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/o2dnjdzcwq98opnnyxjsw8vl5"
       }
     },
     {
@@ -602,75 +579,6 @@
       }
     },
     {
-      "id": "fqdxydnyfc5fl9xzrlk6kk1fp",
-      "title": "报道称特朗普警告美国AI芯片出口限制或引发大规模贸易战",
-      "originalTitle": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
-      "summary": "据《华尔街日报》报道，美国总统特朗普警告，美国国会本周通过的限制对华先进AI芯片出口的立法可能引发大规模贸易战。众议院周一通过了参议院已批准的新限制措施，芯片股周二随之下跌；特朗普称，该法案还可能打击美国芯片行业、压低股价。路透社周三报道，中国正考虑新增包括全面禁令在内的稀土出口限制，以作反制。",
-      "source": {
-        "name": "CNBC Technology"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/fqdxydnyfc5fl9xzrlk6kk1fp",
-        "original": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
-      },
-      "publishedAt": "2026-12-23T09:57:33.000Z",
-      "discoveredAt": "2026-12-23T10:24:00.827Z",
-      "category": "industry",
-      "score": 76,
-      "selected": true,
-      "reason": "报道呈现了美国芯片出口新限制与中方稀土反制之间的联动，可用于理解芯片股波动的政策背景。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/fqdxydnyfc5fl9xzrlk6kk1fp"
-      }
-    },
-    {
-      "id": "glj4iez4u7fep8nzrjwh7hyf5",
-      "title": "GreenPT 发布 Honey：编码智能体 Token 压缩工具，实测 26 模型成本降 20%+",
-      "originalTitle": "Honey (I Shrunk the AI)",
-      "summary": "GreenPT 推出 Honey，包含写代码技能、命令输出压缩器和 CLI 诊断工具三部分。技能让智能体少写代码、少说废话、用紧凑格式交接，在 Opus 5.5 上输出 token 减 40%、代码行数减 52%、测试全过。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/glj4iez4u7fep8nzrjwh7hyf5",
-        "original": "https://github.com/Green-PT/honey-for-devs"
-      },
-      "publishedAt": "2026-12-23T09:16:52.000Z",
-      "discoveredAt": "2026-12-23T10:01:15.284Z",
-      "category": "ai-products",
-      "score": 83,
-      "selected": true,
-      "reason": "实测在 26 个模型上压缩输出与命令输出，编码智能体 token 成本降低 20% 以上且不损正确率。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/glj4iez4u7fep8nzrjwh7hyf5"
-      }
-    },
-    {
-      "id": "eeeplwc9lr9j063d82txytjbz",
-      "title": "实测 Claude Opus 5.6 与 Sonnet 5.6，15 个案例未能复刻 GPT-6.3 Astra 的奇迹",
-      "originalTitle": "实测Claude Opus 5.6和Sonnet 5.6，无法复刻的GPT-6.3 Astra奇迹。",
-      "summary": "作者用 15 个案例实测 Claude Opus 5.6 与 Sonnet 5.6，其中 6 个与 GPT-6.3 Astra 正面对比，结论是未能复刻 Astra 的奇迹，但第二轮点名的问题基本都改掉了。",
-      "source": {
-        "name": "卡尔的AI沃茨"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/eeeplwc9lr9j063d82txytjbz",
-        "original": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw==&mid=2247515177&idx=1&sn=7a909178b1c50b7bf4e094e3b45cf09d&chksm=cfe2743671792afa7d561690ab188de299dc9d291d236755d7dd6d24cfaa114a6ec5fc72f02d&xtrack=1"
-      },
-      "publishedAt": "2026-12-23T07:29:00.000Z",
-      "discoveredAt": "2026-12-23T07:35:47.000Z",
-      "category": "tip",
-      "score": 76,
-      "selected": true,
-      "reason": "作者用同一批提示词对比 Claude 5.6 与 GPT-6.3 Astra，并公开全部提示语和一段可复用的第二轮精修方法。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/eeeplwc9lr9j063d82txytjbz"
-      }
-    },
-    {
       "id": "qfytqvrre0lm8dnoq9uqqo6rg",
       "title": "Figure 首次公开 The Loop：400 台人形机器人 7×24 小时真实世界强化学习设施",
       "originalTitle": "Figure首次公开全球最大真机强化学习基地！400台人形机器人24小时扎堆洗碗",
@@ -694,5 +602,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-26T07:15:15.511Z"
+  "syncedAt": "2026-12-26T10:30:18.844Z"
 }
