@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "fd70e343",
-  "updatedAt": "2026-12-26T15:00:30.939Z",
+  "version": "880f6344",
+  "updatedAt": "2026-12-26T15:30:32.796Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-26T15:00:30.939Z",
-      "hash": "28229d18",
-      "file": "data/v/28229d18/hot.json",
+      "syncedAt": "2026-12-26T15:30:32.796Z",
+      "hash": "45779558",
+      "file": "data/v/45779558/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -109,29 +109,6 @@
           },
           {
             "rank": 5,
-            "id": "c4ol11vy31nsxv7py9otaeixk",
-            "storyPublicId": "11eadea1-6e90-4397-97bf-22628d217a95",
-            "title": "Claude Code之父分享12条AI编程经验",
-            "source": {
-              "name": "机器之心"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/c4ol11vy31nsxv7py9otaeixk",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082944&idx=1&sn=5aea83b264c64ad05483461f707aa4fb&chksm=859693898ff955b5c185c92738b0a281edb9268bb2156670344c8c371ea676168bc1545f3f89&xtrack=1",
-              "story": "http://localhost:3000/story/11eadea1-6e90-4397-97bf-22628d217a95"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "小林coding",
-              "APPSO",
-              "机器之心"
-            ],
-            "latestAt": "2026-12-26T08:26:00.000Z"
-          },
-          {
-            "rank": 6,
             "id": "owap36w6bu1qfznwxqo9rqt76",
             "storyPublicId": "ea744baa-298e-4454-83c0-bf48cb6609f8",
             "title": "荷兰法院裁定 Meta 停售智能眼镜并停用摄像头",
@@ -153,7 +130,7 @@
             "latestAt": "2026-12-26T14:20:17.000Z"
           },
           {
-            "rank": 7,
+            "rank": 6,
             "id": "ws60a7tb5b206rkqgw51f3754",
             "storyPublicId": "b6d59e4a-1703-416c-aa3d-a62af6cc7a18",
             "title": "AI聊天机器人在患者坚持下放弃安全医疗建议",
@@ -173,6 +150,28 @@
               "Hacker News AI"
             ],
             "latestAt": "2026-12-26T13:36:24.000Z"
+          },
+          {
+            "rank": 7,
+            "id": "c4ol11vy31nsxv7py9otaeixk",
+            "storyPublicId": "11eadea1-6e90-4397-97bf-22628d217a95",
+            "title": "Claude Code之父分享12条AI编程经验",
+            "source": {
+              "name": "机器之心"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/c4ol11vy31nsxv7py9otaeixk",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082944&idx=1&sn=5aea83b264c64ad05483461f707aa4fb&chksm=859693898ff955b5c185c92738b0a281edb9268bb2156670344c8c371ea676168bc1545f3f89&xtrack=1",
+              "story": "http://localhost:3000/story/11eadea1-6e90-4397-97bf-22628d217a95"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "小林coding",
+              "APPSO"
+            ],
+            "latestAt": "2026-12-26T08:26:00.000Z"
           },
           {
             "rank": 8,
@@ -241,7 +240,7 @@
             "latestAt": "2026-12-26T03:30:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-26T15:00:30.939Z"
+        "syncedAt": "2026-12-26T15:30:32.796Z"
       }
     },
     "selected": {
@@ -299,15 +298,15 @@
     }
   },
   "retained": [
-    "data/v/28229d18/hot.json",
+    "data/v/45779558/hot.json",
     "data/v/44e79c44/selected.json",
     "data/v/f615213c/catalog.json",
     "data/v/0c1d1865/freeModels.json",
+    "data/v/28229d18/hot.json",
     "data/v/325ecb21/hot.json",
     "data/v/ac8399fe/selected.json",
     "data/v/c2a247dc/selected.json",
     "data/v/430d49a0/freeModels.json",
-    "data/v/d60e920d/hot.json",
     "data/v/a58459ba/freeModels.json",
     "data/v/c0b0b3b2/catalog.json",
     "data/v/ad115228/catalog.json"
