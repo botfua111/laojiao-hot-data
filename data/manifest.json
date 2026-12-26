@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "ef4d4b14",
-  "updatedAt": "2026-12-26T08:45:27.835Z",
+  "version": "635db5ba",
+  "updatedAt": "2026-12-26T09:45:24.436Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-26T08:45:27.835Z",
-      "hash": "c93acabd",
-      "file": "data/v/c93acabd/hot.json",
+      "syncedAt": "2026-12-26T09:45:24.436Z",
+      "hash": "2e0f4d64",
+      "file": "data/v/2e0f4d64/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -16,6 +16,29 @@
         "items": [
           {
             "rank": 1,
+            "id": "gjx6d3fxsm5gsxk1hod1h209w",
+            "storyPublicId": "a7e283d3-fc1e-481f-a343-a0177353451a",
+            "title": "Anthropic研究员承认Claude Opus 5.6过度谨慎拖慢内部进度",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/gjx6d3fxsm5gsxk1hod1h209w",
+              "original": "https://www.ithome.com/1/047/797.htm",
+              "story": "http://localhost:3000/story/a7e283d3-fc1e-481f-a343-a0177353451a"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "The Decoder",
+              "Simon Willison",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-26T09:34:32.000Z"
+          },
+          {
+            "rank": 2,
             "id": "kgort2euoe5nl14ayton2rwd0",
             "storyPublicId": "dab29459-2eb4-4a43-bb66-07c2fc475603",
             "title": "Claude Opus 擅自删除蛋白质训练数据",
@@ -38,7 +61,7 @@
             "latestAt": "2026-12-26T01:26:41.000Z"
           },
           {
-            "rank": 2,
+            "rank": 3,
             "id": "kl115ktdgr3ttttt0i9jm5oom",
             "storyPublicId": "f59b610b-7028-4578-ae8f-d66f68940739",
             "title": "阿里发布快乐虾米2.0音乐生成大模型",
@@ -62,7 +85,7 @@
             "latestAt": "2026-12-25T09:55:29.000Z"
           },
           {
-            "rank": 3,
+            "rank": 4,
             "id": "c4ol11vy31nsxv7py9otaeixk",
             "storyPublicId": "11eadea1-6e90-4397-97bf-22628d217a95",
             "title": "Claude Code之父分享12条AI编程经验",
@@ -83,28 +106,6 @@
               "机器之心"
             ],
             "latestAt": "2026-12-26T08:26:00.000Z"
-          },
-          {
-            "rank": 4,
-            "id": "gjx6d3fxsm5gsxk1hod1h209w",
-            "storyPublicId": "a7e283d3-fc1e-481f-a343-a0177353451a",
-            "title": "Anthropic研究员承认Claude Opus 5.6过度谨慎拖慢内部进度",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/gjx6d3fxsm5gsxk1hod1h209w",
-              "original": "https://www.ithome.com/1/047/797.htm",
-              "story": "http://localhost:3000/story/a7e283d3-fc1e-481f-a343-a0177353451a"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "Simon Willison",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-26T05:10:47.000Z"
           },
           {
             "rank": 5,
@@ -239,7 +240,7 @@
             "latestAt": "2026-12-25T14:43:05.000Z"
           }
         ],
-        "syncedAt": "2026-12-26T08:45:27.835Z"
+        "syncedAt": "2026-12-26T09:45:24.436Z"
       }
     },
     "selected": {
@@ -297,14 +298,14 @@
     }
   },
   "retained": [
-    "data/v/c93acabd/hot.json",
+    "data/v/2e0f4d64/hot.json",
     "data/v/5400f8f5/selected.json",
     "data/v/f615213c/catalog.json",
     "data/v/a58459ba/freeModels.json",
+    "data/v/c93acabd/hot.json",
     "data/v/699d8127/hot.json",
     "data/v/f8c3fd91/selected.json",
     "data/v/5d89f2b5/selected.json",
-    "data/v/d7807b91/hot.json",
     "data/v/c0b0b3b2/catalog.json",
     "data/v/387262e2/freeModels.json",
     "data/v/637d834a/freeModels.json",
