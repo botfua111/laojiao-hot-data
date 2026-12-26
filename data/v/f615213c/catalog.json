@@ -6,6 +6,48 @@
     "count": 7,
     "items": [
       {
+        "date": "2026-12-26",
+        "generatedAt": "2026-12-26T00:00:00.628Z",
+        "leadTitle": "阿里快乐虾米2.0发布，支持人声模仿与10分钟长曲生成",
+        "leadParagraph": "阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四项核心能力。用户可用自然语言指定翻唱音色、融合最多三段参考音频的旋律或曲风，并只修改指定片段的歌词或旋律。即日起在国内上线PC网页端与安卓端APP，同时开放API调用服务。",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/daily/2026-12-26"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/daily/2026-12-26"
+        },
+        "file": "data/reports/daily/2026-12-26.json"
+      },
+      {
+        "date": "2026-12-25",
+        "generatedAt": "2026-12-25T00:00:00.697Z",
+        "leadTitle": "腾讯混元发布并开源 Hy4.1 flash 模型",
+        "leadParagraph": "腾讯混元发布并开源 Hy4.1 flash 模型，该模型在前端生成和自动电脑操作等场景能力显著增强。在 OSWorld 2.1 基准上任务成功率达 74.9%，比 Hy4 flash 提升 6.8 个百分点。模型已接入腾讯云 OpenRouter 等平台，并支持通过 vLLM 和 SGLang 框架部署使用。",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/daily/2026-12-25"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/daily/2026-12-25"
+        },
+        "file": "data/reports/daily/2026-12-25.json"
+      },
+      {
+        "date": "2026-12-24",
+        "generatedAt": "2026-12-24T00:00:00.971Z",
+        "leadTitle": "英伟达暂停向中国出货多款符合美国出口管制的 AI 芯片",
+        "leadParagraph": "英伟达已通知中国客户，暂停出货数款符合美国出口管制要求的 AI 芯片，暂停范围涉及四款产品，包括 L20、RTX Pro 5000 和 RTX Pro 6000D。",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/daily/2026-12-24"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/daily/2026-12-24"
+        },
+        "file": "data/reports/daily/2026-12-24.json"
+      },
+      {
         "date": "2026-12-23",
         "generatedAt": "2026-12-23T00:00:00.315Z",
         "leadTitle": "Kimi K3.2 Flash：月之暗面首个 Flash 模型发布",
@@ -60,51 +102,9 @@
           "url": "http://localhost:3000/daily/2026-12-20"
         },
         "file": "data/reports/daily/2026-12-20.json"
-      },
-      {
-        "date": "2026-12-19",
-        "generatedAt": "2026-12-19T00:00:00.238Z",
-        "leadTitle": "GPT-Live-1.2 向 ChatGPT 和 OpenAI API 带来全双工视频",
-        "leadParagraph": "OpenAI 的 GPT-Live-1.2 把全双工视频能力带入 ChatGPT 和 OpenAI API，用户可边说边听让模型看到分享的内容。模型能在此基础上实时回应。",
-        "links": {
-          "laojiao-hot": "http://localhost:3000/daily/2026-12-19"
-        },
-        "attribution": {
-          "name": "老角Hot",
-          "url": "http://localhost:3000/daily/2026-12-19"
-        },
-        "file": "data/reports/daily/2026-12-19.json"
-      },
-      {
-        "date": "2026-12-18",
-        "generatedAt": "2026-12-18T00:00:00.227Z",
-        "leadTitle": "详解 GitHub Copilot Day：Copilot Fusion 选模机制及常见问题解答",
-        "leadParagraph": "GitHub 官方总结 Copilot Day 直播内容并解答 12 个高频问题。Copilot Fusion 根据任务需求在单模型、级联或批评模式中路由，高算力档位可降低 58% 成本。OpenAI 工程师演示了在 VS Code 中使用 GPT-6.3 Astra 生成 3D 模型，开发者也展示了使用 Copilot CLI 进行实时编程的案例。",
-        "links": {
-          "laojiao-hot": "http://localhost:3000/daily/2026-12-18"
-        },
-        "attribution": {
-          "name": "老角Hot",
-          "url": "http://localhost:3000/daily/2026-12-18"
-        },
-        "file": "data/reports/daily/2026-12-18.json"
-      },
-      {
-        "date": "2026-12-17",
-        "generatedAt": "2026-12-17T00:00:00.308Z",
-        "leadTitle": "美国四州总检察长起诉 OpenAI、Anthropic、Meta 等公司忽视 AI 安全",
-        "leadParagraph": "美国罗德岛、肯塔基、新墨西哥和新罕布什尔四州总检察长向罗德岛联邦地区法院起诉 OpenAI、Anthropic、Meta、SpaceX、Google 及其母公司 Alphabet，以及阿里巴巴、DeepSeek、Moonshot AI 和 Z.ai，指其竞相开发更强模型却未解决既有安全问题。",
-        "links": {
-          "laojiao-hot": "http://localhost:3000/daily/2026-12-17"
-        },
-        "attribution": {
-          "name": "老角Hot",
-          "url": "http://localhost:3000/daily/2026-12-17"
-        },
-        "file": "data/reports/daily/2026-12-17.json"
       }
     ],
-    "syncedAt": "2026-12-23T00:10:31.664Z"
+    "syncedAt": "2026-12-26T00:10:35.807Z"
   },
   "weekly": {
     "schemaVersion": 1,
@@ -166,5 +166,5 @@
     "items": [],
     "syncedAt": "2026-12-19T06:44:52.599Z"
   },
-  "syncedAt": "2026-12-23T00:10:31.670Z"
+  "syncedAt": "2026-12-26T00:10:35.834Z"
 }
