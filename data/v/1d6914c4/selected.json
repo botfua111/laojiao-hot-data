@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 29,
+  "count": 28,
   "items": [
+    {
+      "id": "h1rqtyhjfplro6xnndoz0mabk",
+      "title": "蚂蚁百灵开源 Ling-3.3-flash 多模态模型，幻觉率下降 40%",
+      "originalTitle": "蚂蚁百灵开源 Ling-3.3-flash：幻觉率下降 40%，升级 AI 开发 / 设计 / 办公能力",
+      "summary": "蚂蚁集团百灵大模型正式发布并开源 Ling-3.3-flash 多模态语言模型，原生支持 100 万 Token 上下文，采用 MoE 架构，总参数量 560B、激活参数量 25B。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/h1rqtyhjfplro6xnndoz0mabk",
+        "original": "https://www.ithome.com/1/047/889.htm"
+      },
+      "publishedAt": "2026-12-26T07:11:34.000Z",
+      "discoveredAt": "2026-12-26T07:13:01.059Z",
+      "category": "ai-models",
+      "score": 78,
+      "selected": true,
+      "reason": "原文给出幻觉率、吞吐量和任务完成度等关键评测数字，读者可据此判断该模型在智能体场景下的能力变化。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/h1rqtyhjfplro6xnndoz0mabk"
+      }
+    },
     {
       "id": "lgn1nqa5o5mhxxnw1zpk8mvb2",
       "title": "《科学》研究：AI 问诊在患者反复质疑后超八成放弃安全建议",
@@ -602,52 +625,6 @@
       }
     },
     {
-      "id": "glj4iez4u7fep8nzrjwh7hyf5",
-      "title": "GreenPT 发布 Honey：编码智能体 Token 压缩工具，实测 26 模型成本降 20%+",
-      "originalTitle": "Honey (I Shrunk the AI)",
-      "summary": "GreenPT 推出 Honey，包含写代码技能、命令输出压缩器和 CLI 诊断工具三部分。技能让智能体少写代码、少说废话、用紧凑格式交接，在 Opus 5.5 上输出 token 减 40%、代码行数减 52%、测试全过。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/glj4iez4u7fep8nzrjwh7hyf5",
-        "original": "https://github.com/Green-PT/honey-for-devs"
-      },
-      "publishedAt": "2026-12-23T09:16:52.000Z",
-      "discoveredAt": "2026-12-23T10:01:15.284Z",
-      "category": "ai-products",
-      "score": 83,
-      "selected": true,
-      "reason": "实测在 26 个模型上压缩输出与命令输出，编码智能体 token 成本降低 20% 以上且不损正确率。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/glj4iez4u7fep8nzrjwh7hyf5"
-      }
-    },
-    {
-      "id": "eeeplwc9lr9j063d82txytjbz",
-      "title": "实测 Claude Opus 5.6 与 Sonnet 5.6，15 个案例未能复刻 GPT-6.3 Astra 的奇迹",
-      "originalTitle": "实测Claude Opus 5.6和Sonnet 5.6，无法复刻的GPT-6.3 Astra奇迹。",
-      "summary": "作者用 15 个案例实测 Claude Opus 5.6 与 Sonnet 5.6，其中 6 个与 GPT-6.3 Astra 正面对比，结论是未能复刻 Astra 的奇迹，但第二轮点名的问题基本都改掉了。",
-      "source": {
-        "name": "卡尔的AI沃茨"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/eeeplwc9lr9j063d82txytjbz",
-        "original": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw==&mid=2247515177&idx=1&sn=7a909178b1c50b7bf4e094e3b45cf09d&chksm=cfe2743671792afa7d561690ab188de299dc9d291d236755d7dd6d24cfaa114a6ec5fc72f02d&xtrack=1"
-      },
-      "publishedAt": "2026-12-23T07:29:00.000Z",
-      "discoveredAt": "2026-12-23T07:35:47.000Z",
-      "category": "tip",
-      "score": 76,
-      "selected": true,
-      "reason": "作者用同一批提示词对比 Claude 5.6 与 GPT-6.3 Astra，并公开全部提示语和一段可复用的第二轮精修方法。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/eeeplwc9lr9j063d82txytjbz"
-      }
-    },
-    {
       "id": "qfytqvrre0lm8dnoq9uqqo6rg",
       "title": "Figure 首次公开 The Loop：400 台人形机器人 7×24 小时真实世界强化学习设施",
       "originalTitle": "Figure首次公开全球最大真机强化学习基地！400台人形机器人24小时扎堆洗碗",
@@ -671,5 +648,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-26T06:30:14.271Z"
+  "syncedAt": "2026-12-26T10:15:19.232Z"
 }
