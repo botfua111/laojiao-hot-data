@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "58583d48",
-  "updatedAt": "2026-12-26T03:45:07.332Z",
+  "version": "abb2ca69",
+  "updatedAt": "2026-12-26T04:00:12.311Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-26T03:45:07.332Z",
-      "hash": "e6b94202",
-      "file": "data/v/e6b94202/hot.json",
+      "syncedAt": "2026-12-26T04:00:12.311Z",
+      "hash": "2d5d2efc",
+      "file": "data/v/2d5d2efc/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -87,7 +87,7 @@
             "rank": 4,
             "id": "s8lz6v3ic0takm60xnswxjl1h",
             "storyPublicId": "82fa882a-8c87-4ca2-b8d6-401a28b90169",
-            "title": "OpenAI 发布招聘筹建 AI 转型学院",
+            "title": "OpenAI 招聘全球负责人筹建 AI 转型学院",
             "source": {
               "name": "IT之家·人工智能"
             },
@@ -195,29 +195,6 @@
           },
           {
             "rank": 9,
-            "id": "mvgntgxrrs3qrurhuwaszsdg7",
-            "storyPublicId": "274f42eb-d1d6-4cf0-b430-fe2aaffd9051",
-            "title": "物原科技发布通用物理基础模型 TensorAxiom",
-            "source": {
-              "name": "新智元"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/mvgntgxrrs3qrurhuwaszsdg7",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752132&idx=1&sn=56e0eee5d295a37b6559d8072eb13682&chksm=f02c3dee86385bc58f7a93d6b251bc95102ee5a0d4300db4d5a543ea2a58cdc9e31cee663318&xtrack=1",
-              "story": "http://localhost:3000/story/274f42eb-d1d6-4cf0-b430-fe2aaffd9051"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "新智元",
-              "爱范儿",
-              "APPSO"
-            ],
-            "latestAt": "2026-12-25T02:33:00.000Z"
-          },
-          {
-            "rank": 10,
             "id": "c4ol11vy31nsxv7py9otaeixk",
             "storyPublicId": "11eadea1-6e90-4397-97bf-22628d217a95",
             "title": "Claude Code之父分享12条AI编程经验",
@@ -237,9 +214,31 @@
               "机器之心"
             ],
             "latestAt": "2026-12-25T10:12:00.000Z"
+          },
+          {
+            "rank": 10,
+            "id": "qq6blp83mtz4a70orfcdib1q3",
+            "storyPublicId": "2fb084d3-1f13-4c1f-8f24-2abb32923e01",
+            "title": "Rabbit 为 R1 推送 OS3，将其变为 AI 智能体遥控器",
+            "source": {
+              "name": "The Verge · AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/qq6blp83mtz4a70orfcdib1q3",
+              "original": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+              "story": "http://localhost:3000/story/2fb084d3-1f13-4c1f-8f24-2abb32923e01"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "The Verge · AI"
+            ],
+            "latestAt": "2026-12-25T04:43:52.000Z"
           }
         ],
-        "syncedAt": "2026-12-26T03:45:07.332Z"
+        "syncedAt": "2026-12-26T04:00:12.311Z"
       }
     },
     "selected": {
@@ -297,12 +296,12 @@
     }
   },
   "retained": [
-    "data/v/e6b94202/hot.json",
+    "data/v/2d5d2efc/hot.json",
     "data/v/3d1c4975/selected.json",
     "data/v/f615213c/catalog.json",
     "data/v/a58459ba/freeModels.json",
+    "data/v/e6b94202/hot.json",
     "data/v/980d4510/hot.json",
-    "data/v/1ee3360c/hot.json",
     "data/v/c61e3436/selected.json",
     "data/v/64950b77/selected.json",
     "data/v/c0b0b3b2/catalog.json",
