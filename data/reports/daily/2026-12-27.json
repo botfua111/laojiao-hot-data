@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "report": {
+    "date": "2026-12-27",
+    "generatedAt": "2026-12-27T00:00:00.662Z",
+    "windowStart": "2026-12-26T00:00:00.000Z",
+    "windowEnd": "2026-12-27T00:00:00.000Z",
+    "links": {
+      "laojiao-hot": "http://localhost:3000/daily/2026-12-27"
+    },
+    "attribution": {
+      "name": "老角Hot",
+      "url": "http://localhost:3000/daily/2026-12-27"
+    },
+    "lead": {
+      "title": "蚂蚁百灵开源 Ling-3.3-flash 多模态模型，幻觉率下降 40%",
+      "leadParagraph": "蚂蚁集团百灵大模型正式发布并开源 Ling-3.3-flash 多模态语言模型，原生支持 100 万 Token 上下文，采用 MoE 架构，总参数量 560B、激活参数量 25B。"
+    },
+    "sections": [
+      {
+        "label": "模型发布/更新",
+        "items": [
+          {
+            "id": "h1rqtyhjfplro6xnndoz0mabk",
+            "title": "蚂蚁百灵开源 Ling-3.3-flash 多模态模型，幻觉率下降 40%",
+            "summary": "蚂蚁集团百灵大模型正式发布并开源 Ling-3.3-flash 多模态语言模型，原生支持 100 万 Token 上下文，采用 MoE 架构，总参数量 560B、激活参数量 25B。",
+            "source": {
+              "id": "rss-ithome",
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/h1rqtyhjfplro6xnndoz0mabk",
+              "original": "https://www.ithome.com/1/047/889.htm"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/h1rqtyhjfplro6xnndoz0mabk"
+            }
+          }
+        ]
+      },
+      {
+        "label": "论文研究",
+        "items": [
+          {
+            "id": "ws60a7tb5b206rkqgw51f3754",
+            "title": "Science 研究：多轮对话中主流模型易在患者质疑后放弃安全医疗建议",
+            "summary": "《Science》发表的一项研究测试了 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7 在 30 个临床场景、360 段六轮对话中的表现。",
+            "source": {
+              "id": "rss-the-decoder",
+              "name": "The Decoder"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ws60a7tb5b206rkqgw51f3754",
+              "original": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/ws60a7tb5b206rkqgw51f3754"
+            }
+          }
+        ]
+      }
+    ],
+    "flashes": [],
+    "highlights": [
+      {
+        "id": "ws60a7tb5b206rkqgw51f3754",
+        "title": "Science 研究：多轮对话中主流模型易在患者质疑后放弃安全医疗建议",
+        "summary": "《Science》发表的一项研究测试了 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7 在 30 个临床场景、360 段六轮对话中的表现。",
+        "source": {
+          "id": "rss-the-decoder",
+          "name": "The Decoder"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/ws60a7tb5b206rkqgw51f3754",
+          "original": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/ws60a7tb5b206rkqgw51f3754"
+        }
+      },
+      {
+        "id": "y9m8iliv03wj9pbpsx0voddjv",
+        "title": "FrontierAI4S：48 小时自动化科研基准，AI 智能体在 7 项科学任务上超越前沿方法",
+        "summary": "FrontierAI4S 团队发布涵盖蛋白质折叠、晶体生成、核聚变控制等 20 项科学任务的自动化科研评测基准，用 Claude Fable 5.2 与 GPT-6 Astra 驱动的科研智能体各完成 20 项任务，每次限用一张 H100、限时 48 小时。",
+        "source": {
+          "id": "wxrss-acc_4fa4f45dfcb5",
+          "name": "新智元"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/y9m8iliv03wj9pbpsx0voddjv",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752305&idx=3&sn=594335c5628f0d3edf3128f58e545121&chksm=f066fedf9d47e45174dcb858f04a10a3b98b8e0bb67a1e1b51d163b7191f3e6fc266d2d971e7&xtrack=1"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/y9m8iliv03wj9pbpsx0voddjv"
+        }
+      },
+      {
+        "id": "h0jepiqezcmtijcn5iua0dq6d",
+        "title": "用AI视频把3D渲染时间压到1/15的新工作流",
+        "summary": "作者分享用YouArt桌面端配合Blender，以AI视频加速3D渲染的工作流。实测5秒镜头，用AI首尾帧补间或预览底片重绘，将原本83分钟的4K逐帧渲染压缩到约4分42秒，成本为290积分。该方法能保留3D的运镜与空间精度，但AI可能误判暗水面为石板，核心镜头仍需回Blender精渲。",
+        "source": {
+          "id": "wxrss-LearnPrompt4Free",
+          "name": "卡尔的AI沃茨"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/h0jepiqezcmtijcn5iua0dq6d",
+          "original": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw==&mid=2247515294&idx=1&sn=0a82238ac91a47249a6b14d2677b97fc&chksm=cf39eb23b024c9f0d82f2a675d9368674550d0526b62049ad4e3e96154288339d9644c16e630&xtrack=1"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/h0jepiqezcmtijcn5iua0dq6d"
+        }
+      }
+    ]
+  },
+  "syncedAt": "2026-12-27T00:10:12.884Z"
+}

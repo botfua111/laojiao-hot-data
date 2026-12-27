@@ -6,6 +6,48 @@
     "count": 7,
     "items": [
       {
+        "date": "2026-12-27",
+        "generatedAt": "2026-12-27T00:00:00.662Z",
+        "leadTitle": "蚂蚁百灵开源 Ling-3.3-flash 多模态模型，幻觉率下降 40%",
+        "leadParagraph": "蚂蚁集团百灵大模型正式发布并开源 Ling-3.3-flash 多模态语言模型，原生支持 100 万 Token 上下文，采用 MoE 架构，总参数量 560B、激活参数量 25B。",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/daily/2026-12-27"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/daily/2026-12-27"
+        },
+        "file": "data/reports/daily/2026-12-27.json"
+      },
+      {
+        "date": "2026-12-26",
+        "generatedAt": "2026-12-26T00:00:00.628Z",
+        "leadTitle": "阿里快乐虾米2.0发布，支持人声模仿与10分钟长曲生成",
+        "leadParagraph": "阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四项核心能力。用户可用自然语言指定翻唱音色、融合最多三段参考音频的旋律或曲风，并只修改指定片段的歌词或旋律。即日起在国内上线PC网页端与安卓端APP，同时开放API调用服务。",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/daily/2026-12-26"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/daily/2026-12-26"
+        },
+        "file": "data/reports/daily/2026-12-26.json"
+      },
+      {
+        "date": "2026-12-25",
+        "generatedAt": "2026-12-25T00:00:00.697Z",
+        "leadTitle": "腾讯混元发布并开源 Hy4.1 flash 模型",
+        "leadParagraph": "腾讯混元发布并开源 Hy4.1 flash 模型，该模型在前端生成和自动电脑操作等场景能力显著增强。在 OSWorld 2.1 基准上任务成功率达 74.9%，比 Hy4 flash 提升 6.8 个百分点。模型已接入腾讯云 OpenRouter 等平台，并支持通过 vLLM 和 SGLang 框架部署使用。",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/daily/2026-12-25"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/daily/2026-12-25"
+        },
+        "file": "data/reports/daily/2026-12-25.json"
+      },
+      {
         "date": "2026-12-24",
         "generatedAt": "2026-12-24T00:00:00.971Z",
         "leadTitle": "英伟达暂停向中国出货多款符合美国出口管制的 AI 芯片",
@@ -60,51 +102,9 @@
           "url": "http://localhost:3000/daily/2026-12-21"
         },
         "file": "data/reports/daily/2026-12-21.json"
-      },
-      {
-        "date": "2026-12-20",
-        "generatedAt": "2026-12-20T00:00:00.224Z",
-        "leadTitle": "Anthropic 开源 AI 编程语言 Rattle：编译快 10 倍且具备数学级验证",
-        "leadParagraph": "Anthropic 开源了名为 Rattle 的编程语言，该语言声称编译速度比 Rust 快 10 倍，从修改代码到生成二进制仅需 100 毫秒。Rattle 支持在 x86 字节码层面进行数学级完全验证，并已被用于运行《毁灭战士》，目前已开放在 GitHub 仓库中。",
-        "links": {
-          "laojiao-hot": "http://localhost:3000/daily/2026-12-20"
-        },
-        "attribution": {
-          "name": "老角Hot",
-          "url": "http://localhost:3000/daily/2026-12-20"
-        },
-        "file": "data/reports/daily/2026-12-20.json"
-      },
-      {
-        "date": "2026-12-19",
-        "generatedAt": "2026-12-19T00:00:00.238Z",
-        "leadTitle": "GPT-Live-1.2 向 ChatGPT 和 OpenAI API 带来全双工视频",
-        "leadParagraph": "OpenAI 的 GPT-Live-1.2 把全双工视频能力带入 ChatGPT 和 OpenAI API，用户可边说边听让模型看到分享的内容。模型能在此基础上实时回应。",
-        "links": {
-          "laojiao-hot": "http://localhost:3000/daily/2026-12-19"
-        },
-        "attribution": {
-          "name": "老角Hot",
-          "url": "http://localhost:3000/daily/2026-12-19"
-        },
-        "file": "data/reports/daily/2026-12-19.json"
-      },
-      {
-        "date": "2026-12-18",
-        "generatedAt": "2026-12-18T00:00:00.227Z",
-        "leadTitle": "详解 GitHub Copilot Day：Copilot Fusion 选模机制及常见问题解答",
-        "leadParagraph": "GitHub 官方总结 Copilot Day 直播内容并解答 12 个高频问题。Copilot Fusion 根据任务需求在单模型、级联或批评模式中路由，高算力档位可降低 58% 成本。OpenAI 工程师演示了在 VS Code 中使用 GPT-6.3 Astra 生成 3D 模型，开发者也展示了使用 Copilot CLI 进行实时编程的案例。",
-        "links": {
-          "laojiao-hot": "http://localhost:3000/daily/2026-12-18"
-        },
-        "attribution": {
-          "name": "老角Hot",
-          "url": "http://localhost:3000/daily/2026-12-18"
-        },
-        "file": "data/reports/daily/2026-12-18.json"
       }
     ],
-    "syncedAt": "2026-12-24T00:10:12.705Z"
+    "syncedAt": "2026-12-27T00:10:12.883Z"
   },
   "weekly": {
     "schemaVersion": 1,
@@ -166,5 +166,5 @@
     "items": [],
     "syncedAt": "2026-12-19T06:44:52.599Z"
   },
-  "syncedAt": "2026-12-24T00:10:12.734Z"
+  "syncedAt": "2026-12-27T00:10:12.913Z"
 }
