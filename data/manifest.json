@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "dd0e9839",
-  "updatedAt": "2026-12-27T22:10:14.456Z",
+  "version": "7e52b7ed",
+  "updatedAt": "2026-12-27T22:45:20.413Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-27T20:00:17.850Z",
-      "hash": "0e321302",
-      "file": "data/v/0e321302/hot.json",
+      "syncedAt": "2026-12-27T22:45:20.413Z",
+      "hash": "3538e3db",
+      "file": "data/v/3538e3db/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,15 +27,16 @@
               "original": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
               "story": "http://localhost:3000/story/e5f090a8-b4e3-4928-a623-5b1557aeadeb"
             },
-            "sourceCount": 3,
+            "sourceCount": 4,
             "signalCount": 0,
-            "participantCount": 3,
+            "participantCount": 4,
             "sourceNames": [
+              "机器之心",
               "The Decoder",
               "IT之家·人工智能",
               "Google DeepMind"
             ],
-            "latestAt": "2026-12-27T18:35:03.000Z"
+            "latestAt": "2026-12-27T22:31:00.000Z"
           },
           {
             "rank": 2,
@@ -238,7 +239,7 @@
             "latestAt": "2026-12-26T13:30:35.000Z"
           }
         ],
-        "syncedAt": "2026-12-27T20:00:17.850Z"
+        "syncedAt": "2026-12-27T22:45:20.413Z"
       }
     },
     "selected": {
@@ -296,13 +297,13 @@
     }
   },
   "retained": [
-    "data/v/0e321302/hot.json",
+    "data/v/3538e3db/hot.json",
     "data/v/56445e5c/selected.json",
     "data/v/60ed93c6/catalog.json",
     "data/v/297d66fd/freeModels.json",
+    "data/v/0e321302/hot.json",
     "data/v/5b3e2627/freeModels.json",
     "data/v/fdc4ddf7/hot.json",
-    "data/v/b87204a9/hot.json",
     "data/v/b877b8f6/selected.json",
     "data/v/8125d7e7/freeModels.json",
     "data/v/8aaf37c5/selected.json",
