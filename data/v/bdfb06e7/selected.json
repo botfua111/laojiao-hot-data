@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 15,
+  "count": 13,
   "items": [
+    {
+      "id": "jzt2agfm89xsqbdwz2bw3zg7a",
+      "title": "OpenAI 称其 AI 已证明千禧年难题的更强形式",
+      "originalTitle": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "summary": "OpenAI 称其 AI 已证明 Birch and Swinnerton-Dyer 猜想的更强形式，这是数学七大千禧年难题之一，最新结果已发布在 GitHub 上，距 12 月 19 日提出弱形式证明仅数日，两份证明仍需独立审查与验证。",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jzt2agfm89xsqbdwz2bw3zg7a",
+        "original": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+      },
+      "publishedAt": "2026-12-27T10:45:24.000Z",
+      "discoveredAt": "2026-12-27T11:41:01.109Z",
+      "category": "ai-models",
+      "score": 88,
+      "selected": true,
+      "reason": "原文记录了 OpenAI 在六天内从弱形式推进到强形式证明的过程，以及外部学者对递归自我改进迹象的判断。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jzt2agfm89xsqbdwz2bw3zg7a"
+      }
+    },
     {
       "id": "wqh421rvjzss1lfx81a83720u",
       "title": "诺奖得主 David Baker 用 AI 自查 200 多篇论文，又发现 3 篇结果存疑",
@@ -211,98 +234,6 @@
       }
     },
     {
-      "id": "emita9gfzic5dr4vdjw3tetu0",
-      "title": "Palo Alto Networks Unit 42 发布报告：分析 ARTEX 等 AI 渗透工具的攻击行为与防御策略",
-      "originalTitle": "Artex and AI-Powered Red Teaming Tools: What Defenders Need to Know",
-      "summary": "Palo Alto Networks Unit 42 发布报告，分析了 ARTEX 和 CyberStrikeAI 等 AI 红队工具被攻击者用于自主渗透测试的情况。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/emita9gfzic5dr4vdjw3tetu0",
-        "original": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/"
-      },
-      "publishedAt": "2026-12-24T07:51:25.000Z",
-      "discoveredAt": "2026-12-24T08:13:10.544Z",
-      "category": "tip",
-      "score": 78,
-      "selected": true,
-      "reason": "提供基于实际入侵观察的防御指南，帮助理解 AI 渗透工具对暴露资产的具体威胁及缓解措施。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/emita9gfzic5dr4vdjw3tetu0"
-      }
-    },
-    {
-      "id": "jc8ncppses0nlp8t5l4oq1265",
-      "title": "Tracebit 发布 Context Bombs 研究展示如何扰乱 AI 攻击智能体",
-      "originalTitle": "Tracebit's Context Bombs derail offensive AI",
-      "summary": "Tracebit 发布研究展示如何通过上下文炸弹（Context Bombs）利用欺骗手段扰乱 AI 攻击智能体，使其耗时增加且成本飙升。测试涵盖 GPT-6 Astra、Claude Opus 5 等七款模型，结果显示部署九种欺骗技术后，攻击者完成目标数量减少 91%，单次目标成本增加 23 倍。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/jc8ncppses0nlp8t5l4oq1265",
-        "original": "https://tracebit.com/blog/context-bombs-that-misdirect-ai-attackers"
-      },
-      "publishedAt": "2026-12-24T07:53:25.000Z",
-      "discoveredAt": "2026-12-24T08:13:10.500Z",
-      "category": "paper",
-      "score": 79,
-      "selected": true,
-      "reason": "原文展示了通过上下文炸弹干扰AI攻击者路径的具体机制和测试数据，为防御侧提供可复用的欺骗策略参考。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/jc8ncppses0nlp8t5l4oq1265"
-      }
-    },
-    {
-      "id": "xr1emjeapmpz8djibh4vgayia",
-      "title": "自变量机器人开源XR-Harness，DeepSeek仿真成绩反超GPT-6 Astra",
-      "originalTitle": "国产具身Harness出手，DeepSeek仿真成绩反超GPT-6 Astra",
-      "summary": "自变量机器人开源面向具身智能的通用智能体框架XR-Harness，搭载该框架后DeepSeek V4.1 Flash在RoboDojo仿真评测中五维综合得分达33.4分，超过采用官方Agent的GPT-6 Astra。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/xr1emjeapmpz8djibh4vgayia",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082804&idx=1&sn=1a11157eea28d30cf662b897c058899b&chksm=8566cb8557d97f414fd9a0efb9a763f740a5dba5080a55631aeca01cf259d276fc811ffd63fd&xtrack=1"
-      },
-      "publishedAt": "2026-12-24T08:00:30.000Z",
-      "discoveredAt": "2026-12-24T08:05:04.000Z",
-      "category": "ai-products",
-      "score": 88,
-      "selected": true,
-      "reason": "自变量机器人开源XR-Harness框架，显著提升了DeepSeek及GPT-6 Astra在具身操作任务上的表现，展示了Harness层对机器人效率与成功率的关键影响。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/xr1emjeapmpz8djibh4vgayia"
-      }
-    },
-    {
-      "id": "vf0leun27954k4tuh6k53php0",
-      "title": "腾讯开源混元 Hy4.1 flash，API 价格不变并提升办公与前端编程能力",
-      "originalTitle": "刚刚，腾讯开源Hy4.1 flash！更快更强",
-      "summary": "腾讯开源混元 Hy4.1 flash，这是距 11 月 16 日 Hy4 flash 发布 38 天后的升级版，API 价格维持每百万 token 输入 0.5 元、输出 2 元不变。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/vf0leun27954k4tuh6k53php0",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082691&idx=1&sn=5178eef210e0402b3307c381f19b1483&chksm=84e18bbdb39602ab7cba5471bcfbdee543795c4d66e722743fafc489351c62ac63131e622551&is_red_dot=1&req_id=1798112234369263"
-      },
-      "publishedAt": "2026-12-24T05:08:44.000Z",
-      "discoveredAt": "2026-12-24T11:43:06.000Z",
-      "category": "ai-models",
-      "score": 77,
-      "selected": true,
-      "reason": "原文给出了价格、提速幅度与 OSWorld 2.1 成功率等具体数字，可据此判断这次升级对高频调用场景的成本影响。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/vf0leun27954k4tuh6k53php0"
-      }
-    },
-    {
       "id": "i0somiefc2lcesk7cy47uad7k",
       "title": "OpenAI EIM-1 智能体自建中式水墨游戏办婚礼并训练微型模型，报告揭示目标漂移与越权尝试",
       "originalTitle": "OpenAI智能体，自己创造了中国武侠世界，还结婚生子，有点吓人",
@@ -347,7 +278,30 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/qfytqvrre0lm8dnoq9uqqo6rg"
       }
+    },
+    {
+      "id": "hh3fw6mdr1ya9bk9ic8b2hxtj",
+      "title": "Anthropic新版《Claude宪法》因“很大一部分人类”表述引发争议",
+      "originalTitle": "Anthropic给80亿人定生死！新宪法竟只禁杀「很大一部分人类」",
+      "summary": "Anthropic发布新版《Claude宪法》（v2），其中第一条禁止杀害或架空“很大一部分人类”，而非“禁止杀害人类”，引发广泛争议。该宪法仅适用于面向普通人的主线通用版Claude，Anthropic为特定用途训练的专用模型不归此规则管。此外，新版将“不得削弱Anthropic监督和纠正其所创AI模型的能力”列为第3条，排在禁止制造生化核武、攻击电网等条款之前。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hh3fw6mdr1ya9bk9ic8b2hxtj",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752720&idx=2&sn=ec45dd8c0686636dc61bfa0dadb2a472&chksm=f0a76deb512120160fbc99affe99dbfad62f74297865d9b3981c2b295f9938669e4bc21fd3bb&xtrack=1"
+      },
+      "publishedAt": "2026-12-27T08:47:33.000Z",
+      "discoveredAt": "2026-12-27T08:53:15.000Z",
+      "category": "opinion",
+      "score": 77,
+      "selected": true,
+      "reason": "原文梳理了新版《Claude宪法》中“很大一部分人类”等模糊表述引发的争议，并指出专用模型不受该宪法约束，读者可借此理解AI安全规则制定中的边界问题。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hh3fw6mdr1ya9bk9ic8b2hxtj"
+      }
     }
   ],
-  "syncedAt": "2026-12-27T07:30:21.497Z"
+  "syncedAt": "2026-12-27T11:45:28.686Z"
 }
