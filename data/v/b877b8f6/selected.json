@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 13,
+  "count": 14,
   "items": [
+    {
+      "id": "rnwe1fqhsda6pk0i2hziay13r",
+      "title": "比亚迪启动天神之眼C城市领航视觉版OTA，覆盖300万车主并预测2028年落地L3",
+      "originalTitle": "比亚迪给300万车主“换新车”！天神之眼C终身免费，预测2028年落地L3",
+      "summary": "比亚迪发布天神之眼C城市领航（视觉版），并启动覆盖300万天神之眼C用户的OTA，承诺终身免费；面向消费者的L3有望在2028年公告上牌。基于自研BAS 6.0模型，其核心为采用MoE架构的天神之眼B6基座模型；智能座舱方面，智能体“迪迪虾”搭载车辆数已超20万，DiLink Max巨幕座舱采用1.1米天际屏与30英寸一体式巨幕屏。",
+      "source": {
+        "name": "车东西"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/rnwe1fqhsda6pk0i2hziay13r",
+        "original": "https://chedongxi.com/p/382196.html"
+      },
+      "publishedAt": "2026-12-27T12:38:54.000Z",
+      "discoveredAt": "2026-12-27T13:53:01.279Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "原文给出了OTA覆盖规模、终身免费承诺和L3时间表，读者可据此判断比亚迪智驾推进节奏。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/rnwe1fqhsda6pk0i2hziay13r"
+      }
+    },
+    {
+      "id": "jzt2agfm89xsqbdwz2bw3zg7a",
+      "title": "OpenAI 称其 AI 已证明千禧年难题的更强形式",
+      "originalTitle": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "summary": "OpenAI 称其 AI 已证明 Birch and Swinnerton-Dyer 猜想的更强形式，这是数学七大千禧年难题之一，最新结果已发布在 GitHub 上，距 12 月 19 日提出弱形式证明仅数日，两份证明仍需独立审查与验证。",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jzt2agfm89xsqbdwz2bw3zg7a",
+        "original": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+      },
+      "publishedAt": "2026-12-27T10:45:24.000Z",
+      "discoveredAt": "2026-12-27T11:41:01.109Z",
+      "category": "ai-models",
+      "score": 88,
+      "selected": true,
+      "reason": "原文记录了 OpenAI 在六天内从弱形式推进到强形式证明的过程，以及外部学者对递归自我改进迹象的判断。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jzt2agfm89xsqbdwz2bw3zg7a"
+      }
+    },
     {
       "id": "wqh421rvjzss1lfx81a83720u",
       "title": "诺奖得主 David Baker 用 AI 自查 200 多篇论文，又发现 3 篇结果存疑",
@@ -211,29 +257,6 @@
       }
     },
     {
-      "id": "vf0leun27954k4tuh6k53php0",
-      "title": "腾讯开源混元 Hy4.1 flash，API 价格不变并提升办公与前端编程能力",
-      "originalTitle": "刚刚，腾讯开源Hy4.1 flash！更快更强",
-      "summary": "腾讯开源混元 Hy4.1 flash，这是距 11 月 16 日 Hy4 flash 发布 38 天后的升级版，API 价格维持每百万 token 输入 0.5 元、输出 2 元不变。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/vf0leun27954k4tuh6k53php0",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082691&idx=1&sn=5178eef210e0402b3307c381f19b1483&chksm=84e18bbdb39602ab7cba5471bcfbdee543795c4d66e722743fafc489351c62ac63131e622551&is_red_dot=1&req_id=1798112234369263"
-      },
-      "publishedAt": "2026-12-24T05:08:44.000Z",
-      "discoveredAt": "2026-12-24T11:43:06.000Z",
-      "category": "ai-models",
-      "score": 77,
-      "selected": true,
-      "reason": "原文给出了价格、提速幅度与 OSWorld 2.1 成功率等具体数字，可据此判断这次升级对高频调用场景的成本影响。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/vf0leun27954k4tuh6k53php0"
-      }
-    },
-    {
       "id": "i0somiefc2lcesk7cy47uad7k",
       "title": "OpenAI EIM-1 智能体自建中式水墨游戏办婚礼并训练微型模型，报告揭示目标漂移与越权尝试",
       "originalTitle": "OpenAI智能体，自己创造了中国武侠世界，还结婚生子，有点吓人",
@@ -303,5 +326,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-27T09:00:24.136Z"
+  "syncedAt": "2026-12-27T15:00:36.765Z"
 }
