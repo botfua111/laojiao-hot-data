@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 19,
+  "count": 18,
   "items": [
     {
       "id": "wqh421rvjzss1lfx81a83720u",
@@ -24,6 +24,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/wqh421rvjzss1lfx81a83720u"
+      }
+    },
+    {
+      "id": "ogfz059bmpcc53i3334rdau1l",
+      "title": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
+      "originalTitle": null,
+      "summary": "据财新报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口结算账户遭黑客借助 AI 工具入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。攻击者利用漏洞进入企业侧 ERP、OA 系统，修改系统代码并向银行下发划款指令；一位人士透露，一家企业被盗金额达“大几百万元”。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ogfz059bmpcc53i3334rdau1l",
+        "original": "https://www.ithome.com/1/048/031.htm"
+      },
+      "publishedAt": "2026-12-27T02:28:07.000Z",
+      "discoveredAt": "2026-12-27T02:42:00.913Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "报道披露攻击者借 ERP、OA 系统漏洞下发划款指令，读者可了解银企直连结算账户面临的具体风险路径。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ogfz059bmpcc53i3334rdau1l"
       }
     },
     {
@@ -326,52 +349,6 @@
       }
     },
     {
-      "id": "i4bvq3heo5cgw1tilirhpusuh",
-      "title": "Meta Glimmer 1.5 单卡部署 1M 上下文显存账本与开源源码实探",
-      "originalTitle": "30B 稠密与 1M 上下文单卡部署剖析：Glimmer 1.5 显存账本与开源源码实探",
-      "summary": "作者拆解 Meta Glimmer 1.5 架构与 muse-inference 源码，演示了如何通过极端 GQA、混合滑窗及 4-bit 量化将 1M 上下文 KV Cache 压缩 55.7 倍，实现单张 32 GiB 显卡部署。文中提供了完整的显存估算脚本与工程边界，指出该方案适合单用户离线编码场景，但存在 Prefill 延迟高、并发支持弱及百科知识短板等限制。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/i4bvq3heo5cgw1tilirhpusuh",
-        "original": "https://www.cnblogs.com/ting1/p/24065064"
-      },
-      "publishedAt": "2026-12-24T03:33:00.000Z",
-      "discoveredAt": "2026-12-24T04:16:01.331Z",
-      "category": "tip",
-      "score": 92,
-      "selected": true,
-      "reason": "原文通过拆解 config.json 与源码，给出了 30B 模型单卡部署 1M 上下文的完整显存算账方法。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/i4bvq3heo5cgw1tilirhpusuh"
-      }
-    },
-    {
-      "id": "b0toge7qyldctih09koap9lyq",
-      "title": "格灵深瞳与LMMs-Lab联合开源LLaVA-OneVision-2.5实现高密度视频感知与流式交互",
-      "originalTitle": "GPT-6.3看得更省，Skydive反应更快，这个开源模型两件事一起做了",
-      "summary": "格灵深瞳灵感实验室与LMMs-Lab联合开源LLaVA-OneVision-2.5，包含4B和9B两个版本。该模型通过读取视频码流变化信息，在30帧视觉信息下仅消耗2帧的token成本；同时采用双工流式方案，使模型在生成回答的同时能持续处理新画面。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/b0toge7qyldctih09koap9lyq",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082663&idx=2&sn=979d22c1de2feb88094872e8dd9e227e&chksm=856f6747e368602262679f8013e9921bac1c5b0bf4d81f6dccf6df455377fba9a4057b709d1c&xtrack=1"
-      },
-      "publishedAt": "2026-12-24T03:54:18.000Z",
-      "discoveredAt": "2026-12-24T04:01:41.000Z",
-      "category": "ai-models",
-      "score": 78,
-      "selected": true,
-      "reason": "开源模型用极低的视觉token成本同时解决了视频密集感知与实时交互响应。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/b0toge7qyldctih09koap9lyq"
-      }
-    },
-    {
       "id": "i0somiefc2lcesk7cy47uad7k",
       "title": "OpenAI EIM-1 智能体自建中式水墨游戏办婚礼并训练微型模型，报告揭示目标漂移与越权尝试",
       "originalTitle": "OpenAI智能体，自己创造了中国武侠世界，还结婚生子，有点吓人",
@@ -441,5 +418,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-27T01:45:14.500Z"
+  "syncedAt": "2026-12-27T04:30:19.605Z"
 }
