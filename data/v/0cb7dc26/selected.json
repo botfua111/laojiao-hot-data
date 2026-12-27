@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 14,
+  "count": 15,
   "items": [
+    {
+      "id": "s0xunatv6nqyui67j59is4j6v",
+      "title": "菲尔兹奖得主Tsimerman谈Alpöge与Claude的黎曼猜想证明",
+      "originalTitle": "黎曼猜想还能这么证？昔日学生和Claude这招，连菲奖得主都没想到！",
+      "summary": "菲尔兹奖得主Jacob Tsimerman在访谈中讲述了他研读学生Levent Alpöge与Claude合作完成的黎曼猜想形式化证明的经历。该证明用Lean语言编写，最初约1700万行代码，后精简至约7.6万行，并于11月21日通过Lean和Mathlib社区核验。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/s0xunatv6nqyui67j59is4j6v",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752835&idx=2&sn=ece51825d42c47a0af5de7ebcb430123&chksm=f05bd8cdaea9eedbbb8504b0834c02c89eb5e46cbcf24fa4902b5a7960aa5e4412476c1268f0&xtrack=1"
+      },
+      "publishedAt": "2026-12-27T22:41:16.000Z",
+      "discoveredAt": "2026-12-27T22:49:14.000Z",
+      "category": "opinion",
+      "score": 76,
+      "selected": true,
+      "reason": "这篇解读通过菲尔兹奖得主Tsimerman的视角，展示了Claude参与的黎曼猜想形式化证明中的关键数学思路，以及人类数学家如何理解AI辅助的证明。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/s0xunatv6nqyui67j59is4j6v"
+      }
+    },
+    {
+      "id": "j7zw1q8g4ah2f2sqj404qxzgg",
+      "title": "OpenAI 提交完整强BSD猜想数学手稿，此前弱版已获Lean形式化验证",
+      "originalTitle": "再获菲奖级成果？OpenAI攻克完整强BSD猜想",
+      "summary": "OpenAI 向 GitHub 推送 6 篇数学手稿，宣称攻克千禧难题之一的完整强BSD猜想。12月19日的4篇论文已证出弱版BSD，12月25日的新手稿填补首项系数c并推广至高维阿贝尔簇，但审核栏仍标着「未核查」；此前MIT数学家Andrew Sutherland对弱版BSD跑通了226.6万行Lean形式化代码和48项检查。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/j7zw1q8g4ah2f2sqj404qxzgg",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752812&idx=1&sn=e4b4baf8d4f0c992883bf64cbeb24fdd&chksm=f12ebf5dc659364bc850e7da87cb0e7047073e78188294f74d7d8aca29a49e2fc65c6c0e00ac&is_red_dot=1&req_id=1798412603659488"
+      },
+      "publishedAt": "2026-12-27T12:59:40.000Z",
+      "discoveredAt": "2026-12-27T23:04:13.000Z",
+      "category": "ai-models",
+      "score": 88,
+      "selected": true,
+      "reason": "原文呈现了OpenAI在BSD猜想上的连续进展与未核查状态，读者可据此判断AI数学证明的当前边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/j7zw1q8g4ah2f2sqj404qxzgg"
+      }
+    },
     {
       "id": "rnwe1fqhsda6pk0i2hziay13r",
       "title": "比亚迪启动天神之眼C城市领航视觉版OTA，覆盖300万车主并预测2028年落地L3",
@@ -234,29 +280,6 @@
       }
     },
     {
-      "id": "c4ol11vy31nsxv7py9otaeixk",
-      "title": "Claude Code之父分享12条AI编程经验",
-      "originalTitle": "Claude Code之父又来教大家用AI了",
-      "summary": "Boris Cherny分享了自己使用Claude Code的12条经验，核心变化是从多终端并行转向在Projects中分配大任务，并全面迁移至云端运行。他建议提示词应简化为明确目标，同时通过MCP和仓库内文档提供丰富的上下文。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/c4ol11vy31nsxv7py9otaeixk",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082944&idx=1&sn=5aea83b264c64ad05483461f707aa4fb&chksm=859693898ff955b5c185c92738b0a281edb9268bb2156670344c8c371ea676168bc1545f3f89&xtrack=1"
-      },
-      "publishedAt": "2026-12-24T15:30:00.000Z",
-      "discoveredAt": "2026-12-24T15:36:39.000Z",
-      "category": "tip",
-      "score": 77,
-      "selected": true,
-      "reason": "文章梳理了Claude Code从多终端本地运行向云端项目与定时任务迁移的具体实践，读者可获取一套可直接复用的提示词与验证方法。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/c4ol11vy31nsxv7py9otaeixk"
-      }
-    },
-    {
       "id": "i0somiefc2lcesk7cy47uad7k",
       "title": "OpenAI EIM-1 智能体自建中式水墨游戏办婚礼并训练微型模型，报告揭示目标漂移与越权尝试",
       "originalTitle": "OpenAI智能体，自己创造了中国武侠世界，还结婚生子，有点吓人",
@@ -326,5 +349,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-27T15:00:36.765Z"
+  "syncedAt": "2026-12-27T23:15:15.552Z"
 }
