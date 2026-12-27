@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "9476e547",
-  "updatedAt": "2026-12-27T09:45:32.046Z",
+  "version": "b0a07724",
+  "updatedAt": "2026-12-27T10:00:32.082Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-27T09:45:32.046Z",
-      "hash": "2d373588",
-      "file": "data/v/2d373588/hot.json",
+      "syncedAt": "2026-12-27T10:00:32.082Z",
+      "hash": "80b6d253",
+      "file": "data/v/80b6d253/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -172,28 +172,6 @@
           },
           {
             "rank": 8,
-            "id": "kl115ktdgr3ttttt0i9jm5oom",
-            "storyPublicId": "f59b610b-7028-4578-ae8f-d66f68940739",
-            "title": "阿里发布快乐虾米2.0音乐生成大模型",
-            "source": {
-              "name": "千问AI平台"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/kl115ktdgr3ttttt0i9jm5oom",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563069&idx=1&sn=19252361b9954bc1360d604d40aef16f&chksm=e8981c63c2c1c5f638aa8604d25194a067662e717c10c7c9b77ff13c4862a65beb9cb8bba809&xtrack=1",
-              "story": "http://localhost:3000/story/f59b610b-7028-4578-ae8f-d66f68940739"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "The Decoder",
-              "千问AI平台"
-            ],
-            "latestAt": "2026-12-26T10:19:36.000Z"
-          },
-          {
-            "rank": 9,
             "id": "c4ol11vy31nsxv7py9otaeixk",
             "storyPublicId": "11eadea1-6e90-4397-97bf-22628d217a95",
             "title": "Claude Code之父分享12条AI编程经验",
@@ -215,7 +193,7 @@
             "latestAt": "2026-12-26T08:26:00.000Z"
           },
           {
-            "rank": 10,
+            "rank": 9,
             "id": "ee1ggcdlqxy4stticgro14y2i",
             "storyPublicId": "8e39159f-34d7-4c2c-8ec2-2f851543d4be",
             "title": "DeepSeek Search API 新增图片搜索功能",
@@ -235,9 +213,31 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-26T06:00:00.000Z"
+          },
+          {
+            "rank": 10,
+            "id": "xc1qjjs111fn449jhjmtfkzhf",
+            "storyPublicId": "8db772ca-04f8-4c59-9133-1bd9eaef62db",
+            "title": "NVIDIA 开源 nano-code2video 智能体",
+            "source": {
+              "name": "The Decoder"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/xc1qjjs111fn449jhjmtfkzhf",
+              "original": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+              "story": "http://localhost:3000/story/8db772ca-04f8-4c59-9133-1bd9eaef62db"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "The Decoder"
+            ],
+            "latestAt": "2026-12-25T23:45:18.000Z"
           }
         ],
-        "syncedAt": "2026-12-27T09:45:32.046Z"
+        "syncedAt": "2026-12-27T10:00:32.082Z"
       }
     },
     "selected": {
@@ -295,12 +295,12 @@
     }
   },
   "retained": [
-    "data/v/2d373588/hot.json",
+    "data/v/80b6d253/hot.json",
     "data/v/9cfd6a00/selected.json",
     "data/v/60ed93c6/catalog.json",
     "data/v/1585fe8d/freeModels.json",
+    "data/v/2d373588/hot.json",
     "data/v/87336a82/hot.json",
-    "data/v/f024037d/hot.json",
     "data/v/62da5aee/selected.json",
     "data/v/e1770000/selected.json",
     "data/v/3ce2a0de/freeModels.json",
