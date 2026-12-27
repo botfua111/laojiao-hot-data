@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "f3bf9af0",
-  "updatedAt": "2026-12-27T04:45:18.287Z",
+  "version": "8b554868",
+  "updatedAt": "2026-12-27T06:30:23.775Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-27T03:30:26.413Z",
-      "hash": "da23ae8c",
-      "file": "data/v/da23ae8c/hot.json",
+      "syncedAt": "2026-12-27T06:30:23.775Z",
+      "hash": "42ccb7bd",
+      "file": "data/v/42ccb7bd/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -176,28 +176,6 @@
           },
           {
             "rank": 8,
-            "id": "hxcilrk7ly4xbi4xes6v5xc8e",
-            "storyPublicId": "b10df12e-af4a-4301-ae6e-8a7c46425216",
-            "title": "开发者用 GPT-6.3 Astra 从 iPhone 照片重建黑胶音频",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/hxcilrk7ly4xbi4xes6v5xc8e",
-              "original": "https://www.ithome.com/1/047/443.htm",
-              "story": "http://localhost:3000/story/b10df12e-af4a-4301-ae6e-8a7c46425216"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "t3n",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-26T19:15:06.000Z"
-          },
-          {
-            "rank": 9,
             "id": "owap36w6bu1qfznwxqo9rqt76",
             "storyPublicId": "ea744baa-298e-4454-83c0-bf48cb6609f8",
             "title": "荷兰法院裁定 Meta 停售智能眼镜并停用摄像头",
@@ -219,7 +197,7 @@
             "latestAt": "2026-12-26T14:20:17.000Z"
           },
           {
-            "rank": 10,
+            "rank": 9,
             "id": "c4ol11vy31nsxv7py9otaeixk",
             "storyPublicId": "11eadea1-6e90-4397-97bf-22628d217a95",
             "title": "Claude Code之父分享12条AI编程经验",
@@ -239,9 +217,31 @@
               "APPSO"
             ],
             "latestAt": "2026-12-26T08:26:00.000Z"
+          },
+          {
+            "rank": 10,
+            "id": "ee1ggcdlqxy4stticgro14y2i",
+            "storyPublicId": "8e39159f-34d7-4c2c-8ec2-2f851543d4be",
+            "title": "DeepSeek Search API 新增图片搜索功能",
+            "source": {
+              "name": "量子位"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ee1ggcdlqxy4stticgro14y2i",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973480&idx=1&sn=9ee1cddc2e96e97a8d662e128d2f42c6&chksm=e98307bc498b09349eab11df67af8cc3291c69f7b41593e7fff6759c94d617ca83256c920896&xtrack=1",
+              "story": "http://localhost:3000/story/8e39159f-34d7-4c2c-8ec2-2f851543d4be"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "量子位",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-26T06:00:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-27T03:30:26.413Z"
+        "syncedAt": "2026-12-27T06:30:23.775Z"
       }
     },
     "selected": {
@@ -299,14 +299,14 @@
     }
   },
   "retained": [
-    "data/v/da23ae8c/hot.json",
+    "data/v/42ccb7bd/hot.json",
     "data/v/bdc3513b/selected.json",
     "data/v/60ed93c6/catalog.json",
     "data/v/1585fe8d/freeModels.json",
+    "data/v/da23ae8c/hot.json",
     "data/v/66043234/selected.json",
     "data/v/c790be30/selected.json",
     "data/v/49cb9942/hot.json",
-    "data/v/f09510a6/hot.json",
     "data/v/3ce2a0de/freeModels.json",
     "data/v/f615213c/catalog.json",
     "data/v/0c1d1865/freeModels.json",
