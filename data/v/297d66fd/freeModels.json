@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26T10:01:37.916Z",
+  "updatedAt": "2026-12-27T11:13:30.504Z",
   "stats": {
-    "channels": 159,
-    "offers": 189,
+    "channels": 160,
+    "offers": 190,
     "api": 96,
-    "product": 63,
-    "rawOffers": 189,
+    "product": 64,
+    "rawOffers": 190,
     "bySource": {
-      "channel": 132,
+      "channel": 133,
       "perk": 57
     },
     "merged": 20
@@ -24,12 +24,12 @@
       "key": "product",
       "name": "仅产品内使用",
       "desc": "只能在对应 App、客户端或网页里用，不能导出 API Key",
-      "count": 63
+      "count": 64
     }
   ],
   "today": {
-    "date": "2026-12-27",
-    "comparedDate": "2026-12-26",
+    "date": "2026-12-28",
+    "comparedDate": "2026-12-27",
     "hasYesterday": true,
     "count": 0,
     "newIds": []
@@ -12973,6 +12973,123 @@
       ]
     },
     {
+      "id": "ch:perfloop-ai",
+      "source": "channel",
+      "sources": [
+        "channel"
+      ],
+      "group": "product",
+      "name": "Perfloop",
+      "title": "Perfloop",
+      "summary": "C端应用、无公开 API；第三方产品，预算仅限产品内代码审查/修复。建议标签：编码、免信用卡",
+      "quota": "注册 pay-as-you-go 账号后，管理员首次连接 GitHub/GitLab 代码仓库，工作区得 $100 免费 Usage 预算，用于后台代码分析、验证与开 PR 修复；免绑卡。",
+      "models": [
+        "Perfloop 内置模型（官方未公布具体模型）"
+      ],
+      "modelsCount": 1,
+      "tags": [],
+      "icon": "https://perfloop.ai/og-image.png",
+      "url": "https://perfloop.ai/",
+      "hot": false,
+      "createdAt": "2026-12-27T11:13:30.504Z",
+      "updatedAt": "2026-12-27T11:13:30.504Z",
+      "offersCount": 1,
+      "baseUrl": "",
+      "apiKeyUrl": "",
+      "docsUrl": "https://perfloop.ai/docs/work/quickstart",
+      "envVar": "",
+      "exampleModel": "",
+      "maxContext": "",
+      "rateLimit": "",
+      "modalities": [],
+      "requirement": "",
+      "openaiCompatible": false,
+      "noCard": false,
+      "noSignup": false,
+      "limits": [
+        "邮箱注册，免绑卡。",
+        "需管理员连接 GitHub/GitLab 并选择仓库。",
+        "每个代码主机账号限领一次。",
+        "预算仅限 Perfloop 产品内使用，无公开 LLM API。",
+        "面向企业与专业用户，需年满 18 岁。"
+      ],
+      "note": "C端应用、无公开 API；第三方产品，预算仅限产品内代码审查/修复。建议标签：编码、免信用卡",
+      "expiresAt": "",
+      "evidenceUrl": "https://perfloop.ai/docs/work/quickstart",
+      "about": [],
+      "period": "",
+      "periodName": "",
+      "amountText": "",
+      "amountNote": "",
+      "valueCny": null,
+      "howTo": "",
+      "scope": "",
+      "validity": "",
+      "deadline": "",
+      "verifiedAt": "",
+      "verifiedSource": "",
+      "claimUrl": "",
+      "provider": "",
+      "offers": [
+        {
+          "sourceId": "aitasker-channels",
+          "baseUrl": "",
+          "apiKeyUrl": "",
+          "docsUrl": "https://perfloop.ai/docs/work/quickstart",
+          "envVar": "",
+          "exampleModel": "",
+          "maxContext": "",
+          "rateLimit": "",
+          "modalities": [],
+          "requirement": "",
+          "openaiCompatible": false,
+          "noCard": false,
+          "noSignup": false,
+          "limits": [
+            "邮箱注册，免绑卡。",
+            "需管理员连接 GitHub/GitLab 并选择仓库。",
+            "每个代码主机账号限领一次。",
+            "预算仅限 Perfloop 产品内使用，无公开 LLM API。",
+            "面向企业与专业用户，需年满 18 岁。"
+          ],
+          "note": "C端应用、无公开 API；第三方产品，预算仅限产品内代码审查/修复。建议标签：编码、免信用卡",
+          "expiresAt": "",
+          "evidenceUrl": "https://perfloop.ai/docs/work/quickstart",
+          "about": [],
+          "period": "",
+          "periodName": "",
+          "amountText": "",
+          "amountNote": "",
+          "valueCny": null,
+          "howTo": "",
+          "scope": "",
+          "validity": "",
+          "deadline": "",
+          "verifiedAt": "",
+          "verifiedSource": "",
+          "claimUrl": "",
+          "provider": "",
+          "key": "ch:perfloop-04b153",
+          "source": "channel",
+          "group": "product",
+          "name": "Perfloop",
+          "title": "Perfloop",
+          "summary": "C端应用、无公开 API；第三方产品，预算仅限产品内代码审查/修复。建议标签：编码、免信用卡",
+          "quota": "注册 pay-as-you-go 账号后，管理员首次连接 GitHub/GitLab 代码仓库，工作区得 $100 免费 Usage 预算，用于后台代码分析、验证与开 PR 修复；免绑卡。",
+          "models": [
+            "Perfloop 内置模型（官方未公布具体模型）"
+          ],
+          "icon": "https://perfloop.ai/og-image.png",
+          "url": "https://perfloop.ai/",
+          "hot": false,
+          "createdAt": "2026-12-27T11:13:30.504Z",
+          "updatedAt": "2026-12-27T11:13:30.504Z",
+          "modelsCount": 1,
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": "ch:claude-ai",
       "source": "channel",
       "sources": [
@@ -20962,7 +21079,7 @@
       "scope": "仅 OXR 文档解析模型，不含 SoMark 其他服务",
       "validity": "开放至服务器承载上限",
       "deadline": "",
-      "verifiedAt": "2026-12-26 12:41（北京时间）",
+      "verifiedAt": "2026-12-27 12:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://somark.cn/oxr",
       "provider": "SoMark",
@@ -20995,7 +21112,7 @@
           "scope": "仅 OXR 文档解析模型，不含 SoMark 其他服务",
           "validity": "开放至服务器承载上限",
           "deadline": "",
-          "verifiedAt": "2026-12-26 12:41（北京时间）",
+          "verifiedAt": "2026-12-27 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://somark.cn/oxr",
           "provider": "SoMark",
@@ -21072,7 +21189,7 @@
       "scope": "星图模型服务。活动页列出 DeepSeek、通义千问、Kimi、智谱 GLM、MiniMax 等系列，具体可抵扣型号以星力卡适用范围为准。；Kimi K3、Qwen3.8 Max",
       "validity": "",
       "deadline": "",
-      "verifiedAt": "2026-12-26 12:41（北京时间）",
+      "verifiedAt": "2026-12-27 12:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
       "provider": "UCloud 星图",
@@ -21105,7 +21222,7 @@
           "scope": "星图模型服务。活动页列出 DeepSeek、通义千问、Kimi、智谱 GLM、MiniMax 等系列，具体可抵扣型号以星力卡适用范围为准。；Kimi K3、Qwen3.8 Max",
           "validity": "",
           "deadline": "",
-          "verifiedAt": "2026-12-26 12:41（北京时间）",
+          "verifiedAt": "2026-12-27 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
           "provider": "UCloud 星图",
@@ -21456,5 +21573,5 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-27T03:10:18.010Z"
+  "syncedAt": "2026-12-27T22:10:14.456Z"
 }
