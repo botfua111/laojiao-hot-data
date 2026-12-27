@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "2fdcd7e1",
-  "updatedAt": "2026-12-27T15:45:05.320Z",
+  "version": "08b6c20c",
+  "updatedAt": "2026-12-27T18:45:15.697Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-27T15:30:06.101Z",
-      "hash": "488730a6",
-      "file": "data/v/488730a6/hot.json",
+      "syncedAt": "2026-12-27T18:45:15.697Z",
+      "hash": "b87204a9",
+      "file": "data/v/b87204a9/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,14 +27,15 @@
               "original": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
               "story": "http://localhost:3000/story/e5f090a8-b4e3-4928-a623-5b1557aeadeb"
             },
-            "sourceCount": 2,
+            "sourceCount": 3,
             "signalCount": 0,
-            "participantCount": 2,
+            "participantCount": 3,
             "sourceNames": [
+              "The Decoder",
               "IT之家·人工智能",
               "Google DeepMind"
             ],
-            "latestAt": "2026-12-27T15:05:29.000Z"
+            "latestAt": "2026-12-27T18:35:03.000Z"
           },
           {
             "rank": 2,
@@ -237,7 +238,7 @@
             "latestAt": "2026-12-25T23:45:18.000Z"
           }
         ],
-        "syncedAt": "2026-12-27T15:30:06.101Z"
+        "syncedAt": "2026-12-27T18:45:15.697Z"
       }
     },
     "selected": {
@@ -295,15 +296,15 @@
     }
   },
   "retained": [
-    "data/v/488730a6/hot.json",
+    "data/v/b87204a9/hot.json",
     "data/v/56445e5c/selected.json",
     "data/v/60ed93c6/catalog.json",
     "data/v/5b3e2627/freeModels.json",
+    "data/v/488730a6/hot.json",
     "data/v/b877b8f6/selected.json",
     "data/v/9a2e46c5/hot.json",
     "data/v/8125d7e7/freeModels.json",
     "data/v/8aaf37c5/selected.json",
-    "data/v/54dd7ad8/hot.json",
     "data/v/1585fe8d/freeModels.json",
     "data/v/f615213c/catalog.json",
     "data/v/c0b0b3b2/catalog.json"
