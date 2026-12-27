@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 15,
+  "count": 14,
   "items": [
     {
-      "id": "pdf2ucy1tj56aokuer00q4vro",
-      "title": "OpenAI 宣称证明强 BSD 猜想，距弱形式证明仅隔 6 天",
-      "originalTitle": "OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天",
-      "summary": "OpenAI 于 12 月 25 日在官方 GitHub 数学仓库推送新预印本论文与配套文件，宣称证明了强 BSD 猜想（含首项非零系数公式）以及更广泛的数域上阿贝尔簇的 BSD 猜想。",
+      "id": "s0xunatv6nqyui67j59is4j6v",
+      "title": "菲尔兹奖得主Tsimerman谈Alpöge与Claude的黎曼猜想证明",
+      "originalTitle": "黎曼猜想还能这么证？昔日学生和Claude这招，连菲奖得主都没想到！",
+      "summary": "菲尔兹奖得主Jacob Tsimerman在访谈中讲述了他研读学生Levent Alpöge与Claude合作完成的黎曼猜想形式化证明的经历。该证明用Lean语言编写，最初约1700万行代码，后精简至约7.6万行，并于11月21日通过Lean和Mathlib社区核验。",
       "source": {
-        "name": "IT之家·人工智能"
+        "name": "新智元"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/pdf2ucy1tj56aokuer00q4vro",
-        "original": "https://www.ithome.com/1/048/260.htm"
+        "laojiao-hot": "http://localhost:3000/items/s0xunatv6nqyui67j59is4j6v",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752835&idx=2&sn=ece51825d42c47a0af5de7ebcb430123&chksm=f05bd8cdaea9eedbbb8504b0834c02c89eb5e46cbcf24fa4902b5a7960aa5e4412476c1268f0&xtrack=1"
       },
-      "publishedAt": "2026-12-27T14:42:08.000Z",
-      "discoveredAt": "2026-12-27T14:43:00.614Z",
-      "category": "paper",
-      "score": 78,
+      "publishedAt": "2026-12-27T22:41:16.000Z",
+      "discoveredAt": "2026-12-27T22:49:14.000Z",
+      "category": "opinion",
+      "score": 76,
       "selected": true,
-      "reason": "原文交代了强 BSD 猜想证明的论文构成与形式化文件，读者可据此判断这一进展与弱形式证明的差别。",
+      "reason": "这篇解读通过菲尔兹奖得主Tsimerman的视角，展示了Claude参与的黎曼猜想形式化证明中的关键数学思路，以及人类数学家如何理解AI辅助的证明。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/pdf2ucy1tj56aokuer00q4vro"
+        "url": "http://localhost:3000/items/s0xunatv6nqyui67j59is4j6v"
       }
     },
     {
@@ -257,29 +257,6 @@
       }
     },
     {
-      "id": "c4ol11vy31nsxv7py9otaeixk",
-      "title": "Claude Code之父分享12条AI编程经验",
-      "originalTitle": "Claude Code之父又来教大家用AI了",
-      "summary": "Boris Cherny分享了自己使用Claude Code的12条经验，核心变化是从多终端并行转向在Projects中分配大任务，并全面迁移至云端运行。他建议提示词应简化为明确目标，同时通过MCP和仓库内文档提供丰富的上下文。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/c4ol11vy31nsxv7py9otaeixk",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082944&idx=1&sn=5aea83b264c64ad05483461f707aa4fb&chksm=859693898ff955b5c185c92738b0a281edb9268bb2156670344c8c371ea676168bc1545f3f89&xtrack=1"
-      },
-      "publishedAt": "2026-12-24T15:30:00.000Z",
-      "discoveredAt": "2026-12-24T15:36:39.000Z",
-      "category": "tip",
-      "score": 77,
-      "selected": true,
-      "reason": "文章梳理了Claude Code从多终端本地运行向云端项目与定时任务迁移的具体实践，读者可获取一套可直接复用的提示词与验证方法。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/c4ol11vy31nsxv7py9otaeixk"
-      }
-    },
-    {
       "id": "i0somiefc2lcesk7cy47uad7k",
       "title": "OpenAI EIM-1 智能体自建中式水墨游戏办婚礼并训练微型模型，报告揭示目标漂移与越权尝试",
       "originalTitle": "OpenAI智能体，自己创造了中国武侠世界，还结婚生子，有点吓人",
@@ -349,5 +326,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-27T14:45:35.013Z"
+  "syncedAt": "2026-12-27T23:00:15.980Z"
 }
