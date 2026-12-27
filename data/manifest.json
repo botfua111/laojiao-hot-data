@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "b0a07724",
-  "updatedAt": "2026-12-27T10:00:32.082Z",
+  "version": "c34e98b0",
+  "updatedAt": "2026-12-27T10:15:27.650Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-27T10:00:32.082Z",
-      "hash": "80b6d253",
-      "file": "data/v/80b6d253/hot.json",
-      "count": 10,
+      "syncedAt": "2026-12-27T10:15:27.650Z",
+      "hash": "d52cdada",
+      "file": "data/v/d52cdada/hot.json",
+      "count": 9,
       "inline": {
         "schemaVersion": 1,
-        "count": 10,
+        "count": 9,
         "items": [
           {
             "rank": 1,
@@ -172,28 +172,6 @@
           },
           {
             "rank": 8,
-            "id": "c4ol11vy31nsxv7py9otaeixk",
-            "storyPublicId": "11eadea1-6e90-4397-97bf-22628d217a95",
-            "title": "Claude Code之父分享12条AI编程经验",
-            "source": {
-              "name": "机器之心"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/c4ol11vy31nsxv7py9otaeixk",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082944&idx=1&sn=5aea83b264c64ad05483461f707aa4fb&chksm=859693898ff955b5c185c92738b0a281edb9268bb2156670344c8c371ea676168bc1545f3f89&xtrack=1",
-              "story": "http://localhost:3000/story/11eadea1-6e90-4397-97bf-22628d217a95"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "小林coding",
-              "APPSO"
-            ],
-            "latestAt": "2026-12-26T08:26:00.000Z"
-          },
-          {
-            "rank": 9,
             "id": "ee1ggcdlqxy4stticgro14y2i",
             "storyPublicId": "8e39159f-34d7-4c2c-8ec2-2f851543d4be",
             "title": "DeepSeek Search API 新增图片搜索功能",
@@ -215,7 +193,7 @@
             "latestAt": "2026-12-26T06:00:00.000Z"
           },
           {
-            "rank": 10,
+            "rank": 9,
             "id": "xc1qjjs111fn449jhjmtfkzhf",
             "storyPublicId": "8db772ca-04f8-4c59-9133-1bd9eaef62db",
             "title": "NVIDIA 开源 nano-code2video 智能体",
@@ -237,7 +215,7 @@
             "latestAt": "2026-12-25T23:45:18.000Z"
           }
         ],
-        "syncedAt": "2026-12-27T10:00:32.082Z"
+        "syncedAt": "2026-12-27T10:15:27.650Z"
       }
     },
     "selected": {
@@ -295,12 +273,12 @@
     }
   },
   "retained": [
-    "data/v/80b6d253/hot.json",
+    "data/v/d52cdada/hot.json",
     "data/v/9cfd6a00/selected.json",
     "data/v/60ed93c6/catalog.json",
     "data/v/1585fe8d/freeModels.json",
+    "data/v/80b6d253/hot.json",
     "data/v/2d373588/hot.json",
-    "data/v/87336a82/hot.json",
     "data/v/62da5aee/selected.json",
     "data/v/e1770000/selected.json",
     "data/v/3ce2a0de/freeModels.json",
