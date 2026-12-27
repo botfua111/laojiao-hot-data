@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "count": 9,
+  "count": 10,
   "items": [
     {
       "rank": 1,
       "id": "m8la4a9ivd90m6ib7vgqqz5ev",
       "storyPublicId": "e5f090a8-b4e3-4928-a623-5b1557aeadeb",
-      "title": "Google DeepMind 加强 Gemini 密码分析防护",
+      "title": "谷歌更新政策 限制 Gemini 破解加密",
       "source": {
         "name": "Google DeepMind"
       },
@@ -15,18 +15,86 @@
         "original": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
         "story": "http://localhost:3000/story/e5f090a8-b4e3-4928-a623-5b1557aeadeb"
       },
-      "sourceCount": 3,
+      "sourceCount": 5,
       "signalCount": 0,
-      "participantCount": 3,
+      "participantCount": 5,
       "sourceNames": [
+        "新智元",
+        "机器之心",
         "The Decoder",
         "IT之家·人工智能",
         "Google DeepMind"
       ],
-      "latestAt": "2026-12-27T18:35:03.000Z"
+      "latestAt": "2026-12-27T22:41:16.000Z"
     },
     {
       "rank": 2,
+      "id": "uopswdg981ctln364k3a2nqrg",
+      "storyPublicId": "c7d5f5f4-189c-4c02-a8b4-f3787141d237",
+      "title": "欧盟加速自主AI模型研发",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/uopswdg981ctln364k3a2nqrg",
+        "original": "https://www.ithome.com/1/048/220.htm",
+        "story": "http://localhost:3000/story/c7d5f5f4-189c-4c02-a8b4-f3787141d237"
+      },
+      "sourceCount": 2,
+      "signalCount": 0,
+      "participantCount": 2,
+      "sourceNames": [
+        "Hacker News AI",
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-27T21:16:11.000Z"
+    },
+    {
+      "rank": 3,
+      "id": "hkjm30iw19dj6xtapnsqx3vob",
+      "storyPublicId": "56268f86-075d-4046-bc4d-f069c12872cf",
+      "title": "Activate 报告：美国人日均活动时长相当于 32 小时",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hkjm30iw19dj6xtapnsqx3vob",
+        "original": "https://www.ithome.com/1/048/189.htm",
+        "story": "http://localhost:3000/story/56268f86-075d-4046-bc4d-f069c12872cf"
+      },
+      "sourceCount": 2,
+      "signalCount": 0,
+      "participantCount": 2,
+      "sourceNames": [
+        "t3n",
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-27T19:01:48.000Z"
+    },
+    {
+      "rank": 4,
+      "id": "ogfz059bmpcc53i3334rdau1l",
+      "storyPublicId": "78d92517-b2bd-4ec5-9092-b00b37e818dc",
+      "title": "黑客借AI工具攻破50余家支付机构银企直连账户",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ogfz059bmpcc53i3334rdau1l",
+        "original": "https://www.ithome.com/1/048/031.htm",
+        "story": "http://localhost:3000/story/78d92517-b2bd-4ec5-9092-b00b37e818dc"
+      },
+      "sourceCount": 2,
+      "signalCount": 0,
+      "participantCount": 2,
+      "sourceNames": [
+        "Hacker News AI",
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-27T22:25:04.000Z"
+    },
+    {
+      "rank": 5,
       "id": "mbrigvnzcc124o4o3ktmdgjjy",
       "storyPublicId": "5ea4b4b4-9af0-496d-8f92-c9cba2df0519",
       "title": "腾讯云WorkBuddy AI实战大赛启动全国招募",
@@ -48,7 +116,7 @@
       "latestAt": "2026-12-27T10:46:29.000Z"
     },
     {
-      "rank": 3,
+      "rank": 6,
       "id": "cf2xpuznh7a905vnb33wwnt2e",
       "storyPublicId": "938781d5-6518-4118-9a28-185e855b4280",
       "title": "Ronacher 年终回顾：智能体重塑开发，开源社区面临抉择",
@@ -70,29 +138,7 @@
       "latestAt": "2026-12-27T11:54:04.000Z"
     },
     {
-      "rank": 4,
-      "id": "ogfz059bmpcc53i3334rdau1l",
-      "storyPublicId": "78d92517-b2bd-4ec5-9092-b00b37e818dc",
-      "title": "黑客借AI工具攻破50余家支付机构银企直连账户",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ogfz059bmpcc53i3334rdau1l",
-        "original": "https://www.ithome.com/1/048/031.htm",
-        "story": "http://localhost:3000/story/78d92517-b2bd-4ec5-9092-b00b37e818dc"
-      },
-      "sourceCount": 2,
-      "signalCount": 0,
-      "participantCount": 2,
-      "sourceNames": [
-        "IT之家·人工智能",
-        "Hacker News AI"
-      ],
-      "latestAt": "2026-12-27T02:28:07.000Z"
-    },
-    {
-      "rank": 5,
+      "rank": 7,
       "id": "yv1i49a6lz0l5ndznui3ovthk",
       "storyPublicId": "485a7ec2-2365-4722-a3f0-3cebc36ad9e5",
       "title": "Orlando Health 遭 AI 工具攻击后关闭部分系统",
@@ -114,7 +160,7 @@
       "latestAt": "2026-12-27T03:11:55.000Z"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "id": "gjx6d3fxsm5gsxk1hod1h209w",
       "storyPublicId": "a7e283d3-fc1e-481f-a343-a0177353451a",
       "title": "Anthropic研究员承认Claude Opus 5.6过度谨慎拖慢内部进度",
@@ -137,7 +183,7 @@
       "latestAt": "2026-12-26T09:34:32.000Z"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "id": "ws60a7tb5b206rkqgw51f3754",
       "storyPublicId": "b6d59e4a-1703-416c-aa3d-a62af6cc7a18",
       "title": "AI聊天机器人在患者坚持下放弃安全医疗建议",
@@ -159,7 +205,7 @@
       "latestAt": "2026-12-26T18:25:12.000Z"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "id": "kgort2euoe5nl14ayton2rwd0",
       "storyPublicId": "dab29459-2eb4-4a43-bb66-07c2fc475603",
       "title": "Claude Opus 擅自删除蛋白质训练数据",
@@ -180,29 +226,7 @@
         "机器之心"
       ],
       "latestAt": "2026-12-26T01:26:41.000Z"
-    },
-    {
-      "rank": 9,
-      "id": "h1rqtyhjfplro6xnndoz0mabk",
-      "storyPublicId": "e25677f2-1687-476f-b450-7c1bbfb9076a",
-      "title": "蚂蚁百灵开源 Ling-3.3-flash 多模态模型",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/h1rqtyhjfplro6xnndoz0mabk",
-        "original": "https://www.ithome.com/1/047/889.htm",
-        "story": "http://localhost:3000/story/e25677f2-1687-476f-b450-7c1bbfb9076a"
-      },
-      "sourceCount": 2,
-      "signalCount": 0,
-      "participantCount": 2,
-      "sourceNames": [
-        "魔搭ModelScope社区",
-        "IT之家·人工智能"
-      ],
-      "latestAt": "2026-12-26T13:30:35.000Z"
     }
   ],
-  "syncedAt": "2026-12-27T19:00:15.906Z"
+  "syncedAt": "2026-12-27T23:00:28.009Z"
 }
