@@ -4,6 +4,29 @@
   "count": 13,
   "items": [
     {
+      "id": "rnwe1fqhsda6pk0i2hziay13r",
+      "title": "比亚迪启动天神之眼C城市领航视觉版OTA，覆盖300万车主并预测2028年落地L3",
+      "originalTitle": "比亚迪给300万车主“换新车”！天神之眼C终身免费，预测2028年落地L3",
+      "summary": "比亚迪发布天神之眼C城市领航（视觉版），并启动覆盖300万天神之眼C用户的OTA，承诺终身免费；面向消费者的L3有望在2028年公告上牌。基于自研BAS 6.0模型，其核心为采用MoE架构的天神之眼B6基座模型；智能座舱方面，智能体“迪迪虾”搭载车辆数已超20万，DiLink Max巨幕座舱采用1.1米天际屏与30英寸一体式巨幕屏。",
+      "source": {
+        "name": "车东西"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/rnwe1fqhsda6pk0i2hziay13r",
+        "original": "https://chedongxi.com/p/382196.html"
+      },
+      "publishedAt": "2026-12-27T12:38:54.000Z",
+      "discoveredAt": "2026-12-27T13:53:01.279Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "原文给出了OTA覆盖规模、终身免费承诺和L3时间表，读者可据此判断比亚迪智驾推进节奏。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/rnwe1fqhsda6pk0i2hziay13r"
+      }
+    },
+    {
       "id": "jzt2agfm89xsqbdwz2bw3zg7a",
       "title": "OpenAI 称其 AI 已证明千禧年难题的更强形式",
       "originalTitle": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
@@ -211,29 +234,6 @@
       }
     },
     {
-      "id": "c4ol11vy31nsxv7py9otaeixk",
-      "title": "Claude Code之父分享12条AI编程经验",
-      "originalTitle": "Claude Code之父又来教大家用AI了",
-      "summary": "Boris Cherny分享了自己使用Claude Code的12条经验，核心变化是从多终端并行转向在Projects中分配大任务，并全面迁移至云端运行。他建议提示词应简化为明确目标，同时通过MCP和仓库内文档提供丰富的上下文。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/c4ol11vy31nsxv7py9otaeixk",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082944&idx=1&sn=5aea83b264c64ad05483461f707aa4fb&chksm=859693898ff955b5c185c92738b0a281edb9268bb2156670344c8c371ea676168bc1545f3f89&xtrack=1"
-      },
-      "publishedAt": "2026-12-24T15:30:00.000Z",
-      "discoveredAt": "2026-12-24T15:36:39.000Z",
-      "category": "tip",
-      "score": 77,
-      "selected": true,
-      "reason": "文章梳理了Claude Code从多终端本地运行向云端项目与定时任务迁移的具体实践，读者可获取一套可直接复用的提示词与验证方法。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/c4ol11vy31nsxv7py9otaeixk"
-      }
-    },
-    {
       "id": "i0somiefc2lcesk7cy47uad7k",
       "title": "OpenAI EIM-1 智能体自建中式水墨游戏办婚礼并训练微型模型，报告揭示目标漂移与越权尝试",
       "originalTitle": "OpenAI智能体，自己创造了中国武侠世界，还结婚生子，有点吓人",
@@ -303,5 +303,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-27T11:45:28.686Z"
+  "syncedAt": "2026-12-27T15:45:05.320Z"
 }
