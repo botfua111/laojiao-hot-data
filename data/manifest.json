@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "2f441e5d",
-  "updatedAt": "2026-12-27T14:45:35.013Z",
+  "version": "62d3f1f3",
+  "updatedAt": "2026-12-27T14:45:48.068Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-27T13:30:37.504Z",
-      "hash": "54dd7ad8",
-      "file": "data/v/54dd7ad8/hot.json",
-      "count": 10,
+      "syncedAt": "2026-12-27T14:45:48.068Z",
+      "hash": "9a2e46c5",
+      "file": "data/v/9a2e46c5/hot.json",
+      "count": 9,
       "inline": {
         "schemaVersion": 1,
-        "count": 10,
+        "count": 9,
         "items": [
           {
             "rank": 1,
@@ -194,28 +194,6 @@
           },
           {
             "rank": 9,
-            "id": "owap36w6bu1qfznwxqo9rqt76",
-            "storyPublicId": "ea744baa-298e-4454-83c0-bf48cb6609f8",
-            "title": "荷兰法院裁定 Meta 停售智能眼镜并停用摄像头",
-            "source": {
-              "name": "t3n"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/owap36w6bu1qfznwxqo9rqt76",
-              "original": "https://t3n.de/news/meta-ki-brillen-verkaufsverbot-deutschland-1780005/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-              "story": "http://localhost:3000/story/ea744baa-298e-4454-83c0-bf48cb6609f8"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "t3n",
-              "The Decoder"
-            ],
-            "latestAt": "2026-12-26T14:20:17.000Z"
-          },
-          {
-            "rank": 10,
             "id": "xc1qjjs111fn449jhjmtfkzhf",
             "storyPublicId": "8db772ca-04f8-4c59-9133-1bd9eaef62db",
             "title": "NVIDIA 开源 nano-code2video 智能体",
@@ -237,7 +215,7 @@
             "latestAt": "2026-12-25T23:45:18.000Z"
           }
         ],
-        "syncedAt": "2026-12-27T13:30:37.504Z"
+        "syncedAt": "2026-12-27T14:45:48.068Z"
       }
     },
     "selected": {
@@ -295,13 +273,13 @@
     }
   },
   "retained": [
-    "data/v/54dd7ad8/hot.json",
+    "data/v/9a2e46c5/hot.json",
     "data/v/8aaf37c5/selected.json",
     "data/v/60ed93c6/catalog.json",
     "data/v/8125d7e7/freeModels.json",
+    "data/v/54dd7ad8/hot.json",
     "data/v/bdfb06e7/selected.json",
     "data/v/09cc6602/hot.json",
-    "data/v/348a8ab9/hot.json",
     "data/v/1585fe8d/freeModels.json",
     "data/v/9cfd6a00/selected.json",
     "data/v/3ce2a0de/freeModels.json",
