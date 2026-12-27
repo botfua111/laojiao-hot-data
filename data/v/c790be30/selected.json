@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 20,
+  "count": 19,
   "items": [
     {
       "id": "wqh421rvjzss1lfx81a83720u",
@@ -24,6 +24,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/wqh421rvjzss1lfx81a83720u"
+      }
+    },
+    {
+      "id": "ogfz059bmpcc53i3334rdau1l",
+      "title": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
+      "originalTitle": null,
+      "summary": "据财新报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口结算账户遭黑客借助 AI 工具入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。攻击者利用漏洞进入企业侧 ERP、OA 系统，修改系统代码并向银行下发划款指令；一位人士透露，一家企业被盗金额达“大几百万元”。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ogfz059bmpcc53i3334rdau1l",
+        "original": "https://www.ithome.com/1/048/031.htm"
+      },
+      "publishedAt": "2026-12-27T02:28:07.000Z",
+      "discoveredAt": "2026-12-27T02:42:00.913Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "报道披露攻击者借 ERP、OA 系统漏洞下发划款指令，读者可了解银企直连结算账户面临的具体风险路径。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ogfz059bmpcc53i3334rdau1l"
       }
     },
     {
@@ -349,29 +372,6 @@
       }
     },
     {
-      "id": "b0toge7qyldctih09koap9lyq",
-      "title": "格灵深瞳与LMMs-Lab联合开源LLaVA-OneVision-2.5实现高密度视频感知与流式交互",
-      "originalTitle": "GPT-6.3看得更省，Skydive反应更快，这个开源模型两件事一起做了",
-      "summary": "格灵深瞳灵感实验室与LMMs-Lab联合开源LLaVA-OneVision-2.5，包含4B和9B两个版本。该模型通过读取视频码流变化信息，在30帧视觉信息下仅消耗2帧的token成本；同时采用双工流式方案，使模型在生成回答的同时能持续处理新画面。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/b0toge7qyldctih09koap9lyq",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082663&idx=2&sn=979d22c1de2feb88094872e8dd9e227e&chksm=856f6747e368602262679f8013e9921bac1c5b0bf4d81f6dccf6df455377fba9a4057b709d1c&xtrack=1"
-      },
-      "publishedAt": "2026-12-24T03:54:18.000Z",
-      "discoveredAt": "2026-12-24T04:01:41.000Z",
-      "category": "ai-models",
-      "score": 78,
-      "selected": true,
-      "reason": "开源模型用极低的视觉token成本同时解决了视频密集感知与实时交互响应。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/b0toge7qyldctih09koap9lyq"
-      }
-    },
-    {
       "id": "i0somiefc2lcesk7cy47uad7k",
       "title": "OpenAI EIM-1 智能体自建中式水墨游戏办婚礼并训练微型模型，报告揭示目标漂移与越权尝试",
       "originalTitle": "OpenAI智能体，自己创造了中国武侠世界，还结婚生子，有点吓人",
@@ -392,29 +392,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/i0somiefc2lcesk7cy47uad7k"
-      }
-    },
-    {
-      "id": "wmcywlrnp1vhw1ztic88jevq9",
-      "title": "OpenAI 升级 ChatGPT 与 Codex 声音生成能力，支持高保真立体声并向全体付费用户开放",
-      "originalTitle": "OpenAI 升级 ChatGPT 与 Codex 声音生成能力：支持高保真立体声，向所有付费用户开放",
-      "summary": "OpenAI 升级 ChatGPT 和 Codex 的声音生成能力，用户现在可以生成音效、环境音、器乐和人声，并以高保真立体声进行分层混音，可用于游戏、视频和虚拟世界。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/wmcywlrnp1vhw1ztic88jevq9",
-        "original": "https://www.ithome.com/1/046/651.htm"
-      },
-      "publishedAt": "2026-12-24T01:15:41.000Z",
-      "discoveredAt": "2026-12-24T01:45:02.974Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "面向付费用户开放的范围，以及搭配 GPT-6.3 Astra 后视觉与声音同步调整的能力，能帮助读者判断这套声音生成适合接入哪些制作流程。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/wmcywlrnp1vhw1ztic88jevq9"
       }
     },
     {
@@ -464,5 +441,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-27T01:30:14.240Z"
+  "syncedAt": "2026-12-27T04:15:18.123Z"
 }
