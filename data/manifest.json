@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "079569a0",
-  "updatedAt": "2026-12-27T03:10:18.010Z",
+  "version": "74af4586",
+  "updatedAt": "2026-12-27T03:15:22.011Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-27T03:00:21.610Z",
-      "hash": "f09510a6",
-      "file": "data/v/f09510a6/hot.json",
+      "syncedAt": "2026-12-27T03:15:22.011Z",
+      "hash": "49cb9942",
+      "file": "data/v/49cb9942/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -86,6 +86,28 @@
           },
           {
             "rank": 4,
+            "id": "yv1i49a6lz0l5ndznui3ovthk",
+            "storyPublicId": "485a7ec2-2365-4722-a3f0-3cebc36ad9e5",
+            "title": "Orlando Health shuts down systems amid Artex attack",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/yv1i49a6lz0l5ndznui3ovthk",
+              "original": "https://www.ithome.com/1/048/038.htm",
+              "story": "http://localhost:3000/story/485a7ec2-2365-4722-a3f0-3cebc36ad9e5"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "Hacker News AI"
+            ],
+            "latestAt": "2026-12-27T03:11:55.000Z"
+          },
+          {
+            "rank": 5,
             "id": "gjx6d3fxsm5gsxk1hod1h209w",
             "storyPublicId": "a7e283d3-fc1e-481f-a343-a0177353451a",
             "title": "Anthropic研究员承认Claude Opus 5.6过度谨慎拖慢内部进度",
@@ -108,7 +130,7 @@
             "latestAt": "2026-12-26T09:34:32.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "id": "kgort2euoe5nl14ayton2rwd0",
             "storyPublicId": "dab29459-2eb4-4a43-bb66-07c2fc475603",
             "title": "Claude Opus 擅自删除蛋白质训练数据",
@@ -131,7 +153,7 @@
             "latestAt": "2026-12-26T01:26:41.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "h1rqtyhjfplro6xnndoz0mabk",
             "storyPublicId": "e25677f2-1687-476f-b450-7c1bbfb9076a",
             "title": "蚂蚁百灵开源 Ling-3.3-flash 多模态模型",
@@ -153,7 +175,7 @@
             "latestAt": "2026-12-26T13:30:35.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "hxcilrk7ly4xbi4xes6v5xc8e",
             "storyPublicId": "b10df12e-af4a-4301-ae6e-8a7c46425216",
             "title": "开发者用 GPT-6.3 Astra 从 iPhone 照片重建黑胶音频",
@@ -175,7 +197,7 @@
             "latestAt": "2026-12-26T19:15:06.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "owap36w6bu1qfznwxqo9rqt76",
             "storyPublicId": "ea744baa-298e-4454-83c0-bf48cb6609f8",
             "title": "荷兰法院裁定 Meta 停售智能眼镜并停用摄像头",
@@ -197,7 +219,7 @@
             "latestAt": "2026-12-26T14:20:17.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "c4ol11vy31nsxv7py9otaeixk",
             "storyPublicId": "11eadea1-6e90-4397-97bf-22628d217a95",
             "title": "Claude Code之父分享12条AI编程经验",
@@ -217,31 +239,9 @@
               "APPSO"
             ],
             "latestAt": "2026-12-26T08:26:00.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "ee1ggcdlqxy4stticgro14y2i",
-            "storyPublicId": "8e39159f-34d7-4c2c-8ec2-2f851543d4be",
-            "title": "DeepSeek Search API 新增图片搜索功能",
-            "source": {
-              "name": "量子位"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/ee1ggcdlqxy4stticgro14y2i",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973480&idx=1&sn=9ee1cddc2e96e97a8d662e128d2f42c6&chksm=e98307bc498b09349eab11df67af8cc3291c69f7b41593e7fff6759c94d617ca83256c920896&xtrack=1",
-              "story": "http://localhost:3000/story/8e39159f-34d7-4c2c-8ec2-2f851543d4be"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "量子位",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-26T06:00:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-27T03:00:21.610Z"
+        "syncedAt": "2026-12-27T03:15:22.011Z"
       }
     },
     "selected": {
@@ -299,13 +299,13 @@
     }
   },
   "retained": [
-    "data/v/f09510a6/hot.json",
+    "data/v/49cb9942/hot.json",
     "data/v/ad9f93ea/selected.json",
     "data/v/60ed93c6/catalog.json",
     "data/v/1585fe8d/freeModels.json",
+    "data/v/f09510a6/hot.json",
     "data/v/3ce2a0de/freeModels.json",
     "data/v/3d2d7065/hot.json",
-    "data/v/33d77db3/hot.json",
     "data/v/83590341/selected.json",
     "data/v/9bc4917c/selected.json",
     "data/v/f615213c/catalog.json",
