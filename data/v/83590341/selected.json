@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 20,
+  "count": 19,
   "items": [
+    {
+      "id": "wqh421rvjzss1lfx81a83720u",
+      "title": "诺奖得主 David Baker 用 AI 自查 200 多篇论文，又发现 3 篇结果存疑",
+      "originalTitle": "诺奖得主用AI自查200多篇论文，又揪出3篇存疑！",
+      "summary": "2024 年诺贝尔化学奖得主 David Baker 在一篇《Nature》论文被 AI 查出数据异常并公开致歉后，用 AI 智能体复查实验室 200 多篇论文，又发现 3 篇论文的研究结果可能存在问题。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/wqh421rvjzss1lfx81a83720u",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752453&idx=2&sn=6f21791b5e778d632d9af45e7f31f374&chksm=f084453c7a9e4d7eda9530ea8ed16c3ee4a7ac6928914f7fa6ec932f78b93bddc928a5d084d8&xtrack=1"
+      },
+      "publishedAt": "2026-12-27T01:08:51.000Z",
+      "discoveredAt": "2026-12-27T01:20:05.000Z",
+      "category": "industry",
+      "score": 81,
+      "selected": true,
+      "reason": "David Baker 的论文被 AI 查出数据异常后，他以类似方式自查 200 多篇论文，又发现 3 篇结果存疑，这让人看到 AI 核查科研数据的具体做法。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/wqh421rvjzss1lfx81a83720u"
+      }
+    },
     {
       "id": "h1rqtyhjfplro6xnndoz0mabk",
       "title": "蚂蚁百灵开源 Ling-3.3-flash 多模态模型，幻觉率下降 40%",
@@ -372,52 +395,6 @@
       }
     },
     {
-      "id": "wmcywlrnp1vhw1ztic88jevq9",
-      "title": "OpenAI 升级 ChatGPT 与 Codex 声音生成能力，支持高保真立体声并向全体付费用户开放",
-      "originalTitle": "OpenAI 升级 ChatGPT 与 Codex 声音生成能力：支持高保真立体声，向所有付费用户开放",
-      "summary": "OpenAI 升级 ChatGPT 和 Codex 的声音生成能力，用户现在可以生成音效、环境音、器乐和人声，并以高保真立体声进行分层混音，可用于游戏、视频和虚拟世界。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/wmcywlrnp1vhw1ztic88jevq9",
-        "original": "https://www.ithome.com/1/046/651.htm"
-      },
-      "publishedAt": "2026-12-24T01:15:41.000Z",
-      "discoveredAt": "2026-12-24T01:45:02.974Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "面向付费用户开放的范围，以及搭配 GPT-6.3 Astra 后视觉与声音同步调整的能力，能帮助读者判断这套声音生成适合接入哪些制作流程。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/wmcywlrnp1vhw1ztic88jevq9"
-      }
-    },
-    {
-      "id": "ohapa65m4eqtgcco146g6auwf",
-      "title": "METR报告曝光Anthropic内部约5万支AI智能体小队与监控盲区",
-      "originalTitle": "Anthropic内部AI王国曝光！5万支小队规模超人类10倍，1亿条黑话记录解密",
-      "summary": "METR发布两份共约300页报告，披露Anthropic内部一周内每小时平均约5万支AI智能体小队活跃，人类聊天在工作指导中占比从约15%降至不足3%。报告称首轮861次监控注入测试中85%未被事前拦截，人工标记可疑次数为0。文章同时说明该数字不代表真实AI的逃逸成功率。",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ohapa65m4eqtgcco146g6auwf",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751404&idx=1&sn=2ea363367667ec8e1b0201a504e0eb4e&chksm=f087df838c138b806b1f4ae4856645be384c2decd8f31e80193d9b3b88071229ccb2432d82b6&xtrack=1"
-      },
-      "publishedAt": "2026-12-23T23:05:56.000Z",
-      "discoveredAt": "2026-12-23T23:13:51.000Z",
-      "category": "paper",
-      "score": 77,
-      "selected": true,
-      "reason": "报告用约1000个智能体集群调查Anthropic内部约5万支AI小队，呈现多智能体协作中监控与对齐的实际缺口。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ohapa65m4eqtgcco146g6auwf"
-      }
-    },
-    {
       "id": "och6ewvld4w4v738cvga6anud",
       "title": "智谱开源GLM-5.4，支持百万上下文及Loop Transformer架构",
       "originalTitle": "GLM-5.4开源！智谱首款 Loop Transformer 旗舰，支持百万 token 上下文",
@@ -464,5 +441,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-26T19:30:30.409Z"
+  "syncedAt": "2026-12-27T01:45:14.500Z"
 }
