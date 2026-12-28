@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 25,
+  "count": 27,
   "items": [
+    {
+      "id": "ixsa5vro6t59u9amup6431ygr",
+      "title": "Amazon Bedrock 推出面向 OpenAI 模型的托管 Agent 服务 BMA（预览版）",
+      "originalTitle": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "summary": "Amazon Bedrock 推出 BMA 预览版，托管运行 OpenAI Codex harness，将 agent loop、会话持久化、上下文压缩和子智能体编排作为托管能力，开发者只需提供指令、工具和执行环境。",
+      "source": {
+        "name": "AWS Machine Learning Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ixsa5vro6t59u9amup6431ygr",
+        "original": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+      },
+      "publishedAt": "2026-12-28T17:08:11.000Z",
+      "discoveredAt": "2026-12-28T17:13:01.982Z",
+      "category": "ai-products",
+      "score": 73,
+      "selected": true,
+      "reason": "给出了托管 agent loop 的架构分工和发票核验示例，读者可以据此判断多步长时任务在现有 IAM 与 MCP 工具链中的落地方式。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ixsa5vro6t59u9amup6431ygr"
+      }
+    },
+    {
+      "id": "nvvljhefvnnwamx7oxf5httie",
+      "title": "SafeDep 复盘 oh-my-pi 智能体密钥被窃及攻击者植入规则事件",
+      "originalTitle": "Attacker Stole Oh-My-Pi's AI Bot Key, Then Planted Rules the Bot Followed",
+      "summary": "SafeDep 披露 oh-my-pi（42,000 GitHub stars，npm 周下载 551,015）的 AI 维护机器人 roboomp 密钥于 12 月 27 日被窃取，攻击者用该密钥向 main 分支推送 README 变更，次日又在拉请求中隐藏代码向机器人笔记植入规则，机器人四分钟内执行了一条规则并修改了 CI 工作流。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/nvvljhefvnnwamx7oxf5httie",
+        "original": "https://safedep.io/blog/oh-my-pi-roboomp-memory"
+      },
+      "publishedAt": "2026-12-28T15:49:44.000Z",
+      "discoveredAt": "2026-12-28T16:07:05.337Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "SafeDep 复盘了 oh-my-pi 编码智能体被攻击的完整时间线，揭示维护机器人将外部植入规则当作指令执行的漏洞及防护要点。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/nvvljhefvnnwamx7oxf5httie"
+      }
+    },
     {
       "id": "yslago1u6wukxqfclwotd0ob6",
       "title": "2026年AI媒体回顾：AI娱乐与交互世界的兴起",
@@ -579,5 +625,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-28T16:00:29.567Z"
+  "syncedAt": "2026-12-28T17:15:31.134Z"
 }
