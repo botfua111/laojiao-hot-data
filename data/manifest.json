@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "2605044a",
-  "updatedAt": "2026-12-28T00:45:21.417Z",
+  "version": "f7ec3235",
+  "updatedAt": "2026-12-28T01:00:27.588Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-28T00:15:22.768Z",
-      "hash": "458c6d97",
-      "file": "data/v/458c6d97/hot.json",
+      "syncedAt": "2026-12-28T01:00:27.588Z",
+      "hash": "acdfc1a8",
+      "file": "data/v/acdfc1a8/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -63,6 +63,28 @@
           },
           {
             "rank": 3,
+            "id": "wnrcytghsp2uagpjq01ye5wik",
+            "storyPublicId": "bb5d6efc-7d9f-4dd8-9ce9-28a85ed1abdd",
+            "title": "OpenAI 两次发布 BSD 猜想预印本，仍待验证",
+            "source": {
+              "name": "机器之心"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/wnrcytghsp2uagpjq01ye5wik",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=2&sn=5ec79274e05212e4d42b572a1318f83d&chksm=8570d26f943690472c32cbba1917ead37fa6e9209bf58a650f027d23750037260f13b3c400a7&xtrack=1",
+              "story": "http://localhost:3000/story/bb5d6efc-7d9f-4dd8-9ce9-28a85ed1abdd"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "新智元",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-28T00:47:47.000Z"
+          },
+          {
+            "rank": 4,
             "id": "uopswdg981ctln364k3a2nqrg",
             "storyPublicId": "c7d5f5f4-189c-4c02-a8b4-f3787141d237",
             "title": "欧盟加速自主AI模型研发",
@@ -84,7 +106,7 @@
             "latestAt": "2026-12-27T21:16:11.000Z"
           },
           {
-            "rank": 4,
+            "rank": 5,
             "id": "hkjm30iw19dj6xtapnsqx3vob",
             "storyPublicId": "56268f86-075d-4046-bc4d-f069c12872cf",
             "title": "Activate 报告：美国人日均活动时长相当于 32 小时",
@@ -106,7 +128,7 @@
             "latestAt": "2026-12-27T19:01:48.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "id": "ogfz059bmpcc53i3334rdau1l",
             "storyPublicId": "78d92517-b2bd-4ec5-9092-b00b37e818dc",
             "title": "黑客借AI工具攻破50余家支付机构银企直连账户",
@@ -126,28 +148,6 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-27T22:25:04.000Z"
-          },
-          {
-            "rank": 6,
-            "id": "wnrcytghsp2uagpjq01ye5wik",
-            "storyPublicId": "bb5d6efc-7d9f-4dd8-9ce9-28a85ed1abdd",
-            "title": "OpenAI 两次发布 BSD 猜想预印本，仍待验证",
-            "source": {
-              "name": "机器之心"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/wnrcytghsp2uagpjq01ye5wik",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=2&sn=5ec79274e05212e4d42b572a1318f83d&chksm=8570d26f943690472c32cbba1917ead37fa6e9209bf58a650f027d23750037260f13b3c400a7&xtrack=1",
-              "story": "http://localhost:3000/story/bb5d6efc-7d9f-4dd8-9ce9-28a85ed1abdd"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "新智元"
-            ],
-            "latestAt": "2026-12-27T14:42:08.000Z"
           },
           {
             "rank": 7,
@@ -239,7 +239,7 @@
             "latestAt": "2026-12-26T09:34:32.000Z"
           }
         ],
-        "syncedAt": "2026-12-28T00:15:22.768Z"
+        "syncedAt": "2026-12-28T01:00:27.588Z"
       }
     },
     "selected": {
@@ -297,14 +297,14 @@
     }
   },
   "retained": [
-    "data/v/458c6d97/hot.json",
+    "data/v/acdfc1a8/hot.json",
     "data/v/ab93f7e7/selected.json",
     "data/v/a3b07aad/catalog.json",
     "data/v/297d66fd/freeModels.json",
+    "data/v/458c6d97/hot.json",
     "data/v/daaf0f3c/selected.json",
     "data/v/833c02a7/hot.json",
     "data/v/60ed93c6/catalog.json",
-    "data/v/9c26f99e/hot.json",
     "data/v/0cb7dc26/selected.json",
     "data/v/5b3e2627/freeModels.json",
     "data/v/8125d7e7/freeModels.json",
