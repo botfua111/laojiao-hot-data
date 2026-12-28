@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "04278a9e",
-  "updatedAt": "2026-12-28T00:10:24.739Z",
+  "version": "b4362d07",
+  "updatedAt": "2026-12-28T00:15:22.768Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-27T23:30:26.386Z",
-      "hash": "833c02a7",
-      "file": "data/v/833c02a7/hot.json",
+      "syncedAt": "2026-12-28T00:15:22.768Z",
+      "hash": "458c6d97",
+      "file": "data/v/458c6d97/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -31,13 +31,13 @@
             "signalCount": 0,
             "participantCount": 5,
             "sourceNames": [
+              "IT之家·人工智能",
               "新智元",
               "机器之心",
               "The Decoder",
-              "IT之家·人工智能",
               "Google DeepMind"
             ],
-            "latestAt": "2026-12-27T22:41:16.000Z"
+            "latestAt": "2026-12-27T23:45:45.000Z"
           },
           {
             "rank": 2,
@@ -239,7 +239,7 @@
             "latestAt": "2026-12-26T09:34:32.000Z"
           }
         ],
-        "syncedAt": "2026-12-27T23:30:26.386Z"
+        "syncedAt": "2026-12-28T00:15:22.768Z"
       }
     },
     "selected": {
@@ -297,14 +297,14 @@
     }
   },
   "retained": [
-    "data/v/833c02a7/hot.json",
+    "data/v/458c6d97/hot.json",
     "data/v/daaf0f3c/selected.json",
     "data/v/a3b07aad/catalog.json",
     "data/v/297d66fd/freeModels.json",
+    "data/v/833c02a7/hot.json",
     "data/v/60ed93c6/catalog.json",
     "data/v/9c26f99e/hot.json",
     "data/v/0cb7dc26/selected.json",
-    "data/v/b42c5775/hot.json",
     "data/v/9c905397/selected.json",
     "data/v/5b3e2627/freeModels.json",
     "data/v/8125d7e7/freeModels.json",
