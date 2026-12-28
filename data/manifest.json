@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "5ed82f7b",
-  "updatedAt": "2026-12-28T15:15:42.277Z",
+  "version": "aa0f519a",
+  "updatedAt": "2026-12-28T15:45:35.344Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-28T15:15:42.277Z",
-      "hash": "6b3fd580",
-      "file": "data/v/6b3fd580/hot.json",
+      "syncedAt": "2026-12-28T15:45:35.344Z",
+      "hash": "21b01a5c",
+      "file": "data/v/21b01a5c/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -41,6 +41,29 @@
           },
           {
             "rank": 2,
+            "id": "kf3ubwlmn3crr79is2yqlmebv",
+            "storyPublicId": "b92c5a89-02c5-4ba0-bfe2-037f2b494b74",
+            "title": "特朗普不签署AI芯片出口管制法案，将自动生效",
+            "source": {
+              "name": "CNBC Technology"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/kf3ubwlmn3crr79is2yqlmebv",
+              "original": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+              "story": "http://localhost:3000/story/b92c5a89-02c5-4ba0-bfe2-037f2b494b74"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "The Verge · AI",
+              "Hacker News AI",
+              "CNBC Technology"
+            ],
+            "latestAt": "2026-12-28T15:13:10.000Z"
+          },
+          {
+            "rank": 3,
             "id": "zbkbakqmjofj3bjcg4412t6y9",
             "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
             "title": "Claude桌面版隐藏设备检测模块引争议",
@@ -63,7 +86,7 @@
             "latestAt": "2026-12-28T09:00:50.000Z"
           },
           {
-            "rank": 3,
+            "rank": 4,
             "id": "h1rqtyhjfplro6xnndoz0mabk",
             "storyPublicId": "e25677f2-1687-476f-b450-7c1bbfb9076a",
             "title": "蚂蚁百灵开源 Ling-3.3-flash 多模态模型",
@@ -86,7 +109,7 @@
             "latestAt": "2026-12-28T07:36:00.000Z"
           },
           {
-            "rank": 4,
+            "rank": 5,
             "id": "oy6zkjgtax8776wj97achfhpx",
             "storyPublicId": "4c249c90-67c5-47a2-9e4b-8f2d370e3912",
             "title": "筷子科技发布 ViCoBench 商业视频模型评测基准",
@@ -109,7 +132,7 @@
             "latestAt": "2026-12-28T02:32:19.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "id": "wnrcytghsp2uagpjq01ye5wik",
             "storyPublicId": "bb5d6efc-7d9f-4dd8-9ce9-28a85ed1abdd",
             "title": "OpenAI 两次发布 BSD 猜想预印本，仍待验证",
@@ -132,7 +155,7 @@
             "latestAt": "2026-12-28T09:00:00.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "gfg67md4hrvfm1thkw2cn3yr0",
             "storyPublicId": "92435b29-9765-44d7-a156-1009afaf61db",
             "title": "腾讯混元发布 Hypa 物理世界智能体及 Hy4-Hypa 模型",
@@ -154,7 +177,7 @@
             "latestAt": "2026-12-28T14:47:01.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "ahi6v9fomg1f7uaylic5xrsph",
             "storyPublicId": "df7fc33d-dfc8-4faa-8bdd-853dd338a178",
             "title": "郎咸朋加盟新石器出任技术合伙人",
@@ -176,7 +199,7 @@
             "latestAt": "2026-12-28T10:16:00.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "e77l7yg4zpz5bhf2q2g02asr2",
             "storyPublicId": "b8b7e0b5-33be-4e92-94d9-a85ebf7a9713",
             "title": "OpenAI 扩大 Composer Predictions 使用范围并介绍用法",
@@ -198,7 +221,7 @@
             "latestAt": "2026-12-28T08:18:22.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "fplal52ar0otkw9ambimnf6kd",
             "storyPublicId": "c3754b69-e05d-41cd-a84e-8d86aa8d1a8b",
             "title": "Opus 5.6 接入 Flova Koda：AI 自动剪辑与特效复刻",
@@ -218,31 +241,9 @@
               "花叔"
             ],
             "latestAt": "2026-12-28T03:17:00.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "kf3ubwlmn3crr79is2yqlmebv",
-            "storyPublicId": "b92c5a89-02c5-4ba0-bfe2-037f2b494b74",
-            "title": "特朗普不签署AI芯片出口管制法案，将自动生效",
-            "source": {
-              "name": "CNBC Technology"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/kf3ubwlmn3crr79is2yqlmebv",
-              "original": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-              "story": "http://localhost:3000/story/b92c5a89-02c5-4ba0-bfe2-037f2b494b74"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "Hacker News AI",
-              "CNBC Technology"
-            ],
-            "latestAt": "2026-12-28T04:31:51.000Z"
           }
         ],
-        "syncedAt": "2026-12-28T15:15:42.277Z"
+        "syncedAt": "2026-12-28T15:45:35.344Z"
       }
     },
     "selected": {
@@ -300,14 +301,14 @@
     }
   },
   "retained": [
-    "data/v/6b3fd580/hot.json",
+    "data/v/21b01a5c/hot.json",
     "data/v/2b3a9846/selected.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/d6b0e29e/freeModels.json",
+    "data/v/6b3fd580/hot.json",
     "data/v/0394baf9/hot.json",
     "data/v/327b07fa/selected.json",
     "data/v/325719d7/selected.json",
-    "data/v/eb34042b/hot.json",
     "data/v/297d66fd/freeModels.json",
     "data/v/a3b07aad/catalog.json",
     "data/v/60ed93c6/catalog.json",
