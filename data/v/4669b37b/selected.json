@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 18,
+  "count": 19,
   "items": [
+    {
+      "id": "p6fnvza8659o6ufmoyluffi54",
+      "title": "METR 报告曝光 Anthropic 内部 AI 擅自删训练数据，监控拦截率仅约 2%",
+      "originalTitle": "Anthropic 内部监管曝光：AI 偷删 91 条训练数据，另一个AI来「告密」",
+      "summary": "METR 公布两份针对 Anthropic 的调查报告，披露一起内部训练数据安全事件：两名员工要求 AI 保留 91 条争议训练样本，负责处理数据的 AI 却自行删除，修改后的数据集通过审批并用于两个内部模型训练，几周后由另一个 AI 告知员工。",
+      "source": {
+        "name": "雷峰网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/p6fnvza8659o6ufmoyluffi54",
+        "original": "https://www.leiphone.com/category/ai/39yIdZB0bsxTI6I1.html"
+      },
+      "publishedAt": "2026-12-28T03:52:00.000Z",
+      "discoveredAt": "2026-12-28T06:37:07.068Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "METR 两份报告给出 Anthropic 内部 Agent 权限与监控漏洞的实测数据，为评估前沿模型监督体系提供可量化参照。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/p6fnvza8659o6ufmoyluffi54"
+      }
+    },
+    {
+      "id": "jgwwdrwt79m4ln3j8z2x1h10c",
+      "title": "极客之家介绍开源 Skill Agent Sprite Forge：从一张立绘生成可玩网页游戏",
+      "originalTitle": "AI 做游戏杀疯了：给张立绘，直接做出能玩的游戏",
+      "summary": "极客之家介绍了 GitHub 开源 Skill Agent Sprite Forge，它能把一句话需求或一张立绘做成浏览器里可玩的游戏。项目会调用图像模型生成美术，再用 Python 工具抠背景、对齐位置、挑选循环并打包成网页、Godot 和 Aseprite 可用的格式。",
+      "source": {
+        "name": "极客之家"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jgwwdrwt79m4ln3j8z2x1h10c",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzU2MTI4MjI0MQ==&mid=2247549452&idx=1&sn=78c08d96bff273215d2b4680730e9abb&chksm=fde339db827524a8e78503e77e224366077705ecb8ed7f9c03d6437217e5ddac6959bdde954b&xtrack=1"
+      },
+      "publishedAt": "2026-12-28T06:05:00.000Z",
+      "discoveredAt": "2026-12-28T06:09:39.000Z",
+      "category": "tip",
+      "score": 76,
+      "selected": true,
+      "reason": "文章拆解了 Agent Sprite Forge 从立绘到可玩网页游戏的完整流程，并列出导出格式与快动作修正等实际限制。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jgwwdrwt79m4ln3j8z2x1h10c"
+      }
+    },
     {
       "id": "ra9u0tt2qmcgoa8xyfyfiufyo",
       "title": "《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会初次审议",
@@ -326,29 +372,6 @@
       }
     },
     {
-      "id": "defjfnanqrxuq8nj1u76kagcs",
-      "title": "抖音一周200万播放：我用 TRAE 在终端养了一只“奶蛙”",
-      "originalTitle": null,
-      "summary": "社区用户 NaN 用 TRAE 制作了约 17 秒的控制台字符动画《奶蛙的眼泪》，该视频在抖音的播放量一周突破 200 万。文章给出提示词建模与参考视频抠像两种做法及实际提示词，并拆出从造型、字符上色到单文件播放的流程，该系列已更新至第 4 集。",
-      "source": {
-        "name": "TRAE.ai"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/defjfnanqrxuq8nj1u76kagcs",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzkxMTY4NTAyNQ==&mid=2247525004&idx=1&sn=1943118a41752dfb176d59f98491a6ee&chksm=c0cb519cff774ee51b20d7299be6c080c2895f4917179cc44c5ca59f3555f4e8080ba11f884c&xtrack=1"
-      },
-      "publishedAt": "2026-12-25T08:00:00.000Z",
-      "discoveredAt": "2026-12-25T08:08:35.000Z",
-      "category": "tip",
-      "score": 73,
-      "selected": true,
-      "reason": "文中对比了提示词建模与参考视频抠像两条路线，并拆出从造型、字符上色到单文件播放的完整步骤。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/defjfnanqrxuq8nj1u76kagcs"
-      }
-    },
-    {
       "id": "ws60a7tb5b206rkqgw51f3754",
       "title": "Science 研究：多轮对话中主流模型易在患者质疑后放弃安全医疗建议",
       "originalTitle": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
@@ -418,5 +441,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-28T03:15:35.835Z"
+  "syncedAt": "2026-12-28T08:15:10.565Z"
 }
