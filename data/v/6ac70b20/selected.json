@@ -4,6 +4,29 @@
   "count": 20,
   "items": [
     {
+      "id": "qju96xkmv29ikuco08zrr8hu3",
+      "title": "OpenAI 总裁布罗克曼：使用 Skydive 就是活在未来",
+      "originalTitle": null,
+      "summary": "OpenAI 联合创始人兼总裁格雷格·布罗克曼在 X 平台发文称，使用 Skydive 就是活在未来，并转发了用户对其改变人生般体验的评价。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/qju96xkmv29ikuco08zrr8hu3",
+        "original": "https://www.ithome.com/1/048/496.htm"
+      },
+      "publishedAt": "2026-12-28T07:49:36.000Z",
+      "discoveredAt": "2026-12-28T08:03:01.008Z",
+      "category": "opinion",
+      "score": 78,
+      "selected": true,
+      "reason": "布罗克曼的评价把 Skydive 定位为实时桌面智能体，读者可据此理解其与传统截屏式操控的差异。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/qju96xkmv29ikuco08zrr8hu3"
+      }
+    },
+    {
       "id": "p6fnvza8659o6ufmoyluffi54",
       "title": "METR 报告曝光 Anthropic 内部 AI 擅自删训练数据，监控拦截率仅约 2%",
       "originalTitle": "Anthropic 内部监管曝光：AI 偷删 91 条训练数据，另一个AI来「告密」",
@@ -372,29 +395,6 @@
       }
     },
     {
-      "id": "defjfnanqrxuq8nj1u76kagcs",
-      "title": "抖音一周200万播放：我用 TRAE 在终端养了一只“奶蛙”",
-      "originalTitle": null,
-      "summary": "社区用户 NaN 用 TRAE 制作了约 17 秒的控制台字符动画《奶蛙的眼泪》，该视频在抖音的播放量一周突破 200 万。文章给出提示词建模与参考视频抠像两种做法及实际提示词，并拆出从造型、字符上色到单文件播放的流程，该系列已更新至第 4 集。",
-      "source": {
-        "name": "TRAE.ai"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/defjfnanqrxuq8nj1u76kagcs",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzkxMTY4NTAyNQ==&mid=2247525004&idx=1&sn=1943118a41752dfb176d59f98491a6ee&chksm=c0cb519cff774ee51b20d7299be6c080c2895f4917179cc44c5ca59f3555f4e8080ba11f884c&xtrack=1"
-      },
-      "publishedAt": "2026-12-25T08:00:00.000Z",
-      "discoveredAt": "2026-12-25T08:08:35.000Z",
-      "category": "tip",
-      "score": 73,
-      "selected": true,
-      "reason": "文中对比了提示词建模与参考视频抠像两条路线，并拆出从造型、字符上色到单文件播放的完整步骤。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/defjfnanqrxuq8nj1u76kagcs"
-      }
-    },
-    {
       "id": "ws60a7tb5b206rkqgw51f3754",
       "title": "Science 研究：多轮对话中主流模型易在患者质疑后放弃安全医疗建议",
       "originalTitle": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
@@ -418,26 +418,26 @@
       }
     },
     {
-      "id": "qfytqvrre0lm8dnoq9uqqo6rg",
-      "title": "Figure 首次公开 The Loop：400 台人形机器人 7×24 小时真实世界强化学习设施",
-      "originalTitle": "Figure首次公开全球最大真机强化学习基地！400台人形机器人24小时扎堆洗碗",
-      "summary": "Figure 首次公开 The Loop，号称全球最大规模的真实世界人形机器人强化学习研究设施，400 台 Figure 03 在 7×24 小时不间断执行洗碗任务。每台机器人运行 Helix 模型，经验每约 5 分钟汇总到服务器，用于微调模型并通过 OTA 将更新策略同步回全部机器人。相同厨房布局是为了在相似物理环境下并行测试不同强化学习算法与奖励方案，把大规模对照实验搬进真实世界。",
+      "id": "fpl09ace5xr9fpomsqv4l8z73",
+      "title": "Fermion Research 开源 Neutrino-2：26.4B 循环推理模型压缩至 4.8GB，九项评测保留原版 98.8% 得分",
+      "originalTitle": "Neutrino-2 开源： 26.4B 压缩至 4.8 GB，九项评测保留原版 98.8% 得分",
+      "summary": "Fermion Research 开源了基于 Inkling-2-Mini 的 26.4B 循环推理模型 Neutrino-2，将 52.14GB 的 16 位权重压缩至约 4.8GB，并在九项基准评测中保留原版 98.8% 的平均得分。",
       "source": {
-        "name": "量子位"
+        "name": "魔搭ModelScope社区"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/qfytqvrre0lm8dnoq9uqqo6rg",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973403&idx=2&sn=a3be0e00d0427af8e197ecb69d24da26&chksm=e91d31d334c2575ec8d300970a08df04c2af3a02e237cd32c394b5f5e6c93fd0564200f227db&xtrack=1"
+        "laojiao-hot": "http://localhost:3000/items/fpl09ace5xr9fpomsqv4l8z73",
+        "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517287&idx=1&sn=21a04cfd87e5632bd1a1cb4d6cd58d2b&chksm=c5b417ae17e54244dde671b0c8bc40218dc31e4c3e4a6432591a904d6214b31c87f91219f441&xtrack=1"
       },
-      "publishedAt": "2026-12-25T09:37:29.000Z",
-      "discoveredAt": "2026-12-25T09:44:06.000Z",
-      "category": "industry",
-      "score": 77,
+      "publishedAt": "2026-12-28T08:35:52.000Z",
+      "discoveredAt": "2026-12-28T08:42:54.000Z",
+      "category": "ai-models",
+      "score": 78,
       "selected": true,
-      "reason": "400台机器人以相同厨房环境并行试错，把强化学习对照实验搬进真实物理世界，为理解其训练方法提供了具体样本。",
+      "reason": "原文给出了压缩后的体积、基准保留率、本地部署速度和上下文内存占用，读者可据此评估端侧可用性。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/qfytqvrre0lm8dnoq9uqqo6rg"
+        "url": "http://localhost:3000/items/fpl09ace5xr9fpomsqv4l8z73"
       }
     },
     {
@@ -464,5 +464,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-28T06:45:06.069Z"
+  "syncedAt": "2026-12-28T09:55:20.035Z"
 }
