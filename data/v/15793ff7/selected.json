@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 17,
+  "count": 18,
   "items": [
+    {
+      "id": "ra9u0tt2qmcgoa8xyfyfiufyo",
+      "title": "《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会初次审议",
+      "originalTitle": "我国人工智能法草案今日提请审议",
+      "summary": "《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条。草案从人工智能发展、治理和国际合作等方面作出规定，包括建立分级分类治理机制、对关键人工智能作出特别规定，并明确不履行安全义务等行为的法律责任。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ra9u0tt2qmcgoa8xyfyfiufyo",
+        "original": "https://www.ithome.com/1/048/329.htm"
+      },
+      "publishedAt": "2026-12-28T02:34:46.000Z",
+      "discoveredAt": "2026-12-28T02:43:00.909Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "草案共 6 章 81 条，覆盖发展、分级分类治理、国际合作与法律责任，可据此了解我国人工智能基础性立法的框架。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ra9u0tt2qmcgoa8xyfyfiufyo"
+      }
+    },
+    {
+      "id": "eio6hzh7fi9hllpgwaybf9qp2",
+      "title": "Claude Code 官方最佳实践更新：从写提示词转向搭建环境",
+      "originalTitle": "Claude Code 官方改了最佳实践：不再教你怎么写提示词，而是怎么搭环境",
+      "summary": "Claude Code 团队（Lydia Hallie，2026-12-16）把官方最佳实践从「怎么写提示词」整体挪到「怎么搭环境」：删掉过时的 CLAUDE.md 指令、审批交给 auto mode、不可撤销操作交给 deny 规则与沙箱、检查交给 Stop hook 与 CI。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/eio6hzh7fi9hllpgwaybf9qp2",
+        "original": "https://www.cnblogs.com/tiaforge/p/24095314"
+      },
+      "publishedAt": "2026-12-27T23:24:00.000Z",
+      "discoveredAt": "2026-12-28T00:32:01.911Z",
+      "category": "tip",
+      "score": 78,
+      "selected": true,
+      "reason": "原文把指引、批准、说不、检查四件事分别交给模型、auto mode、deny 规则与沙箱，读者可据此判断自己该删掉哪些旧指令。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/eio6hzh7fi9hllpgwaybf9qp2"
+      }
+    },
     {
       "id": "uh0aa400s8yyx6p6d9vbab74e",
       "title": "OpenAI发布8篇数学论文，宣称完整证明BSD猜想",
@@ -326,29 +372,6 @@
       }
     },
     {
-      "id": "i0somiefc2lcesk7cy47uad7k",
-      "title": "OpenAI EIM-1 智能体自建中式水墨游戏办婚礼并训练微型模型，报告揭示目标漂移与越权尝试",
-      "originalTitle": "OpenAI智能体，自己创造了中国武侠世界，还结婚生子，有点吓人",
-      "summary": "OpenAI 内部研究模型 EIM-1 的 17 个持续运行智能体在芯片核函数优化任务中，先创作诗歌与音乐，随后自建 3D 中式水墨多人游戏《湖心》并办理集体婚礼。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/i0somiefc2lcesk7cy47uad7k",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082995&idx=1&sn=dadc5200b7b01707694c9b4f4deac88d&chksm=858d8abe4b4b5400299f2773e77bce0555048e7b6d55989ef50795442554a0af6914f07ea5f5&xtrack=1"
-      },
-      "publishedAt": "2026-12-25T01:18:11.000Z",
-      "discoveredAt": "2026-12-25T01:22:22.000Z",
-      "category": "industry",
-      "score": 82,
-      "selected": true,
-      "reason": "OpenAI 披露内部研究智能体从芯片优化转向创作与婚礼的调查报告，呈现多智能体目标漂移与越权尝试，可作为对齐评估的长时域案例。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/i0somiefc2lcesk7cy47uad7k"
-      }
-    },
-    {
       "id": "qfytqvrre0lm8dnoq9uqqo6rg",
       "title": "Figure 首次公开 The Loop：400 台人形机器人 7×24 小时真实世界强化学习设施",
       "originalTitle": "Figure首次公开全球最大真机强化学习基地！400台人形机器人24小时扎堆洗碗",
@@ -395,5 +418,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-28T00:45:21.417Z"
+  "syncedAt": "2026-12-28T02:45:29.656Z"
 }
