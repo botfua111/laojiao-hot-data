@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "95e9ee5f",
-  "updatedAt": "2026-12-28T04:10:32.436Z",
+  "version": "83a113a1",
+  "updatedAt": "2026-12-28T04:15:41.336Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-28T03:45:36.111Z",
-      "hash": "3fc5ba0a",
-      "file": "data/v/3fc5ba0a/hot.json",
+      "syncedAt": "2026-12-28T04:15:41.336Z",
+      "hash": "324b32fd",
+      "file": "data/v/324b32fd/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -108,6 +108,29 @@
           },
           {
             "rank": 5,
+            "id": "h1rqtyhjfplro6xnndoz0mabk",
+            "storyPublicId": "e25677f2-1687-476f-b450-7c1bbfb9076a",
+            "title": "蚂蚁百灵开源 Ling-3.3-flash 多模态模型",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/h1rqtyhjfplro6xnndoz0mabk",
+              "original": "https://www.ithome.com/1/047/889.htm",
+              "story": "http://localhost:3000/story/e25677f2-1687-476f-b450-7c1bbfb9076a"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "APPSO",
+              "魔搭ModelScope社区",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-28T04:00:00.000Z"
+          },
+          {
+            "rank": 6,
             "id": "wnrcytghsp2uagpjq01ye5wik",
             "storyPublicId": "bb5d6efc-7d9f-4dd8-9ce9-28a85ed1abdd",
             "title": "OpenAI 两次发布 BSD 猜想预印本，仍待验证",
@@ -129,7 +152,7 @@
             "latestAt": "2026-12-28T00:47:47.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "u0bmrrowb4ntc1rsvucwb5u1o",
             "storyPublicId": "28a7c038-0ea2-4ac6-8f05-fd6ff48f4b0c",
             "title": "GPT-6.3 Astra 仿真优化马桶造型减少水花",
@@ -151,7 +174,7 @@
             "latestAt": "2026-12-28T03:04:55.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "uopswdg981ctln364k3a2nqrg",
             "storyPublicId": "c7d5f5f4-189c-4c02-a8b4-f3787141d237",
             "title": "欧盟加速自主AI模型研发",
@@ -173,7 +196,7 @@
             "latestAt": "2026-12-27T21:16:11.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "yr5eoprkkxtlthw5i9yz93knl",
             "storyPublicId": "7d2d96d5-2c04-4a92-bada-2460e4caa085",
             "title": "谷歌 Antigravity 开放云端远程代理部署应用",
@@ -195,7 +218,7 @@
             "latestAt": "2026-12-28T01:00:00.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "hkjm30iw19dj6xtapnsqx3vob",
             "storyPublicId": "56268f86-075d-4046-bc4d-f069c12872cf",
             "title": "Activate 报告：美国人日均活动时长相当于 32 小时",
@@ -215,31 +238,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-27T19:01:48.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "ogfz059bmpcc53i3334rdau1l",
-            "storyPublicId": "78d92517-b2bd-4ec5-9092-b00b37e818dc",
-            "title": "黑客借AI工具攻破50余家支付机构银企直连账户",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/ogfz059bmpcc53i3334rdau1l",
-              "original": "https://www.ithome.com/1/048/031.htm",
-              "story": "http://localhost:3000/story/78d92517-b2bd-4ec5-9092-b00b37e818dc"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "Hacker News AI",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-27T22:25:04.000Z"
           }
         ],
-        "syncedAt": "2026-12-28T03:45:36.111Z"
+        "syncedAt": "2026-12-28T04:15:41.336Z"
       }
     },
     "selected": {
@@ -297,13 +298,13 @@
     }
   },
   "retained": [
-    "data/v/3fc5ba0a/hot.json",
+    "data/v/324b32fd/hot.json",
     "data/v/aef34612/selected.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/d6b0e29e/freeModels.json",
+    "data/v/3fc5ba0a/hot.json",
     "data/v/297d66fd/freeModels.json",
     "data/v/9f54dea1/hot.json",
-    "data/v/d5948e57/hot.json",
     "data/v/15793ff7/selected.json",
     "data/v/902e895b/selected.json",
     "data/v/a3b07aad/catalog.json",
