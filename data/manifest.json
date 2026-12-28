@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "93a6307b",
-  "updatedAt": "2026-12-28T08:15:10.565Z",
+  "version": "91f0fcf0",
+  "updatedAt": "2026-12-28T08:15:20.997Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-28T07:15:22.688Z",
-      "hash": "88b69e23",
-      "file": "data/v/88b69e23/hot.json",
+      "syncedAt": "2026-12-28T08:15:20.997Z",
+      "hash": "926fbe58",
+      "file": "data/v/926fbe58/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -197,6 +197,28 @@
           },
           {
             "rank": 9,
+            "id": "hh3fw6mdr1ya9bk9ic8b2hxtj",
+            "storyPublicId": "8f6dfa1f-1b5c-42a3-9cfd-11ab7ab26778",
+            "title": "Anthropic修订Claude宪法引发安全争议",
+            "source": {
+              "name": "新智元"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/hh3fw6mdr1ya9bk9ic8b2hxtj",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752720&idx=2&sn=ec45dd8c0686636dc61bfa0dadb2a472&chksm=f0a76deb512120160fbc99affe99dbfad62f74297865d9b3981c2b295f9938669e4bc21fd3bb&xtrack=1",
+              "story": "http://localhost:3000/story/8f6dfa1f-1b5c-42a3-9cfd-11ab7ab26778"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "新智元"
+            ],
+            "latestAt": "2026-12-28T07:51:43.000Z"
+          },
+          {
+            "rank": 10,
             "id": "wnrcytghsp2uagpjq01ye5wik",
             "storyPublicId": "bb5d6efc-7d9f-4dd8-9ce9-28a85ed1abdd",
             "title": "OpenAI 两次发布 BSD 猜想预印本，仍待验证",
@@ -216,31 +238,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-28T00:47:47.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "u0bmrrowb4ntc1rsvucwb5u1o",
-            "storyPublicId": "28a7c038-0ea2-4ac6-8f05-fd6ff48f4b0c",
-            "title": "GPT-6.3 Astra 仿真优化马桶造型减少水花",
-            "source": {
-              "name": "量子位"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/u0bmrrowb4ntc1rsvucwb5u1o",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973579&idx=1&sn=17865aceb20f43edcade0695219859a9&chksm=e99cbfd1131d2fc94d35d782aa3d6420834a56f43caceed6e99b9c90a2e4f73c848f7d82f4f9&xtrack=1",
-              "story": "http://localhost:3000/story/28a7c038-0ea2-4ac6-8f05-fd6ff48f4b0c"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "量子位"
-            ],
-            "latestAt": "2026-12-28T03:04:55.000Z"
           }
         ],
-        "syncedAt": "2026-12-28T07:15:22.688Z"
+        "syncedAt": "2026-12-28T08:15:20.997Z"
       }
     },
     "selected": {
@@ -298,13 +298,13 @@
     }
   },
   "retained": [
-    "data/v/88b69e23/hot.json",
+    "data/v/926fbe58/hot.json",
     "data/v/4669b37b/selected.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/d6b0e29e/freeModels.json",
+    "data/v/88b69e23/hot.json",
     "data/v/e98c6f3f/selected.json",
     "data/v/a9794a0a/hot.json",
-    "data/v/947e5c7a/hot.json",
     "data/v/8909a31e/selected.json",
     "data/v/297d66fd/freeModels.json",
     "data/v/a3b07aad/catalog.json",
