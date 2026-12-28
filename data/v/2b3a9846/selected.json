@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 22,
+  "count": 24,
   "items": [
+    {
+      "id": "gfg67md4hrvfm1thkw2cn3yr0",
+      "title": "腾讯混元发布 Hypa，拓展物理世界智能体",
+      "originalTitle": "Hypa 发布： 拓展物理世界智能体",
+      "summary": "腾讯混元发布 Hypa（Hunyuan Physical Agent），通过五个极简工具接口复用 Claude Code、Codex 等 Coding Agent 脚手架连接物理世界，并基于 Hy4 训练得到 Hy4-Hypa。",
+      "source": {
+        "name": "腾讯混元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/gfg67md4hrvfm1thkw2cn3yr0",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499502&idx=1&sn=5dfa8307511b786ef8de93a3451bacbe&chksm=c18de0a394d7b87ad9a9ac43981035b1f30d84cc866936bc5ada376ffe6991774a18bc6702a7&xtrack=1"
+      },
+      "publishedAt": "2026-12-28T14:19:09.000Z",
+      "discoveredAt": "2026-12-28T14:25:11.000Z",
+      "category": "ai-models",
+      "score": 66,
+      "selected": true,
+      "reason": "原文提出用五个极简工具接口复用现有 Coding Agent 脚手架连接物理世界，并给出 100k RUA 轨迹训练后跨任务成功率与 Token 成本的具体变化。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/gfg67md4hrvfm1thkw2cn3yr0"
+      }
+    },
+    {
+      "id": "ofrl5iqrtovlten5p2j70orr7",
+      "title": "AI Council 发布多模型盲评工具，用 Devil's Advocate 对抗 LLM 迎合",
+      "originalTitle": "AI Council: Counter LLM sycophancy with blind peer critique and Devil's Advocate",
+      "summary": "AI Council 发布一个只读的多模型评审工具，把命题、权衡或代码快照交给 Analyst、Critic、Practical 三个专家模型和 Coordinator，通过匿名轮换的同行评审与 Devil's Advocate 环节强制指出弱点。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ofrl5iqrtovlten5p2j70orr7",
+        "original": "https://github.com/arora-raghav/ai-council"
+      },
+      "publishedAt": "2026-12-28T14:03:37.000Z",
+      "discoveredAt": "2026-12-28T14:15:06.010Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "原文给出多模型盲评、强制弱点与 SHA-256 引用校验的具体机制，可用于判断它如何缓解单一 LLM 的迎合倾向。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ofrl5iqrtovlten5p2j70orr7"
+      }
+    },
     {
       "id": "fujcrkh5fidw8t5qg7i6xbusi",
       "title": "Qoder 上线 Craft Studio 云端视频工作台，开放 Managed Agent API 白牌集成",
@@ -510,5 +556,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-28T14:15:23.721Z"
+  "syncedAt": "2026-12-28T15:15:29.531Z"
 }
