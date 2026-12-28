@@ -1,13 +1,59 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 23,
+  "count": 25,
   "items": [
     {
+      "id": "yslago1u6wukxqfclwotd0ob6",
+      "title": "2026年AI媒体回顾：AI娱乐与交互世界的兴起",
+      "originalTitle": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "summary": "Latent Space 发布2026年AI媒体年度回顾，指出AI生成内容正成为独立娱乐业务。AI歌曲“GG EZ”成为病毒级热单，Deezer 每日收到约9万首全AI生成曲目；微短剧领域，AI内容在海外16家头部应用新作中的占比从Q1的3%升至Q3的67%。",
+      "source": {
+        "name": "Latent Space"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/yslago1u6wukxqfclwotd0ob6",
+        "original": "https://latent.space/p/ai-media-2026/"
+      },
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "discoveredAt": "2026-12-28T15:45:03.939Z",
+      "category": "opinion",
+      "score": 78,
+      "selected": true,
+      "reason": "原文梳理了2026年AI生成内容在音乐、微短剧和世界模型等领域的商业化进展，为读者提供了跨领域的年度趋势概览。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/yslago1u6wukxqfclwotd0ob6"
+      }
+    },
+    {
+      "id": "gfg67md4hrvfm1thkw2cn3yr0",
+      "title": "腾讯混元发布 Hypa，拓展物理世界智能体",
+      "originalTitle": "Hypa 发布： 拓展物理世界智能体",
+      "summary": "腾讯混元发布 Hypa（Hunyuan Physical Agent），通过五个极简工具接口复用 Claude Code、Codex 等 Coding Agent 脚手架连接物理世界，并基于 Hy4 训练得到 Hy4-Hypa。",
+      "source": {
+        "name": "腾讯混元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/gfg67md4hrvfm1thkw2cn3yr0",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499502&idx=1&sn=5dfa8307511b786ef8de93a3451bacbe&chksm=c18de0a394d7b87ad9a9ac43981035b1f30d84cc866936bc5ada376ffe6991774a18bc6702a7&xtrack=1"
+      },
+      "publishedAt": "2026-12-28T14:19:09.000Z",
+      "discoveredAt": "2026-12-28T14:25:11.000Z",
+      "category": "ai-models",
+      "score": 66,
+      "selected": true,
+      "reason": "原文提出用五个极简工具接口复用现有 Coding Agent 脚手架连接物理世界，并给出 100k RUA 轨迹训练后跨任务成功率与 Token 成本的具体变化。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/gfg67md4hrvfm1thkw2cn3yr0"
+      }
+    },
+    {
       "id": "ofrl5iqrtovlten5p2j70orr7",
-      "title": "AI Council 发布：用盲评与 Devil's Advocate 对抗 LLM 顺从",
+      "title": "AI Council 发布多模型盲评工具，用 Devil's Advocate 对抗 LLM 迎合",
       "originalTitle": "AI Council: Counter LLM sycophancy with blind peer critique and Devil's Advocate",
-      "summary": "AI Council 是一个有界只读的多模型评审 CLI 工具，通过盲轮换同行评审、强制弱点陈述和 Devil's Advocate 压力测试来对抗 LLM 顺从。",
+      "summary": "AI Council 发布一个只读的多模型评审工具，把命题、权衡或代码快照交给 Analyst、Critic、Practical 三个专家模型和 Coordinator，通过匿名轮换的同行评审与 Devil's Advocate 环节强制指出弱点。",
       "source": {
         "name": "Hacker News AI"
       },
@@ -20,7 +66,7 @@
       "category": "ai-products",
       "score": 78,
       "selected": true,
-      "reason": "原文给出了一套可安装的多模型评审工具，读者可以据此评估它能否降低单一LLM的顺从偏差。",
+      "reason": "原文给出多模型盲评、强制弱点与 SHA-256 引用校验的具体机制，可用于判断它如何缓解单一 LLM 的迎合倾向。",
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/ofrl5iqrtovlten5p2j70orr7"
@@ -533,5 +579,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-28T14:30:24.072Z"
+  "syncedAt": "2026-12-28T16:00:29.567Z"
 }
