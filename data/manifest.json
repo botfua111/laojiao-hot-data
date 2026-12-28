@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "83a113a1",
-  "updatedAt": "2026-12-28T04:15:41.336Z",
+  "version": "a185c3c7",
+  "updatedAt": "2026-12-28T04:30:44.318Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-28T04:15:41.336Z",
-      "hash": "324b32fd",
-      "file": "data/v/324b32fd/hot.json",
+      "syncedAt": "2026-12-28T04:30:44.318Z",
+      "hash": "8eaf2b2d",
+      "file": "data/v/8eaf2b2d/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -64,6 +64,30 @@
           },
           {
             "rank": 3,
+            "id": "h1rqtyhjfplro6xnndoz0mabk",
+            "storyPublicId": "e25677f2-1687-476f-b450-7c1bbfb9076a",
+            "title": "蚂蚁百灵开源 Ling-3.3-flash 多模态模型",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/h1rqtyhjfplro6xnndoz0mabk",
+              "original": "https://www.ithome.com/1/047/889.htm",
+              "story": "http://localhost:3000/story/e25677f2-1687-476f-b450-7c1bbfb9076a"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "爱范儿",
+              "APPSO",
+              "魔搭ModelScope社区",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-28T04:02:15.000Z"
+          },
+          {
+            "rank": 4,
             "id": "fplal52ar0otkw9ambimnf6kd",
             "storyPublicId": "c3754b69-e05d-41cd-a84e-8d86aa8d1a8b",
             "title": "Opus 5.6 接入 Flova Koda：AI 自动剪辑与特效复刻",
@@ -85,7 +109,7 @@
             "latestAt": "2026-12-28T03:17:00.000Z"
           },
           {
-            "rank": 4,
+            "rank": 5,
             "id": "d4h6dxvnsvd7qkw67kw5evh3p",
             "storyPublicId": "f2f8d59d-8be6-4c66-8b50-ab3df1ffcad0",
             "title": "特朗普反对芯片出口管制法案，称将致台湾遭袭不可避免",
@@ -105,29 +129,6 @@
               "TechCrunch · AI"
             ],
             "latestAt": "2026-12-27T23:15:04.000Z"
-          },
-          {
-            "rank": 5,
-            "id": "h1rqtyhjfplro6xnndoz0mabk",
-            "storyPublicId": "e25677f2-1687-476f-b450-7c1bbfb9076a",
-            "title": "蚂蚁百灵开源 Ling-3.3-flash 多模态模型",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/h1rqtyhjfplro6xnndoz0mabk",
-              "original": "https://www.ithome.com/1/047/889.htm",
-              "story": "http://localhost:3000/story/e25677f2-1687-476f-b450-7c1bbfb9076a"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "APPSO",
-              "魔搭ModelScope社区",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-28T04:00:00.000Z"
           },
           {
             "rank": 6,
@@ -240,7 +241,7 @@
             "latestAt": "2026-12-27T19:01:48.000Z"
           }
         ],
-        "syncedAt": "2026-12-28T04:15:41.336Z"
+        "syncedAt": "2026-12-28T04:30:44.318Z"
       }
     },
     "selected": {
@@ -298,13 +299,13 @@
     }
   },
   "retained": [
-    "data/v/324b32fd/hot.json",
+    "data/v/8eaf2b2d/hot.json",
     "data/v/aef34612/selected.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/d6b0e29e/freeModels.json",
+    "data/v/324b32fd/hot.json",
     "data/v/3fc5ba0a/hot.json",
     "data/v/297d66fd/freeModels.json",
-    "data/v/9f54dea1/hot.json",
     "data/v/15793ff7/selected.json",
     "data/v/902e895b/selected.json",
     "data/v/a3b07aad/catalog.json",
