@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "1265f4fd",
-  "updatedAt": "2026-12-28T10:00:17.522Z",
+  "version": "a493f068",
+  "updatedAt": "2026-12-28T10:00:28.173Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-28T09:15:18.452Z",
-      "hash": "01c65a62",
-      "file": "data/v/01c65a62/hot.json",
+      "syncedAt": "2026-12-28T10:00:28.173Z",
+      "hash": "ac761cd5",
+      "file": "data/v/ac761cd5/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -41,6 +41,30 @@
           },
           {
             "rank": 2,
+            "id": "h1rqtyhjfplro6xnndoz0mabk",
+            "storyPublicId": "e25677f2-1687-476f-b450-7c1bbfb9076a",
+            "title": "蚂蚁百灵开源 Ling-3.3-flash 多模态模型",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/h1rqtyhjfplro6xnndoz0mabk",
+              "original": "https://www.ithome.com/1/047/889.htm",
+              "story": "http://localhost:3000/story/e25677f2-1687-476f-b450-7c1bbfb9076a"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "雷峰网",
+              "爱范儿",
+              "APPSO",
+              "魔搭ModelScope社区"
+            ],
+            "latestAt": "2026-12-28T07:36:00.000Z"
+          },
+          {
+            "rank": 3,
             "id": "zbkbakqmjofj3bjcg4412t6y9",
             "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
             "title": "Claude桌面版隐藏设备检测模块引争议",
@@ -63,7 +87,7 @@
             "latestAt": "2026-12-28T09:00:50.000Z"
           },
           {
-            "rank": 3,
+            "rank": 4,
             "id": "oy6zkjgtax8776wj97achfhpx",
             "storyPublicId": "4c249c90-67c5-47a2-9e4b-8f2d370e3912",
             "title": "筷子科技发布 ViCoBench 商业视频模型评测基准",
@@ -86,7 +110,7 @@
             "latestAt": "2026-12-28T02:32:19.000Z"
           },
           {
-            "rank": 4,
+            "rank": 5,
             "id": "wnrcytghsp2uagpjq01ye5wik",
             "storyPublicId": "bb5d6efc-7d9f-4dd8-9ce9-28a85ed1abdd",
             "title": "OpenAI 两次发布 BSD 猜想预印本，仍待验证",
@@ -107,29 +131,6 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-28T09:00:00.000Z"
-          },
-          {
-            "rank": 5,
-            "id": "h1rqtyhjfplro6xnndoz0mabk",
-            "storyPublicId": "e25677f2-1687-476f-b450-7c1bbfb9076a",
-            "title": "蚂蚁百灵开源 Ling-3.3-flash 多模态模型",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/h1rqtyhjfplro6xnndoz0mabk",
-              "original": "https://www.ithome.com/1/047/889.htm",
-              "story": "http://localhost:3000/story/e25677f2-1687-476f-b450-7c1bbfb9076a"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "爱范儿",
-              "APPSO",
-              "魔搭ModelScope社区"
-            ],
-            "latestAt": "2026-12-28T04:02:15.000Z"
           },
           {
             "rank": 6,
@@ -242,7 +243,7 @@
             "latestAt": "2026-12-27T23:15:04.000Z"
           }
         ],
-        "syncedAt": "2026-12-28T09:15:18.452Z"
+        "syncedAt": "2026-12-28T10:00:28.173Z"
       }
     },
     "selected": {
@@ -300,14 +301,14 @@
     }
   },
   "retained": [
-    "data/v/01c65a62/hot.json",
+    "data/v/ac761cd5/hot.json",
     "data/v/75387463/selected.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/d6b0e29e/freeModels.json",
+    "data/v/01c65a62/hot.json",
     "data/v/6ac70b20/selected.json",
     "data/v/2f44791a/selected.json",
     "data/v/b50d70fc/hot.json",
-    "data/v/926fbe58/hot.json",
     "data/v/297d66fd/freeModels.json",
     "data/v/a3b07aad/catalog.json",
     "data/v/60ed93c6/catalog.json",
