@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 21,
+  "count": 23,
   "items": [
+    {
+      "id": "ofrl5iqrtovlten5p2j70orr7",
+      "title": "AI Council 发布多模型盲评工具，用 Devil's Advocate 对抗 LLM 迎合",
+      "originalTitle": "AI Council: Counter LLM sycophancy with blind peer critique and Devil's Advocate",
+      "summary": "AI Council 发布一个只读的多模型评审工具，把命题、权衡或代码快照交给 Analyst、Critic、Practical 三个专家模型和 Coordinator，通过匿名轮换的同行评审与 Devil's Advocate 环节强制指出弱点。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ofrl5iqrtovlten5p2j70orr7",
+        "original": "https://github.com/arora-raghav/ai-council"
+      },
+      "publishedAt": "2026-12-28T14:03:37.000Z",
+      "discoveredAt": "2026-12-28T14:15:06.010Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "原文给出多模型盲评、强制弱点与 SHA-256 引用校验的具体机制，可用于判断它如何缓解单一 LLM 的迎合倾向。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ofrl5iqrtovlten5p2j70orr7"
+      }
+    },
     {
       "id": "fujcrkh5fidw8t5qg7i6xbusi",
       "title": "Qoder 上线 Craft Studio 云端视频工作台，开放 Managed Agent API 白牌集成",
@@ -464,6 +487,29 @@
       }
     },
     {
+      "id": "h4yzl2bnlzq6zcznxdejn848i",
+      "title": "面壁智能发布 MiniCPM-o 5.5，350 亿参数全模态模型在 iPad 本地运行",
+      "originalTitle": "从面壁智能的三代模型，看懂 Skydive 背后的技术演进！",
+      "summary": "面壁智能在 TECHDAY 2026 发布 MiniCPM-o 5.5，将 350 亿参数的实时全模态模型部署在 iPad 上本地运行。该模型在 MiniCPM-o 4.5 的全双工交互基础上，通过 OmniAgent-Flow 将视听说信息流、思考和工具调用统一到同一条时间线，支持在持续交互中原生调用工具和委派后台任务。",
+      "source": {
+        "name": "Datawhale"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/h4yzl2bnlzq6zcznxdejn848i",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732077&idx=1&sn=a344eef18e28b7db26b82b1a8c767e3d&chksm=e9e01d9a93640ead79efdd6e5939b33a51c07d87a8f425864f8c26702a0e0a80b31257fa9fbc&xtrack=1"
+      },
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "discoveredAt": "2026-12-28T14:04:58.000Z",
+      "category": "tip",
+      "score": 78,
+      "selected": true,
+      "reason": "原文梳理了面壁智能三代端侧全模态模型的演进，并实测 MiniCPM-o 5.5 的实时交互能力，读者可据此判断端侧实时交互的技术路径与成熟度。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/h4yzl2bnlzq6zcznxdejn848i"
+      }
+    },
+    {
       "id": "hh3fw6mdr1ya9bk9ic8b2hxtj",
       "title": "Anthropic新版《Claude宪法》因“很大一部分人类”表述引发争议",
       "originalTitle": "Anthropic给80亿人定生死！新宪法竟只禁杀「很大一部分人类」",
@@ -487,5 +533,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-28T10:30:15.775Z"
+  "syncedAt": "2026-12-28T14:45:29.455Z"
 }
