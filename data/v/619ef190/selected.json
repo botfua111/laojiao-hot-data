@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 20,
+  "count": 22,
   "items": [
+    {
+      "id": "fujcrkh5fidw8t5qg7i6xbusi",
+      "title": "Qoder 上线 Craft Studio 云端视频工作台，开放 Managed Agent API 白牌集成",
+      "originalTitle": "Craft Studio：告别「无限画布」理线，用 Managed Agent API 搭一座云端片场",
+      "summary": "Qoder 于 12 月 18 日上线 Craft Studio，一款基于 QCA Managed Agent API 的 Web 端 AI 视频工作台，支持多图参考快速出片、四阶段制片流水线和浏览器内多轨剪辑。",
+      "source": {
+        "name": "Qoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/fujcrkh5fidw8t5qg7i6xbusi",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzE5ODI2NzI5Nw==&mid=2247495990&idx=1&sn=8bf8d2c487476a37193beecf541f0577&chksm=973be6434548bd056c84f8c157abd212307bba05758ec9bf555f0568f8524c297d9f66f42ba7&xtrack=1"
+      },
+      "publishedAt": "2026-12-28T10:25:00.000Z",
+      "discoveredAt": "2026-12-28T10:28:07.000Z",
+      "category": "ai-products",
+      "score": 62,
+      "selected": true,
+      "reason": "原文展示了 AI 视频从画布工具到可集成 Agent API 的架构分层，给出了四个接口的白牌接入路径和压测数据。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/fujcrkh5fidw8t5qg7i6xbusi"
+      }
+    },
+    {
+      "id": "h35wqoeru2571elb5qvtak65g",
+      "title": "蚂蚁百灵 Ling-3.3-flash 以41分登顶全球开源 Flash 模型榜",
+      "originalTitle": null,
+      "summary": "蚂蚁百灵新一代 Flash 模型 Ling-3.3-flash 在 Artificial Analysis 榜单中以41分综合智能得分位列全球开源 Flash 模型首位。该模型于12月26日发布并开源，延续560B总参数、25B激活参数规模，支持100万 Token 上下文，综合智能得分较上一代提升11分，输出 Token 消耗减少27%，并同步开源终端编程智能体 Ling-Harness。",
+      "source": {
+        "name": "雷峰网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/h35wqoeru2571elb5qvtak65g",
+        "original": "https://www.leiphone.com/category/industrynews/HZTaDf9kV2fcxJ1u.html"
+      },
+      "publishedAt": "2026-12-28T07:36:00.000Z",
+      "discoveredAt": "2026-12-28T09:58:02.352Z",
+      "category": "ai-models",
+      "score": 78,
+      "selected": true,
+      "reason": "榜单给出综合智能得分与效率提升的具体数字，可据此判断该模型在开源 Flash 阵营中的位置。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/h35wqoeru2571elb5qvtak65g"
+      }
+    },
     {
       "id": "qju96xkmv29ikuco08zrr8hu3",
       "title": "OpenAI 总裁布罗克曼：使用 Skydive 就是活在未来",
@@ -372,29 +418,6 @@
       }
     },
     {
-      "id": "kl115ktdgr3ttttt0i9jm5oom",
-      "title": "阿里快乐虾米2.0发布，支持人声模仿与10分钟长曲生成",
-      "originalTitle": "阿里快乐虾米2.0发布， AI音乐从抽卡走向精编",
-      "summary": "阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四项核心能力。用户可用自然语言指定翻唱音色、融合最多三段参考音频的旋律或曲风，并只修改指定片段的歌词或旋律。即日起在国内上线PC网页端与安卓端APP，同时开放API调用服务。",
-      "source": {
-        "name": "千问AI平台"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/kl115ktdgr3ttttt0i9jm5oom",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563069&idx=1&sn=19252361b9954bc1360d604d40aef16f&chksm=e8981c63c2c1c5f638aa8604d25194a067662e717c10c7c9b77ff13c4862a65beb9cb8bba809&xtrack=1"
-      },
-      "publishedAt": "2026-12-25T09:55:29.000Z",
-      "discoveredAt": "2026-12-25T09:58:46.000Z",
-      "category": "ai-models",
-      "score": 60,
-      "selected": true,
-      "reason": "原文列出人声模仿、全能参考、精细编辑和10分钟长曲四项能力，并给出具体提示词示例，可据此判断AI音乐从随机生成转向可控编辑的路径。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/kl115ktdgr3ttttt0i9jm5oom"
-      }
-    },
-    {
       "id": "ws60a7tb5b206rkqgw51f3754",
       "title": "Science 研究：多轮对话中主流模型易在患者质疑后放弃安全医疗建议",
       "originalTitle": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
@@ -441,6 +464,29 @@
       }
     },
     {
+      "id": "h4yzl2bnlzq6zcznxdejn848i",
+      "title": "面壁智能发布 MiniCPM-o 5.5，350 亿参数全模态模型在 iPad 本地运行",
+      "originalTitle": "从面壁智能的三代模型，看懂 Skydive 背后的技术演进！",
+      "summary": "面壁智能在 TECHDAY 2026 发布 MiniCPM-o 5.5，将 350 亿参数的实时全模态模型部署在 iPad 上本地运行。该模型在 MiniCPM-o 4.5 的全双工交互基础上，通过 OmniAgent-Flow 将视听说信息流、思考和工具调用统一到同一条时间线，支持在持续交互中原生调用工具和委派后台任务。",
+      "source": {
+        "name": "Datawhale"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/h4yzl2bnlzq6zcznxdejn848i",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732077&idx=1&sn=a344eef18e28b7db26b82b1a8c767e3d&chksm=e9e01d9a93640ead79efdd6e5939b33a51c07d87a8f425864f8c26702a0e0a80b31257fa9fbc&xtrack=1"
+      },
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "discoveredAt": "2026-12-28T14:04:58.000Z",
+      "category": "tip",
+      "score": 78,
+      "selected": true,
+      "reason": "原文梳理了面壁智能三代端侧全模态模型的演进，并实测 MiniCPM-o 5.5 的实时交互能力，读者可据此判断端侧实时交互的技术路径与成熟度。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/h4yzl2bnlzq6zcznxdejn848i"
+      }
+    },
+    {
       "id": "hh3fw6mdr1ya9bk9ic8b2hxtj",
       "title": "Anthropic新版《Claude宪法》因“很大一部分人类”表述引发争议",
       "originalTitle": "Anthropic给80亿人定生死！新宪法竟只禁杀「很大一部分人类」",
@@ -464,5 +510,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-28T09:55:20.035Z"
+  "syncedAt": "2026-12-28T14:15:23.721Z"
 }
