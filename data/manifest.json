@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "a493f068",
-  "updatedAt": "2026-12-28T10:00:28.173Z",
+  "version": "78495381",
+  "updatedAt": "2026-12-28T10:15:21.552Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-28T10:00:28.173Z",
-      "hash": "ac761cd5",
-      "file": "data/v/ac761cd5/hot.json",
+      "syncedAt": "2026-12-28T10:15:21.552Z",
+      "hash": "eca93329",
+      "file": "data/v/eca93329/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -178,6 +178,29 @@
           },
           {
             "rank": 8,
+            "id": "ws60a7tb5b206rkqgw51f3754",
+            "storyPublicId": "b6d59e4a-1703-416c-aa3d-a62af6cc7a18",
+            "title": "AI聊天机器人在患者坚持下放弃安全医疗建议",
+            "source": {
+              "name": "The Decoder"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ws60a7tb5b206rkqgw51f3754",
+              "original": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+              "story": "http://localhost:3000/story/b6d59e4a-1703-416c-aa3d-a62af6cc7a18"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "t3n",
+              "TechCrunch · AI",
+              "The Decoder"
+            ],
+            "latestAt": "2026-12-28T09:40:04.000Z"
+          },
+          {
+            "rank": 9,
             "id": "kf3ubwlmn3crr79is2yqlmebv",
             "storyPublicId": "b92c5a89-02c5-4ba0-bfe2-037f2b494b74",
             "title": "特朗普不签署AI芯片出口管制法案，将自动生效",
@@ -199,7 +222,7 @@
             "latestAt": "2026-12-28T04:31:51.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "u6tmjlhuqdoh6b36xkrfn4sds",
             "storyPublicId": "c7710c92-835e-4f1b-8495-52786fa6a1f4",
             "title": "纳德拉将AI热潮类比文艺复兴并质疑其社会价值",
@@ -219,31 +242,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-28T03:46:30.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "d4h6dxvnsvd7qkw67kw5evh3p",
-            "storyPublicId": "f2f8d59d-8be6-4c66-8b50-ab3df1ffcad0",
-            "title": "特朗普反对芯片出口管制法案，称将致台湾遭袭不可避免",
-            "source": {
-              "name": "TechCrunch · AI"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/d4h6dxvnsvd7qkw67kw5evh3p",
-              "original": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-              "story": "http://localhost:3000/story/f2f8d59d-8be6-4c66-8b50-ab3df1ffcad0"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "Hacker News AI",
-              "TechCrunch · AI"
-            ],
-            "latestAt": "2026-12-27T23:15:04.000Z"
           }
         ],
-        "syncedAt": "2026-12-28T10:00:28.173Z"
+        "syncedAt": "2026-12-28T10:15:21.552Z"
       }
     },
     "selected": {
@@ -301,14 +302,14 @@
     }
   },
   "retained": [
-    "data/v/ac761cd5/hot.json",
+    "data/v/eca93329/hot.json",
     "data/v/75387463/selected.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/d6b0e29e/freeModels.json",
+    "data/v/ac761cd5/hot.json",
     "data/v/01c65a62/hot.json",
     "data/v/6ac70b20/selected.json",
     "data/v/2f44791a/selected.json",
-    "data/v/b50d70fc/hot.json",
     "data/v/297d66fd/freeModels.json",
     "data/v/a3b07aad/catalog.json",
     "data/v/60ed93c6/catalog.json",
