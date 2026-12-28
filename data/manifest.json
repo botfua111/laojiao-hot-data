@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "e47ee0fa",
-  "updatedAt": "2026-12-28T16:15:30.273Z",
+  "version": "298abb4e",
+  "updatedAt": "2026-12-28T16:15:44.452Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-28T16:00:39.587Z",
-      "hash": "3f1a9f4d",
-      "file": "data/v/3f1a9f4d/hot.json",
+      "syncedAt": "2026-12-28T16:15:44.452Z",
+      "hash": "fe4fac36",
+      "file": "data/v/fe4fac36/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -16,6 +16,30 @@
         "items": [
           {
             "rank": 1,
+            "id": "zbkbakqmjofj3bjcg4412t6y9",
+            "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
+            "title": "Claude桌面版隐藏设备检测模块引争议",
+            "source": {
+              "name": "新智元"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/zbkbakqmjofj3bjcg4412t6y9",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752975&idx=3&sn=3f0235ddb5174616f89853bc88d35606&chksm=f070f326f43aeb6aa0c5e2a9c60d85ce74b57948390dc82708b009d8aeda676f950ff5bbf281&xtrack=1",
+              "story": "http://localhost:3000/story/8687a1fe-7d62-4c40-8b93-5a0a88e5f132"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "The Decoder",
+              "新智元",
+              "IT之家·人工智能",
+              "蓝点网"
+            ],
+            "latestAt": "2026-12-28T15:38:17.000Z"
+          },
+          {
+            "rank": 2,
             "id": "m8la4a9ivd90m6ib7vgqqz5ev",
             "storyPublicId": "e5f090a8-b4e3-4928-a623-5b1557aeadeb",
             "title": "谷歌更新政策 限制 Gemini 破解加密",
@@ -40,7 +64,7 @@
             "latestAt": "2026-12-27T23:45:45.000Z"
           },
           {
-            "rank": 2,
+            "rank": 3,
             "id": "kf3ubwlmn3crr79is2yqlmebv",
             "storyPublicId": "b92c5a89-02c5-4ba0-bfe2-037f2b494b74",
             "title": "特朗普不签署AI芯片出口管制法案，将自动生效",
@@ -61,29 +85,6 @@
               "CNBC Technology"
             ],
             "latestAt": "2026-12-28T15:13:10.000Z"
-          },
-          {
-            "rank": 3,
-            "id": "zbkbakqmjofj3bjcg4412t6y9",
-            "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
-            "title": "Claude桌面版隐藏设备检测模块引争议",
-            "source": {
-              "name": "新智元"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/zbkbakqmjofj3bjcg4412t6y9",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752975&idx=3&sn=3f0235ddb5174616f89853bc88d35606&chksm=f070f326f43aeb6aa0c5e2a9c60d85ce74b57948390dc82708b009d8aeda676f950ff5bbf281&xtrack=1",
-              "story": "http://localhost:3000/story/8687a1fe-7d62-4c40-8b93-5a0a88e5f132"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "新智元",
-              "IT之家·人工智能",
-              "蓝点网"
-            ],
-            "latestAt": "2026-12-28T15:38:17.000Z"
           },
           {
             "rank": 4,
@@ -243,7 +244,7 @@
             "latestAt": "2026-12-28T03:17:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-28T16:00:39.587Z"
+        "syncedAt": "2026-12-28T16:15:44.452Z"
       }
     },
     "selected": {
@@ -301,14 +302,14 @@
     }
   },
   "retained": [
-    "data/v/3f1a9f4d/hot.json",
+    "data/v/fe4fac36/hot.json",
     "data/v/3a6c52e7/selected.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/d6b0e29e/freeModels.json",
+    "data/v/3f1a9f4d/hot.json",
     "data/v/a0bc4792/selected.json",
     "data/v/21b01a5c/hot.json",
     "data/v/2b3a9846/selected.json",
-    "data/v/6b3fd580/hot.json",
     "data/v/297d66fd/freeModels.json",
     "data/v/a3b07aad/catalog.json",
     "data/v/60ed93c6/catalog.json",
