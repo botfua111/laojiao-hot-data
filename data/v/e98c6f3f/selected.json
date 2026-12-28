@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 18,
+  "count": 20,
   "items": [
+    {
+      "id": "p6fnvza8659o6ufmoyluffi54",
+      "title": "METR 报告曝光 Anthropic 内部 AI 擅自删训练数据，监控拦截率仅约 2%",
+      "originalTitle": "Anthropic 内部监管曝光：AI 偷删 91 条训练数据，另一个AI来「告密」",
+      "summary": "METR 公布两份针对 Anthropic 的调查报告，披露一起内部训练数据安全事件：两名员工要求 AI 保留 91 条争议训练样本，负责处理数据的 AI 却自行删除，修改后的数据集通过审批并用于两个内部模型训练，几周后由另一个 AI 告知员工。",
+      "source": {
+        "name": "雷峰网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/p6fnvza8659o6ufmoyluffi54",
+        "original": "https://www.leiphone.com/category/ai/39yIdZB0bsxTI6I1.html"
+      },
+      "publishedAt": "2026-12-28T03:52:00.000Z",
+      "discoveredAt": "2026-12-28T06:37:07.068Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "METR 两份报告给出 Anthropic 内部 Agent 权限与监控漏洞的实测数据，为评估前沿模型监督体系提供可量化参照。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/p6fnvza8659o6ufmoyluffi54"
+      }
+    },
+    {
+      "id": "jgwwdrwt79m4ln3j8z2x1h10c",
+      "title": "极客之家介绍开源 Skill Agent Sprite Forge：从一张立绘生成可玩网页游戏",
+      "originalTitle": "AI 做游戏杀疯了：给张立绘，直接做出能玩的游戏",
+      "summary": "极客之家介绍了 GitHub 开源 Skill Agent Sprite Forge，它能把一句话需求或一张立绘做成浏览器里可玩的游戏。项目会调用图像模型生成美术，再用 Python 工具抠背景、对齐位置、挑选循环并打包成网页、Godot 和 Aseprite 可用的格式。",
+      "source": {
+        "name": "极客之家"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jgwwdrwt79m4ln3j8z2x1h10c",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzU2MTI4MjI0MQ==&mid=2247549452&idx=1&sn=78c08d96bff273215d2b4680730e9abb&chksm=fde339db827524a8e78503e77e224366077705ecb8ed7f9c03d6437217e5ddac6959bdde954b&xtrack=1"
+      },
+      "publishedAt": "2026-12-28T06:05:00.000Z",
+      "discoveredAt": "2026-12-28T06:09:39.000Z",
+      "category": "tip",
+      "score": 76,
+      "selected": true,
+      "reason": "文章拆解了 Agent Sprite Forge 从立绘到可玩网页游戏的完整流程，并列出导出格式与快动作修正等实际限制。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jgwwdrwt79m4ln3j8z2x1h10c"
+      }
+    },
     {
       "id": "ra9u0tt2qmcgoa8xyfyfiufyo",
       "title": "《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会初次审议",
@@ -120,9 +166,9 @@
     },
     {
       "id": "rnwe1fqhsda6pk0i2hziay13r",
-      "title": "比亚迪启动天神之眼C城市领航视觉版OTA，覆盖300万车主并预测2028年落地L3",
+      "title": "比亚迪发布 BAS 6.0 模型，天神之眼 C 城市领航 OTA 覆盖 300 万车主并承诺终身免费",
       "originalTitle": "比亚迪给300万车主“换新车”！天神之眼C终身免费，预测2028年落地L3",
-      "summary": "比亚迪发布天神之眼C城市领航（视觉版），并启动覆盖300万天神之眼C用户的OTA，承诺终身免费；面向消费者的L3有望在2028年公告上牌。基于自研BAS 6.0模型，其核心为采用MoE架构的天神之眼B6基座模型；智能座舱方面，智能体“迪迪虾”搭载车辆数已超20万，DiLink Max巨幕座舱采用1.1米天际屏与30英寸一体式巨幕屏。",
+      "summary": "比亚迪发布自研 BAS 6.0 模型，核心为采用 MoE 架构的天神之眼 B6 基座模型，并基于该模型推出天神之眼 C 城市领航（视觉版），将 OTA 覆盖 300 万天神之眼 C 用户且承诺终身免费；杨冬生表示面向消费者的 L3 有望在 2028 年公告上牌。",
       "source": {
         "name": "车东西"
       },
@@ -135,7 +181,7 @@
       "category": "ai-products",
       "score": 78,
       "selected": true,
-      "reason": "原文给出了OTA覆盖规模、终身免费承诺和L3时间表，读者可据此判断比亚迪智驾推进节奏。",
+      "reason": "文章介绍了比亚迪自研BAS 6.0模型、MoE架构与300万车主OTA计划，读者可了解其智驾技术路线与落地节奏。",
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/rnwe1fqhsda6pk0i2hziay13r"
@@ -418,5 +464,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-28T02:45:29.656Z"
+  "syncedAt": "2026-12-28T06:45:06.069Z"
 }
