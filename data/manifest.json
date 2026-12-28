@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "a185c3c7",
-  "updatedAt": "2026-12-28T04:30:44.318Z",
+  "version": "73b40531",
+  "updatedAt": "2026-12-28T04:45:37.777Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-28T04:30:44.318Z",
-      "hash": "8eaf2b2d",
-      "file": "data/v/8eaf2b2d/hot.json",
+      "syncedAt": "2026-12-28T04:45:37.777Z",
+      "hash": "fa573338",
+      "file": "data/v/fa573338/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -110,6 +110,50 @@
           },
           {
             "rank": 5,
+            "id": "kf3ubwlmn3crr79is2yqlmebv",
+            "storyPublicId": "b92c5a89-02c5-4ba0-bfe2-037f2b494b74",
+            "title": "特朗普称不签署AI芯片出口管制法案",
+            "source": {
+              "name": "CNBC Technology"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/kf3ubwlmn3crr79is2yqlmebv",
+              "original": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+              "story": "http://localhost:3000/story/b92c5a89-02c5-4ba0-bfe2-037f2b494b74"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "Hacker News AI",
+              "CNBC Technology"
+            ],
+            "latestAt": "2026-12-28T04:31:51.000Z"
+          },
+          {
+            "rank": 6,
+            "id": "u6tmjlhuqdoh6b36xkrfn4sds",
+            "storyPublicId": "c7710c92-835e-4f1b-8495-52786fa6a1f4",
+            "title": "纳德拉将AI热潮类比文艺复兴并质疑其社会价值",
+            "source": {
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/u6tmjlhuqdoh6b36xkrfn4sds",
+              "original": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
+              "story": "http://localhost:3000/story/c7710c92-835e-4f1b-8495-52786fa6a1f4"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "Hacker News AI",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-28T03:46:30.000Z"
+          },
+          {
+            "rank": 7,
             "id": "d4h6dxvnsvd7qkw67kw5evh3p",
             "storyPublicId": "f2f8d59d-8be6-4c66-8b50-ab3df1ffcad0",
             "title": "特朗普反对芯片出口管制法案，称将致台湾遭袭不可避免",
@@ -131,7 +175,7 @@
             "latestAt": "2026-12-27T23:15:04.000Z"
           },
           {
-            "rank": 6,
+            "rank": 8,
             "id": "wnrcytghsp2uagpjq01ye5wik",
             "storyPublicId": "bb5d6efc-7d9f-4dd8-9ce9-28a85ed1abdd",
             "title": "OpenAI 两次发布 BSD 猜想预印本，仍待验证",
@@ -153,7 +197,7 @@
             "latestAt": "2026-12-28T00:47:47.000Z"
           },
           {
-            "rank": 7,
+            "rank": 9,
             "id": "u0bmrrowb4ntc1rsvucwb5u1o",
             "storyPublicId": "28a7c038-0ea2-4ac6-8f05-fd6ff48f4b0c",
             "title": "GPT-6.3 Astra 仿真优化马桶造型减少水花",
@@ -175,7 +219,7 @@
             "latestAt": "2026-12-28T03:04:55.000Z"
           },
           {
-            "rank": 8,
+            "rank": 10,
             "id": "uopswdg981ctln364k3a2nqrg",
             "storyPublicId": "c7d5f5f4-189c-4c02-a8b4-f3787141d237",
             "title": "欧盟加速自主AI模型研发",
@@ -195,53 +239,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-27T21:16:11.000Z"
-          },
-          {
-            "rank": 9,
-            "id": "yr5eoprkkxtlthw5i9yz93knl",
-            "storyPublicId": "7d2d96d5-2c04-4a92-bada-2460e4caa085",
-            "title": "谷歌 Antigravity 开放云端远程代理部署应用",
-            "source": {
-              "name": "蓝点网"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/yr5eoprkkxtlthw5i9yz93knl",
-              "original": "https://www.landian.news/archives/156715.html",
-              "story": "http://localhost:3000/story/7d2d96d5-2c04-4a92-bada-2460e4caa085"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "蓝点网",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-28T01:00:00.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "hkjm30iw19dj6xtapnsqx3vob",
-            "storyPublicId": "56268f86-075d-4046-bc4d-f069c12872cf",
-            "title": "Activate 报告：美国人日均活动时长相当于 32 小时",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/hkjm30iw19dj6xtapnsqx3vob",
-              "original": "https://www.ithome.com/1/048/189.htm",
-              "story": "http://localhost:3000/story/56268f86-075d-4046-bc4d-f069c12872cf"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "t3n",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-27T19:01:48.000Z"
           }
         ],
-        "syncedAt": "2026-12-28T04:30:44.318Z"
+        "syncedAt": "2026-12-28T04:45:37.777Z"
       }
     },
     "selected": {
@@ -299,12 +299,12 @@
     }
   },
   "retained": [
-    "data/v/8eaf2b2d/hot.json",
+    "data/v/fa573338/hot.json",
     "data/v/aef34612/selected.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/d6b0e29e/freeModels.json",
+    "data/v/8eaf2b2d/hot.json",
     "data/v/324b32fd/hot.json",
-    "data/v/3fc5ba0a/hot.json",
     "data/v/297d66fd/freeModels.json",
     "data/v/15793ff7/selected.json",
     "data/v/902e895b/selected.json",
