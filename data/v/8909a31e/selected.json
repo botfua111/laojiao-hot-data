@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 17,
+  "count": 19,
   "items": [
+    {
+      "id": "jgwwdrwt79m4ln3j8z2x1h10c",
+      "title": "极客之家介绍开源 Skill Agent Sprite Forge：从一张立绘生成可玩网页游戏",
+      "originalTitle": "AI 做游戏杀疯了：给张立绘，直接做出能玩的游戏",
+      "summary": "极客之家介绍了 GitHub 开源 Skill Agent Sprite Forge，它能把一句话需求或一张立绘做成浏览器里可玩的游戏。项目会调用图像模型生成美术，再用 Python 工具抠背景、对齐位置、挑选循环并打包成网页、Godot 和 Aseprite 可用的格式。",
+      "source": {
+        "name": "极客之家"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jgwwdrwt79m4ln3j8z2x1h10c",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzU2MTI4MjI0MQ==&mid=2247549452&idx=1&sn=78c08d96bff273215d2b4680730e9abb&chksm=fde339db827524a8e78503e77e224366077705ecb8ed7f9c03d6437217e5ddac6959bdde954b&xtrack=1"
+      },
+      "publishedAt": "2026-12-28T06:05:00.000Z",
+      "discoveredAt": "2026-12-28T06:09:39.000Z",
+      "category": "tip",
+      "score": 76,
+      "selected": true,
+      "reason": "文章拆解了 Agent Sprite Forge 从立绘到可玩网页游戏的完整流程，并列出导出格式与快动作修正等实际限制。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jgwwdrwt79m4ln3j8z2x1h10c"
+      }
+    },
+    {
+      "id": "ra9u0tt2qmcgoa8xyfyfiufyo",
+      "title": "《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会初次审议",
+      "originalTitle": "我国人工智能法草案今日提请审议",
+      "summary": "《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条。草案从人工智能发展、治理和国际合作等方面作出规定，包括建立分级分类治理机制、对关键人工智能作出特别规定，并明确不履行安全义务等行为的法律责任。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ra9u0tt2qmcgoa8xyfyfiufyo",
+        "original": "https://www.ithome.com/1/048/329.htm"
+      },
+      "publishedAt": "2026-12-28T02:34:46.000Z",
+      "discoveredAt": "2026-12-28T02:43:00.909Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "草案共 6 章 81 条，覆盖发展、分级分类治理、国际合作与法律责任，可据此了解我国人工智能基础性立法的框架。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ra9u0tt2qmcgoa8xyfyfiufyo"
+      }
+    },
     {
       "id": "eio6hzh7fi9hllpgwaybf9qp2",
       "title": "Claude Code 官方最佳实践更新：从写提示词转向搭建环境",
@@ -97,9 +143,9 @@
     },
     {
       "id": "rnwe1fqhsda6pk0i2hziay13r",
-      "title": "比亚迪启动天神之眼C城市领航视觉版OTA，覆盖300万车主并预测2028年落地L3",
+      "title": "比亚迪发布 BAS 6.0 模型，天神之眼 C 城市领航 OTA 覆盖 300 万车主并承诺终身免费",
       "originalTitle": "比亚迪给300万车主“换新车”！天神之眼C终身免费，预测2028年落地L3",
-      "summary": "比亚迪发布天神之眼C城市领航（视觉版），并启动覆盖300万天神之眼C用户的OTA，承诺终身免费；面向消费者的L3有望在2028年公告上牌。基于自研BAS 6.0模型，其核心为采用MoE架构的天神之眼B6基座模型；智能座舱方面，智能体“迪迪虾”搭载车辆数已超20万，DiLink Max巨幕座舱采用1.1米天际屏与30英寸一体式巨幕屏。",
+      "summary": "比亚迪发布自研 BAS 6.0 模型，核心为采用 MoE 架构的天神之眼 B6 基座模型，并基于该模型推出天神之眼 C 城市领航（视觉版），将 OTA 覆盖 300 万天神之眼 C 用户且承诺终身免费；杨冬生表示面向消费者的 L3 有望在 2028 年公告上牌。",
       "source": {
         "name": "车东西"
       },
@@ -112,7 +158,7 @@
       "category": "ai-products",
       "score": 78,
       "selected": true,
-      "reason": "原文给出了OTA覆盖规模、终身免费承诺和L3时间表，读者可据此判断比亚迪智驾推进节奏。",
+      "reason": "文章介绍了比亚迪自研BAS 6.0模型、MoE架构与300万车主OTA计划，读者可了解其智驾技术路线与落地节奏。",
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/rnwe1fqhsda6pk0i2hziay13r"
@@ -395,5 +441,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-28T01:30:22.254Z"
+  "syncedAt": "2026-12-28T06:15:33.283Z"
 }
