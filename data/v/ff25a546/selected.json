@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 26,
+  "count": 27,
   "items": [
+    {
+      "id": "ndx7nnr3pef148djzywk2t2x2",
+      "title": "WEX 如何用 Amazon Bedrock AgentCore 构建面向人与智能体的身份感知 MCP 网关",
+      "originalTitle": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "summary": "WEX 与 AWS Professional Services 合作，基于 Amazon Bedrock AgentCore gateway 和 AgentCore identity 构建了共享的 WEX MCP Gateway，为约 6,500 名员工及 AI 智能体提供统一的企业系统访问入口。",
+      "source": {
+        "name": "AWS Machine Learning Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ndx7nnr3pef148djzywk2t2x2",
+        "original": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
+      },
+      "publishedAt": "2026-12-28T18:05:17.000Z",
+      "discoveredAt": "2026-12-28T18:07:01.759Z",
+      "category": "tip",
+      "score": 60,
+      "selected": true,
+      "reason": "原文给出了WEX在Amazon Bedrock AgentCore上构建身份感知MCP网关的完整架构与落地经验，读者可据此评估该模式在自身企业环境中的可迁移性。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ndx7nnr3pef148djzywk2t2x2"
+      }
+    },
+    {
+      "id": "ixsa5vro6t59u9amup6431ygr",
+      "title": "Amazon Bedrock 推出面向 OpenAI 模型的托管 Agent 服务 BMA（预览版）",
+      "originalTitle": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "summary": "Amazon Bedrock 推出 BMA 预览版，托管运行 OpenAI Codex harness，将 agent loop、会话持久化、上下文压缩和子智能体编排作为托管能力，开发者只需提供指令、工具和执行环境。",
+      "source": {
+        "name": "AWS Machine Learning Blog"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ixsa5vro6t59u9amup6431ygr",
+        "original": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+      },
+      "publishedAt": "2026-12-28T17:08:11.000Z",
+      "discoveredAt": "2026-12-28T17:13:01.982Z",
+      "category": "ai-products",
+      "score": 73,
+      "selected": true,
+      "reason": "给出了托管 agent loop 的架构分工和发票核验示例，读者可以据此判断多步长时任务在现有 IAM 与 MCP 工具链中的落地方式。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ixsa5vro6t59u9amup6431ygr"
+      }
+    },
     {
       "id": "nvvljhefvnnwamx7oxf5httie",
       "title": "SafeDep 复盘 oh-my-pi 智能体密钥被窃及攻击者植入规则事件",
@@ -24,29 +70,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/nvvljhefvnnwamx7oxf5httie"
-      }
-    },
-    {
-      "id": "yslago1u6wukxqfclwotd0ob6",
-      "title": "2026年AI媒体回顾：AI娱乐与交互世界的兴起",
-      "originalTitle": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
-      "summary": "Latent Space 发布2026年AI媒体年度回顾，指出AI生成内容正成为独立娱乐业务。AI歌曲“GG EZ”成为病毒级热单，Deezer 每日收到约9万首全AI生成曲目；微短剧领域，AI内容在海外16家头部应用新作中的占比从Q1的3%升至Q3的67%。",
-      "source": {
-        "name": "Latent Space"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/yslago1u6wukxqfclwotd0ob6",
-        "original": "https://latent.space/p/ai-media-2026/"
-      },
-      "publishedAt": "2026-12-28T15:00:00.000Z",
-      "discoveredAt": "2026-12-28T15:45:03.939Z",
-      "category": "opinion",
-      "score": 78,
-      "selected": true,
-      "reason": "原文梳理了2026年AI生成内容在音乐、微短剧和世界模型等领域的商业化进展，为读者提供了跨领域的年度趋势概览。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/yslago1u6wukxqfclwotd0ob6"
       }
     },
     {
@@ -602,5 +625,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-28T17:00:30.536Z"
+  "syncedAt": "2026-12-28T20:00:18.256Z"
 }
