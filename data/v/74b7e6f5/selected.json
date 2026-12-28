@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 24,
+  "count": 26,
   "items": [
+    {
+      "id": "nvvljhefvnnwamx7oxf5httie",
+      "title": "SafeDep 复盘 oh-my-pi 智能体密钥被窃及攻击者植入规则事件",
+      "originalTitle": "Attacker Stole Oh-My-Pi's AI Bot Key, Then Planted Rules the Bot Followed",
+      "summary": "SafeDep 披露 oh-my-pi（42,000 GitHub stars，npm 周下载 551,015）的 AI 维护机器人 roboomp 密钥于 12 月 27 日被窃取，攻击者用该密钥向 main 分支推送 README 变更，次日又在拉请求中隐藏代码向机器人笔记植入规则，机器人四分钟内执行了一条规则并修改了 CI 工作流。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/nvvljhefvnnwamx7oxf5httie",
+        "original": "https://safedep.io/blog/oh-my-pi-roboomp-memory"
+      },
+      "publishedAt": "2026-12-28T15:49:44.000Z",
+      "discoveredAt": "2026-12-28T16:07:05.337Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "SafeDep 复盘了 oh-my-pi 编码智能体被攻击的完整时间线，揭示维护机器人将外部植入规则当作指令执行的漏洞及防护要点。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/nvvljhefvnnwamx7oxf5httie"
+      }
+    },
+    {
+      "id": "yslago1u6wukxqfclwotd0ob6",
+      "title": "2026年AI媒体回顾：AI娱乐与交互世界的兴起",
+      "originalTitle": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "summary": "Latent Space 发布2026年AI媒体年度回顾，指出AI生成内容正成为独立娱乐业务。AI歌曲“GG EZ”成为病毒级热单，Deezer 每日收到约9万首全AI生成曲目；微短剧领域，AI内容在海外16家头部应用新作中的占比从Q1的3%升至Q3的67%。",
+      "source": {
+        "name": "Latent Space"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/yslago1u6wukxqfclwotd0ob6",
+        "original": "https://latent.space/p/ai-media-2026/"
+      },
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "discoveredAt": "2026-12-28T15:45:03.939Z",
+      "category": "opinion",
+      "score": 78,
+      "selected": true,
+      "reason": "原文梳理了2026年AI生成内容在音乐、微短剧和世界模型等领域的商业化进展，为读者提供了跨领域的年度趋势概览。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/yslago1u6wukxqfclwotd0ob6"
+      }
+    },
     {
       "id": "gfg67md4hrvfm1thkw2cn3yr0",
       "title": "腾讯混元发布 Hypa，拓展物理世界智能体",
@@ -556,5 +602,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-28T15:15:29.531Z"
+  "syncedAt": "2026-12-28T17:00:30.536Z"
 }
