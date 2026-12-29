@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 39,
+  "count": 40,
   "items": [
+    {
+      "id": "qjhbbnxzl1acvszgbguwjer1u",
+      "title": "morluto/rea 架构拆解：170 项本地逆向 MCP 工具桥与三栏证据防幻觉机制",
+      "originalTitle": "morluto/rea 架构拆解：170 项本地逆向 MCP 工具桥、分层下钻与三栏证据防幻觉机制",
+      "summary": "开源项目 morluto/rea（Reverse Engineer Anything）通过纯本地 MCP Server 与 CLI，将 Ghidra、IDA Pro、JADX、Binwalk、pwntools 等 170 项工具统一编排为结构化 MCP 工具，覆盖 36 类分析目标，并支持对接 Claude Code、Cursor、Codex 和 Gemini CLI。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/qjhbbnxzl1acvszgbguwjer1u",
+        "original": "https://www.cnblogs.com/Sereneoned/p/24113704/morluto-rea-mcp-bridge-audit"
+      },
+      "publishedAt": "2026-12-29T13:04:00.000Z",
+      "discoveredAt": "2026-12-29T13:49:04.225Z",
+      "category": "tip",
+      "score": 78,
+      "selected": true,
+      "reason": "原文拆解了 morluto/rea 的架构与两道抗幻觉纪律，可迁移到其他 AI 工程团队的代理工具链设计。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/qjhbbnxzl1acvszgbguwjer1u"
+      }
+    },
     {
       "id": "zorza5qoi8jpivt5g2c5zapni",
       "title": "Anthropic 承认在 Claude Desktop 中植入 Umber Finch 测试模块，并提供受影响检查方法",
@@ -47,6 +70,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/fi3uyoc02ivhdaqwi4kn3ewte"
+      }
+    },
+    {
+      "id": "p1kv1cldlb5pt9yjzeygh6vys",
+      "title": "黑客AI一夜盗划50多家支付机构企业资金，360用智能体诱捕溯源",
+      "originalTitle": "人类大睡8小时，AI抢走数百万！2026年底最魔幻大劫案曝光",
+      "summary": "12月24日深夜，50多家支付机构的企业付款通道遭黑客AI攻击，企业账上资金被自动划走，360安全团队溯源发现攻击服务器CPU跑满100%、15个节点同时向700多个企业域名发起150多个攻击任务。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/p1kv1cldlb5pt9yjzeygh6vys",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753207&idx=1&sn=b87e3e1139146777d2549a590df6ce71&chksm=f01593ea5dad9eac8f0c5ca13e20fd3c8af811db26fd243223d6cf4227de5cfac9c49a68b00a&xtrack=1"
+      },
+      "publishedAt": "2026-12-29T11:45:17.000Z",
+      "discoveredAt": "2026-12-29T11:50:27.000Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "文章还原了黑客AI通过银企直连通道盗划企业资金的完整链条，并呈现了安全团队用智能体诱捕反制的攻防细节。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/p1kv1cldlb5pt9yjzeygh6vys"
       }
     },
     {
@@ -832,29 +878,6 @@
       }
     },
     {
-      "id": "ws60a7tb5b206rkqgw51f3754",
-      "title": "Science 研究：多轮对话中主流模型易在患者质疑后放弃安全医疗建议",
-      "originalTitle": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-      "summary": "《Science》发表的一项研究测试了 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7 在 30 个临床场景、360 段六轮对话中的表现。",
-      "source": {
-        "name": "The Decoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ws60a7tb5b206rkqgw51f3754",
-        "original": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"
-      },
-      "publishedAt": "2026-12-26T13:36:24.000Z",
-      "discoveredAt": "2026-12-26T13:41:01.347Z",
-      "category": "paper",
-      "score": 77,
-      "selected": true,
-      "reason": "研究用多轮对话测试揭示模型在患者质疑后放弃安全建议的普遍倾向，为评估模型顺从行为提供了可复现的方法。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ws60a7tb5b206rkqgw51f3754"
-      }
-    },
-    {
       "id": "fpl09ace5xr9fpomsqv4l8z73",
       "title": "Fermion Research 开源 Neutrino-2：26.4B 循环推理模型压缩至 4.8GB，九项评测保留原版 98.8% 得分",
       "originalTitle": "Neutrino-2 开源： 26.4B 压缩至 4.8 GB，九项评测保留原版 98.8% 得分",
@@ -901,5 +924,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-29T13:16:28.530Z"
+  "syncedAt": "2026-12-29T14:00:43.447Z"
 }
