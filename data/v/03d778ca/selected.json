@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 39,
+  "count": 42,
   "items": [
+    {
+      "id": "ads0v7hiawfaa150puzqplraf",
+      "title": "匿名作者用AI证明Langlands纲领部分内容，MIT数学家正独立验证",
+      "originalTitle": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+      "summary": "一位匿名作者在GitHub发布了用AI辅助证明Langlands纲领部分内容的提案，仓库包含1800万行代码和近100GB数据。MIT数学家Andrew Sutherland正用AI独立检查该证明，目前未发现错误，审查仍在进行；社交媒体上有猜测认为Anthropic数学家Levent Alpöge是作者，但尚无定论。",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ads0v7hiawfaa150puzqplraf",
+        "original": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+      },
+      "publishedAt": "2026-12-29T19:06:07.000Z",
+      "discoveredAt": "2026-12-29T19:28:01.059Z",
+      "category": "paper",
+      "score": 78,
+      "selected": true,
+      "reason": "原文呈现了匿名AI辅助证明的规模、验证进展与作者猜测，读者可据此了解这一数学成果的现状与争议。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ads0v7hiawfaa150puzqplraf"
+      }
+    },
+    {
+      "id": "ewioqal96rq42jkxd1fp2qbxu",
+      "title": "Rupert 发布开源个人 AI 智能体群框架",
+      "originalTitle": "Show HN: Rupert. Proactive AI agents for my work, health, family, and home",
+      "summary": "Rupert 是一个开源框架，用于构建个人 AI 智能体群，可监控连接、识别变化并主动提醒。它包含 Life、PM、Home、Otto 和 Exchange 等智能体，支持 Anthropic、OpenAI、Google 或 xAI 模型，并可通过演示在本地运行。作者称其个人实例在 30 天内花费约 $27 的模型调用费用。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ewioqal96rq42jkxd1fp2qbxu",
+        "original": "https://github.com/inspectorSlap/Rupert"
+      },
+      "publishedAt": "2026-12-29T14:52:25.000Z",
+      "discoveredAt": "2026-12-29T15:02:05.101Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "原文给出了一个可自建的个人AI智能体群框架，读者可以据此判断它如何改变个人工作与家庭自动化工作流。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ewioqal96rq42jkxd1fp2qbxu"
+      }
+    },
+    {
+      "id": "qjhbbnxzl1acvszgbguwjer1u",
+      "title": "morluto/rea 架构拆解：170 项本地逆向 MCP 工具桥与三栏证据防幻觉机制",
+      "originalTitle": "morluto/rea 架构拆解：170 项本地逆向 MCP 工具桥、分层下钻与三栏证据防幻觉机制",
+      "summary": "开源项目 morluto/rea（Reverse Engineer Anything）通过纯本地 MCP Server 与 CLI，将 Ghidra、IDA Pro、JADX、Binwalk、pwntools 等 170 项工具统一编排为结构化 MCP 工具，覆盖 36 类分析目标，并支持对接 Claude Code、Cursor、Codex 和 Gemini CLI。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/qjhbbnxzl1acvszgbguwjer1u",
+        "original": "https://www.cnblogs.com/Sereneoned/p/24113704/morluto-rea-mcp-bridge-audit"
+      },
+      "publishedAt": "2026-12-29T13:04:00.000Z",
+      "discoveredAt": "2026-12-29T13:49:04.225Z",
+      "category": "tip",
+      "score": 78,
+      "selected": true,
+      "reason": "原文拆解了 morluto/rea 的架构与两道抗幻觉纪律，可迁移到其他 AI 工程团队的代理工具链设计。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/qjhbbnxzl1acvszgbguwjer1u"
+      }
+    },
     {
       "id": "zorza5qoi8jpivt5g2c5zapni",
       "title": "Anthropic 承认在 Claude Desktop 中植入 Umber Finch 测试模块，并提供受影响检查方法",
@@ -901,5 +970,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-29T13:45:19.832Z"
+  "syncedAt": "2026-12-29T19:30:18.622Z"
 }
