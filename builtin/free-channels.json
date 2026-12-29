@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 1,
-  "updatedAt": "2026-12-29T13:03:11.961Z",
+  "version": 2,
+  "updatedAt": "2026-12-29T13:50:41.887Z",
   "channels": [
     {
       "key": "builtin:340c3ae118",
@@ -18,7 +18,38 @@
       "needAccount": false,
       "sourceItemId": "ch:340c3ae118",
       "note": ""
+    },
+    {
+      "key": "builtin:apisfreellm-com",
+      "name": "APIsFreeLLM",
+      "baseUrl": "https://api.apisfreellm.com/v1",
+      "protocol": "openai",
+      "models": [
+        "free-ai"
+      ],
+      "homepage": "https://apisfreellm.com/",
+      "registerUrl": "https://apisfreellm.com/",
+      "needAccount": false,
+      "sourceItemId": "ch:apisfreellm-com",
+      "note": ""
+    },
+    {
+      "key": "builtin:blockrun-ai",
+      "name": "BlockRun",
+      "baseUrl": "https://blockrun.ai/api/v1",
+      "protocol": "openai",
+      "models": [
+        "nvidia/nemotron-3-super-120b",
+        "poolside/laguna-xs-2.1",
+        "stepfun/step-5-preview",
+        "nvidia/minimax-m3.1-flash"
+      ],
+      "homepage": "https://blockrun.ai",
+      "registerUrl": "https://blockrun.ai",
+      "needAccount": false,
+      "sourceItemId": "ch:blockrun-ai",
+      "note": ""
     }
   ],
-  "syncedAt": "2026-12-29T13:03:17.358Z"
+  "syncedAt": "2026-12-29T13:50:46.832Z"
 }
