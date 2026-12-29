@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 27,
+  "count": 28,
   "items": [
+    {
+      "id": "jj8w9q3r5d6b4nk54hojisisd",
+      "title": "7 名 AI 研究员宣誓作证：指控 OpenAI、Anthropic 为推进发布放宽安全审查",
+      "originalTitle": "“最不对齐模型”：7 名 AI 研究员宣誓作证曝光 OpenAI、Anthropic 安全问题",
+      "summary": "路透社 12 月 28 日报道，7 名在 OpenAI、Anthropic 和 Meta 等公司任职或已离职的研究人员通过法庭宣誓声明，指控 OpenAI、Anthropic 为推进产品发布简化安全审查、放宽内部标准，两家公司大体予以否认。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jj8w9q3r5d6b4nk54hojisisd",
+        "original": "https://www.ithome.com/1/049/045.htm"
+      },
+      "publishedAt": "2026-12-29T06:14:01.000Z",
+      "discoveredAt": "2026-12-29T06:29:05.250Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "7 名研究人员的宣誓声明与两家公司的否认并列呈现，读者可对照双方具体说法理解诉讼中的安全审查争议。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jj8w9q3r5d6b4nk54hojisisd"
+      }
+    },
+    {
+      "id": "csl2cm1pk19z0lgaaahm9xl5q",
+      "title": "Anthropic 就 Claude Desktop 设备检查模块致歉，承认超范围收集 136 项设备信息",
+      "originalTitle": "Anthropic就Claude桌面版「间谍软件」事件致歉 承认超范围收集信息",
+      "summary": "Anthropic 发布说明确认 Claude Desktop 中加密设备检查模块为 12 月 15 日至 27 日的反欺诈测试，覆盖不到 10% 的免费和付费用户，收集了高达 136 项设备与环境信息。桌面版已删除该模块，iOS 和安卓版将后续移除，服务器端已收集数据也将清除；Anthropic 承认实际运行代码比测试所需收集范围更宽，承诺未来以透明方式告知用户。",
+      "source": {
+        "name": "蓝点网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/csl2cm1pk19z0lgaaahm9xl5q",
+        "original": "https://www.landian.news/archives/156730.html"
+      },
+      "publishedAt": "2026-12-29T05:30:00.000Z",
+      "discoveredAt": "2026-12-29T06:03:01.361Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "原文说明了测试覆盖不到 10% 用户、收集 136 项设备信息的事实，以及模块已删除和服务器数据将清除的处理措施。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/csl2cm1pk19z0lgaaahm9xl5q"
+      }
+    },
     {
       "id": "s2u1vho0ccufwlfdjbzk3qz2i",
       "title": "Claude Desktop 被曝内置设备检查模块，Anthropic 叫停测试并在 20.3155.2 移除",
@@ -600,30 +646,7 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/h4yzl2bnlzq6zcznxdejn848i"
       }
-    },
-    {
-      "id": "hh3fw6mdr1ya9bk9ic8b2hxtj",
-      "title": "Anthropic新版《Claude宪法》因“很大一部分人类”表述引发争议",
-      "originalTitle": "Anthropic给80亿人定生死！新宪法竟只禁杀「很大一部分人类」",
-      "summary": "Anthropic发布新版《Claude宪法》（v2），其中第一条禁止杀害或架空“很大一部分人类”，而非“禁止杀害人类”，引发广泛争议。该宪法仅适用于面向普通人的主线通用版Claude，Anthropic为特定用途训练的专用模型不归此规则管。此外，新版将“不得削弱Anthropic监督和纠正其所创AI模型的能力”列为第3条，排在禁止制造生化核武、攻击电网等条款之前。",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/hh3fw6mdr1ya9bk9ic8b2hxtj",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752720&idx=2&sn=ec45dd8c0686636dc61bfa0dadb2a472&chksm=f0a76deb512120160fbc99affe99dbfad62f74297865d9b3981c2b295f9938669e4bc21fd3bb&xtrack=1"
-      },
-      "publishedAt": "2026-12-27T08:47:33.000Z",
-      "discoveredAt": "2026-12-27T08:53:15.000Z",
-      "category": "opinion",
-      "score": 77,
-      "selected": true,
-      "reason": "原文梳理了新版《Claude宪法》中“很大一部分人类”等模糊表述引发的争议，并指出专用模型不受该宪法约束，读者可借此理解AI安全规则制定中的边界问题。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/hh3fw6mdr1ya9bk9ic8b2hxtj"
-      }
     }
   ],
-  "syncedAt": "2026-12-29T00:30:16.241Z"
+  "syncedAt": "2026-12-29T06:45:13.512Z"
 }
