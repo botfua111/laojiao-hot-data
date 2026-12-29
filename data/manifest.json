@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "5e27b73a",
-  "updatedAt": "2026-12-29T07:15:10.762Z",
+  "version": "cec9d3d7",
+  "updatedAt": "2026-12-29T07:30:17.941Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T07:00:19.483Z",
-      "hash": "26810b63",
-      "file": "data/v/26810b63/hot.json",
+      "syncedAt": "2026-12-29T07:30:17.941Z",
+      "hash": "52e26819",
+      "file": "data/v/52e26819/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -160,6 +160,28 @@
           },
           {
             "rank": 7,
+            "id": "n9f0qwd6uy6ivp5pu3b8cnyt6",
+            "storyPublicId": "6bbd358e-fd8d-4ab8-84a3-b1f03fb411bf",
+            "title": "GPT-6.2 Astra 纽约客标题比赛 74% 败给人类",
+            "source": {
+              "name": "The Decoder"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/n9f0qwd6uy6ivp5pu3b8cnyt6",
+              "original": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+              "story": "http://localhost:3000/story/6bbd358e-fd8d-4ab8-84a3-b1f03fb411bf"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "The Decoder"
+            ],
+            "latestAt": "2026-12-29T06:40:25.000Z"
+          },
+          {
+            "rank": 8,
             "id": "oy6zkjgtax8776wj97achfhpx",
             "storyPublicId": "4c249c90-67c5-47a2-9e4b-8f2d370e3912",
             "title": "筷子科技发布 ViCoBench 商业视频模型评测基准",
@@ -182,7 +204,7 @@
             "latestAt": "2026-12-28T02:32:19.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "wnrcytghsp2uagpjq01ye5wik",
             "storyPublicId": "bb5d6efc-7d9f-4dd8-9ce9-28a85ed1abdd",
             "title": "OpenAI 两次发布 BSD 猜想预印本，仍待验证",
@@ -205,7 +227,7 @@
             "latestAt": "2026-12-28T09:00:00.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "gfg67md4hrvfm1thkw2cn3yr0",
             "storyPublicId": "92435b29-9765-44d7-a156-1009afaf61db",
             "title": "腾讯混元发布 Hypa 物理世界智能体及 Hy4-Hypa 模型",
@@ -225,31 +247,9 @@
               "腾讯混元"
             ],
             "latestAt": "2026-12-28T14:47:01.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "zsgekhl2a91nv67fkr2qj1hpa",
-            "storyPublicId": "1a9bceee-4681-4452-9428-d7891b7e25c4",
-            "title": "Mistral AI 遭网络攻击，Vibe 沙盒数据可能泄露",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/zsgekhl2a91nv67fkr2qj1hpa",
-              "original": "https://www.ithome.com/1/048/271.htm",
-              "story": "http://localhost:3000/story/1a9bceee-4681-4452-9428-d7891b7e25c4"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "Hacker News AI",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-28T18:06:20.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T07:00:19.483Z"
+        "syncedAt": "2026-12-29T07:30:17.941Z"
       }
     },
     "selected": {
@@ -307,15 +307,15 @@
     }
   },
   "retained": [
-    "data/v/26810b63/hot.json",
+    "data/v/52e26819/hot.json",
     "data/v/6757c1ea/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/d3b164b9/freeModels.json",
+    "data/v/26810b63/hot.json",
     "data/v/e671f898/selected.json",
     "data/v/fe12e9d3/freeModels.json",
     "data/v/2c09a2a5/hot.json",
     "data/v/7de8e43a/selected.json",
-    "data/v/3b1e1767/hot.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/d6b0e29e/freeModels.json",
     "data/v/a3b07aad/catalog.json"
