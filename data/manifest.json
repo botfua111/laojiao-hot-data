@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "ad475cb9",
-  "updatedAt": "2026-12-29T17:09:15.638Z",
+  "version": "6c34ca6c",
+  "updatedAt": "2026-12-29T17:15:18.419Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T16:15:23.040Z",
-      "hash": "9c4633ec",
-      "file": "data/v/9c4633ec/hot.json",
+      "syncedAt": "2026-12-29T17:15:18.419Z",
+      "hash": "c303bd78",
+      "file": "data/v/c303bd78/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -213,6 +213,28 @@
           },
           {
             "rank": 9,
+            "id": "nkwd6fzy1lbusbbprnryvmita",
+            "storyPublicId": "4755eaa4-88a7-417a-b80c-be75f9309997",
+            "title": "谷歌通报 Gemini 4 测试环境遭入侵并窃取部分代码",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/nkwd6fzy1lbusbbprnryvmita",
+              "original": "https://www.ithome.com/1/049/424.htm",
+              "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "CNBC Technology",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-29T16:11:44.000Z"
+          },
+          {
+            "rank": 10,
             "id": "mpovpibgm5e2h8v6hqsnmorw6",
             "storyPublicId": "c8e8a83c-72fb-4e89-b587-0243db8c7b21",
             "title": "索尼更新PlayStation隐私政策：玩家数据可用于AI训练",
@@ -232,31 +254,9 @@
               "Hacker News AI"
             ],
             "latestAt": "2026-12-29T13:57:14.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "mgvf4pxnxi27jddw8v5f058hj",
-            "storyPublicId": "f32e9ac3-4739-4333-a6bb-bbc850c0b8c7",
-            "title": "智元机器人发布 NORA 首发预告",
-            "source": {
-              "name": "APPSO"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/mgvf4pxnxi27jddw8v5f058hj",
-              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124090&idx=1&sn=40cf7f11718f5676bcae21c90661d615&chksm=bcf28b4bcb91bb4728106aced5d456ced39684c6f46a3b0c079207b82ec7333662fbe1c107e6&xtrack=1",
-              "story": "http://localhost:3000/story/f32e9ac3-4739-4333-a6bb-bbc850c0b8c7"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "APPSO",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-29T12:12:02.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T16:15:23.040Z"
+        "syncedAt": "2026-12-29T17:15:18.419Z"
       }
     },
     "selected": {
@@ -329,14 +329,14 @@
     }
   },
   "retained": [
-    "data/v/9c4633ec/hot.json",
+    "data/v/c303bd78/hot.json",
     "data/v/4d58b748/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/4d24c644/freeModels.json",
+    "data/v/9c4633ec/hot.json",
     "data/v/3091933e/freeModels.json",
     "data/v/c2e86996/freeModels.json",
     "data/v/4fc48024/hot.json",
-    "data/v/eeaa31db/hot.json",
     "data/v/2b06ba67/selected.json",
     "data/v/a9626adc/selected.json",
     "data/v/0ffc9426/catalog.json",
