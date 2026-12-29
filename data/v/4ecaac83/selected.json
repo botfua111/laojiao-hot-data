@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 42,
+  "count": 46,
   "items": [
+    {
+      "id": "tfdminzutuxptodb3a7wx3tez",
+      "title": "谷歌 AI 芯片明年产量或追平英伟达，Meta 已同意大笔 TPU 算力订单",
+      "originalTitle": "谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单",
+      "summary": "据路透社报道，知情人士称谷歌正扩大自研 AI 芯片对外销售，预计明年在台积电等代工厂的新品产量将与英伟达大致持平。另一名知情人士透露，Meta 最近同意从谷歌与黑石集团的合资企业 Crux AI 租下 2027 年大部分 TPU 算力。谷歌及 Crux AI 均拒绝置评，英伟达和 Meta 未回应置评请求。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/tfdminzutuxptodb3a7wx3tez",
+        "original": "https://www.ithome.com/1/049/442.htm"
+      },
+      "publishedAt": "2026-12-29T23:03:39.000Z",
+      "discoveredAt": "2026-12-29T23:16:01.122Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "报道给出谷歌 TPU 产量追平英伟达的预期和 Meta 的大笔订单，读者可据此判断 AI 芯片竞争格局的走向。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/tfdminzutuxptodb3a7wx3tez"
+      }
+    },
+    {
+      "id": "ry9i5ydswqpdkl5xupqb25cvm",
+      "title": "谷歌就Gemini 4代码被盗向SEC提交最高级别安全报告",
+      "originalTitle": "突发！Gemini 4代码圣诞被盗，谷歌拉响最高警报",
+      "summary": "谷歌母公司Alphabet就12月24日至25日发生的安全事件向美国证监会提交8-K第1.05项重大网络安全事件报告，这是公司史上首次触发最高级别强制披露。外部黑客利用涉及员工凭据的漏洞进入Gemini独立云测试环境，拷走了Gemini 4 Hydrogen与Gemini 4 Carbon两款模型相关版本的代码副本。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ry9i5ydswqpdkl5xupqb25cvm",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753257&idx=2&sn=fcb3cf4ece3faa53bc30dfd2250398e4&chksm=f00460e3ea075e701ad010402340adfc62986998534508598541fa81e6bfdb46089bbad9e349&xtrack=1"
+      },
+      "publishedAt": "2026-12-29T22:33:17.000Z",
+      "discoveredAt": "2026-12-29T22:43:08.000Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "谷歌因Gemini 4代码被盗触发最高级别安全披露，事件暴露了AI模型代码保护与员工凭证管理的薄弱环节。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ry9i5ydswqpdkl5xupqb25cvm"
+      }
+    },
+    {
+      "id": "i903p0l88zanqjr6zm61ctyin",
+      "title": "医学论文AI审计浪潮：已公开质疑13750篇论文，医学领域占5194篇",
+      "originalTitle": "The great AI audit of medicine",
+      "summary": "AI审计工具在过去30天公开质疑了13750篇已发表论文，其中医学领域占5194篇，成为暴露最严重的领域。审计发现包括论文使用计算机生成随机数却未披露、图像重复使用等问题，涉及Nature等期刊。作者指出，许多医学期刊仍以“数据可合理获取”为由隐藏原始数据，导致当前发现可能只是冰山一角。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/i903p0l88zanqjr6zm61ctyin",
+        "original": "https://thedigger.co/p/inside-the-great-ai-audit-of-medicine"
+      },
+      "publishedAt": "2026-12-29T18:59:06.000Z",
+      "discoveredAt": "2026-12-29T19:30:08.356Z",
+      "category": "opinion",
+      "score": 78,
+      "selected": true,
+      "reason": "原文梳理了AI审计工具在医学论文中发现的系统性数据问题，并指出期刊数据不透明是问题扩大的结构性原因。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/i903p0l88zanqjr6zm61ctyin"
+      }
+    },
     {
       "id": "ads0v7hiawfaa150puzqplraf",
       "title": "匿名作者用AI证明Langlands纲领部分内容，MIT数学家正独立验证",
@@ -47,6 +116,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/ewioqal96rq42jkxd1fp2qbxu"
+      }
+    },
+    {
+      "id": "hp97clk8f4eqotjryk745lqt6",
+      "title": "谷歌确认Gemini 4 Carbon与Hydrogen代码遭黑客窃取，权重去向成谜",
+      "originalTitle": "突发！谷歌两款Gemini 4模型代码遭黑客窃取，权重去向成谜",
+      "summary": "谷歌在官方博客确认，12月24日至25日攻击者利用员工凭证漏洞侵入托管Gemini模型的云端测试环境，窃取了Gemini 4 Carbon和Gemini 4 Hydrogen部分版本的代码副本。谷歌已阻断访问并报告FBI，向SEC提交重大网络安全事件文件，但未明确说明模型权重是否被盗，引发外界对代码与权重区别的广泛猜测。",
+      "source": {
+        "name": "机器之心"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hp97clk8f4eqotjryk745lqt6",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083984&idx=1&sn=44e596ba942f1cbaab18b52092018dff&chksm=8556f5d89c6c3fe83e6d5a4bc52c0991ba0bc21fc28abf8663280d1d54175edba9af1c70b3ab&xtrack=1"
+      },
+      "publishedAt": "2026-12-29T23:21:57.000Z",
+      "discoveredAt": "2026-12-29T23:27:52.000Z",
+      "category": "industry",
+      "score": 81,
+      "selected": true,
+      "reason": "谷歌确认两款Gemini 4模型代码在圣诞期间遭窃，但未说明权重是否泄露，这一关键空白决定了事件严重程度。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hp97clk8f4eqotjryk745lqt6"
       }
     },
     {
@@ -970,5 +1062,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-29T19:30:18.622Z"
+  "syncedAt": "2026-12-29T23:30:24.459Z"
 }
