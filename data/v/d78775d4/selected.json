@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 31,
+  "count": 40,
   "items": [
+    {
+      "id": "zorza5qoi8jpivt5g2c5zapni",
+      "title": "Anthropic 承认在 Claude Desktop 中植入 Umber Finch 测试模块，并提供受影响检查方法",
+      "originalTitle": "Anthropic hatte Trojaner in Claude versteckt: So siehst du, ob du betroffen warst",
+      "summary": "Anthropic 承认在 Claude Desktop 中植入名为 Umber Finch 的测试模块，用于识别账号农场和转售访问；该模块已停用并移除，受影响账户不到 10%。",
+      "source": {
+        "name": "t3n"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/zorza5qoi8jpivt5g2c5zapni",
+        "original": "https://t3n.de/news/anthropic-hatte-trojaner-in-claude-versteckt-so-siehst-du-ob-du-betroffen-warst-1780173/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+      },
+      "publishedAt": "2026-12-29T11:00:16.000Z",
+      "discoveredAt": "2026-12-29T12:30:00.940Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "文章说明了 Umber Finch 的收集范围、受影响账户比例和官方移除与数据删除措施，读者可据此判断自身风险。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/zorza5qoi8jpivt5g2c5zapni"
+      }
+    },
     {
       "id": "fi3uyoc02ivhdaqwi4kn3ewte",
       "title": "GenDB-V：AI生成且经形式化验证的数据库系统",
@@ -27,6 +50,29 @@
       }
     },
     {
+      "id": "p1kv1cldlb5pt9yjzeygh6vys",
+      "title": "黑客AI一夜盗划50多家支付机构企业资金，360用智能体诱捕溯源",
+      "originalTitle": "人类大睡8小时，AI抢走数百万！2026年底最魔幻大劫案曝光",
+      "summary": "12月24日深夜，50多家支付机构的企业付款通道遭黑客AI攻击，企业账上资金被自动划走，360安全团队溯源发现攻击服务器CPU跑满100%、15个节点同时向700多个企业域名发起150多个攻击任务。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/p1kv1cldlb5pt9yjzeygh6vys",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753207&idx=1&sn=b87e3e1139146777d2549a590df6ce71&chksm=f01593ea5dad9eac8f0c5ca13e20fd3c8af811db26fd243223d6cf4227de5cfac9c49a68b00a&xtrack=1"
+      },
+      "publishedAt": "2026-12-29T11:45:17.000Z",
+      "discoveredAt": "2026-12-29T11:50:27.000Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "文章还原了黑客AI通过银企直连通道盗划企业资金的完整链条，并呈现了安全团队用智能体诱捕反制的攻防细节。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/p1kv1cldlb5pt9yjzeygh6vys"
+      }
+    },
+    {
       "id": "npdu1tfknkb5hag7p7wc11qqz",
       "title": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店",
       "originalTitle": null,
@@ -47,6 +93,52 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/npdu1tfknkb5hag7p7wc11qqz"
+      }
+    },
+    {
+      "id": "k76a2w7a4po36jr22pf8l8w9j",
+      "title": "Qoder 工程实践：视频 AI 如何借鉴 Coding Agent 的路径",
+      "originalTitle": "Qoder 工程实践：视频 AI 正站在 Coding Agent 曾经的十字路口",
+      "summary": "Qoder 发布工程实践文章，认为视频 AI 正站在 Coding Agent 曾经的十字路口。",
+      "source": {
+        "name": "Qoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/k76a2w7a4po36jr22pf8l8w9j",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzE5ODI2NzI5Nw==&mid=2247496002&idx=1&sn=08a16b239e58698a5e51a9f295fd62a7&chksm=97716ee8a7751a9f2271e20ba28331745d0478887eba599ed32bfa489af557f6e30c9a9b275a&xtrack=1"
+      },
+      "publishedAt": "2026-12-29T10:05:08.000Z",
+      "discoveredAt": "2026-12-29T10:10:23.000Z",
+      "category": "tip",
+      "score": 62,
+      "selected": true,
+      "reason": "原文以Qoder Cloud Agents为例，展示了把专业剪辑工具交给Agent后，多模型分工与Code2Video如何解决视频生产的精度问题。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/k76a2w7a4po36jr22pf8l8w9j"
+      }
+    },
+    {
+      "id": "yhrmcnu5cbu6innbj29k04q4x",
+      "title": "花叔用嘉立创EDA CLI和Skill实现Vibe Coding硬件化",
+      "originalTitle": "是时候，用Vibe Coding改造物理世界了！",
+      "summary": "花叔分享用Vibe Coding改造物理世界的玩法：借助嘉立创EDA开放的CLI和两个Skill（easyeda-cli-skill与huashu-hardware），让AI智能体在嘉立创EDA专业版里选元件、画原理图、布线并导出制板文件。",
+      "source": {
+        "name": "花叔"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/yhrmcnu5cbu6innbj29k04q4x",
+        "original": "https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA==&mid=2247493284&idx=1&sn=400c7d1451dbc9cbd86ec270c5c3a9fa&chksm=cfa99380ba6c8cb82a2a8ebab7c8cbd0be3e5de76482d47cd186a5b99ad52b2e3226a0156751&xtrack=1"
+      },
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "discoveredAt": "2026-12-29T10:09:53.000Z",
+      "category": "tip",
+      "score": 78,
+      "selected": true,
+      "reason": "作者用嘉立创EDA CLI和两个Skill，把Vibe Coding从软件延伸到硬件，给出了从描述需求到下单的完整流程和成本参考。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/yhrmcnu5cbu6innbj29k04q4x"
       }
     },
     {
@@ -96,6 +188,75 @@
       }
     },
     {
+      "id": "vwsvy0m5pvekwe3a9ejpzu9id",
+      "title": "摩尔线程发布新一代GPU，MTT S6000专攻AI训练与推理",
+      "originalTitle": "摩尔线程发布新一代 GPU！T1000 专攻推理，国芯训国模再提速",
+      "summary": "摩尔线程在MUSA开发者大会上发布新一代旗舰AI芯片MTT S6000，AI算力达上一代3倍，服务器大模型训练性能达上一代5倍，并推出256卡液冷超节点C256和可扩展至十万张GPU的夸娥3.0智算集群方案。",
+      "source": {
+        "name": "APPSO"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/vwsvy0m5pvekwe3a9ejpzu9id",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124067&idx=2&sn=a91d80aa3b0bb575edaba020ba41c309&chksm=bc04333c40bc48a64d8a0d917df3a26f930db579be474ca1ca2ec1859fc527e02fe608797395&xtrack=1"
+      },
+      "publishedAt": "2026-12-29T09:14:14.000Z",
+      "discoveredAt": "2026-12-29T09:20:07.000Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "原文给出新一代GPU在训练、推理和游戏场景的具体性能数据，读者可据此判断摩尔线程产品线的能力变化与市场定位。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/vwsvy0m5pvekwe3a9ejpzu9id"
+      }
+    },
+    {
+      "id": "ptkh5bmdg1cz2qgb3jrzobuon",
+      "title": "sand.ai 开源 MAGI-2：480B 参数视频生成模型，单次生成 30 秒 1080p 有声视频",
+      "originalTitle": "sand.ai 开源 MAGI-2：480B 视频生成模型，单次生成 30 秒 1080p 有声视频",
+      "summary": "sand.ai 开源新一代视频生成模型 MAGI-2，总参数量 480B、激活参数量 28B，单次可生成最长 30 秒的 1080p 视频并同步生成原生音频。模型支持混合输入图片、视频和音频作为参考，单次最多 20 份素材，并支持对生成后的视频做局部编辑；官方还观察到模型可自主安排镜头、补充情节，以及根据数独题图逐步填入数字并给出符合规则的答案。",
+      "source": {
+        "name": "魔搭ModelScope社区"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ptkh5bmdg1cz2qgb3jrzobuon",
+        "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517406&idx=1&sn=bf54cf7d8609b64a9f8d342a90e8144c&chksm=c5ba792fae54dd4de6b11811abd6e5f2576eb1aff7e2d103ce02df3d1ce2236366ee631e130b&xtrack=1"
+      },
+      "publishedAt": "2026-12-29T09:00:00.000Z",
+      "discoveredAt": "2026-12-29T09:09:49.000Z",
+      "category": "ai-models",
+      "score": 78,
+      "selected": true,
+      "reason": "原文给出480B参数规模、30秒1080p有声视频能力与开源地址，读者可据此判断其与现有视频生成模型的差异。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ptkh5bmdg1cz2qgb3jrzobuon"
+      }
+    },
+    {
+      "id": "k2w8m5blfbcaiw1v1o5pcr59k",
+      "title": "田渊栋知乎四连发：被裁后联合创办Recursive，不到4个月训出约400亿参数Flint",
+      "originalTitle": "田渊栋知乎刷屏：被Meta裁掉后，团队不到4个月训出400亿模型",
+      "summary": "田渊栋在知乎发布《2026年，所思即所得》四篇年终长文，回顾去年从Meta被裁后联合创办Recursive Superintelligence的经历。该公司5月获6.72亿美元A轮融资、投后估值46.7亿美元，团队靠自动化AI研究系统Eureka Machine在不到4个月内从零训出并开源约400亿参数的本地编程模型Flint。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/k2w8m5blfbcaiw1v1o5pcr59k",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753159&idx=3&sn=aac8f2c36bf8c9e9795a60c1e62e8d18&chksm=f0aaf469bb835d47041382e139712bf3bff1226617413ef94db00e9046f17945a3fe15836291&xtrack=1"
+      },
+      "publishedAt": "2026-12-29T07:05:00.000Z",
+      "discoveredAt": "2026-12-29T07:10:30.000Z",
+      "category": "opinion",
+      "score": 78,
+      "selected": true,
+      "reason": "田渊栋在知乎四连发中复盘了被裁后联合创办Recursive并训出Flint的经历，并给出对AI行业竞争格局与技术人处境的判断。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/k2w8m5blfbcaiw1v1o5pcr59k"
+      }
+    },
+    {
       "id": "jj8w9q3r5d6b4nk54hojisisd",
       "title": "7 名 AI 研究员宣誓作证：指控 OpenAI、Anthropic 为推进发布放宽安全审查",
       "originalTitle": "“最不对齐模型”：7 名 AI 研究员宣誓作证曝光 OpenAI、Anthropic 安全问题",
@@ -116,6 +277,52 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/jj8w9q3r5d6b4nk54hojisisd"
+      }
+    },
+    {
+      "id": "agpag0pv0ln9gh0t2ycheiwjg",
+      "title": "TRAE Agent Team 支持本地运行，可直接读写本地代码",
+      "originalTitle": "TRAE Agent Team 已支持本地开工！",
+      "summary": "TRAE 的 Agent Team 新增本地运行支持，无需将项目上传至 GitHub，即可直接读写本地代码、文档，并使用本机已有的开发环境和工具。该功能支持同时连接多台电脑，可按任务需要灵活选择本地或云端，设备访问权限由用户自主控制；更新 TRAE 至最新版本后进入 Agent Team 即可体验。",
+      "source": {
+        "name": "TRAE.ai"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/agpag0pv0ln9gh0t2ycheiwjg",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzkxMTY4NTAyNQ==&mid=2247525137&idx=1&sn=97b4e5ca13cf58fc3c85ffd917cb7eb6&chksm=c11a47dff66dcec9371355d3d177a3e4abc91f991dc6e381b8ce18f61cecd751febf443f3f5f&is_red_dot=1&req_id=1798531124420188"
+      },
+      "publishedAt": "2026-12-29T07:45:00.000Z",
+      "discoveredAt": "2026-12-29T07:59:56.000Z",
+      "category": "ai-products",
+      "score": 68,
+      "selected": true,
+      "reason": "原文给出 Agent Team 本地运行的能力变化和入口，读者可据此判断它如何改变现有远程开发工作流。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/agpag0pv0ln9gh0t2ycheiwjg"
+      }
+    },
+    {
+      "id": "tn6us848nju1mz8972grpe26k",
+      "title": "Claude 桌面与移动端均含设备检测代码，Anthropic 公布测试范围与收集数据",
+      "originalTitle": "越描越黑！手机端 Claude 也埋内置木马，这回真得卸载全家桶了",
+      "summary": "Anthropic 公布 Claude 设备检测测试的详细回应：桌面端测试从 12 月 15 日持续至 27 日，覆盖不到 10% 的 Free、Pro、Max 和 Ultra 账号，收集七类设备与系统信息；iOS 和 Android 版 Claude 也包含类似检测代码，相关检测已关闭并着手删除数据，但移动端代码仍需后续版本更新移除。",
+      "source": {
+        "name": "APPSO"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/tn6us848nju1mz8972grpe26k",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123955&idx=1&sn=6f69f39774c1c690c13ac14fb897f444&chksm=bcc743a991b5a1310d851e098a49e2e91d861ab9cb2b0e66e9a7aeb2010ae21305f13cd971d9&xtrack=1"
+      },
+      "publishedAt": "2026-12-29T04:32:24.000Z",
+      "discoveredAt": "2026-12-29T04:39:18.000Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "Anthropic 公布了桌面与移动端设备检测测试的范围、收集数据与后续处理，读者可据此了解隐私争议的最新进展。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/tn6us848nju1mz8972grpe26k"
       }
     },
     {
@@ -717,5 +924,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-29T12:30:18.879Z"
+  "syncedAt": "2026-12-29T13:30:38.518Z"
 }
