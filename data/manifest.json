@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "96b13e73",
-  "updatedAt": "2026-12-29T12:45:27.254Z",
+  "version": "1cb59efd",
+  "updatedAt": "2026-12-29T12:45:39.392Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T12:30:31.024Z",
-      "hash": "4cf49637",
-      "file": "data/v/4cf49637/hot.json",
+      "syncedAt": "2026-12-29T12:45:39.392Z",
+      "hash": "7d844caa",
+      "file": "data/v/7d844caa/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -42,6 +42,33 @@
           },
           {
             "rank": 2,
+            "id": "rcbbgmb5l4ncl3112z02nu4oz",
+            "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
+            "title": "Claude桌面版Umber Finch模块争议及移除",
+            "source": {
+              "name": "量子位"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/rcbbgmb5l4ncl3112z02nu4oz",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973868&idx=1&sn=e3d38c9aade4f6e2126bfefdb30fb2dc&chksm=e98097f80c0f9b3bdab1d13e0b73827207c5ae6918ea474feb603a6f957ca9969adb18dcb062&xtrack=1",
+              "story": "http://localhost:3000/story/8687a1fe-7d62-4c40-8b93-5a0a88e5f132"
+            },
+            "sourceCount": 7,
+            "signalCount": 0,
+            "participantCount": 7,
+            "sourceNames": [
+              "The Verge · AI",
+              "t3n",
+              "量子位",
+              "The Decoder",
+              "新智元",
+              "IT之家·人工智能",
+              "蓝点网"
+            ],
+            "latestAt": "2026-12-29T11:11:29.000Z"
+          },
+          {
+            "rank": 3,
             "id": "m8la4a9ivd90m6ib7vgqqz5ev",
             "storyPublicId": "e5f090a8-b4e3-4928-a623-5b1557aeadeb",
             "title": "谷歌更新政策 限制 Gemini 破解加密",
@@ -66,31 +93,6 @@
               "Google DeepMind"
             ],
             "latestAt": "2026-12-29T03:48:13.000Z"
-          },
-          {
-            "rank": 3,
-            "id": "rcbbgmb5l4ncl3112z02nu4oz",
-            "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
-            "title": "Claude桌面版隐藏设备检测模块引争议",
-            "source": {
-              "name": "量子位"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/rcbbgmb5l4ncl3112z02nu4oz",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973868&idx=1&sn=e3d38c9aade4f6e2126bfefdb30fb2dc&chksm=e98097f80c0f9b3bdab1d13e0b73827207c5ae6918ea474feb603a6f957ca9969adb18dcb062&xtrack=1",
-              "story": "http://localhost:3000/story/8687a1fe-7d62-4c40-8b93-5a0a88e5f132"
-            },
-            "sourceCount": 5,
-            "signalCount": 0,
-            "participantCount": 5,
-            "sourceNames": [
-              "量子位",
-              "The Decoder",
-              "新智元",
-              "IT之家·人工智能",
-              "蓝点网"
-            ],
-            "latestAt": "2026-12-29T11:11:29.000Z"
           },
           {
             "rank": 4,
@@ -250,7 +252,7 @@
             "latestAt": "2026-12-28T07:36:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T12:30:31.024Z"
+        "syncedAt": "2026-12-29T12:45:39.392Z"
       }
     },
     "selected": {
@@ -314,15 +316,15 @@
     }
   },
   "retained": [
-    "data/v/4cf49637/hot.json",
+    "data/v/7d844caa/hot.json",
     "data/v/2b4be560/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/d54a2595/freeModels.json",
+    "data/v/4cf49637/hot.json",
     "data/v/295fb63a/selected.json",
     "data/v/f41f6b03/hot.json",
     "data/v/cd46893b/selected.json",
     "data/v/76d14d5d/freeModels.json",
-    "data/v/9d3d1913/hot.json",
     "data/v/d3b164b9/freeModels.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/a3b07aad/catalog.json"
