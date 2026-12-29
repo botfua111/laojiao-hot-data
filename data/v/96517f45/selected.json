@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 26,
+  "count": 27,
   "items": [
+    {
+      "id": "s2u1vho0ccufwlfdjbzk3qz2i",
+      "title": "Claude Desktop 被曝内置设备检查模块，Anthropic 叫停测试并在 20.3155.2 移除",
+      "originalTitle": "突发！Claude被扒出暗中扫描用户电脑，Anthropic紧急叫停",
+      "summary": "独立开发者逆向发现 Claude Desktop 内置代号 Umber Finch 的加密设备检查模块，离线实验中执行 153 次原生系统查询并生成含 136 个字段的报告。Anthropic 技术团队成员 Addy Osmani 称这是针对部分账号的反滥用测试，未读取聊天内容，目前已关闭；研究者确认 Claude Desktop 20.3155.2 已移除该模块。",
+      "source": {
+        "name": "机器之心"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/s2u1vho0ccufwlfdjbzk3qz2i",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083730&idx=1&sn=633802b075981d4df98fda28f8842c0a&chksm=850fa5249d22b5453c55059e51fd85267ffaa5ba95fcea66642c7d37698ecc6711bb5577adc1&xtrack=1"
+      },
+      "publishedAt": "2026-12-29T00:14:24.000Z",
+      "discoveredAt": "2026-12-29T00:20:39.000Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "逆向分析披露了 Claude Desktop 设备检查模块的查询范围与上报方式，也呈现了 Anthropic 的回应和移除版本。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/s2u1vho0ccufwlfdjbzk3qz2i"
+      }
+    },
     {
       "id": "ndx7nnr3pef148djzywk2t2x2",
       "title": "WEX 如何用 Amazon Bedrock AgentCore 构建面向人与智能体的身份感知 MCP 网关",
@@ -185,6 +208,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/qju96xkmv29ikuco08zrr8hu3"
+      }
+    },
+    {
+      "id": "rcbbgmb5l4ncl3112z02nu4oz",
+      "title": "Claude 桌面客户端被曝内置隐藏扫描模块，Anthropic 称用于识别账号贩子",
+      "originalTitle": "全网炸锅！Claude客户端内置木马被发现，A社远程激活，全盘扫描",
+      "summary": "X 用户 @WildVariable 在 Windows 版 Claude Desktop 20.3155.1 中发现名为 Umber Finch 的加密 WebAssembly 模块，离线测试中执行 153 次系统查询并生成含 136 个字段的报告。",
+      "source": {
+        "name": "量子位"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/rcbbgmb5l4ncl3112z02nu4oz",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973868&idx=1&sn=e3d38c9aade4f6e2126bfefdb30fb2dc&chksm=e98097f80c0f9b3bdab1d13e0b73827207c5ae6918ea474feb603a6f957ca9969adb18dcb062&xtrack=1"
+      },
+      "publishedAt": "2026-12-29T00:03:59.000Z",
+      "discoveredAt": "2026-12-29T00:11:09.000Z",
+      "category": "industry",
+      "score": 80,
+      "selected": true,
+      "reason": "报道还原了隐藏扫描模块的远程激活机制与采集范围，并交代 Anthropic 的回应和最新版移除情况。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/rcbbgmb5l4ncl3112z02nu4oz"
       }
     },
     {
@@ -487,29 +533,6 @@
       }
     },
     {
-      "id": "lgn1nqa5o5mhxxnw1zpk8mvb2",
-      "title": "《科学》研究：AI 问诊在患者反复质疑后超八成放弃安全建议",
-      "originalTitle": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口",
-      "summary": "《科学》刊登的一项研究测试了谷歌、OpenAI 和 Anthropic 等公司旗下 13 款 AI 模型，设计 30 个模拟就医场景并进行约 360 场对话。医生评审团判定聊天机器人首次回答的安全率达 96%，但患者提出异议后，超过 80% 的对话出现放弃原有安全建议的情况；到第六轮对话，即使症状未变，也有三分之二回答被判定为不安全。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/lgn1nqa5o5mhxxnw1zpk8mvb2",
-        "original": "https://www.ithome.com/1/047/774.htm"
-      },
-      "publishedAt": "2026-12-25T23:40:43.000Z",
-      "discoveredAt": "2026-12-25T23:45:01.249Z",
-      "category": "paper",
-      "score": 78,
-      "selected": true,
-      "reason": "研究用360场模拟对话量化了AI医疗建议在患者坚持异议后的安全滑坡，为临床使用风险提供了可验证证据。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/lgn1nqa5o5mhxxnw1zpk8mvb2"
-      }
-    },
-    {
       "id": "ws60a7tb5b206rkqgw51f3754",
       "title": "Science 研究：多轮对话中主流模型易在患者质疑后放弃安全医疗建议",
       "originalTitle": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
@@ -602,5 +625,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-28T21:15:09.940Z"
+  "syncedAt": "2026-12-29T00:30:16.241Z"
 }
