@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "fdf5a15a",
-  "updatedAt": "2026-12-29T22:45:17.258Z",
+  "version": "c1b279b2",
+  "updatedAt": "2026-12-29T22:45:35.460Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T21:45:27.637Z",
-      "hash": "a872987c",
-      "file": "data/v/a872987c/hot.json",
+      "syncedAt": "2026-12-29T22:45:35.460Z",
+      "hash": "835866c1",
+      "file": "data/v/835866c1/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -16,6 +16,32 @@
         "items": [
           {
             "rank": 1,
+            "id": "oc1383sv9ag3e6du9kvqyd5ws",
+            "storyPublicId": "4755eaa4-88a7-417a-b80c-be75f9309997",
+            "title": "谷歌通报 Gemini 4 测试环境遭入侵并窃取部分代码",
+            "source": {
+              "name": "新智元"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/oc1383sv9ag3e6du9kvqyd5ws",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753257&idx=1&sn=c802f74f8b1955e551c6b77affbb16a6&chksm=f013b68fd2b6b39354da16a5c046353f3ed5c42b8ffb4fec89ae4088acaa6660e2959d5399da&xtrack=1",
+              "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
+            },
+            "sourceCount": 6,
+            "signalCount": 0,
+            "participantCount": 6,
+            "sourceNames": [
+              "新智元",
+              "Hacker News AI",
+              "CNET",
+              "The Decoder",
+              "CNBC Technology",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-29T22:33:17.000Z"
+          },
+          {
+            "rank": 2,
             "id": "ct88da4u8i9ne4nwvmw15hqzl",
             "storyPublicId": "a4aa83df-7918-42d5-bd1d-a43a120dc973",
             "title": "OpenAI 为 Codex Cloud 增加 iPhone/iPad 应用实时预览",
@@ -41,31 +67,6 @@
               "9to5Mac"
             ],
             "latestAt": "2026-12-29T09:35:14.000Z"
-          },
-          {
-            "rank": 2,
-            "id": "ldgczvd3fz80wmy0fh2xlnk8x",
-            "storyPublicId": "4755eaa4-88a7-417a-b80c-be75f9309997",
-            "title": "谷歌通报 Gemini 4 测试环境遭入侵并窃取部分代码",
-            "source": {
-              "name": "Hacker News AI"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/ldgczvd3fz80wmy0fh2xlnk8x",
-              "original": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
-              "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
-            },
-            "sourceCount": 5,
-            "signalCount": 0,
-            "participantCount": 5,
-            "sourceNames": [
-              "Hacker News AI",
-              "CNET",
-              "The Decoder",
-              "CNBC Technology",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-29T21:27:32.000Z"
           },
           {
             "rank": 3,
@@ -166,31 +167,6 @@
           },
           {
             "rank": 7,
-            "id": "m8la4a9ivd90m6ib7vgqqz5ev",
-            "storyPublicId": "e5f090a8-b4e3-4928-a623-5b1557aeadeb",
-            "title": "谷歌更新政策 限制 Gemini 破解加密",
-            "source": {
-              "name": "Google DeepMind"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/m8la4a9ivd90m6ib7vgqqz5ev",
-              "original": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-              "story": "http://localhost:3000/story/e5f090a8-b4e3-4928-a623-5b1557aeadeb"
-            },
-            "sourceCount": 5,
-            "signalCount": 0,
-            "participantCount": 5,
-            "sourceNames": [
-              "MarkTechPost",
-              "蓝点网",
-              "IT之家·人工智能",
-              "新智元",
-              "机器之心"
-            ],
-            "latestAt": "2026-12-29T03:48:13.000Z"
-          },
-          {
-            "rank": 8,
             "id": "fxi9sybrc3wphjgyybfqss0rc",
             "storyPublicId": "188a2df4-cabc-4714-a8f3-9d27bf24e605",
             "title": "三呆科技开源 MAGI-2 视频生成模型",
@@ -213,7 +189,7 @@
             "latestAt": "2026-12-29T09:00:00.000Z"
           },
           {
-            "rank": 9,
+            "rank": 8,
             "id": "zsgekhl2a91nv67fkr2qj1hpa",
             "storyPublicId": "1a9bceee-4681-4452-9428-d7891b7e25c4",
             "title": "Mistral AI 遭网络攻击，Vibe 沙盒数据可能泄露",
@@ -236,7 +212,7 @@
             "latestAt": "2026-12-29T10:57:22.000Z"
           },
           {
-            "rank": 10,
+            "rank": 9,
             "id": "fpg1mdhp49v1kz31dmqgv9lvk",
             "storyPublicId": "9cd58d11-836f-4315-be62-eec792664ebf",
             "title": "五大AI公司CEO将于2月9日赴美国会作证",
@@ -256,9 +232,31 @@
               "CNBC Technology"
             ],
             "latestAt": "2026-12-29T19:56:54.000Z"
+          },
+          {
+            "rank": 10,
+            "id": "mpovpibgm5e2h8v6hqsnmorw6",
+            "storyPublicId": "c8e8a83c-72fb-4e89-b587-0243db8c7b21",
+            "title": "索尼更新PlayStation隐私政策：玩家数据可用于AI训练",
+            "source": {
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/mpovpibgm5e2h8v6hqsnmorw6",
+              "original": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+              "story": "http://localhost:3000/story/c8e8a83c-72fb-4e89-b587-0243db8c7b21"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "The Verge · AI",
+              "Hacker News AI"
+            ],
+            "latestAt": "2026-12-29T13:57:14.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T21:45:27.637Z"
+        "syncedAt": "2026-12-29T22:45:35.460Z"
       }
     },
     "selected": {
@@ -331,14 +329,14 @@
     }
   },
   "retained": [
-    "data/v/a872987c/hot.json",
+    "data/v/835866c1/hot.json",
     "data/v/7f5e20a8/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/74d81629/freeModels.json",
+    "data/v/a872987c/hot.json",
     "data/v/675d6577/freeModels.json",
     "data/v/0e26b33f/freeModels.json",
     "data/v/cf2e2a6c/hot.json",
-    "data/v/ac9abbe7/hot.json",
     "data/v/9ea3e18e/selected.json",
     "data/v/03d778ca/selected.json",
     "data/v/0ffc9426/catalog.json",
