@@ -19,8 +19,8 @@
     "good": 2,
     "normal": 4,
     "poor": 1,
-    "other": 119,
-    "none": 25
+    "other": 121,
+    "none": 23
   },
   "groups": [
     {
@@ -37,13 +37,11 @@
     }
   ],
   "today": {
-    "date": "2026-12-29",
-    "comparedDate": "2026-12-28",
+    "date": "2026-12-30",
+    "comparedDate": "2026-12-29",
     "hasYesterday": true,
-    "count": 1,
-    "newIds": [
-      "ch:getheli-ru"
-    ]
+    "count": 0,
+    "newIds": []
   },
   "items": [
     {
@@ -26775,11 +26773,179 @@
           "createdAt": "2026-10-16T03:03:47.033Z",
           "updatedAt": "2026-10-16T03:03:47.033Z",
           "modelsCount": 5,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 77,
+          "scoreBreakdown": {
+            "quotaValue": 70,
+            "availability": 80,
+            "modelCapability": 80,
+            "entryBarrier": 85,
+            "stability": 75
+          },
+          "periodTag": "monthly",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://superapp.chat/",
+              "https://superapp.chat/pricing/"
+            ],
+            "facts": {
+              "name": "SuperApp",
+              "itemId": "ch:superapp-chat",
+              "homepage": "https://superapp.chat/",
+              "baseUrl": "",
+              "registerUrl": "https://superapp.chat/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "每月 5,000 credits + 5GB 存储，$0/月，免绑卡；按官方 1,500 credits/$ 折合约 $3.33/月",
+              "howTo": "注册（Google/Apple/邮箱）后使用，自动模型路由；免费档仅 Auto 路由，手动选模型需付费档",
+              "limits": [
+                "纯 C 端 AI 协作 App，无开发者 API / 无公开 Base URL",
+                "免费档仅自动路由，不能手动指定模型",
+                "额度按任务消耗，deep research/视频/大文件分析消耗更快"
+              ],
+              "models": [
+                "Claude",
+                "GPT",
+                "Gemini",
+                "Grok",
+                "Muse"
+              ],
+              "modelDetails": [
+                {
+                  "id": "Claude",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "GPT",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Gemini",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Grok",
+                  "vendor": "xAI",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Muse",
+                  "vendor": "Meta",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T22:45:05.985Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:45:05.985Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 77,
+      "scoreBreakdown": {
+        "quotaValue": 70,
+        "availability": 80,
+        "modelCapability": 80,
+        "entryBarrier": 85,
+        "stability": 75
+      },
+      "periodTag": "monthly",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://superapp.chat/",
+          "https://superapp.chat/pricing/"
+        ],
+        "facts": {
+          "name": "SuperApp",
+          "itemId": "ch:superapp-chat",
+          "homepage": "https://superapp.chat/",
+          "baseUrl": "",
+          "registerUrl": "https://superapp.chat/",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "每月 5,000 credits + 5GB 存储，$0/月，免绑卡；按官方 1,500 credits/$ 折合约 $3.33/月",
+          "howTo": "注册（Google/Apple/邮箱）后使用，自动模型路由；免费档仅 Auto 路由，手动选模型需付费档",
+          "limits": [
+            "纯 C 端 AI 协作 App，无开发者 API / 无公开 Base URL",
+            "免费档仅自动路由，不能手动指定模型",
+            "额度按任务消耗，deep research/视频/大文件分析消耗更快"
+          ],
+          "models": [
+            "Claude",
+            "GPT",
+            "Gemini",
+            "Grok",
+            "Muse"
+          ],
+          "modelDetails": [
+            {
+              "id": "Claude",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "GPT",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Gemini",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Grok",
+              "vendor": "xAI",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Muse",
+              "vendor": "Meta",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T22:45:05.985Z"
+      },
+      "lastCheckedAt": "2026-12-29T22:45:05.985Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
     },
     {
       "id": "ch:workbuddy-ai",
@@ -35127,11 +35293,113 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "other",
+          "score": 70,
+          "scoreBreakdown": {
+            "quotaValue": 60,
+            "availability": 80,
+            "modelCapability": 55,
+            "entryBarrier": 100,
+            "stability": 60
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://somark.cn/oxr",
+              "https://docs.somark.cn/open-source-tools/oxr"
+            ],
+            "facts": {
+              "name": "SoMark OXR",
+              "itemId": "ch:somark-cn",
+              "homepage": "https://somark.cn/oxr",
+              "baseUrl": "https://free-oxr.somark.cn/api/v1",
+              "registerUrl": "https://somark.cn/oxr",
+              "needsAccount": false,
+              "anonymous": true,
+              "apiCompatible": true,
+              "callable": true,
+              "quota": "免费 API，免注册、免 API Key，持续免费开放至服务器承载上限；单次上限 10MB/20 页，可能排队",
+              "howTo": "无需注册，直接调用 free-oxr.somark.cn/api/v1，api_key 可省略或填 dummy",
+              "limits": [
+                "服务可能排队，不保证稳定性，不建议生产环境使用",
+                "单次 10MB/20 页"
+              ],
+              "models": [
+                "OXR"
+              ],
+              "modelDetails": [
+                {
+                  "id": "OXR",
+                  "vendor": "SoMark",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T22:45:05.985Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:45:05.985Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 70,
+      "scoreBreakdown": {
+        "quotaValue": 60,
+        "availability": 80,
+        "modelCapability": 55,
+        "entryBarrier": 100,
+        "stability": 60
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://somark.cn/oxr",
+          "https://docs.somark.cn/open-source-tools/oxr"
+        ],
+        "facts": {
+          "name": "SoMark OXR",
+          "itemId": "ch:somark-cn",
+          "homepage": "https://somark.cn/oxr",
+          "baseUrl": "https://free-oxr.somark.cn/api/v1",
+          "registerUrl": "https://somark.cn/oxr",
+          "needsAccount": false,
+          "anonymous": true,
+          "apiCompatible": true,
+          "callable": true,
+          "quota": "免费 API，免注册、免 API Key，持续免费开放至服务器承载上限；单次上限 10MB/20 页，可能排队",
+          "howTo": "无需注册，直接调用 free-oxr.somark.cn/api/v1，api_key 可省略或填 dummy",
+          "limits": [
+            "服务可能排队，不保证稳定性，不建议生产环境使用",
+            "单次 10MB/20 页"
+          ],
+          "models": [
+            "OXR"
+          ],
+          "modelDetails": [
+            {
+              "id": "OXR",
+              "vendor": "SoMark",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T22:45:05.985Z"
+      },
+      "lastCheckedAt": "2026-12-29T22:45:05.985Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
     },
     {
       "id": "ch:ucloud-cn",
@@ -35577,6 +35845,6 @@
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-29T22:06:57.494Z",
-  "syncedAt": "2026-12-29T22:07:08.204Z"
+  "verdictsUpdatedAt": "2026-12-29T22:51:03.698Z",
+  "syncedAt": "2026-12-29T22:51:20.291Z"
 }
