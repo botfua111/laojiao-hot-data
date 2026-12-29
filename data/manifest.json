@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "6d2098c3",
-  "updatedAt": "2026-12-29T07:45:17.059Z",
+  "version": "2b3c4152",
+  "updatedAt": "2026-12-29T08:15:18.382Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T07:45:17.059Z",
-      "hash": "a994da12",
-      "file": "data/v/a994da12/hot.json",
+      "syncedAt": "2026-12-29T08:15:18.382Z",
+      "hash": "4a24e2cf",
+      "file": "data/v/4a24e2cf/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -182,6 +182,28 @@
           },
           {
             "rank": 8,
+            "id": "ogfz059bmpcc53i3334rdau1l",
+            "storyPublicId": "78d92517-b2bd-4ec5-9092-b00b37e818dc",
+            "title": "黑客借AI工具攻破50余家支付机构银企直连账户",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ogfz059bmpcc53i3334rdau1l",
+              "original": "https://www.ithome.com/1/048/031.htm",
+              "story": "http://localhost:3000/story/78d92517-b2bd-4ec5-9092-b00b37e818dc"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "Hacker News AI"
+            ],
+            "latestAt": "2026-12-29T07:57:39.000Z"
+          },
+          {
+            "rank": 9,
             "id": "n9f0qwd6uy6ivp5pu3b8cnyt6",
             "storyPublicId": "6bbd358e-fd8d-4ab8-84a3-b1f03fb411bf",
             "title": "GPT-6.2 Astra 纽约客漫画配文盲测 74% 败给人类",
@@ -203,7 +225,7 @@
             "latestAt": "2026-12-29T06:40:25.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "oy6zkjgtax8776wj97achfhpx",
             "storyPublicId": "4c249c90-67c5-47a2-9e4b-8f2d370e3912",
             "title": "筷子科技发布 ViCoBench 商业视频模型评测基准",
@@ -224,32 +246,9 @@
               "爱范儿"
             ],
             "latestAt": "2026-12-28T02:32:19.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "wnrcytghsp2uagpjq01ye5wik",
-            "storyPublicId": "bb5d6efc-7d9f-4dd8-9ce9-28a85ed1abdd",
-            "title": "OpenAI 两次发布 BSD 猜想预印本，仍待验证",
-            "source": {
-              "name": "机器之心"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/wnrcytghsp2uagpjq01ye5wik",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=2&sn=5ec79274e05212e4d42b572a1318f83d&chksm=8570d26f943690472c32cbba1917ead37fa6e9209bf58a650f027d23750037260f13b3c400a7&xtrack=1",
-              "story": "http://localhost:3000/story/bb5d6efc-7d9f-4dd8-9ce9-28a85ed1abdd"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "APPSO",
-              "新智元",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-28T09:00:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T07:45:17.059Z"
+        "syncedAt": "2026-12-29T08:15:18.382Z"
       }
     },
     "selected": {
@@ -307,12 +306,12 @@
     }
   },
   "retained": [
-    "data/v/a994da12/hot.json",
+    "data/v/4a24e2cf/hot.json",
     "data/v/6757c1ea/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/d3b164b9/freeModels.json",
+    "data/v/a994da12/hot.json",
     "data/v/52e26819/hot.json",
-    "data/v/26810b63/hot.json",
     "data/v/e671f898/selected.json",
     "data/v/fe12e9d3/freeModels.json",
     "data/v/7de8e43a/selected.json",
