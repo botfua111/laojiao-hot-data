@@ -1,40 +1,187 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T11:13:30.504Z",
+  "updatedAt": "2026-12-29T06:59:21.230Z",
   "stats": {
     "channels": 159,
     "offers": 188,
-    "api": 96,
-    "product": 63,
+    "api": 97,
+    "product": 62,
     "rawOffers": 188,
     "bySource": {
-      "channel": 133,
-      "perk": 55
+      "channel": 134,
+      "perk": 54
     },
-    "merged": 20
+    "merged": 20,
+    "integrated": 0,
+    "offline": 1,
+    "featured": 0,
+    "good": 13,
+    "normal": 0,
+    "none": 146
   },
   "groups": [
     {
       "key": "api",
       "name": "可当 API 调用",
       "desc": "有 Base URL 或开放接口，能直接接进自己的程序",
-      "count": 96
+      "count": 97
     },
     {
       "key": "product",
       "name": "仅产品内使用",
       "desc": "只能在对应 App、客户端或网页里用，不能导出 API Key",
-      "count": 63
+      "count": 62
     }
   ],
   "today": {
     "date": "2026-12-29",
     "comparedDate": "2026-12-28",
     "hasYesterday": true,
-    "count": 0,
-    "newIds": []
+    "count": 1,
+    "newIds": [
+      "ch:getheli-ru"
+    ]
   },
   "items": [
+    {
+      "id": "ch:getheli-ru",
+      "source": "channel",
+      "sources": [
+        "channel"
+      ],
+      "group": "api",
+      "name": "Heli",
+      "title": "Heli",
+      "summary": "中转站，有跑路/稳定性风险。含高级模型 GLM-5.3 免费调用（官网免费模型页核实）。建议标签：API、免信用卡、OpenAI兼容",
+      "quota": "13 款 :free 模型 0 元调用（12 款聊天 + 1 款向量），每账号每天 100 次、每分钟 10 次，账户余额为 0 也可调用。",
+      "models": [
+        "GLM-5.3",
+        "Nemotron 3 Ultra 550B",
+        "Nemotron 3.5 Lightning",
+        "Nemotron 3.5 Super VL",
+        "Nemotron 3 Nano Omni",
+        "Gemma 4 31B",
+        "Gemma 4 26B",
+        "INTELLECT-4",
+        "Particle-1",
+        "Flint 1.1",
+        "LFM3-1.7B",
+        "ScaleDown Toolcall"
+      ],
+      "modelsCount": 12,
+      "tags": [],
+      "icon": "https://getheli.ru/apple-icon?e47994c1ca7727bf",
+      "url": "https://getheli.ru/",
+      "hot": false,
+      "createdAt": "2026-12-29T06:59:21.230Z",
+      "updatedAt": "2026-12-29T06:59:21.230Z",
+      "offersCount": 1,
+      "baseUrl": "https://getheli.ru/v1",
+      "apiKeyUrl": "",
+      "docsUrl": "https://getheli.ru/free",
+      "envVar": "",
+      "exampleModel": "",
+      "maxContext": "",
+      "rateLimit": "",
+      "modalities": [],
+      "requirement": "",
+      "openaiCompatible": false,
+      "noCard": false,
+      "noSignup": false,
+      "limits": [
+        "邮箱注册，需确认邮箱后建 Key。",
+        "免绑卡，余额为 0 可用免费模型。",
+        "官方主打俄罗斯境内免 VPN 使用，境外可用性官方未明示。",
+        "高峰可能返回 429；个别模型请求可能被存储，勿发敏感内容。"
+      ],
+      "note": "中转站，有跑路/稳定性风险。含高级模型 GLM-5.3 免费调用（官网免费模型页核实）。建议标签：API、免信用卡、OpenAI兼容",
+      "expiresAt": "",
+      "evidenceUrl": "https://getheli.ru/free",
+      "about": [],
+      "period": "",
+      "periodName": "",
+      "amountText": "",
+      "amountNote": "",
+      "valueCny": null,
+      "howTo": "",
+      "scope": "",
+      "validity": "",
+      "deadline": "",
+      "verifiedAt": "",
+      "verifiedSource": "",
+      "claimUrl": "",
+      "provider": "",
+      "offers": [
+        {
+          "sourceId": "aitasker-channels",
+          "baseUrl": "https://getheli.ru/v1",
+          "apiKeyUrl": "",
+          "docsUrl": "https://getheli.ru/free",
+          "envVar": "",
+          "exampleModel": "",
+          "maxContext": "",
+          "rateLimit": "",
+          "modalities": [],
+          "requirement": "",
+          "openaiCompatible": false,
+          "noCard": false,
+          "noSignup": false,
+          "limits": [
+            "邮箱注册，需确认邮箱后建 Key。",
+            "免绑卡，余额为 0 可用免费模型。",
+            "官方主打俄罗斯境内免 VPN 使用，境外可用性官方未明示。",
+            "高峰可能返回 429；个别模型请求可能被存储，勿发敏感内容。"
+          ],
+          "note": "中转站，有跑路/稳定性风险。含高级模型 GLM-5.3 免费调用（官网免费模型页核实）。建议标签：API、免信用卡、OpenAI兼容",
+          "expiresAt": "",
+          "evidenceUrl": "https://getheli.ru/free",
+          "about": [],
+          "period": "",
+          "periodName": "",
+          "amountText": "",
+          "amountNote": "",
+          "valueCny": null,
+          "howTo": "",
+          "scope": "",
+          "validity": "",
+          "deadline": "",
+          "verifiedAt": "",
+          "verifiedSource": "",
+          "claimUrl": "",
+          "provider": "",
+          "key": "ch:heli-7e112e",
+          "source": "channel",
+          "group": "api",
+          "name": "Heli",
+          "title": "Heli",
+          "summary": "中转站，有跑路/稳定性风险。含高级模型 GLM-5.3 免费调用（官网免费模型页核实）。建议标签：API、免信用卡、OpenAI兼容",
+          "quota": "13 款 :free 模型 0 元调用（12 款聊天 + 1 款向量），每账号每天 100 次、每分钟 10 次，账户余额为 0 也可调用。",
+          "models": [
+            "GLM-5.3",
+            "Nemotron 3 Ultra 550B",
+            "Nemotron 3.5 Lightning",
+            "Nemotron 3.5 Super VL",
+            "Nemotron 3 Nano Omni",
+            "Gemma 4 31B",
+            "Gemma 4 26B",
+            "INTELLECT-4",
+            "Particle-1",
+            "Flint 1.1",
+            "LFM3-1.7B",
+            "ScaleDown Toolcall"
+          ],
+          "icon": "https://getheli.ru/apple-icon?e47994c1ca7727bf",
+          "url": "https://getheli.ru/",
+          "hot": false,
+          "createdAt": "2026-12-29T06:59:21.230Z",
+          "updatedAt": "2026-12-29T06:59:21.230Z",
+          "modelsCount": 12,
+          "tags": []
+        }
+      ],
+      "display": "active",
+      "routerStatus": "none"
+    },
     {
       "id": "ch:hub-sybil-com",
       "source": "channel",
@@ -152,7 +299,9 @@
           "modelsCount": 4,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:inferaft-com",
@@ -261,7 +410,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:quotum-org",
@@ -370,7 +521,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:hollow-kz-ci",
@@ -489,7 +642,9 @@
           "modelsCount": 4,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:freeai-com",
@@ -606,7 +761,9 @@
           "modelsCount": 3,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:silvrai-net",
@@ -723,7 +880,9 @@
           "modelsCount": 4,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:munito-ai",
@@ -842,7 +1001,9 @@
           "modelsCount": 4,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:antdigital-com",
@@ -967,7 +1128,9 @@
           "modelsCount": 6,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:pirouter-ai",
@@ -1082,7 +1245,9 @@
           "modelsCount": 2,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:grexlabs-in",
@@ -1209,7 +1374,9 @@
           "modelsCount": 8,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:malibu-tech",
@@ -1330,7 +1497,9 @@
           "modelsCount": 2,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:megaseek-dev",
@@ -1449,7 +1618,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:eurouter-ai",
@@ -1572,7 +1743,9 @@
           "modelsCount": 6,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:openminds-one",
@@ -1695,7 +1868,9 @@
           "modelsCount": 3,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:fortytwo-network",
@@ -1812,7 +1987,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:models-mixlayer-ai",
@@ -1929,7 +2106,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:kado-so",
@@ -2050,7 +2229,9 @@
           "modelsCount": 2,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:vikasit-ai",
@@ -2167,7 +2348,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:logits-com",
@@ -2288,7 +2471,9 @@
           "modelsCount": 4,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:subq-ai",
@@ -2405,7 +2590,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:inferway-ai",
@@ -2536,7 +2723,9 @@
           "modelsCount": 9,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:teleai-com-cn",
@@ -2686,7 +2875,7 @@
           "scope": "TeleChat3-438B-A24B",
           "validity": "领取后3个月",
           "deadline": "",
-          "verifiedAt": "2026-12-27 18:41（北京时间）",
+          "verifiedAt": "2026-12-28 18:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.teleai.com.cn/doc/Db1uOUi4PRXb2ZXtHaNv/cbJTcY905Q1b3lIA8FZV",
           "provider": "中国电信 星辰",
@@ -2708,7 +2897,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:dots-ai",
@@ -2852,7 +3043,7 @@
           "scope": "Dots 开放平台的 dots3-note-prev（dots3-note Preview）",
           "validity": "",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://dots.ai/platform/docs",
           "provider": "小红书 Dots",
@@ -2872,7 +3063,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:fikraapi-co-ke",
@@ -2987,7 +3180,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:zrouter-dev",
@@ -3104,7 +3299,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:cheapllm-shop",
@@ -3219,7 +3416,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:beatapi-io",
@@ -3336,7 +3535,9 @@
           "modelsCount": 3,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:blockrun-ai",
@@ -3465,7 +3666,9 @@
           "modelsCount": 9,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:ccode-si",
@@ -3590,7 +3793,9 @@
           "modelsCount": 6,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:alifenqi-com",
@@ -3731,7 +3936,9 @@
           "modelsCount": 13,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:packet-ai",
@@ -3844,7 +4051,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:cent-ai-dev",
@@ -3953,7 +4162,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:braintrust-dev",
@@ -4076,7 +4287,9 @@
           "modelsCount": 4,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:anyapi-ai",
@@ -4223,7 +4436,9 @@
           "modelsCount": 15,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:apisfreellm-com",
@@ -4342,7 +4557,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:inferbase-ai",
@@ -4465,7 +4682,9 @@
           "modelsCount": 4,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:oneaiapikey-com",
@@ -4614,7 +4833,9 @@
           "modelsCount": 17,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:100milionseek-top",
@@ -4733,9 +4954,67 @@
           "createdAt": "2026-11-15T15:00:53.049Z",
           "updatedAt": "2026-11-15T15:00:53.049Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "good",
+          "score": 74,
+          "scoreBreakdown": {
+            "quotaValue": 85,
+            "availability": 80,
+            "modelCapability": 55,
+            "entryBarrier": 75,
+            "stability": 60
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://100milionseek.top/",
+              "https://100milionseek.top/v1/models（HTTP 401，可达）"
+            ],
+            "facts": {
+              "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
+              "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+              "models": [
+                "deepseek-v4.1-flash-free"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T12:13:25.977Z"
+          },
+          "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+          "scoreCapped": false
         }
-      ]
+      ],
+      "display": "active",
+      "grade": "good",
+      "score": 74,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 80,
+        "modelCapability": 55,
+        "entryBarrier": 75,
+        "stability": 60
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://100milionseek.top/",
+          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+        ],
+        "facts": {
+          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
+          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "models": [
+            "deepseek-v4.1-flash-free"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:25.977Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "scoreCapped": false
     },
     {
       "id": "ch:qnaigc-com",
@@ -4852,7 +5131,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:telnyx-com",
@@ -4987,7 +5268,9 @@
           "modelsCount": 11,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:maas-api-unisound-com",
@@ -5096,7 +5379,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:iteracompute-com",
@@ -5217,7 +5502,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:ifm-ai",
@@ -5334,7 +5621,9 @@
           "modelsCount": 2,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:llmtr-com",
@@ -5451,7 +5740,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:aiplatform-googleapis-com",
@@ -5582,9 +5873,73 @@
           "createdAt": "2026-11-12T02:34:25.088Z",
           "updatedAt": "2026-11-12T02:34:25.088Z",
           "modelsCount": 8,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "good",
+          "score": 77,
+          "scoreBreakdown": {
+            "quotaValue": 65,
+            "availability": 75,
+            "modelCapability": 90,
+            "entryBarrier": 85,
+            "stability": 75
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview（本机直连超时，经搜索确认文档在线）",
+              "https://docs.cloud.google.com/gemini/platform/models/start/express-mode.md.txt（免费层 90 天、无需结算信息）"
+            ],
+            "facts": {
+              "quota": "Express Mode 免费层：自注册起 90 天、配额内免费；Gemini 2.5 系列每分钟约 10 次请求，Gemini 3.x 动态限速；到期后免费层移除",
+              "register": "需 Google 账号（@gmail.com），仅限 Google Cloud 新用户；免绑卡、无需结算信息",
+              "models": [
+                "gemini-3.1-pro-preview",
+                "gemini-3-flash-preview",
+                "gemini-2.5-pro",
+                "gemini-2.5-flash"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T12:13:25.977Z"
+          },
+          "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+          "scoreCapped": false
         }
-      ]
+      ],
+      "display": "active",
+      "grade": "good",
+      "score": 77,
+      "scoreBreakdown": {
+        "quotaValue": 65,
+        "availability": 75,
+        "modelCapability": 90,
+        "entryBarrier": 85,
+        "stability": 75
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview（本机直连超时，经搜索确认文档在线）",
+          "https://docs.cloud.google.com/gemini/platform/models/start/express-mode.md.txt（免费层 90 天、无需结算信息）"
+        ],
+        "facts": {
+          "quota": "Express Mode 免费层：自注册起 90 天、配额内免费；Gemini 2.5 系列每分钟约 10 次请求，Gemini 3.x 动态限速；到期后免费层移除",
+          "register": "需 Google 账号（@gmail.com），仅限 Google Cloud 新用户；免绑卡、无需结算信息",
+          "models": [
+            "gemini-3.1-pro-preview",
+            "gemini-3-flash-preview",
+            "gemini-2.5-pro",
+            "gemini-2.5-flash"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:25.977Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "scoreCapped": false
     },
     {
       "id": "ch:mosi-cn",
@@ -5703,7 +6058,9 @@
           "modelsCount": 2,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:respan-ai",
@@ -5838,7 +6195,9 @@
           "modelsCount": 10,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:exaone-ai",
@@ -5955,7 +6314,9 @@
           "modelsCount": 2,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:cantrustai-xyz",
@@ -6084,7 +6445,9 @@
           "modelsCount": 8,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:indicstack-ai",
@@ -6211,7 +6574,9 @@
           "modelsCount": 6,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:qianfan-baidubce-com",
@@ -6362,7 +6727,9 @@
           "modelsCount": 17,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:tokenjuice-ai",
@@ -6483,7 +6850,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:ark-cn-beijing-volces-com",
@@ -6598,7 +6967,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:xfyun-cn",
@@ -6717,7 +7088,9 @@
           "modelsCount": 2,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:freeaiapikey-com",
@@ -6850,7 +7223,9 @@
           "modelsCount": 10,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:apinex-bond",
@@ -6983,7 +7358,9 @@
           "modelsCount": 10,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:optracloud-com",
@@ -7092,7 +7469,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:tokenharbor-ai",
@@ -7211,7 +7590,9 @@
           "modelsCount": 6,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:river-ai",
@@ -7328,7 +7709,9 @@
           "modelsCount": 5,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:upstage-ai",
@@ -7437,7 +7820,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:publicai-co",
@@ -7552,7 +7937,9 @@
           "modelsCount": 4,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:hetzner-com",
@@ -7663,7 +8050,9 @@
           "modelsCount": 2,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:apihub-agnes-ai-com",
@@ -7774,7 +8163,9 @@
           "modelsCount": 2,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:codiv-ai",
@@ -7887,7 +8278,9 @@
           "modelsCount": 3,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:discovery-api-intern-ai-org-cn",
@@ -8018,7 +8411,9 @@
           "modelsCount": 10,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:tokenpapa-ai",
@@ -8153,7 +8548,9 @@
           "modelsCount": 13,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:aliyuncs-com",
@@ -8288,9 +8685,77 @@
           "createdAt": "2026-09-15T05:21:13.828Z",
           "updatedAt": "2026-09-15T13:10:00.444Z",
           "modelsCount": 6,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "good",
+          "score": 74,
+          "scoreBreakdown": {
+            "quotaValue": 70,
+            "availability": 80,
+            "modelCapability": 80,
+            "entryBarrier": 65,
+            "stability": 70
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://bailian.console.alibabacloud.com/?apiKey=1",
+              "https://dashscope-intl.aliyuncs.com/compatible-mode/v1/models (返回 401，端点可达)"
+            ],
+            "facts": {
+              "quota": "每个模型 1M tokens，有效期 90 天",
+              "register": "手机号验证",
+              "models": [
+                "Qwen 3.7 Plus",
+                "Qwen 3.6 Plus",
+                "Qwen 3.5 Plus",
+                "Qwen 3 Coder Plus",
+                "Qwen 3.5 Plus long",
+                "Qwen Coder"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T12:26:31.259Z"
+          },
+          "lastCheckedAt": "2026-12-29T12:26:31.259Z",
+          "scoreCapped": false
         }
-      ]
+      ],
+      "display": "active",
+      "grade": "good",
+      "score": 74,
+      "scoreBreakdown": {
+        "quotaValue": 70,
+        "availability": 80,
+        "modelCapability": 80,
+        "entryBarrier": 65,
+        "stability": 70
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://bailian.console.alibabacloud.com/?apiKey=1",
+          "https://dashscope-intl.aliyuncs.com/compatible-mode/v1/models (返回 401，端点可达)"
+        ],
+        "facts": {
+          "quota": "每个模型 1M tokens，有效期 90 天",
+          "register": "手机号验证",
+          "models": [
+            "Qwen 3.7 Plus",
+            "Qwen 3.6 Plus",
+            "Qwen 3.5 Plus",
+            "Qwen 3 Coder Plus",
+            "Qwen 3.5 Plus long",
+            "Qwen Coder"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:26:31.259Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:26:31.259Z",
+      "scoreCapped": false
     },
     {
       "id": "ch:generativelanguage-googleapis-com",
@@ -8457,7 +8922,9 @@
           "modelsCount": 17,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:integrate-api-nvidia-com",
@@ -8764,7 +9231,9 @@
           "modelsCount": 86,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:bigmodel-cn",
@@ -8899,7 +9368,9 @@
           "modelsCount": 4,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:ai21-com",
@@ -9022,9 +9493,71 @@
           "createdAt": "2026-09-15T05:21:13.828Z",
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 3,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "good",
+          "score": 65,
+          "scoreBreakdown": {
+            "quotaValue": 45,
+            "availability": 80,
+            "modelCapability": 65,
+            "entryBarrier": 85,
+            "stability": 55
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.ai21.com/（官网可达，Jamba 产品线在售）",
+              "https://docs.ai21.com/docs/usage-cost（新账号赠 $10，官方文档写 3 个月有效）",
+              "https://api.ai21.com/studio/v1/models（HTTP 200，可达）"
+            ],
+            "facts": {
+              "quota": "新账号赠 $10 额度；官方文档（docs.ai21.com/docs/usage-cost、managing-your-account）写 3 个月内有效，部分第三方页面称 7 天，以官方文档为准",
+              "register": "邮箱注册即可，免绑卡",
+              "models": [
+                "jamba-mini-2",
+                "jamba-large-1.6"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T12:13:25.977Z"
+          },
+          "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+          "scoreCapped": false
         }
-      ]
+      ],
+      "display": "active",
+      "grade": "good",
+      "score": 65,
+      "scoreBreakdown": {
+        "quotaValue": 45,
+        "availability": 80,
+        "modelCapability": 65,
+        "entryBarrier": 85,
+        "stability": 55
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://www.ai21.com/（官网可达，Jamba 产品线在售）",
+          "https://docs.ai21.com/docs/usage-cost（新账号赠 $10，官方文档写 3 个月有效）",
+          "https://api.ai21.com/studio/v1/models（HTTP 200，可达）"
+        ],
+        "facts": {
+          "quota": "新账号赠 $10 额度；官方文档（docs.ai21.com/docs/usage-cost、managing-your-account）写 3 个月内有效，部分第三方页面称 7 天，以官方文档为准",
+          "register": "邮箱注册即可，免绑卡",
+          "models": [
+            "jamba-mini-2",
+            "jamba-large-1.6"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:25.977Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "scoreCapped": false
     },
     {
       "id": "ch:amd-com-cn",
@@ -9157,9 +9690,75 @@
           "createdAt": "2026-09-15T05:21:13.828Z",
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 5,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "good",
+          "score": 78,
+          "scoreBreakdown": {
+            "quotaValue": 85,
+            "availability": 80,
+            "modelCapability": 75,
+            "entryBarrier": 85,
+            "stability": 50
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://developer.amd.com.cn/radeon/tokenfactory",
+              "https://developer.amd.com.cn/radeon/api/v1/models (返回 401，端点可达)"
+            ],
+            "facts": {
+              "quota": "$10/天使用额度（5 个共享免费 API）",
+              "register": "邮箱注册",
+              "models": [
+                "DeepSeek V4 Flash",
+                "DeepSeek V4 Flash Vision",
+                "Qwen3.8-Flash-Next",
+                "MiniCPM-V 4.6",
+                "MiniCPM 5 1B"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T12:26:31.259Z"
+          },
+          "lastCheckedAt": "2026-12-29T12:26:31.259Z",
+          "scoreCapped": false
         }
-      ]
+      ],
+      "display": "active",
+      "grade": "good",
+      "score": 78,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 80,
+        "modelCapability": 75,
+        "entryBarrier": 85,
+        "stability": 50
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://developer.amd.com.cn/radeon/tokenfactory",
+          "https://developer.amd.com.cn/radeon/api/v1/models (返回 401，端点可达)"
+        ],
+        "facts": {
+          "quota": "$10/天使用额度（5 个共享免费 API）",
+          "register": "邮箱注册",
+          "models": [
+            "DeepSeek V4 Flash",
+            "DeepSeek V4 Flash Vision",
+            "Qwen3.8-Flash-Next",
+            "MiniCPM-V 4.6",
+            "MiniCPM 5 1B"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:26:31.259Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:26:31.259Z",
+      "scoreCapped": false
     },
     {
       "id": "ch:cerebras-ai",
@@ -9288,7 +9887,9 @@
           "modelsCount": 2,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:cloudflare-com",
@@ -9493,7 +10094,9 @@
           "modelsCount": 39,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:cohere-com",
@@ -9640,7 +10243,9 @@
           "modelsCount": 12,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:deepseek-com",
@@ -9767,7 +10372,9 @@
           "modelsCount": 3,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:groq-com",
@@ -9906,7 +10513,9 @@
           "modelsCount": 7,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:huggingface-co",
@@ -10305,7 +10914,9 @@
           "modelsCount": 139,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:kilo-ai",
@@ -10478,7 +11089,9 @@
           "modelsCount": 21,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:llm7-io",
@@ -10621,7 +11234,9 @@
           "modelsCount": 5,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:mistral-ai",
@@ -10768,7 +11383,9 @@
           "modelsCount": 12,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:modelscope-cn",
@@ -10995,7 +11612,9 @@
           "modelsCount": 49,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:nebius-com",
@@ -11118,7 +11737,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:nscale-com",
@@ -11241,7 +11862,9 @@
           "modelsCount": 2,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:ollama-com",
@@ -11414,7 +12037,9 @@
           "modelsCount": 21,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:opencode-ai",
@@ -11551,7 +12176,9 @@
           "modelsCount": 6,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:openrouter-ai",
@@ -11726,7 +12353,9 @@
           "modelsCount": 20,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:oai-endpoints-kepler-ai-cloud-ovh-net",
@@ -11873,7 +12502,9 @@
           "modelsCount": 9,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:requesty-ai",
@@ -12030,7 +12661,9 @@
           "modelsCount": 15,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:sambanova-ai",
@@ -12167,7 +12800,9 @@
           "modelsCount": 7,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:siliconflow-cn",
@@ -12294,7 +12929,9 @@
           "modelsCount": 3,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:vercel-sh",
@@ -12447,7 +13084,9 @@
           "modelsCount": 14,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:ant-ling-com",
@@ -12499,7 +13138,7 @@
       "scope": "百灵开放平台全系模型，含 Ling-3.2-flash、Ling-3.2-air、Ling-3.1-flash 与 Ming-Flash-Omni 等，按实际计费抵扣；Ling 3.1 Flash",
       "validity": "当月有效",
       "deadline": "",
-      "verifiedAt": "2026-12-28 06:41（北京时间）",
+      "verifiedAt": "2026-12-29 06:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
       "provider": "蚂蚁百灵",
@@ -12532,7 +13171,7 @@
           "scope": "百灵开放平台全系模型，含 Ling-3.2-flash、Ling-3.2-air、Ling-3.1-flash 与 Ming-Flash-Omni 等，按实际计费抵扣；Ling 3.1 Flash",
           "validity": "当月有效",
           "deadline": "",
-          "verifiedAt": "2026-12-28 06:41（北京时间）",
+          "verifiedAt": "2026-12-29 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
           "provider": "蚂蚁百灵",
@@ -12554,9 +13193,69 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "good",
+          "score": 62,
+          "scoreBreakdown": {
+            "quotaValue": 60,
+            "availability": 60,
+            "modelCapability": 70,
+            "entryBarrier": 50,
+            "stability": 75
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/ (更新于 2026-12-26)",
+              "https://developer.ant-ling.com/zh-CN/docs/getting-started/准备工作"
+            ],
+            "facts": {
+              "quota": "新用户 20 元 Token 消费券（60 天内有效）；每月 1 日发放 1 张 10 元 Token 抵扣券（当月有效，不结转）",
+              "register": "注册账号并获取 API 令牌（文档未细化邮箱/手机号）",
+              "models": [
+                "Ling（通用）系列",
+                "Ming（全模态）系列"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T12:26:31.259Z"
+          },
+          "lastCheckedAt": "2026-12-29T12:26:31.259Z",
+          "scoreCapped": false
         }
-      ]
+      ],
+      "display": "active",
+      "grade": "good",
+      "score": 62,
+      "scoreBreakdown": {
+        "quotaValue": 60,
+        "availability": 60,
+        "modelCapability": 70,
+        "entryBarrier": 50,
+        "stability": 75
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/ (更新于 2026-12-26)",
+          "https://developer.ant-ling.com/zh-CN/docs/getting-started/准备工作"
+        ],
+        "facts": {
+          "quota": "新用户 20 元 Token 消费券（60 天内有效）；每月 1 日发放 1 张 10 元 Token 抵扣券（当月有效，不结转）",
+          "register": "注册账号并获取 API 令牌（文档未细化邮箱/手机号）",
+          "models": [
+            "Ling（通用）系列",
+            "Ming（全模态）系列"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:26:31.259Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:26:31.259Z",
+      "scoreCapped": false
     },
     {
       "id": "ch:modelbest-cn",
@@ -12705,7 +13404,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:tencent-com",
@@ -12757,7 +13458,7 @@
       "scope": "TokenHub 全部语言模型与多模态理解模型（含 Hy4、Hy4 flash、DeepSeek V4 Pro／V4.1 Flash、GLM-5.4／5.3、Kimi K3.1 Pro／K3、MiniMax-M4 等），视觉生成另计额度；DeepSeek V4 Pro 0813、DeepSeek V4.1 Flash 1017、GLM-5.3、Kimi K3",
       "validity": "领取后 1 年",
       "deadline": "2026-12-31 23:59（北京时间）",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
+      "verifiedAt": "2026-12-29 00:44（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://cloud.tencent.com/document/product/1823/130053",
       "provider": "腾讯云 TokenHub",
@@ -12790,7 +13491,7 @@
           "scope": "TokenHub 全部语言模型与多模态理解模型（含 Hy4、Hy4 flash、DeepSeek V4 Pro／V4.1 Flash、GLM-5.4／5.3、Kimi K3.1 Pro／K3、MiniMax-M4 等），视觉生成另计额度；DeepSeek V4 Pro 0813、DeepSeek V4.1 Flash 1017、GLM-5.3、Kimi K3",
           "validity": "领取后 1 年",
           "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:44（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://cloud.tencent.com/document/product/1823/130053",
           "provider": "腾讯云 TokenHub",
@@ -12842,7 +13543,7 @@
           "scope": "Hy3D 3.6、3.1、3.0、Express、Component、Format、Motion、Retopology、Rigging、Texture（含 3.6）、UV 和 Polygen Image／Mesh（含 3.0 和 Flash 3.0）。；HY-3D-3.0、HY-3D-3.1、HY-3D-Express、HY-3D-Component、HY-3D-Format、HY-3D-Motion、HY-3D-Retopology、HY-3D-Rigging、HY-3D-Texture、HY-3D-UV、HY-3D-3.6、HY-3D-Polygen Image、HY-3D-Polygen Mesh、HY-3D-Polygen Image 3.0、HY-3D-Polygen Mesh 3.0、HY-3D-Texture 3.6、HY-3D-Polygen Flash Image 3.0、HY-3D-Polygen Flash Mesh 3.0",
           "validity": "领取后 1 年",
           "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:44（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://cloud.tencent.com/document/product/1823/130053",
           "provider": "腾讯云 TokenHub",
@@ -12865,7 +13566,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:mimo-mi-com",
@@ -12915,7 +13618,7 @@
       "scope": "MiMo V2.5 TTS、MiMo V2.5 TTS VoiceClone、MiMo V2.5 TTS VoiceDesign；mimo-v2.5-tts、mimo-v2.5-tts-voiceclone、mimo-v2.5-tts-voicedesign",
       "validity": "",
       "deadline": "",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
+      "verifiedAt": "2026-12-29 00:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
       "provider": "小米 MiMo",
@@ -12948,7 +13651,7 @@
           "scope": "MiMo V2.5 TTS、MiMo V2.5 TTS VoiceClone、MiMo V2.5 TTS VoiceDesign；mimo-v2.5-tts、mimo-v2.5-tts-voiceclone、mimo-v2.5-tts-voicedesign",
           "validity": "",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
           "provider": "小米 MiMo",
@@ -12970,7 +13673,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:perfloop-ai",
@@ -13087,7 +13792,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:claude-ai",
@@ -13196,7 +13903,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:gush-cc",
@@ -13325,7 +14034,9 @@
           "modelsCount": 8,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:scoutcode-dev",
@@ -13448,7 +14159,9 @@
           "modelsCount": 8,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:hive-codes",
@@ -13559,7 +14272,9 @@
           "modelsCount": 2,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:dashpup-ai",
@@ -13672,7 +14387,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:party-build",
@@ -13791,7 +14508,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:argoai-top",
@@ -13914,7 +14633,9 @@
           "modelsCount": 5,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:ccode-si-product",
@@ -14033,7 +14754,9 @@
           "modelsCount": 6,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:creao-ai",
@@ -14152,7 +14875,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:rusherai-com",
@@ -14283,7 +15008,9 @@
           "modelsCount": 8,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:mimo-mi-com-product",
@@ -14398,7 +15125,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:scnet-cn",
@@ -14548,7 +15277,7 @@
           "scope": "首期 GLM-5.3-Flash，实际发放模型以到账为准",
           "validity": "到账后30天",
           "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:44（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.scnet.cn/home/subject/double11/index.html",
           "provider": "超算互联网",
@@ -14571,7 +15300,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:bolt-new",
@@ -14688,7 +15419,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:clixad-io",
@@ -14815,7 +15548,9 @@
           "modelsCount": 5,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:directionallylocal-com",
@@ -14934,7 +15669,9 @@
           "modelsCount": 2,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:autoclaw-z-ai",
@@ -15097,7 +15834,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:deepai-org",
@@ -15240,7 +15979,9 @@
           "modelsCount": 18,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:perchai-app",
@@ -15365,7 +16106,9 @@
           "modelsCount": 4,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:c1727a6de8",
@@ -15486,7 +16229,9 @@
           "modelsCount": 2,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:zcode-z-ai",
@@ -16010,7 +16755,7 @@
           "scope": "GLM-5.4（每天 300 万 Token）和 GLM-5.3-Flash（每天 500 万 Token）；GLM-5.3 Flash",
           "validity": "体验期 5 天",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://zcode.z.ai/cn/docs/configuration",
           "provider": "智谱 ZCode",
@@ -16034,7 +16779,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:superapp-chat",
@@ -16151,7 +16898,9 @@
           "modelsCount": 5,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:workbuddy-ai",
@@ -16315,7 +17064,9 @@
           "modelsCount": 2,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:huaweicloud-com",
@@ -16457,7 +17208,7 @@
           "scope": "码道内置模型，如 Kimi K3.1 Pro、GLM-5.3-Flash、DeepSeek V4.1 Flash；自接模型费用另计",
           "validity": "当日领取当日有效",
           "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:44（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
           "provider": "华为云码道",
@@ -16509,7 +17260,7 @@
           "scope": "码道内置模型，如 Kimi K3.1 Pro、GLM-5.3-Flash、DeepSeek V4.1 Flash",
           "validity": "自发放之日起 30 天内有效",
           "deadline": "2026-12-31 00:00（北京时间）",
-          "verifiedAt": "2026-12-28 10:11（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://support.huaweicloud.com/wtsnew-codeartsagent/index.html",
           "provider": "华为云码道",
@@ -16531,7 +17282,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:c0a70555e2",
@@ -16642,7 +17395,9 @@
           "modelsCount": 1,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:aider-chat",
@@ -16753,9 +17508,57 @@
           "createdAt": "2026-09-15T05:21:13.828Z",
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 2,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://aider.chat"
+            ],
+            "facts": {
+              "quota": "开源软件零成本，但调用 LLM 需自备各家 API key（Bring your own key）",
+              "howTo": "pip 安装后接自己的 key 使用",
+              "limits": [
+                "CLI 工具",
+                "无内置免费模型"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T12:13:43.715Z"
+          },
+          "lastCheckedAt": "2026-12-29T12:13:43.715Z",
+          "reason": "Aider 是自带 API key 的开源命令行编程工具，软件本身免费但不提供任何免费模型或积分额度，不属于免费额度条目"
         }
-      ]
+      ],
+      "display": "offline",
+      "grade": "good",
+      "score": 74,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 80,
+        "modelCapability": 55,
+        "entryBarrier": 75,
+        "stability": 60
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://100milionseek.top/",
+          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+        ],
+        "facts": {
+          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
+          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "models": [
+            "deepseek-v4.1-flash-free"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:25.977Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "scoreCapped": false
     },
     {
       "id": "ch:cline-bot",
@@ -16864,7 +17667,9 @@
           "modelsCount": 0,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:continue-dev",
@@ -16977,7 +17782,9 @@
           "modelsCount": 2,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:antigravity-google",
@@ -17092,7 +17899,38 @@
           "createdAt": "2026-12-21T02:49:45.230Z",
           "updatedAt": "2026-12-21T02:49:45.230Z",
           "modelsCount": 2,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "good",
+          "score": 67,
+          "scoreBreakdown": {
+            "quotaValue": 35,
+            "availability": 85,
+            "modelCapability": 70,
+            "entryBarrier": 85,
+            "stability": 85
+          },
+          "periodTag": "weekly",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://antigravity.google/"
+            ],
+            "facts": {
+              "quota": "免费档 $0/月，基线 agent 额度每周刷新（具体量官方未公布）",
+              "howTo": "Google 账号登录后，在 Antigravity 应用/CLI/网页内使用（免费档无需订阅）",
+              "limits": [
+                "需 Google 账号",
+                "云端定时 Automations 需付费计划",
+                "独立 Gemini Team 试用与 Enterprise 账号不可用"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T12:26:47.066Z"
+          },
+          "lastCheckedAt": "2026-12-29T12:26:47.066Z",
+          "scoreCapped": false
         },
         {
           "sourceId": "aitasker-channels",
@@ -17145,7 +17983,38 @@
           "modelsCount": 0,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "grade": "good",
+      "score": 67,
+      "scoreBreakdown": {
+        "quotaValue": 35,
+        "availability": 85,
+        "modelCapability": 70,
+        "entryBarrier": 85,
+        "stability": 85
+      },
+      "periodTag": "weekly",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://antigravity.google/"
+        ],
+        "facts": {
+          "quota": "免费档 $0/月，基线 agent 额度每周刷新（具体量官方未公布）",
+          "howTo": "Google 账号登录后，在 Antigravity 应用/CLI/网页内使用（免费档无需订阅）",
+          "limits": [
+            "需 Google 账号",
+            "云端定时 Automations 需付费计划",
+            "独立 Gemini Team 试用与 Enterprise 账号不可用"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:26:47.066Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:26:47.066Z",
+      "scoreCapped": false
     },
     {
       "id": "ch:huggingface-co-product",
@@ -17256,7 +18125,9 @@
           "modelsCount": 2,
           "tags": []
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:opencode-ai-product",
@@ -17424,7 +18295,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:qwenwork-cn",
@@ -17477,7 +18350,7 @@
       "scope": "千问办公个人基础版可用模型，如 Qwen 3.8 Max",
       "validity": "激活会员后 30 天",
       "deadline": "",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
+      "verifiedAt": "2026-12-29 00:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://docs.qwenwork.cn/activity/desktop-activation-benefit",
       "provider": "阿里 千问办公",
@@ -17510,7 +18383,7 @@
           "scope": "千问办公个人基础版可用模型，如 Qwen 3.8 Max",
           "validity": "激活会员后 30 天",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.qwenwork.cn/activity/desktop-activation-benefit",
           "provider": "阿里 千问办公",
@@ -17535,7 +18408,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:qoder-cn",
@@ -17585,7 +18460,7 @@
       "scope": "Qoder CN 试用期可用 Qwen4-Max、GLM-5.3、MiniMax-M3.1-Flash、Qwen3.8-Max、Qwen3.8-Flash 等模型，按账号权益开放；Qwen4 Max、Qwen3.8 Max、Qwen3.8 Flash",
       "validity": "试用期 2 周",
       "deadline": "",
-      "verifiedAt": "2026-12-28 06:41（北京时间）",
+      "verifiedAt": "2026-12-29 06:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://docs.qoder.cn/product-overview/billing-description",
       "provider": "阿里云 Qoder",
@@ -17618,7 +18493,7 @@
           "scope": "Qoder CN 试用期可用 Qwen4-Max、GLM-5.3、MiniMax-M3.1-Flash、Qwen3.8-Max、Qwen3.8-Flash 等模型，按账号权益开放；Qwen4 Max、Qwen3.8 Max、Qwen3.8 Flash",
           "validity": "试用期 2 周",
           "deadline": "",
-          "verifiedAt": "2026-12-28 06:41（北京时间）",
+          "verifiedAt": "2026-12-29 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.qoder.cn/product-overview/billing-description",
           "provider": "阿里云 Qoder",
@@ -17640,7 +18515,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:aliyun-com",
@@ -17695,7 +18572,7 @@
       "scope": "百炼后付费推理、训练、部署、知识库；可抵高校 AI 通行证和 Qoder CN 专业版首月各一次。不抵三方直供、Happy、万相、向量排序、垂类、百聆语音、千问语音、千问全模态、百炼 Token Plan 订阅、万镜一刻和优惠账单，以商品名称为准。",
       "validity": "领取后一年",
       "deadline": "2027-03-31 23:59（北京时间）",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
+      "verifiedAt": "2026-12-29 00:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu",
       "provider": "阿里云百炼",
@@ -17728,7 +18605,7 @@
           "scope": "百炼后付费推理、训练、部署、知识库；可抵高校 AI 通行证和 Qoder CN 专业版首月各一次。不抵三方直供、Happy、万相、向量排序、垂类、百聆语音、千问语音、千问全模态、百炼 Token Plan 订阅、万镜一刻和优惠账单，以商品名称为准。",
           "validity": "领取后一年",
           "deadline": "2027-03-31 23:59（北京时间）",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu",
           "provider": "阿里云百炼",
@@ -17753,7 +18630,38 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "good",
+          "score": 69,
+          "scoreBreakdown": {
+            "quotaValue": 60,
+            "availability": 85,
+            "modelCapability": 80,
+            "entryBarrier": 45,
+            "stability": 70
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu"
+            ],
+            "facts": {
+              "quota": "¥300 无门槛抵扣金（面值），领取后一年内有效",
+              "howTo": "完成学生实名认证后，登录阿里云云工开物（university.aliyun.com）“高校学生通用权益”页面领取",
+              "limits": [
+                "高校学生身份（含港澳台）",
+                "实名认证",
+                "仅部分模型/训练/部署可抵扣，三方直供模型等不支持"
+              ],
+              "expiresAt": "2027-03-31"
+            },
+            "verifiedAt": "2026-12-29T12:26:47.066Z"
+          },
+          "lastCheckedAt": "2026-12-29T12:26:47.066Z",
+          "scoreCapped": false
         },
         {
           "sourceId": "omr-free-tokens",
@@ -17806,9 +18714,71 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "good",
+          "score": 69,
+          "scoreBreakdown": {
+            "quotaValue": 55,
+            "availability": 85,
+            "modelCapability": 85,
+            "entryBarrier": 45,
+            "stability": 70
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://help.aliyun.com/zh/model-studio/new-free-quota"
+            ],
+            "facts": {
+              "quota": "每个模型 100 万 Token 新人免费额度（≈¥0.6 起，按 DeepSeek V4.1 Flash 官方价），每个模型各一份，不可合并",
+              "howTo": "实名认证后开通阿里云百炼，系统自动发放，无需手动领取",
+              "limits": [
+                "实名认证",
+                "仅华北 2（北京）地域模型享有免费额度",
+                "同一实名主体仅可领取一次"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T12:26:47.066Z"
+          },
+          "lastCheckedAt": "2026-12-29T12:26:47.066Z",
+          "scoreCapped": false
         }
-      ]
+      ],
+      "display": "active",
+      "grade": "good",
+      "score": 69,
+      "scoreBreakdown": {
+        "quotaValue": 55,
+        "availability": 85,
+        "modelCapability": 85,
+        "entryBarrier": 45,
+        "stability": 70
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://help.aliyun.com/zh/model-studio/new-free-quota"
+        ],
+        "facts": {
+          "quota": "每个模型 100 万 Token 新人免费额度（≈¥0.6 起，按 DeepSeek V4.1 Flash 官方价），每个模型各一份，不可合并",
+          "howTo": "实名认证后开通阿里云百炼，系统自动发放，无需手动领取",
+          "limits": [
+            "实名认证",
+            "仅华北 2（北京）地域模型享有免费额度",
+            "同一实名主体仅可领取一次"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:26:47.066Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:26:47.066Z",
+      "scoreCapped": false
     },
     {
       "id": "ch:340c3ae118",
@@ -17859,7 +18829,7 @@
       "scope": "Index-Translate-35B-A3B 文字及图片翻译",
       "validity": "",
       "deadline": "",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
+      "verifiedAt": "2026-12-29 00:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://index-translate.bilibili.com/site/home.html",
       "provider": "哔哩哔哩",
@@ -17892,7 +18862,7 @@
           "scope": "Index-Translate-35B-A3B 文字及图片翻译",
           "validity": "",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://index-translate.bilibili.com/site/home.html",
           "provider": "哔哩哔哩",
@@ -17913,9 +18883,69 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "good",
+          "score": 70,
+          "scoreBreakdown": {
+            "quotaValue": 65,
+            "availability": 90,
+            "modelCapability": 65,
+            "entryBarrier": 95,
+            "stability": 85
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://index-translate.bilibili.com/site/home.html"
+            ],
+            "facts": {
+              "quota": "免费公网推理 API（2026-10-04 开放，35B-A3B，OpenAI 兼容），次数以官方为准，未公布明确上限；另有网页在线体验（文本/图片翻译、语音、长文档）免费直接用",
+              "howTo": "官网在线体验直接使用；API 调用脚本见官方 GitHub",
+              "limits": [
+                "翻译专用模型，非通用对话模型",
+                "页面无注册/登录门槛"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T12:13:43.715Z"
+          },
+          "lastCheckedAt": "2026-12-29T12:13:43.715Z",
+          "scoreCapped": true
         }
-      ]
+      ],
+      "display": "active",
+      "grade": "good",
+      "score": 70,
+      "scoreBreakdown": {
+        "quotaValue": 65,
+        "availability": 90,
+        "modelCapability": 65,
+        "entryBarrier": 95,
+        "stability": 85
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://index-translate.bilibili.com/site/home.html"
+        ],
+        "facts": {
+          "quota": "免费公网推理 API（2026-10-04 开放，35B-A3B，OpenAI 兼容），次数以官方为准，未公布明确上限；另有网页在线体验（文本/图片翻译、语音、长文档）免费直接用",
+          "howTo": "官网在线体验直接使用；API 调用脚本见官方 GitHub",
+          "limits": [
+            "翻译专用模型，非通用对话模型",
+            "页面无注册/登录门槛"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:43.715Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:43.715Z",
+      "scoreCapped": true
     },
     {
       "id": "ch:code-phanthy-com",
@@ -17967,7 +18997,7 @@
       "scope": "用于 PhanthyWork 的模型调用，包括 GLM-5.4、Kimi K3 和 DeepSeek V4.1 Flash 1017。；GLM-5.3、GLM-5.3 Flash、Kimi K2.7 Code、Phai-A1",
       "validity": "每笔到账后 30 天",
       "deadline": "",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
+      "verifiedAt": "2026-12-29 12:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://code.phanthy.com/work/daily",
       "provider": "范式 PhanthyWork",
@@ -18000,7 +19030,7 @@
           "scope": "用于 PhanthyWork 的模型调用，包括 GLM-5.4、Kimi K3 和 DeepSeek V4.1 Flash 1017。；GLM-5.3、GLM-5.3 Flash、Kimi K2.7 Code、Phai-A1",
           "validity": "每笔到账后 30 天",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://code.phanthy.com/work/daily",
           "provider": "范式 PhanthyWork",
@@ -18078,7 +19108,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:siliconflow-cn-product",
@@ -18128,7 +19160,7 @@
       "scope": "平台上的所有模型，含 Pro 模型和高速模型；API、批量推理、微调都能用",
       "validity": "领取后 180 天",
       "deadline": "2027-01-01 00:00（北京时间）",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
+      "verifiedAt": "2026-12-29 00:44（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
       "provider": "硅基流动",
@@ -18161,7 +19193,7 @@
           "scope": "平台上的所有模型，含 Pro 模型和高速模型；API、批量推理、微调都能用",
           "validity": "领取后 180 天",
           "deadline": "2027-01-01 00:00（北京时间）",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:44（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
           "provider": "硅基流动",
@@ -18235,7 +19267,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:haimian-com",
@@ -18286,7 +19320,7 @@
       "scope": "海绵音乐内的 Music 5.3 写歌、歌曲生成与改编",
       "validity": "按积分条款，登录积分次日凌晨 5 点清零",
       "deadline": "",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
+      "verifiedAt": "2026-12-29 00:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://www.haimian.com/",
       "provider": "海绵音乐",
@@ -18319,7 +19353,7 @@
           "scope": "海绵音乐内的 Music 5.3 写歌、歌曲生成与改编",
           "validity": "按积分条款，登录积分次日凌晨 5 点清零",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.haimian.com/",
           "provider": "海绵音乐",
@@ -18342,7 +19376,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:meoo-com",
@@ -18392,7 +19428,7 @@
       "scope": "所有模型，如 Qwen4-Max、DeepSeek V4.1 Flash、Kimi K3.1 Pro、MiniMax M3.1 Flash、GLM-5.3-Flash，以及图像、视频等模型；Qwen3.8-Flash、Qwen4 Max、DeepSeek V4 Pro 0813、MiniMax-M3.1-Flash、GLM-5.3 Flash、qwen-image-3.0、wan3.0-video",
       "validity": "领取后 7 天",
       "deadline": "",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
+      "verifiedAt": "2026-12-29 00:44（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://docs.meoo.com/pricing",
       "provider": "秒悟 Meoo",
@@ -18425,7 +19461,7 @@
           "scope": "所有模型，如 Qwen4-Max、DeepSeek V4.1 Flash、Kimi K3.1 Pro、MiniMax M3.1 Flash、GLM-5.3-Flash，以及图像、视频等模型；Qwen3.8-Flash、Qwen4 Max、DeepSeek V4 Pro 0813、MiniMax-M3.1-Flash、GLM-5.3 Flash、qwen-image-3.0、wan3.0-video",
           "validity": "领取后 7 天",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:44（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.meoo.com/pricing",
           "provider": "秒悟 Meoo",
@@ -18475,7 +19511,7 @@
           "scope": "所有模型，如 Qwen4-Max、DeepSeek V4.1 Flash、Kimi K3.1 Pro、MiniMax M3.1 Flash、GLM-5.3-Flash，以及图像、视频等模型；Qwen3.8-Flash、Qwen4 Max、DeepSeek V4 Pro 0813、MiniMax-M3.1-Flash、GLM-5.3 Flash、qwen-image-3.0、wan3.0-video",
           "validity": "首月有效",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:44（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.meoo.com/pricing",
           "provider": "秒悟 Meoo",
@@ -18497,108 +19533,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
-    },
-    {
-      "id": "ch:moss-cn",
-      "source": "perk",
-      "sources": [
-        "perk"
       ],
-      "group": "product",
-      "name": "模思 MOSS",
-      "title": "模思 MOSS-MOVA-1.1 视频生成限时免费",
-      "summary": "免费（限时免费调用，0积分）",
-      "quota": "免费（限时免费调用，0积分）",
-      "models": [],
-      "modelsCount": 0,
-      "tags": [],
-      "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/platform.moss.cn.png",
-      "url": "https://platform.moss.cn/docs/models/moss-mova-1.1",
-      "hot": false,
-      "createdAt": "",
-      "updatedAt": "",
-      "offersCount": 1,
-      "baseUrl": "",
-      "apiKeyUrl": "",
-      "docsUrl": "",
-      "envVar": "",
-      "exampleModel": "",
-      "maxContext": "",
-      "rateLimit": "",
-      "modalities": [],
-      "requirement": "",
-      "openaiCompatible": false,
-      "noCard": false,
-      "noSignup": false,
-      "limits": [],
-      "note": "限时免费调用，0积分",
-      "expiresAt": "",
-      "evidenceUrl": "",
-      "about": [],
-      "period": "other",
-      "periodName": "其他福利",
-      "amountText": "免费（限时免费调用，0积分）",
-      "amountNote": "限时免费调用，0积分",
-      "valueCny": null,
-      "howTo": "注册后在控制台创建调用密钥，使用 MOSS-MOVA-1.1 根据文字或首尾帧生成带音轨视频，免费期间不冻结或扣除积分。每位用户同时处理 1 个任务，含排队最多 3 个。默认右下角有 AI 生成水印，可通过 watermark=false 关闭；视频保留 90 天，单次下载链接有效 24 小时。 支持生成 4–15 秒视频，分辨率 480p 或 768p。",
-      "scope": "MOSS-MOVA-1.1 视频生成模型",
-      "validity": "限时免费，结束时间另行公告",
-      "deadline": "",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
-      "verifiedSource": "官方页面",
-      "claimUrl": "https://platform.moss.cn/docs/models/moss-mova-1.1",
-      "provider": "模思 MOSS",
-      "offers": [
-        {
-          "sourceId": "omr-free-tokens",
-          "baseUrl": "",
-          "apiKeyUrl": "",
-          "docsUrl": "",
-          "envVar": "",
-          "exampleModel": "",
-          "maxContext": "",
-          "rateLimit": "",
-          "modalities": [],
-          "requirement": "",
-          "openaiCompatible": false,
-          "noCard": false,
-          "noSignup": false,
-          "limits": [],
-          "note": "限时免费调用，0积分",
-          "expiresAt": "",
-          "evidenceUrl": "",
-          "about": [],
-          "period": "other",
-          "periodName": "其他福利",
-          "amountText": "免费（限时免费调用，0积分）",
-          "amountNote": "限时免费调用，0积分",
-          "valueCny": null,
-          "howTo": "注册后在控制台创建调用密钥，使用 MOSS-MOVA-1.1 根据文字或首尾帧生成带音轨视频，免费期间不冻结或扣除积分。每位用户同时处理 1 个任务，含排队最多 3 个。默认右下角有 AI 生成水印，可通过 watermark=false 关闭；视频保留 90 天，单次下载链接有效 24 小时。 支持生成 4–15 秒视频，分辨率 480p 或 768p。",
-          "scope": "MOSS-MOVA-1.1 视频生成模型",
-          "validity": "限时免费，结束时间另行公告",
-          "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://platform.moss.cn/docs/models/moss-mova-1.1",
-          "provider": "模思 MOSS",
-          "key": "ft:9135072f60",
-          "source": "perk",
-          "group": "product",
-          "name": "模思 MOSS",
-          "title": "模思 MOSS-MOVA-1.1 视频生成限时免费",
-          "summary": "免费（限时免费调用，0积分）",
-          "quota": "免费（限时免费调用，0积分）",
-          "tags": [],
-          "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/platform.moss.cn.png",
-          "url": "https://platform.moss.cn/docs/models/moss-mova-1.1",
-          "models": [],
-          "modelsCount": 0,
-          "hot": false,
-          "createdAt": "",
-          "updatedAt": ""
-        }
-      ]
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:modelscope-cn-product",
@@ -18650,7 +19587,7 @@
       "scope": "模型详情页标有「魔搭社区」推理入口的部分模型，如 DeepSeek-V4.1-Flash-1017；DeepSeek V4.1 Flash 1017",
       "validity": "日赠当日有效，具体到期时间见账户",
       "deadline": "",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
+      "verifiedAt": "2026-12-29 00:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://modelscope.cn/docs/magicube/intro",
       "provider": "魔搭社区",
@@ -18683,7 +19620,7 @@
           "scope": "模型详情页标有「魔搭社区」推理入口的部分模型，如 DeepSeek-V4.1-Flash-1017；DeepSeek V4.1 Flash 1017",
           "validity": "日赠当日有效，具体到期时间见账户",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://modelscope.cn/docs/magicube/intro",
           "provider": "魔搭社区",
@@ -18707,7 +19644,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:qiniu-com",
@@ -18760,7 +19699,7 @@
       "scope": "七牛云 Conatus Free（qiniu/conatus-free）",
       "validity": "",
       "deadline": "2026-12-31 23:59（北京时间）",
-      "verifiedAt": "2026-12-28 05:51（北京时间）",
+      "verifiedAt": "2026-12-29 00:44（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
       "provider": "七牛云",
@@ -18793,7 +19732,7 @@
           "scope": "七牛云 Conatus Free（qiniu/conatus-free）",
           "validity": "",
           "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-12-28 05:51（北京时间）",
+          "verifiedAt": "2026-12-29 00:44（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
           "provider": "七牛云",
@@ -18846,7 +19785,7 @@
           "scope": "仅 Nemotron 3 Ultra 550B A55B 免费版",
           "validity": "",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.qiniu.com/ai/models",
           "provider": "七牛云",
@@ -18868,7 +19807,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:xiaohuanxiong-com",
@@ -18920,7 +19861,7 @@
       "scope": "仅小浣熊内标准模型和 AI 办公任务，个人免费版不支持 Open API。；日日新 SenseNova",
       "validity": "含领取当天 7 天，以积分明细为准",
       "deadline": "",
-      "verifiedAt": "2026-12-28 05:51（北京时间）",
+      "verifiedAt": "2026-12-29 00:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://doc.xiaohuanxiong.com/zh-hans/saas-user/user_manual/office_app/points_rules.html",
       "provider": "商汤 小浣熊",
@@ -18953,7 +19894,7 @@
           "scope": "仅小浣熊内标准模型和 AI 办公任务，个人免费版不支持 Open API。；日日新 SenseNova",
           "validity": "含领取当天 7 天，以积分明细为准",
           "deadline": "",
-          "verifiedAt": "2026-12-28 05:51（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://doc.xiaohuanxiong.com/zh-hans/saas-user/user_manual/office_app/points_rules.html",
           "provider": "商汤 小浣熊",
@@ -19029,7 +19970,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:cloudbase-net",
@@ -19084,7 +20027,7 @@
       "scope": "生文：hy4-flash、hy4、DeepSeek V4.1 Flash／1017；生图：hy-image-v3.5-preview（文生图、图生图）；Hy4 flash、DeepSeek V4.1 Flash 1017",
       "validity": "资源包自申请成功起 6 个月有效",
       "deadline": "2026-12-31 23:59（北京时间）",
-      "verifiedAt": "2026-12-23 06:41（北京时间）",
+      "verifiedAt": "2026-12-29 00:44（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan",
       "provider": "腾讯云开发",
@@ -19117,7 +20060,7 @@
           "scope": "生文：hy4-flash、hy4、DeepSeek V4.1 Flash／1017；生图：hy-image-v3.5-preview（文生图、图生图）；Hy4 flash、DeepSeek V4.1 Flash 1017",
           "validity": "资源包自申请成功起 6 个月有效",
           "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-12-23 06:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:44（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan",
           "provider": "腾讯云开发",
@@ -19144,7 +20087,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:agent-xfyun-cn",
@@ -19197,7 +20142,7 @@
       "scope": "AStudio 星火模型，其他模型以通用积分可用情况为准；Spark",
       "validity": "每日赠分自领取起 31 天内有效",
       "deadline": "",
-      "verifiedAt": "2026-12-28 05:51（北京时间）",
+      "verifiedAt": "2026-12-29 06:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://agent.xfyun.cn/studio-guide/pricing",
       "provider": "讯飞 AStudio",
@@ -19230,7 +20175,7 @@
           "scope": "AStudio 星火模型，其他模型以通用积分可用情况为准；Spark",
           "validity": "每日赠分自领取起 31 天内有效",
           "deadline": "",
-          "verifiedAt": "2026-12-28 05:51（北京时间）",
+          "verifiedAt": "2026-12-29 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://agent.xfyun.cn/studio-guide/pricing",
           "provider": "讯飞 AStudio",
@@ -19253,9 +20198,71 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "good",
+          "score": 70,
+          "scoreBreakdown": {
+            "quotaValue": 55,
+            "availability": 90,
+            "modelCapability": 80,
+            "entryBarrier": 65,
+            "stability": 75
+          },
+          "periodTag": "daily",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://agent.xfyun.cn/studio-guide/pricing"
+            ],
+            "facts": {
+              "quota": "体验版每日登录赠 100 积分（限时福利，每笔 31 天有效）；新用户下载客户端可再领 1000 积分（3 个月有效，仅一次）",
+              "howTo": "每日登录 AStudio（网页端/客户端）自动到账",
+              "limits": [
+                "需讯飞账号（手机号注册）",
+                "每日登录积分属活动权益，数量与时间可能调整",
+                "体验版也支持最新旗舰模型，但积分少"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T12:13:43.715Z"
+          },
+          "lastCheckedAt": "2026-12-29T12:13:43.715Z",
+          "scoreCapped": true
         }
-      ]
+      ],
+      "display": "active",
+      "grade": "good",
+      "score": 70,
+      "scoreBreakdown": {
+        "quotaValue": 55,
+        "availability": 90,
+        "modelCapability": 80,
+        "entryBarrier": 65,
+        "stability": 75
+      },
+      "periodTag": "daily",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://agent.xfyun.cn/studio-guide/pricing"
+        ],
+        "facts": {
+          "quota": "体验版每日登录赠 100 积分（限时福利，每笔 31 天有效）；新用户下载客户端可再领 1000 积分（3 个月有效，仅一次）",
+          "howTo": "每日登录 AStudio（网页端/客户端）自动到账",
+          "limits": [
+            "需讯飞账号（手机号注册）",
+            "每日登录积分属活动权益，数量与时间可能调整",
+            "体验版也支持最新旗舰模型，但积分少"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:43.715Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:43.715Z",
+      "scoreCapped": true
     },
     {
       "id": "ch:unisound-com",
@@ -19306,7 +20313,7 @@
       "scope": "U2-Flash、U2-Med 用通用积分。U2-RadiMed、U2-ASR、U2-TTS、U2-OCR、U2-OCR-Med 另有各自额度。",
       "validity": "从开通时起每 7 天刷新，未用不结转",
       "deadline": "",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
+      "verifiedAt": "2026-12-29 00:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://maas.unisound.com/docs/token-plan/overview",
       "provider": "云知声",
@@ -19339,7 +20346,7 @@
           "scope": "U2-Flash、U2-Med 用通用积分。U2-RadiMed、U2-ASR、U2-TTS、U2-OCR、U2-OCR-Med 另有各自额度。",
           "validity": "从开通时起每 7 天刷新，未用不结转",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://maas.unisound.com/docs/token-plan/overview",
           "provider": "云知声",
@@ -19390,7 +20397,7 @@
           "scope": "仅 U2-Decision（4B 决策模型）",
           "validity": "",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://maas.unisound.com/model-hub/u2-decision",
           "provider": "云知声",
@@ -19412,7 +20419,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:bigmodel-cn-product",
@@ -19521,7 +20530,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:trae-cn",
@@ -19573,7 +20584,7 @@
       "scope": "适用于免费账号可调用的内置模型，如 GLM-5.3、DeepSeek-V4-Pro；DeepSeek V4 Pro",
       "validity": "领取后有效 31 个自然日",
       "deadline": "",
-      "verifiedAt": "2026-12-28 05:51（北京时间）",
+      "verifiedAt": "2026-12-29 06:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://docs.trae.cn/ide_plans-and-billing",
       "provider": "字节 TRAE",
@@ -19606,7 +20617,7 @@
           "scope": "适用于免费账号可调用的内置模型，如 GLM-5.3、DeepSeek-V4-Pro；DeepSeek V4 Pro",
           "validity": "领取后有效 31 个自然日",
           "deadline": "",
-          "verifiedAt": "2026-12-28 05:51（北京时间）",
+          "verifiedAt": "2026-12-29 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.trae.cn/ide_plans-and-billing",
           "provider": "字节 TRAE",
@@ -19732,7 +20743,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:acemusic-ai",
@@ -19785,7 +20798,7 @@
       "scope": "ACE Music v1、ACE Music v1.1 Preview",
       "validity": "每天重置，未用额度不累积",
       "deadline": "",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
+      "verifiedAt": "2026-12-29 00:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://acemusic.ai/zh/pricing/",
       "provider": "ACE Music",
@@ -19818,7 +20831,7 @@
           "scope": "ACE Music v1、ACE Music v1.1 Preview",
           "validity": "每天重置，未用额度不累积",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://acemusic.ai/zh/pricing/",
           "provider": "ACE Music",
@@ -19841,9 +20854,71 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "good",
+          "score": 70,
+          "scoreBreakdown": {
+            "quotaValue": 55,
+            "availability": 90,
+            "modelCapability": 65,
+            "entryBarrier": 85,
+            "stability": 85
+          },
+          "periodTag": "daily",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://acemusic.ai/zh/pricing/"
+            ],
+            "facts": {
+              "quota": "免费版积分每天补充，每天可生成 4 首歌；ACE-Step v1.5 不限次数生成、MP3 下载含商用授权",
+              "howTo": "注册后每日自动补充积分，登录即用",
+              "limits": [
+                "需邮箱/Google/手机号注册",
+                "共享生成队列",
+                "免费版不可下载其他模型生成的歌曲、无分轨、上传上限 10 分钟"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T12:13:43.715Z"
+          },
+          "lastCheckedAt": "2026-12-29T12:13:43.715Z",
+          "scoreCapped": true
         }
-      ]
+      ],
+      "display": "active",
+      "grade": "good",
+      "score": 70,
+      "scoreBreakdown": {
+        "quotaValue": 55,
+        "availability": 90,
+        "modelCapability": 65,
+        "entryBarrier": 85,
+        "stability": 85
+      },
+      "periodTag": "daily",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://acemusic.ai/zh/pricing/"
+        ],
+        "facts": {
+          "quota": "免费版积分每天补充，每天可生成 4 首歌；ACE-Step v1.5 不限次数生成、MP3 下载含商用授权",
+          "howTo": "注册后每日自动补充积分，登录即用",
+          "limits": [
+            "需邮箱/Google/手机号注册",
+            "共享生成队列",
+            "免费版不可下载其他模型生成的歌曲、无分轨、上传上限 10 分钟"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:43.715Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:43.715Z",
+      "scoreCapped": true
     },
     {
       "id": "ch:agenta-ai",
@@ -19895,7 +20970,7 @@
       "scope": "Agenta 内置的 Gemini 3.7 Flash、Gemini 3.8 Flash、Gemini 4 Hydrogen、Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon，积分也用于智能体运行时间。",
       "validity": "领取后 12 个月",
       "deadline": "",
-      "verifiedAt": "2026-12-28 06:41（北京时间）",
+      "verifiedAt": "2026-12-29 06:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://www.agenta.ai/pricing",
       "provider": "Agenta",
@@ -19928,7 +21003,7 @@
           "scope": "Agenta 内置的 Gemini 3.7 Flash、Gemini 3.8 Flash、Gemini 4 Hydrogen、Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon，积分也用于智能体运行时间。",
           "validity": "领取后 12 个月",
           "deadline": "",
-          "verifiedAt": "2026-12-28 06:41（北京时间）",
+          "verifiedAt": "2026-12-29 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.agenta.ai/pricing",
           "provider": "Agenta",
@@ -19950,9 +21025,69 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "good",
+          "score": 70,
+          "scoreBreakdown": {
+            "quotaValue": 65,
+            "availability": 90,
+            "modelCapability": 85,
+            "entryBarrier": 85,
+            "stability": 85
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.agenta.ai/pricing"
+            ],
+            "facts": {
+              "quota": "注册赠 500 积分（一次性）；另每天 75 免费积分、每月最多 10 天（每日积分当日 UTC 午夜过期）",
+              "howTo": "注册 cloud.agenta.ai 即得 500 积分，无需绑卡",
+              "limits": [
+                "Hobby 免费版：2 并发任务、1 项目、2 成员",
+                "积分用于内置模型与 agent 运行时长"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T12:13:43.715Z"
+          },
+          "lastCheckedAt": "2026-12-29T12:13:43.715Z",
+          "scoreCapped": true
         }
-      ]
+      ],
+      "display": "active",
+      "grade": "good",
+      "score": 70,
+      "scoreBreakdown": {
+        "quotaValue": 65,
+        "availability": 90,
+        "modelCapability": 85,
+        "entryBarrier": 85,
+        "stability": 85
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://www.agenta.ai/pricing"
+        ],
+        "facts": {
+          "quota": "注册赠 500 积分（一次性）；另每天 75 免费积分、每月最多 10 天（每日积分当日 UTC 午夜过期）",
+          "howTo": "注册 cloud.agenta.ai 即得 500 积分，无需绑卡",
+          "limits": [
+            "Hobby 免费版：2 并发任务、1 项目、2 成员",
+            "积分用于内置模型与 agent 运行时长"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:43.715Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:43.715Z",
+      "scoreCapped": true
     },
     {
       "id": "ch:wiki-agnes-ai-cn",
@@ -20003,7 +21138,7 @@
       "scope": "文本 Agnes 3.0 Flash；图片 Image 2.0／2.1／2.5 Flash；视频 Video 2.5 Flash。不含 Pro 系列和普通 Video 2.5。；Agnes Image 2.0 Flash、Agnes Image 2.1 Flash、Agnes Image 2.5 Flash、Agnes Video 2.5 Flash",
       "validity": "",
       "deadline": "",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
+      "verifiedAt": "2026-12-29 06:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
       "provider": "Agnes AI",
@@ -20036,7 +21171,7 @@
           "scope": "文本 Agnes 3.0 Flash；图片 Image 2.0／2.1／2.5 Flash；视频 Video 2.5 Flash。不含 Pro 系列和普通 Video 2.5。；Agnes Image 2.0 Flash、Agnes Image 2.1 Flash、Agnes Image 2.5 Flash、Agnes Video 2.5 Flash",
           "validity": "",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
           "provider": "Agnes AI",
@@ -20059,7 +21194,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:cloudflare-com-product",
@@ -20109,7 +21246,7 @@
       "scope": "Qwen3.8-27B、GPT-OSS 120B/20B、Gemma 4 26B、Llama 4 Scout、BGE-M3 等；不含 Kimi K2.6/K2.7 Code、GLM-5.2/5.3/5.3 Flash、DeepSeek V4 Flash 0731/V4.1 Flash 1017/V4 Pro 0813、Inkling 2 Small；GPT-OSS 20B",
       "validity": "每天北京时间 8 点重置，不累积",
       "deadline": "",
-      "verifiedAt": "2026-12-28 06:41（北京时间）",
+      "verifiedAt": "2026-12-29 06:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
       "provider": "Cloudflare",
@@ -20142,7 +21279,7 @@
           "scope": "Qwen3.8-27B、GPT-OSS 120B/20B、Gemma 4 26B、Llama 4 Scout、BGE-M3 等；不含 Kimi K2.6/K2.7 Code、GLM-5.2/5.3/5.3 Flash、DeepSeek V4 Flash 0731/V4.1 Flash 1017/V4 Pro 0813、Inkling 2 Small；GPT-OSS 20B",
           "validity": "每天北京时间 8 点重置，不累积",
           "deadline": "",
-          "verifiedAt": "2026-12-28 06:41（北京时间）",
+          "verifiedAt": "2026-12-29 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
           "provider": "Cloudflare",
@@ -20164,7 +21301,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:elevenlabs-io",
@@ -20216,7 +21355,7 @@
       "scope": "Eleven v4、v4 Turbo、v3、Multilingual v2 等免费档语音模型，以及转写、音效、音乐和图片。免费档无法通过接口使用声音库里的声音，不含视频生成、付费声音克隆或商业授权。；Eleven v4 Turbo、Eleven v3",
       "validity": "从订阅日起每个订阅周期重置，不结转",
       "deadline": "",
-      "verifiedAt": "2026-12-28 05:51（北京时间）",
+      "verifiedAt": "2026-12-29 00:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://elevenlabs.io/pricing",
       "provider": "ElevenLabs",
@@ -20249,7 +21388,7 @@
           "scope": "Eleven v4、v4 Turbo、v3、Multilingual v2 等免费档语音模型，以及转写、音效、音乐和图片。免费档无法通过接口使用声音库里的声音，不含视频生成、付费声音克隆或商业授权。；Eleven v4 Turbo、Eleven v3",
           "validity": "从订阅日起每个订阅周期重置，不结转",
           "deadline": "",
-          "verifiedAt": "2026-12-28 05:51（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://elevenlabs.io/pricing",
           "provider": "ElevenLabs",
@@ -20273,7 +21412,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:landing-ai",
@@ -20324,7 +21465,7 @@
       "scope": "LandingAI 文档识别额度，可用于 DPT-3 Pro、DPT-3 Verity 等文档解析与提取模型",
       "validity": "注册后 90 天",
       "deadline": "",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
+      "verifiedAt": "2026-12-29 00:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://landing.ai/pricing-agentic-apis",
       "provider": "LandingAI",
@@ -20357,7 +21498,7 @@
           "scope": "LandingAI 文档识别额度，可用于 DPT-3 Pro、DPT-3 Verity 等文档解析与提取模型",
           "validity": "注册后 90 天",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://landing.ai/pricing-agentic-apis",
           "provider": "LandingAI",
@@ -20380,7 +21521,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:livekit-com",
@@ -20426,7 +21569,7 @@
       "amountText": "≈¥17（每月 · 2.5 美元，按模型榜汇率）",
       "amountNote": "每月 · 2.5 美元，按模型榜汇率",
       "valueCny": 17,
-      "howTo": "Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2720 万 Token。",
+      "howTo": "Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2721 万 Token。",
       "scope": "LiveKit Inference 支持的模型，如 Gemma 4 31B、DeepSeek V4.1 Flash、GPT-6.1 Sol、Gemini 4 Hydrogen、Deepgram Flux、Cartesia Sonic 3.6、Gemini Transcribe Live 1、AssemblyAI TTS 1.1；自带厂商 API Key 的插件费用不抵扣；DeepSeek V4 Pro、Kimi K2.6、Gemini 3.8 Flash、GPT-6.1 Terra、GPT-6 Sol、GPT-6 Luna、GPT-5.6 Luna、GPT-5.6 Sol、GPT-5.6 Terra、Deepgram Nova-3、Fish Audio S2.1 Pro、AssemblyAI Universal-3.6 Pro Streaming、Rime Coda、Rime Prism、GPT Realtime 2.1、Gemini 3.8 Live、Gemini 4 Neon、Microsoft MAI-Voice-2",
       "validity": "每月 1 日刷新，未用额度不结转",
       "deadline": "",
@@ -20459,7 +21602,7 @@
           "amountText": "≈¥17（每月 · 2.5 美元，按模型榜汇率）",
           "amountNote": "每月 · 2.5 美元，按模型榜汇率",
           "valueCny": 17,
-          "howTo": "Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2720 万 Token。",
+          "howTo": "Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2721 万 Token。",
           "scope": "LiveKit Inference 支持的模型，如 Gemma 4 31B、DeepSeek V4.1 Flash、GPT-6.1 Sol、Gemini 4 Hydrogen、Deepgram Flux、Cartesia Sonic 3.6、Gemini Transcribe Live 1、AssemblyAI TTS 1.1；自带厂商 API Key 的插件费用不抵扣；DeepSeek V4 Pro、Kimi K2.6、Gemini 3.8 Flash、GPT-6.1 Terra、GPT-6 Sol、GPT-6 Luna、GPT-5.6 Luna、GPT-5.6 Sol、GPT-5.6 Terra、Deepgram Nova-3、Fish Audio S2.1 Pro、AssemblyAI Universal-3.6 Pro Streaming、Rime Coda、Rime Prism、GPT Realtime 2.1、Gemini 3.8 Live、Gemini 4 Neon、Microsoft MAI-Voice-2",
           "validity": "每月 1 日刷新，未用额度不结转",
           "deadline": "",
@@ -20485,7 +21628,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:nace-ai",
@@ -20538,7 +21683,7 @@
       "scope": "适用 Drex Max v2.5 和 v2，也可用于文档理解与 Drex Search。；Drex Max v2",
       "validity": "按注册日每月发放，下次到账时旧额度失效",
       "deadline": "",
-      "verifiedAt": "2026-12-28 05:51（北京时间）",
+      "verifiedAt": "2026-12-29 12:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://console.nace.ai/docs/drex/reference/pricing",
       "provider": "Nace AI",
@@ -20571,7 +21716,7 @@
           "scope": "适用 Drex Max v2.5 和 v2，也可用于文档理解与 Drex Search。；Drex Max v2",
           "validity": "按注册日每月发放，下次到账时旧额度失效",
           "deadline": "",
-          "verifiedAt": "2026-12-28 05:51（北京时间）",
+          "verifiedAt": "2026-12-29 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://console.nace.ai/docs/drex/reference/pricing",
           "provider": "Nace AI",
@@ -20649,7 +21794,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:rime-ai",
@@ -20703,7 +21850,7 @@
       "scope": "所有模型；Prism、Mist v3、Coda v2、Rime STT",
       "validity": "每月刷新，不结转",
       "deadline": "",
-      "verifiedAt": "2026-12-28 06:41（北京时间）",
+      "verifiedAt": "2026-12-29 06:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://www.rime.ai/pricing",
       "provider": "Rime",
@@ -20736,7 +21883,7 @@
           "scope": "所有模型；Prism、Mist v3、Coda v2、Rime STT",
           "validity": "每月刷新，不结转",
           "deadline": "",
-          "verifiedAt": "2026-12-28 06:41（北京时间）",
+          "verifiedAt": "2026-12-29 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.rime.ai/pricing",
           "provider": "Rime",
@@ -20762,7 +21909,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:scaledown-ai",
@@ -20812,7 +21961,7 @@
       "scope": "Classify、Extract、Toolcall、Summarize、Compress 五款专用模型；ScaleDown Classify、ScaleDown Extract、ScaleDown Toolcall、ScaleDown Summarize、ScaleDown Compress",
       "validity": "",
       "deadline": "2026-12-31 23:59（北京时间）",
-      "verifiedAt": "2026-12-28 06:41（北京时间）",
+      "verifiedAt": "2026-12-29 00:44（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://docs.scaledown.ai/introduction",
       "provider": "ScaleDown",
@@ -20845,7 +21994,7 @@
           "scope": "Classify、Extract、Toolcall、Summarize、Compress 五款专用模型；ScaleDown Classify、ScaleDown Extract、ScaleDown Toolcall、ScaleDown Summarize、ScaleDown Compress",
           "validity": "",
           "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-12-28 06:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:44（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.scaledown.ai/introduction",
           "provider": "ScaleDown",
@@ -20867,7 +22016,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:somark-cn",
@@ -20976,7 +22127,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:ucloud-cn",
@@ -21029,7 +22182,7 @@
       "scope": "星图模型服务。活动页列出 DeepSeek、通义千问、Kimi、智谱 GLM、MiniMax 等系列，具体可抵扣型号以星力卡适用范围为准。；Kimi K3、Qwen3.8 Max",
       "validity": "",
       "deadline": "",
-      "verifiedAt": "2026-12-28 12:41（北京时间）",
+      "verifiedAt": "2026-12-29 12:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
       "provider": "UCloud 星图",
@@ -21062,7 +22215,7 @@
           "scope": "星图模型服务。活动页列出 DeepSeek、通义千问、Kimi、智谱 GLM、MiniMax 等系列，具体可抵扣型号以星力卡适用范围为准。；Kimi K3、Qwen3.8 Max",
           "validity": "",
           "deadline": "",
-          "verifiedAt": "2026-12-28 12:41（北京时间）",
+          "verifiedAt": "2026-12-29 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
           "provider": "UCloud 星图",
@@ -21087,7 +22240,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:vlm-run",
@@ -21138,7 +22293,7 @@
       "scope": "Starter 内调用 VLM Run 自研 Orion 2，如 Fast、Auto 和 Pro 模式。",
       "validity": "",
       "deadline": "",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
+      "verifiedAt": "2026-12-29 00:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://vlm.run/pricing",
       "provider": "VLM Run",
@@ -21171,7 +22326,7 @@
           "scope": "Starter 内调用 VLM Run 自研 Orion 2，如 Fast、Auto 和 Pro 模式。",
           "validity": "",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://vlm.run/pricing",
           "provider": "VLM Run",
@@ -21194,7 +22349,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:vmodel-ai",
@@ -21245,7 +22402,7 @@
       "scope": "所有模型，包括 VModel 的 Talking Photo Turbo 视频生成模型，以及平台的图像、视频和文本模型",
       "validity": "赠金有效期以账户显示为准",
       "deadline": "",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
+      "verifiedAt": "2026-12-29 00:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://vmodel.ai/docs/api/pricing.html",
       "provider": "VModel",
@@ -21278,7 +22435,7 @@
           "scope": "所有模型，包括 VModel 的 Talking Photo Turbo 视频生成模型，以及平台的图像、视频和文本模型",
           "validity": "赠金有效期以账户显示为准",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 00:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://vmodel.ai/docs/api/pricing.html",
           "provider": "VModel",
@@ -21301,7 +22458,9 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     },
     {
       "id": "ch:zed-dev",
@@ -21353,7 +22512,7 @@
       "scope": "GPT-6 Luna；试用期不含其他托管模型",
       "validity": "最长 14 天，5 美元额度用完即结束",
       "deadline": "",
-      "verifiedAt": "2026-12-28 00:41（北京时间）",
+      "verifiedAt": "2026-12-29 06:41（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://zed.dev/docs/account/plans-and-pricing",
       "provider": "Zed",
@@ -21386,7 +22545,7 @@
           "scope": "GPT-6 Luna；试用期不含其他托管模型",
           "validity": "最长 14 天，5 美元额度用完即结束",
           "deadline": "",
-          "verifiedAt": "2026-12-28 00:41（北京时间）",
+          "verifiedAt": "2026-12-29 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://zed.dev/docs/account/plans-and-pricing",
           "provider": "Zed",
@@ -21410,8 +22569,12 @@
           "createdAt": "",
           "updatedAt": ""
         }
-      ]
+      ],
+      "display": "active",
+      "routerStatus": "none"
     }
   ],
-  "syncedAt": "2026-12-28T22:10:11.817Z"
+  "contractVersion": 3,
+  "verdictsUpdatedAt": "2026-12-29T12:26:47.066Z",
+  "syncedAt": "2026-12-29T12:30:00.895Z"
 }
