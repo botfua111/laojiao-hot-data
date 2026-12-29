@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "4fb6c989",
-  "updatedAt": "2026-12-29T21:41:19.231Z",
+  "version": "58a81e5b",
+  "updatedAt": "2026-12-29T21:45:27.637Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T20:45:28.185Z",
-      "hash": "cf2e2a6c",
-      "file": "data/v/cf2e2a6c/hot.json",
+      "syncedAt": "2026-12-29T21:45:27.637Z",
+      "hash": "a872987c",
+      "file": "data/v/a872987c/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -44,27 +44,28 @@
           },
           {
             "rank": 2,
-            "id": "nkwd6fzy1lbusbbprnryvmita",
+            "id": "ldgczvd3fz80wmy0fh2xlnk8x",
             "storyPublicId": "4755eaa4-88a7-417a-b80c-be75f9309997",
             "title": "谷歌通报 Gemini 4 测试环境遭入侵并窃取部分代码",
             "source": {
-              "name": "IT之家·人工智能"
+              "name": "Hacker News AI"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/nkwd6fzy1lbusbbprnryvmita",
-              "original": "https://www.ithome.com/1/049/424.htm",
+              "laojiao-hot": "http://localhost:3000/items/ldgczvd3fz80wmy0fh2xlnk8x",
+              "original": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
               "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
             },
-            "sourceCount": 4,
+            "sourceCount": 5,
             "signalCount": 0,
-            "participantCount": 4,
+            "participantCount": 5,
             "sourceNames": [
+              "Hacker News AI",
               "CNET",
               "The Decoder",
               "CNBC Technology",
               "IT之家·人工智能"
             ],
-            "latestAt": "2026-12-29T18:34:30.000Z"
+            "latestAt": "2026-12-29T21:27:32.000Z"
           },
           {
             "rank": 3,
@@ -257,7 +258,7 @@
             "latestAt": "2026-12-29T19:56:54.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T20:45:28.185Z"
+        "syncedAt": "2026-12-29T21:45:27.637Z"
       }
     },
     "selected": {
@@ -330,16 +331,16 @@
     }
   },
   "retained": [
-    "data/v/cf2e2a6c/hot.json",
+    "data/v/a872987c/hot.json",
     "data/v/7f5e20a8/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/b9f6e6bf/freeModels.json",
+    "data/v/cf2e2a6c/hot.json",
     "data/v/d017483c/freeModels.json",
     "data/v/959e4446/freeModels.json",
     "data/v/ac9abbe7/hot.json",
     "data/v/9ea3e18e/selected.json",
     "data/v/03d778ca/selected.json",
-    "data/v/00622970/hot.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/a3b07aad/catalog.json"
   ]
