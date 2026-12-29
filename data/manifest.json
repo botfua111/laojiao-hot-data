@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "e2c166a8",
-  "updatedAt": "2026-12-29T06:45:13.512Z",
+  "version": "956a3751",
+  "updatedAt": "2026-12-29T07:00:19.483Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T06:30:38.621Z",
-      "hash": "2c09a2a5",
-      "file": "data/v/2c09a2a5/hot.json",
+      "syncedAt": "2026-12-29T07:00:19.483Z",
+      "hash": "26810b63",
+      "file": "data/v/26810b63/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -43,6 +43,30 @@
           },
           {
             "rank": 2,
+            "id": "ct88da4u8i9ne4nwvmw15hqzl",
+            "storyPublicId": "a4aa83df-7918-42d5-bd1d-a43a120dc973",
+            "title": "OpenAI 为 Codex Cloud 增加 iPhone/iPad 应用实时预览",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ct88da4u8i9ne4nwvmw15hqzl",
+              "original": "https://www.ithome.com/1/048/819.htm",
+              "story": "http://localhost:3000/story/a4aa83df-7918-42d5-bd1d-a43a120dc973"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "蓝点网",
+              "新智元",
+              "IT之家·人工智能",
+              "9to5Mac"
+            ],
+            "latestAt": "2026-12-29T06:30:00.000Z"
+          },
+          {
+            "rank": 3,
             "id": "rcbbgmb5l4ncl3112z02nu4oz",
             "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
             "title": "Claude桌面版隐藏设备检测模块引争议",
@@ -65,29 +89,6 @@
               "蓝点网"
             ],
             "latestAt": "2026-12-29T00:03:59.000Z"
-          },
-          {
-            "rank": 3,
-            "id": "ct88da4u8i9ne4nwvmw15hqzl",
-            "storyPublicId": "a4aa83df-7918-42d5-bd1d-a43a120dc973",
-            "title": "OpenAI 为 Codex Cloud 增加 iPhone/iPad 应用实时预览",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/ct88da4u8i9ne4nwvmw15hqzl",
-              "original": "https://www.ithome.com/1/048/819.htm",
-              "story": "http://localhost:3000/story/a4aa83df-7918-42d5-bd1d-a43a120dc973"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "新智元",
-              "IT之家·人工智能",
-              "9to5Mac"
-            ],
-            "latestAt": "2026-12-28T23:54:20.000Z"
           },
           {
             "rank": 4,
@@ -248,7 +249,7 @@
             "latestAt": "2026-12-28T18:06:20.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T06:30:38.621Z"
+        "syncedAt": "2026-12-29T07:00:19.483Z"
       }
     },
     "selected": {
@@ -306,13 +307,13 @@
     }
   },
   "retained": [
-    "data/v/2c09a2a5/hot.json",
+    "data/v/26810b63/hot.json",
     "data/v/e671f898/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/fe12e9d3/freeModels.json",
+    "data/v/2c09a2a5/hot.json",
     "data/v/7de8e43a/selected.json",
     "data/v/3b1e1767/hot.json",
-    "data/v/776f0b20/hot.json",
     "data/v/2377d38e/selected.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/d6b0e29e/freeModels.json",
