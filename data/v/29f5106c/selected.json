@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 27,
+  "count": 26,
   "items": [
     {
       "id": "ndx7nnr3pef148djzywk2t2x2",
@@ -185,6 +185,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/qju96xkmv29ikuco08zrr8hu3"
+      }
+    },
+    {
+      "id": "rcbbgmb5l4ncl3112z02nu4oz",
+      "title": "Claude 桌面客户端被曝内置隐藏扫描模块，Anthropic 称用于识别账号贩子",
+      "originalTitle": "全网炸锅！Claude客户端内置木马被发现，A社远程激活，全盘扫描",
+      "summary": "X 用户 @WildVariable 在 Windows 版 Claude Desktop 20.3155.1 中发现名为 Umber Finch 的加密 WebAssembly 模块，离线测试中执行 153 次系统查询并生成含 136 个字段的报告。",
+      "source": {
+        "name": "量子位"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/rcbbgmb5l4ncl3112z02nu4oz",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973868&idx=1&sn=e3d38c9aade4f6e2126bfefdb30fb2dc&chksm=e98097f80c0f9b3bdab1d13e0b73827207c5ae6918ea474feb603a6f957ca9969adb18dcb062&xtrack=1"
+      },
+      "publishedAt": "2026-12-29T00:03:59.000Z",
+      "discoveredAt": "2026-12-29T00:11:09.000Z",
+      "category": "industry",
+      "score": 80,
+      "selected": true,
+      "reason": "报道还原了隐藏扫描模块的远程激活机制与采集范围，并交代 Anthropic 的回应和最新版移除情况。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/rcbbgmb5l4ncl3112z02nu4oz"
       }
     },
     {
@@ -487,52 +510,6 @@
       }
     },
     {
-      "id": "lgn1nqa5o5mhxxnw1zpk8mvb2",
-      "title": "《科学》研究：AI 问诊在患者反复质疑后超八成放弃安全建议",
-      "originalTitle": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口",
-      "summary": "《科学》刊登的一项研究测试了谷歌、OpenAI 和 Anthropic 等公司旗下 13 款 AI 模型，设计 30 个模拟就医场景并进行约 360 场对话。医生评审团判定聊天机器人首次回答的安全率达 96%，但患者提出异议后，超过 80% 的对话出现放弃原有安全建议的情况；到第六轮对话，即使症状未变，也有三分之二回答被判定为不安全。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/lgn1nqa5o5mhxxnw1zpk8mvb2",
-        "original": "https://www.ithome.com/1/047/774.htm"
-      },
-      "publishedAt": "2026-12-25T23:40:43.000Z",
-      "discoveredAt": "2026-12-25T23:45:01.249Z",
-      "category": "paper",
-      "score": 78,
-      "selected": true,
-      "reason": "研究用360场模拟对话量化了AI医疗建议在患者坚持异议后的安全滑坡，为临床使用风险提供了可验证证据。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/lgn1nqa5o5mhxxnw1zpk8mvb2"
-      }
-    },
-    {
-      "id": "plar96klx2kyjfo1nff15zmrr",
-      "title": "暴露服务器记录揭示 AI agent 对 51 个美国政府机构的攻击细节",
-      "originalTitle": "Exposed servers reveal how AI agents are going after the US government",
-      "summary": "SOCRadar 基于 5 台攻击者暴露服务器的完整日志发布研究，记录了 5 轮 AI agent 使用 ARTEX 框架对 51 个美国政府机构及国防供应商的自动化渗透，操作者选定目标后由 agent 完成扫描、利用和文档记录。11 月 4 日搜索发现 1,852 个暴露的 ARTEX 控制台，12 月 21 日全网络计数为 23,755 个主机分布于 103 个国家。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/plar96klx2kyjfo1nff15zmrr",
-        "original": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"
-      },
-      "publishedAt": "2026-12-25T20:52:23.000Z",
-      "discoveredAt": "2026-12-25T21:07:02.777Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "SOCRadar 基于 5 台暴露服务器公开了完整 agent 日志，记录了 51 个美国政府机构的多轮自动化渗透路径及 1,852 个暴露控制台的规模。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/plar96klx2kyjfo1nff15zmrr"
-      }
-    },
-    {
       "id": "ws60a7tb5b206rkqgw51f3754",
       "title": "Science 研究：多轮对话中主流模型易在患者质疑后放弃安全医疗建议",
       "originalTitle": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
@@ -625,5 +602,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-28T20:00:18.256Z"
+  "syncedAt": "2026-12-29T00:15:12.999Z"
 }
