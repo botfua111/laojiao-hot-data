@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "updatedAt": "2026-12-29T13:03:11.961Z",
+  "channels": [
+    {
+      "key": "builtin:340c3ae118",
+      "name": "哔哩哔哩 Index-Translate",
+      "baseUrl": "https://index-translate.bilibili.com/v1",
+      "protocol": "openai",
+      "models": [
+        "Index-Translate-35B-A3B",
+        "Index-Translate-9B",
+        "Index-Translate-2B"
+      ],
+      "homepage": "https://index-translate.bilibili.com/site/home.html",
+      "registerUrl": "https://index-translate.bilibili.com/site/home.html",
+      "needAccount": false,
+      "sourceItemId": "ch:340c3ae118",
+      "note": ""
+    }
+  ],
+  "syncedAt": "2026-12-29T13:03:17.358Z"
+}
