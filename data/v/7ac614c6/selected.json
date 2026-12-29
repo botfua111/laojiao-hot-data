@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 27,
+  "count": 28,
   "items": [
+    {
+      "id": "fdo1jgr1w5a77j8att9u0w9xr",
+      "title": "Azure Arc SQL Server扩展存在权限提升漏洞CVE-2026-62895，Claude辅助发现三漏洞利用链",
+      "originalTitle": "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)",
+      "summary": "安全研究员Johann Rehberger披露Azure Arc SQL Server扩展存在权限提升漏洞CVE-2026-62895，CVSS 3.1评分8.8（高危），微软已于2026年9月8日发布补丁。",
+      "source": {
+        "name": "Johann Rehberger / Embrace The Red"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/fdo1jgr1w5a77j8att9u0w9xr",
+        "original": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/"
+      },
+      "publishedAt": "2026-12-29T06:17:26.000Z",
+      "discoveredAt": "2026-12-29T09:33:02.534Z",
+      "category": "tip",
+      "score": 78,
+      "selected": true,
+      "reason": "原文完整披露了Azure Arc SQL Server扩展的三漏洞利用链，并展示了AI辅助发现与PoC构建的完整过程，对安全研究有直接参考价值。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/fdo1jgr1w5a77j8att9u0w9xr"
+      }
+    },
+    {
+      "id": "jj8w9q3r5d6b4nk54hojisisd",
+      "title": "7 名 AI 研究员宣誓作证：指控 OpenAI、Anthropic 为推进发布放宽安全审查",
+      "originalTitle": "“最不对齐模型”：7 名 AI 研究员宣誓作证曝光 OpenAI、Anthropic 安全问题",
+      "summary": "路透社 12 月 28 日报道，7 名在 OpenAI、Anthropic 和 Meta 等公司任职或已离职的研究人员通过法庭宣誓声明，指控 OpenAI、Anthropic 为推进产品发布简化安全审查、放宽内部标准，两家公司大体予以否认。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jj8w9q3r5d6b4nk54hojisisd",
+        "original": "https://www.ithome.com/1/049/045.htm"
+      },
+      "publishedAt": "2026-12-29T06:14:01.000Z",
+      "discoveredAt": "2026-12-29T06:29:05.250Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "7 名研究人员的宣誓声明与两家公司的否认并列呈现，读者可对照双方具体说法理解诉讼中的安全审查争议。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jj8w9q3r5d6b4nk54hojisisd"
+      }
+    },
     {
       "id": "csl2cm1pk19z0lgaaahm9xl5q",
       "title": "Anthropic 就 Claude Desktop 设备检查模块致歉，承认超范围收集 136 项设备信息",
@@ -533,29 +579,6 @@
       }
     },
     {
-      "id": "h1rqtyhjfplro6xnndoz0mabk",
-      "title": "蚂蚁百灵开源 Ling-3.3-flash 多模态模型，幻觉率下降 40%",
-      "originalTitle": "蚂蚁百灵开源 Ling-3.3-flash：幻觉率下降 40%，升级 AI 开发 / 设计 / 办公能力",
-      "summary": "蚂蚁集团百灵大模型正式发布并开源 Ling-3.3-flash 多模态语言模型，原生支持 100 万 Token 上下文，采用 MoE 架构，总参数量 560B、激活参数量 25B。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/h1rqtyhjfplro6xnndoz0mabk",
-        "original": "https://www.ithome.com/1/047/889.htm"
-      },
-      "publishedAt": "2026-12-26T07:11:34.000Z",
-      "discoveredAt": "2026-12-26T07:13:01.059Z",
-      "category": "ai-models",
-      "score": 78,
-      "selected": true,
-      "reason": "原文给出幻觉率、吞吐量和任务完成度等关键评测数字，读者可据此判断该模型在智能体场景下的能力变化。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/h1rqtyhjfplro6xnndoz0mabk"
-      }
-    },
-    {
       "id": "ws60a7tb5b206rkqgw51f3754",
       "title": "Science 研究：多轮对话中主流模型易在患者质疑后放弃安全医疗建议",
       "originalTitle": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
@@ -625,5 +648,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-29T06:15:08.918Z"
+  "syncedAt": "2026-12-29T09:45:15.479Z"
 }
