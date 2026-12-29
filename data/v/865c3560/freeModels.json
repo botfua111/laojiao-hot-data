@@ -13,13 +13,14 @@
     },
     "merged": 20,
     "integrated": 3,
-    "offline": 6,
-    "featured": 2,
-    "excellent": 19,
-    "good": 20,
-    "normal": 1,
+    "offline": 8,
+    "featured": 0,
+    "excellent": 0,
+    "good": 0,
+    "normal": 0,
     "poor": 0,
-    "none": 117
+    "other": 55,
+    "none": 104
   },
   "groups": [
     {
@@ -1130,7 +1131,7 @@
           "modelsCount": 6,
           "tags": [],
           "display": "active",
-          "grade": "excellent",
+          "grade": "other",
           "score": 75,
           "scoreBreakdown": {
             "quotaValue": 70,
@@ -1171,11 +1172,12 @@
             "verifiedAt": "2026-12-29T13:02:56.169Z"
           },
           "lastCheckedAt": "2026-12-29T13:02:56.169Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "excellent",
+      "grade": "other",
       "score": 75,
       "scoreBreakdown": {
         "quotaValue": 70,
@@ -1216,6 +1218,7 @@
         "verifiedAt": "2026-12-29T13:02:56.169Z"
       },
       "lastCheckedAt": "2026-12-29T13:02:56.169Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -1827,11 +1830,66 @@
           "createdAt": "2026-12-14T14:08:09.687Z",
           "updatedAt": "2026-12-14T14:08:09.687Z",
           "modelsCount": 6,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.eurouter.ai/pricing",
+              "https://www.eurouter.ai/",
+              "https://api.eurouter.ai/api/v1/models（HTTP 200，服务可达）"
+            ],
+            "facts": {
+              "name": "EUrouter",
+              "itemId": "ch:eurouter-ai",
+              "homepage": "https://www.eurouter.ai/",
+              "baseUrl": "https://api.eurouter.ai/api/v1",
+              "registerUrl": "https://www.eurouter.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "无免费模型用量：账号与 Key 免费，token 需自费预充值（最低 €5 起，另收 3%–15% 手续费）；Free 档 €0/月、60 RPM",
+              "register": "邮箱 / Google / GitHub 注册，无需绑卡",
+              "models": [],
+              "modelDetails": [],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T15:40:53.355Z"
+          },
+          "lastCheckedAt": "2026-12-29T15:40:53.355Z",
+          "reason": "免费额度不实：官网定价页与 FAQ 明确账号/Key 免费但所有 token 按供应商原价自费预充值（最低 €5 起），Free 档仅免月费（€0/月、60 RPM、充值手续费 15%）；候选所称「注册送 €5、10K 请求/月」与官网不符（€5 实为最低自费充值额，且官方明示无月度请求上限）"
         }
       ],
-      "display": "active",
-      "routerStatus": "none"
+      "display": "offline",
+      "grade": "other",
+      "score": 74,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 80,
+        "modelCapability": 55,
+        "entryBarrier": 75,
+        "stability": 60
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://100milionseek.top/",
+          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+        ],
+        "facts": {
+          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
+          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "models": [
+            "deepseek-v4.1-flash-free"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:25.977Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "scoreCapped": false
     },
     {
       "id": "ch:openminds-one",
@@ -3099,7 +3157,61 @@
           "createdAt": "2026-11-27T02:19:12.296Z",
           "updatedAt": "2026-11-27T02:19:12.296Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 79,
+          "scoreBreakdown": {
+            "quotaValue": 85,
+            "availability": 85,
+            "modelCapability": 82,
+            "entryBarrier": 65,
+            "stability": 65
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://dots.ai/platform",
+              "https://dots.ai/platform/docs",
+              "https://note3-prev-api.askdiandian.com/v1/chat/completions（POST 无 key 返回 401 Missing API key，服务可达）",
+              "https://studio.dots.ai/dots/dots3-zh.html",
+              "https://github.com/studio-dots-ai/dots3-note-prev/blob/main/README_CN.md"
+            ],
+            "facts": {
+              "name": "Dots（小红书）",
+              "itemId": "ch:dots-ai",
+              "homepage": "https://dots.ai/platform",
+              "baseUrl": "https://note3-prev-api.askdiandian.com",
+              "registerUrl": "https://dots.ai/platform",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "限时免费体验：当前不收费、无总量/日上限；每 Key 限流 60 次/分钟、150 万 tokens/分钟；恢复收费前官网及 API 页面提前告知，届时 $0.14/1M 输入、$0.28/1M 输出",
+              "register": "手机号 +86 验证码或小红书 App 扫码登录，免绑卡；是否需实名未说明",
+              "models": [
+                "dots3-note-prev"
+              ],
+              "modelDetails": [
+                {
+                  "id": "dots3-note-prev",
+                  "vendor": "小红书 dots",
+                  "mainstream": true,
+                  "contextWindow": 512000,
+                  "callable": false
+                }
+              ],
+              "limits": [
+                "preview 版模型",
+                "认证请求头为 api-key（Bearer 亦兼容）",
+                "OpenAI 与 Anthropic 双协议兼容"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T15:40:53.355Z"
+          },
+          "lastCheckedAt": "2026-12-29T15:40:53.355Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -3147,11 +3259,115 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "other",
+          "score": 79,
+          "scoreBreakdown": {
+            "quotaValue": 85,
+            "availability": 85,
+            "modelCapability": 82,
+            "entryBarrier": 65,
+            "stability": 65
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://dots.ai/platform/docs",
+              "https://dots.ai/platform",
+              "https://note3-prev-api.askdiandian.com/v1/chat/completions（POST 无 key 返回 401 Missing API key，服务可达）",
+              "https://studio.dots.ai/dots/dots3-zh.html"
+            ],
+            "facts": {
+              "name": "Dots（小红书）",
+              "itemId": "ch:dots-ai",
+              "homepage": "https://dots.ai/platform/docs",
+              "baseUrl": "https://note3-prev-api.askdiandian.com",
+              "registerUrl": "https://dots.ai/platform/docs",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "限时免费体验：当前不收费、无总量/日上限；每 Key 限流 60 次/分钟、150 万 tokens/分钟；恢复收费前官网及 API 页面提前告知，届时 $0.14/1M 输入、$0.28/1M 输出",
+              "register": "手机号 +86 验证码或小红书 App 扫码登录，免绑卡；是否需实名未说明",
+              "models": [
+                "dots3-note-prev"
+              ],
+              "modelDetails": [
+                {
+                  "id": "dots3-note-prev",
+                  "vendor": "小红书 dots",
+                  "mainstream": true,
+                  "contextWindow": 512000,
+                  "callable": false
+                }
+              ],
+              "limits": [
+                "preview 版模型",
+                "认证请求头为 api-key（Bearer 亦兼容）",
+                "OpenAI 与 Anthropic 双协议兼容"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T15:40:53.355Z"
+          },
+          "lastCheckedAt": "2026-12-29T15:40:53.355Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 79,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 85,
+        "modelCapability": 82,
+        "entryBarrier": 65,
+        "stability": 65
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://dots.ai/platform/docs",
+          "https://dots.ai/platform",
+          "https://note3-prev-api.askdiandian.com/v1/chat/completions（POST 无 key 返回 401 Missing API key，服务可达）",
+          "https://studio.dots.ai/dots/dots3-zh.html"
+        ],
+        "facts": {
+          "name": "Dots（小红书）",
+          "itemId": "ch:dots-ai",
+          "homepage": "https://dots.ai/platform/docs",
+          "baseUrl": "https://note3-prev-api.askdiandian.com",
+          "registerUrl": "https://dots.ai/platform/docs",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "限时免费体验：当前不收费、无总量/日上限；每 Key 限流 60 次/分钟、150 万 tokens/分钟；恢复收费前官网及 API 页面提前告知，届时 $0.14/1M 输入、$0.28/1M 输出",
+          "register": "手机号 +86 验证码或小红书 App 扫码登录，免绑卡；是否需实名未说明",
+          "models": [
+            "dots3-note-prev"
+          ],
+          "modelDetails": [
+            {
+              "id": "dots3-note-prev",
+              "vendor": "小红书 dots",
+              "mainstream": true,
+              "contextWindow": 512000,
+              "callable": false
+            }
+          ],
+          "limits": [
+            "preview 版模型",
+            "认证请求头为 api-key（Bearer 亦兼容）",
+            "OpenAI 与 Anthropic 双协议兼容"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T15:40:53.355Z"
+      },
+      "lastCheckedAt": "2026-12-29T15:40:53.355Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:fikraapi-co-ke",
@@ -3527,7 +3743,7 @@
         }
       ],
       "display": "offline",
-      "grade": "excellent",
+      "grade": "other",
       "score": 74,
       "scoreBreakdown": {
         "quotaValue": 85,
@@ -3554,6 +3770,7 @@
         "verifiedAt": "2026-12-29T12:13:25.977Z"
       },
       "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -3671,7 +3888,7 @@
           "modelsCount": 3,
           "tags": [],
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 55,
@@ -3707,11 +3924,12 @@
             "verifiedAt": "2026-12-29T13:13:13.394Z"
           },
           "lastCheckedAt": "2026-12-29T13:13:13.394Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 55,
@@ -3747,6 +3965,7 @@
         "verifiedAt": "2026-12-29T13:13:13.394Z"
       },
       "lastCheckedAt": "2026-12-29T13:13:13.394Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -3876,7 +4095,7 @@
           "modelsCount": 9,
           "tags": [],
           "display": "active",
-          "grade": "excellent",
+          "grade": "other",
           "score": 73,
           "scoreBreakdown": {
             "quotaValue": 60,
@@ -3914,11 +4133,12 @@
             "verifiedAt": "2026-12-29T13:13:13.394Z"
           },
           "lastCheckedAt": "2026-12-29T13:13:13.394Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "excellent",
+      "grade": "other",
       "score": 73,
       "scoreBreakdown": {
         "quotaValue": 60,
@@ -3956,6 +4176,7 @@
         "verifiedAt": "2026-12-29T13:13:13.394Z"
       },
       "lastCheckedAt": "2026-12-29T13:13:13.394Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -4081,7 +4302,7 @@
           "modelsCount": 6,
           "tags": [],
           "display": "active",
-          "grade": "excellent",
+          "grade": "other",
           "score": 75,
           "scoreBreakdown": {
             "quotaValue": 65,
@@ -4120,11 +4341,12 @@
             "verifiedAt": "2026-12-29T13:49:56.406Z"
           },
           "lastCheckedAt": "2026-12-29T13:49:56.406Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "excellent",
+      "grade": "other",
       "score": 75,
       "scoreBreakdown": {
         "quotaValue": 65,
@@ -4163,6 +4385,7 @@
         "verifiedAt": "2026-12-29T13:49:56.406Z"
       },
       "lastCheckedAt": "2026-12-29T13:49:56.406Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -4556,7 +4779,7 @@
         }
       ],
       "display": "offline",
-      "grade": "excellent",
+      "grade": "other",
       "score": 74,
       "scoreBreakdown": {
         "quotaValue": 85,
@@ -4583,6 +4806,7 @@
         "verifiedAt": "2026-12-29T12:13:25.977Z"
       },
       "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -4706,7 +4930,7 @@
           "modelsCount": 4,
           "tags": [],
           "display": "active",
-          "grade": "excellent",
+          "grade": "other",
           "score": 79,
           "scoreBreakdown": {
             "quotaValue": 70,
@@ -4743,11 +4967,12 @@
             "verifiedAt": "2026-12-29T14:15:46.345Z"
           },
           "lastCheckedAt": "2026-12-29T14:15:46.345Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "excellent",
+      "grade": "other",
       "score": 79,
       "scoreBreakdown": {
         "quotaValue": 70,
@@ -4784,6 +5009,7 @@
         "verifiedAt": "2026-12-29T14:15:46.345Z"
       },
       "lastCheckedAt": "2026-12-29T14:15:46.345Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -4931,7 +5157,7 @@
           "modelsCount": 15,
           "tags": [],
           "display": "active",
-          "grade": "excellent",
+          "grade": "other",
           "score": 78,
           "scoreBreakdown": {
             "quotaValue": 85,
@@ -4971,11 +5197,12 @@
             "verifiedAt": "2026-12-29T13:02:56.169Z"
           },
           "lastCheckedAt": "2026-12-29T13:02:56.169Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "excellent",
+      "grade": "other",
       "score": 78,
       "scoreBreakdown": {
         "quotaValue": 85,
@@ -5015,6 +5242,7 @@
         "verifiedAt": "2026-12-29T13:02:56.169Z"
       },
       "lastCheckedAt": "2026-12-29T13:02:56.169Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -5134,7 +5362,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "active",
-          "grade": "featured",
+          "grade": "other",
           "score": 80,
           "scoreBreakdown": {
             "quotaValue": 85,
@@ -5170,11 +5398,12 @@
             "verifiedAt": "2026-12-29T13:02:56.169Z"
           },
           "lastCheckedAt": "2026-12-29T13:02:56.169Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "featured",
+      "grade": "other",
       "score": 80,
       "scoreBreakdown": {
         "quotaValue": 85,
@@ -5210,6 +5439,7 @@
         "verifiedAt": "2026-12-29T13:02:56.169Z"
       },
       "lastCheckedAt": "2026-12-29T13:02:56.169Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -5607,7 +5837,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "active",
-          "grade": "excellent",
+          "grade": "other",
           "score": 74,
           "scoreBreakdown": {
             "quotaValue": 85,
@@ -5634,11 +5864,12 @@
             "verifiedAt": "2026-12-29T12:13:25.977Z"
           },
           "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "excellent",
+      "grade": "other",
       "score": 74,
       "scoreBreakdown": {
         "quotaValue": 85,
@@ -5665,6 +5896,7 @@
         "verifiedAt": "2026-12-29T12:13:25.977Z"
       },
       "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -6526,7 +6758,7 @@
           "modelsCount": 8,
           "tags": [],
           "display": "active",
-          "grade": "excellent",
+          "grade": "other",
           "score": 77,
           "scoreBreakdown": {
             "quotaValue": 65,
@@ -6556,11 +6788,12 @@
             "verifiedAt": "2026-12-29T12:13:25.977Z"
           },
           "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "excellent",
+      "grade": "other",
       "score": 77,
       "scoreBreakdown": {
         "quotaValue": 65,
@@ -6590,6 +6823,7 @@
         "verifiedAt": "2026-12-29T12:13:25.977Z"
       },
       "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -6963,11 +7197,117 @@
           "createdAt": "2026-11-10T03:02:11.063Z",
           "updatedAt": "2026-11-10T03:02:11.063Z",
           "modelsCount": 2,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 80,
+          "scoreBreakdown": {
+            "quotaValue": 80,
+            "availability": 85,
+            "modelCapability": 70,
+            "entryBarrier": 85,
+            "stability": 75
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://docs.exaone.ai/",
+              "https://docs.exaone.ai/en/docs/models",
+              "https://docs.exaone.ai/en/docs/k-exaone",
+              "https://api.exaone.ai/v1/models（HTTP 401，服务可达）",
+              "https://api.exaone.ai（HTTP 200）"
+            ],
+            "facts": {
+              "name": "EXAONE API Platform",
+              "itemId": "ch:exaone-ai",
+              "homepage": "https://docs.exaone.ai/",
+              "baseUrl": "https://api.exaone.ai",
+              "registerUrl": "https://docs.exaone.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "API 目前免费调用：官方 docs 全站（sitemap 核对）无任何定价/付费页，未公布免费额度上限与截止日期；速率限制按 RPM 控制，超限返回 429，可经响应头查询剩余额度",
+              "register": "EXAONE ID（邮箱）注册后在平台签发 API Key，每账号限 1 把，免绑卡",
+              "models": [
+                "k-exaone"
+              ],
+              "modelDetails": [
+                {
+                  "id": "k-exaone",
+                  "vendor": "LG AI Research",
+                  "mainstream": false,
+                  "contextWindow": 1048576,
+                  "callable": false
+                }
+              ],
+              "limits": [
+                "k-exaone 仅韩文/英文、纯文本、始终带推理（reasoning 强度可调）",
+                "另提供 EXAONE Tabular 结构化数据预测模型（非对话模型）",
+                "OpenAI 兼容：POST /v1/chat/completions，Bearer 鉴权"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T15:40:53.355Z"
+          },
+          "lastCheckedAt": "2026-12-29T15:40:53.355Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 80,
+      "scoreBreakdown": {
+        "quotaValue": 80,
+        "availability": 85,
+        "modelCapability": 70,
+        "entryBarrier": 85,
+        "stability": 75
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://docs.exaone.ai/",
+          "https://docs.exaone.ai/en/docs/models",
+          "https://docs.exaone.ai/en/docs/k-exaone",
+          "https://api.exaone.ai/v1/models（HTTP 401，服务可达）",
+          "https://api.exaone.ai（HTTP 200）"
+        ],
+        "facts": {
+          "name": "EXAONE API Platform",
+          "itemId": "ch:exaone-ai",
+          "homepage": "https://docs.exaone.ai/",
+          "baseUrl": "https://api.exaone.ai",
+          "registerUrl": "https://docs.exaone.ai/",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "API 目前免费调用：官方 docs 全站（sitemap 核对）无任何定价/付费页，未公布免费额度上限与截止日期；速率限制按 RPM 控制，超限返回 429，可经响应头查询剩余额度",
+          "register": "EXAONE ID（邮箱）注册后在平台签发 API Key，每账号限 1 把，免绑卡",
+          "models": [
+            "k-exaone"
+          ],
+          "modelDetails": [
+            {
+              "id": "k-exaone",
+              "vendor": "LG AI Research",
+              "mainstream": false,
+              "contextWindow": 1048576,
+              "callable": false
+            }
+          ],
+          "limits": [
+            "k-exaone 仅韩文/英文、纯文本、始终带推理（reasoning 强度可调）",
+            "另提供 EXAONE Tabular 结构化数据预测模型（非对话模型）",
+            "OpenAI 兼容：POST /v1/chat/completions，Bearer 鉴权"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T15:40:53.355Z"
+      },
+      "lastCheckedAt": "2026-12-29T15:40:53.355Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:cantrustai-xyz",
@@ -7096,7 +7436,7 @@
           "modelsCount": 8,
           "tags": [],
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 65,
@@ -7137,11 +7477,12 @@
             "verifiedAt": "2026-12-29T14:15:46.345Z"
           },
           "lastCheckedAt": "2026-12-29T14:15:46.345Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 65,
@@ -7182,6 +7523,7 @@
         "verifiedAt": "2026-12-29T14:15:46.345Z"
       },
       "lastCheckedAt": "2026-12-29T14:15:46.345Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -7702,7 +8044,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "active",
-          "grade": "excellent",
+          "grade": "other",
           "score": 77,
           "scoreBreakdown": {
             "quotaValue": 70,
@@ -7737,11 +8079,12 @@
             "verifiedAt": "2026-12-29T13:13:13.394Z"
           },
           "lastCheckedAt": "2026-12-29T13:13:13.394Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "excellent",
+      "grade": "other",
       "score": 77,
       "scoreBreakdown": {
         "quotaValue": 70,
@@ -7776,6 +8119,7 @@
         "verifiedAt": "2026-12-29T13:13:13.394Z"
       },
       "lastCheckedAt": "2026-12-29T13:13:13.394Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -8165,7 +8509,7 @@
           "modelsCount": 10,
           "tags": [],
           "display": "active",
-          "grade": "excellent",
+          "grade": "other",
           "score": 75,
           "scoreBreakdown": {
             "quotaValue": 70,
@@ -8206,11 +8550,12 @@
             "verifiedAt": "2026-12-29T13:02:56.169Z"
           },
           "lastCheckedAt": "2026-12-29T13:02:56.169Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "excellent",
+      "grade": "other",
       "score": 75,
       "scoreBreakdown": {
         "quotaValue": 70,
@@ -8251,6 +8596,7 @@
         "verifiedAt": "2026-12-29T13:02:56.169Z"
       },
       "lastCheckedAt": "2026-12-29T13:02:56.169Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -9054,7 +9400,7 @@
           "modelsCount": 2,
           "tags": [],
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 70,
@@ -9090,11 +9436,12 @@
             "verifiedAt": "2026-12-29T13:02:56.169Z"
           },
           "lastCheckedAt": "2026-12-29T13:02:56.169Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 70,
@@ -9130,6 +9477,7 @@
         "verifiedAt": "2026-12-29T13:02:56.169Z"
       },
       "lastCheckedAt": "2026-12-29T13:02:56.169Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -9241,11 +9589,85 @@
           "createdAt": "2026-10-05T07:27:38.722Z",
           "updatedAt": "2026-10-05T07:27:38.722Z",
           "modelsCount": 3,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 75,
+          "scoreBreakdown": {
+            "quotaValue": 75,
+            "availability": 85,
+            "modelCapability": 60,
+            "entryBarrier": 85,
+            "stability": 65
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://codiv.ai",
+              "https://api.codiv.ai/"
+            ],
+            "facts": {
+              "name": "Codiv",
+              "itemId": "ch:codiv-ae5219",
+              "homepage": "https://codiv.ai",
+              "baseUrl": "https://api.codiv.ai",
+              "registerUrl": "https://codiv.ai/signup",
+              "needsAccount": true,
+              "anonymous": false,
+              "quota": "5M tokens/day, 50M/month free; no card required",
+              "register": "Google / GitHub / email, no phone or card",
+              "models": [
+                "pplx-decider-v1.3",
+                "diffusiongemma-26b"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T15:07:34.727Z"
+          },
+          "lastCheckedAt": "2026-12-29T15:07:34.727Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+          "scoreCapped": false
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 75,
+      "scoreBreakdown": {
+        "quotaValue": 75,
+        "availability": 85,
+        "modelCapability": 60,
+        "entryBarrier": 85,
+        "stability": 65
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://codiv.ai",
+          "https://api.codiv.ai/"
+        ],
+        "facts": {
+          "name": "Codiv",
+          "itemId": "ch:codiv-ae5219",
+          "homepage": "https://codiv.ai",
+          "baseUrl": "https://api.codiv.ai",
+          "registerUrl": "https://codiv.ai/signup",
+          "needsAccount": true,
+          "anonymous": false,
+          "quota": "5M tokens/day, 50M/month free; no card required",
+          "register": "Google / GitHub / email, no phone or card",
+          "models": [
+            "pplx-decider-v1.3",
+            "diffusiongemma-26b"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T15:07:34.727Z"
+      },
+      "lastCheckedAt": "2026-12-29T15:07:34.727Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "scoreCapped": false
     },
     {
       "id": "ch:discovery-api-intern-ai-org-cn",
@@ -9374,11 +9796,66 @@
           "createdAt": "2026-10-04T01:00:57.032Z",
           "updatedAt": "2026-10-04T01:00:57.032Z",
           "modelsCount": 10,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://discovery.intern-ai.org.cn/token-plan/home（官方公告：每月免费基础包自 2026 年 12 月起停止发放）",
+              "https://discovery.intern-ai.org.cn/token-plan/home?tabIndex=1（现行模型价目表，全部按墨点计费）",
+              "https://discovery-api.intern-ai.org.cn/v1/models（HTTP 401，服务可达）"
+            ],
+            "facts": {
+              "name": "书生·端砚（上海人工智能实验室）",
+              "itemId": "ch:discovery-api-intern-ai-org-cn",
+              "homepage": "https://discovery.intern-ai.org.cn",
+              "baseUrl": "https://discovery-api.intern-ai.org.cn/v1",
+              "registerUrl": "https://discovery.intern-ai.org.cn",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "官方公告：TokenPlan API 每月免费基础包自 2026 年 12 月起停止发放，历史墨点包额度不再恢复，后续新活动另行通知",
+              "register": "上海人工智能实验室 SSO（微信扫码/手机号/GitHub 等）",
+              "models": [],
+              "modelDetails": [],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T15:40:53.355Z"
+          },
+          "lastCheckedAt": "2026-12-29T15:40:53.355Z",
+          "reason": "免费额度活动已结束：官方 TokenPlan 页面公告「每月免费基础包将于 2026 年 12 月起停止发放，历史墨点包额度不再恢复」；现行科研模型价目表全部按墨点计费，候选所称「书生-S2、Atria-Dawn-Preview、Agents-A1 三款限时免费」模型已不在当前模型列表"
         }
       ],
-      "display": "active",
-      "routerStatus": "none"
+      "display": "offline",
+      "grade": "other",
+      "score": 74,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 80,
+        "modelCapability": 55,
+        "entryBarrier": 75,
+        "stability": 60
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://100milionseek.top/",
+          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+        ],
+        "facts": {
+          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
+          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "models": [
+            "deepseek-v4.1-flash-free"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:25.977Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "scoreCapped": false
     },
     {
       "id": "ch:tokenpapa-ai",
@@ -9652,7 +10129,7 @@
           "modelsCount": 6,
           "tags": [],
           "display": "active",
-          "grade": "excellent",
+          "grade": "other",
           "score": 74,
           "scoreBreakdown": {
             "quotaValue": 70,
@@ -9684,11 +10161,12 @@
             "verifiedAt": "2026-12-29T12:26:31.259Z"
           },
           "lastCheckedAt": "2026-12-29T12:26:31.259Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "excellent",
+      "grade": "other",
       "score": 74,
       "scoreBreakdown": {
         "quotaValue": 70,
@@ -9720,6 +10198,7 @@
         "verifiedAt": "2026-12-29T12:26:31.259Z"
       },
       "lastCheckedAt": "2026-12-29T12:26:31.259Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -10333,7 +10812,7 @@
           "modelsCount": 4,
           "tags": [],
           "display": "active",
-          "grade": "featured",
+          "grade": "other",
           "score": 81,
           "scoreBreakdown": {
             "quotaValue": 75,
@@ -10370,11 +10849,12 @@
             "verifiedAt": "2026-12-29T13:13:13.394Z"
           },
           "lastCheckedAt": "2026-12-29T13:13:13.394Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "featured",
+      "grade": "other",
       "score": 81,
       "scoreBreakdown": {
         "quotaValue": 75,
@@ -10411,6 +10891,7 @@
         "verifiedAt": "2026-12-29T13:13:13.394Z"
       },
       "lastCheckedAt": "2026-12-29T13:13:13.394Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -10536,7 +11017,7 @@
           "modelsCount": 3,
           "tags": [],
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 65,
           "scoreBreakdown": {
             "quotaValue": 45,
@@ -10565,11 +11046,12 @@
             "verifiedAt": "2026-12-29T12:13:25.977Z"
           },
           "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 65,
       "scoreBreakdown": {
         "quotaValue": 45,
@@ -10598,6 +11080,7 @@
         "verifiedAt": "2026-12-29T12:13:25.977Z"
       },
       "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -10733,7 +11216,7 @@
           "modelsCount": 5,
           "tags": [],
           "display": "active",
-          "grade": "excellent",
+          "grade": "other",
           "score": 78,
           "scoreBreakdown": {
             "quotaValue": 85,
@@ -10764,11 +11247,12 @@
             "verifiedAt": "2026-12-29T12:26:31.259Z"
           },
           "lastCheckedAt": "2026-12-29T12:26:31.259Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "excellent",
+      "grade": "other",
       "score": 78,
       "scoreBreakdown": {
         "quotaValue": 85,
@@ -10799,6 +11283,7 @@
         "verifiedAt": "2026-12-29T12:26:31.259Z"
       },
       "lastCheckedAt": "2026-12-29T12:26:31.259Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -10928,7 +11413,7 @@
           "modelsCount": 2,
           "tags": [],
           "display": "active",
-          "grade": "normal",
+          "grade": "other",
           "score": 58,
           "scoreBreakdown": {
             "quotaValue": 45,
@@ -10964,11 +11449,12 @@
             "verifiedAt": "2026-12-29T14:15:46.345Z"
           },
           "lastCheckedAt": "2026-12-29T14:15:46.345Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "normal",
+      "grade": "other",
       "score": 58,
       "scoreBreakdown": {
         "quotaValue": 45,
@@ -11004,6 +11490,7 @@
         "verifiedAt": "2026-12-29T14:15:46.345Z"
       },
       "lastCheckedAt": "2026-12-29T14:15:46.345Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -11209,7 +11696,7 @@
           "modelsCount": 39,
           "tags": [],
           "display": "active",
-          "grade": "excellent",
+          "grade": "other",
           "score": 74,
           "scoreBreakdown": {
             "quotaValue": 50,
@@ -11251,11 +11738,12 @@
             "verifiedAt": "2026-12-29T14:43:57.671Z"
           },
           "lastCheckedAt": "2026-12-29T14:43:57.671Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "excellent",
+      "grade": "other",
       "score": 74,
       "scoreBreakdown": {
         "quotaValue": 50,
@@ -11297,6 +11785,7 @@
         "verifiedAt": "2026-12-29T14:43:57.671Z"
       },
       "lastCheckedAt": "2026-12-29T14:43:57.671Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -11442,11 +11931,89 @@
           "createdAt": "2026-09-15T05:21:13.828Z",
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 12,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 76,
+          "scoreBreakdown": {
+            "quotaValue": 55,
+            "availability": 85,
+            "modelCapability": 85,
+            "entryBarrier": 85,
+            "stability": 85
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://dashboard.cohere.com/api-keys",
+              "https://api.cohere.com/compatibility/v1"
+            ],
+            "facts": {
+              "name": "Cohere",
+              "itemId": "ch:cohere",
+              "homepage": "https://dashboard.cohere.com/api-keys",
+              "baseUrl": "https://api.cohere.com/compatibility/v1",
+              "registerUrl": "https://dashboard.cohere.com/api-keys",
+              "needsAccount": true,
+              "anonymous": false,
+              "quota": "1,000 calls/month free trial",
+              "register": "email only",
+              "models": [
+                "Command A",
+                "Command R+",
+                "Embed v4",
+                "Rerank v3.5"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T15:07:34.727Z"
+          },
+          "lastCheckedAt": "2026-12-29T15:07:34.727Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+          "scoreCapped": false
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 76,
+      "scoreBreakdown": {
+        "quotaValue": 55,
+        "availability": 85,
+        "modelCapability": 85,
+        "entryBarrier": 85,
+        "stability": 85
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://dashboard.cohere.com/api-keys",
+          "https://api.cohere.com/compatibility/v1"
+        ],
+        "facts": {
+          "name": "Cohere",
+          "itemId": "ch:cohere",
+          "homepage": "https://dashboard.cohere.com/api-keys",
+          "baseUrl": "https://api.cohere.com/compatibility/v1",
+          "registerUrl": "https://dashboard.cohere.com/api-keys",
+          "needsAccount": true,
+          "anonymous": false,
+          "quota": "1,000 calls/month free trial",
+          "register": "email only",
+          "models": [
+            "Command A",
+            "Command R+",
+            "Embed v4",
+            "Rerank v3.5"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T15:07:34.727Z"
+      },
+      "lastCheckedAt": "2026-12-29T15:07:34.727Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "scoreCapped": false
     },
     {
       "id": "ch:deepseek-com",
@@ -11571,11 +12138,87 @@
           "createdAt": "2026-09-15T05:21:13.828Z",
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 3,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 70,
+          "scoreBreakdown": {
+            "quotaValue": 40,
+            "availability": 85,
+            "modelCapability": 80,
+            "entryBarrier": 85,
+            "stability": 80
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://platform.deepseek.com/api_keys",
+              "https://api.deepseek.com/v1/models"
+            ],
+            "facts": {
+              "name": "DeepSeek 深度求索",
+              "itemId": "ch:deepseek",
+              "homepage": "https://platform.deepseek.com/api_keys",
+              "baseUrl": "https://api.deepseek.com/v1",
+              "registerUrl": "https://platform.deepseek.com/api_keys",
+              "needsAccount": true,
+              "anonymous": false,
+              "quota": "Credits on registration (amount not specified on page)",
+              "register": "email registration",
+              "models": [
+                "DeepSeek V4 Flash",
+                "DeepSeek V4 Pro",
+                "DeepSeek V4 Flash Vision"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T15:07:34.727Z"
+          },
+          "lastCheckedAt": "2026-12-29T15:07:34.727Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+          "scoreCapped": false
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 70,
+      "scoreBreakdown": {
+        "quotaValue": 40,
+        "availability": 85,
+        "modelCapability": 80,
+        "entryBarrier": 85,
+        "stability": 80
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://platform.deepseek.com/api_keys",
+          "https://api.deepseek.com/v1/models"
+        ],
+        "facts": {
+          "name": "DeepSeek 深度求索",
+          "itemId": "ch:deepseek",
+          "homepage": "https://platform.deepseek.com/api_keys",
+          "baseUrl": "https://api.deepseek.com/v1",
+          "registerUrl": "https://platform.deepseek.com/api_keys",
+          "needsAccount": true,
+          "anonymous": false,
+          "quota": "Credits on registration (amount not specified on page)",
+          "register": "email registration",
+          "models": [
+            "DeepSeek V4 Flash",
+            "DeepSeek V4 Pro",
+            "DeepSeek V4 Flash Vision"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T15:07:34.727Z"
+      },
+      "lastCheckedAt": "2026-12-29T15:07:34.727Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "scoreCapped": false
     },
     {
       "id": "ch:groq-com",
@@ -14396,7 +15039,7 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 62,
           "scoreBreakdown": {
             "quotaValue": 60,
@@ -14424,11 +15067,12 @@
             "verifiedAt": "2026-12-29T12:26:31.259Z"
           },
           "lastCheckedAt": "2026-12-29T12:26:31.259Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 62,
       "scoreBreakdown": {
         "quotaValue": 60,
@@ -14456,6 +15100,7 @@
         "verifiedAt": "2026-12-29T12:26:31.259Z"
       },
       "lastCheckedAt": "2026-12-29T12:26:31.259Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -15104,7 +15749,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 70,
@@ -15145,11 +15790,12 @@
             "verifiedAt": "2026-12-29T14:17:22.839Z"
           },
           "lastCheckedAt": "2026-12-29T14:17:22.839Z",
+          "gradeReason": "尚未确认能正常调用",
           "scoreCapped": true
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 70,
@@ -15190,6 +15836,7 @@
         "verifiedAt": "2026-12-29T14:17:22.839Z"
       },
       "lastCheckedAt": "2026-12-29T14:17:22.839Z",
+      "gradeReason": "尚未确认能正常调用",
       "scoreCapped": true
     },
     {
@@ -15670,11 +16317,95 @@
           "createdAt": "2026-12-16T02:30:26.422Z",
           "updatedAt": "2026-12-16T02:30:26.422Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 67,
+          "scoreBreakdown": {
+            "quotaValue": 50,
+            "availability": 85,
+            "modelCapability": 50,
+            "entryBarrier": 85,
+            "stability": 75
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://dashpup.ai/",
+              "https://dashpup.ai/pricing"
+            ],
+            "facts": {
+              "name": "Dash",
+              "itemId": "ch:dash-dde43f",
+              "homepage": "https://dashpup.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://app.dashpup.ai/login",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "quota": "$100 free credits one-time, no card, never expire, roll over",
+              "howTo": "Sign up via Slack, Teams, text, or email",
+              "limits": [
+                "No credit card",
+                "Free credits never expire",
+                "Unused credits roll over",
+                "Platform-internal use only"
+              ],
+              "models": [],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T15:07:34.704Z"
+          },
+          "lastCheckedAt": "2026-12-29T15:07:34.704Z",
+          "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
+          "scoreCapped": false
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 67,
+      "scoreBreakdown": {
+        "quotaValue": 50,
+        "availability": 85,
+        "modelCapability": 50,
+        "entryBarrier": 85,
+        "stability": 75
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://dashpup.ai/",
+          "https://dashpup.ai/pricing"
+        ],
+        "facts": {
+          "name": "Dash",
+          "itemId": "ch:dash-dde43f",
+          "homepage": "https://dashpup.ai/",
+          "baseUrl": "",
+          "registerUrl": "https://app.dashpup.ai/login",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "quota": "$100 free credits one-time, no card, never expire, roll over",
+          "howTo": "Sign up via Slack, Teams, text, or email",
+          "limits": [
+            "No credit card",
+            "Free credits never expire",
+            "Unused credits roll over",
+            "Platform-internal use only"
+          ],
+          "models": [],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T15:07:34.704Z"
+      },
+      "lastCheckedAt": "2026-12-29T15:07:34.704Z",
+      "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
+      "scoreCapped": false
     },
     {
       "id": "ch:party-build",
@@ -15918,7 +16649,7 @@
           "modelsCount": 5,
           "tags": [],
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 70,
@@ -15965,11 +16696,12 @@
             "verifiedAt": "2026-12-29T13:02:56.257Z"
           },
           "lastCheckedAt": "2026-12-29T13:02:56.257Z",
+          "gradeReason": "尚未确认能正常调用",
           "scoreCapped": true
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 70,
@@ -16016,6 +16748,7 @@
         "verifiedAt": "2026-12-29T13:02:56.257Z"
       },
       "lastCheckedAt": "2026-12-29T13:02:56.257Z",
+      "gradeReason": "尚未确认能正常调用",
       "scoreCapped": true
     },
     {
@@ -16135,7 +16868,7 @@
           "modelsCount": 6,
           "tags": [],
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 65,
@@ -16181,11 +16914,12 @@
             "verifiedAt": "2026-12-29T13:50:01.955Z"
           },
           "lastCheckedAt": "2026-12-29T13:50:01.955Z",
+          "gradeReason": "尚未确认能正常调用",
           "scoreCapped": true
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 65,
@@ -16231,6 +16965,7 @@
         "verifiedAt": "2026-12-29T13:50:01.955Z"
       },
       "lastCheckedAt": "2026-12-29T13:50:01.955Z",
+      "gradeReason": "尚未确认能正常调用",
       "scoreCapped": true
     },
     {
@@ -16348,11 +17083,109 @@
           "createdAt": "2026-11-23T04:14:08.178Z",
           "updatedAt": "2026-11-23T04:14:08.178Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 69,
+          "scoreBreakdown": {
+            "quotaValue": 65,
+            "availability": 85,
+            "modelCapability": 70,
+            "entryBarrier": 85,
+            "stability": 75
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://creao.ai/",
+              "https://creao.ai/pricing"
+            ],
+            "facts": {
+              "name": "CREAO",
+              "itemId": "ch:creao-2410da",
+              "homepage": "https://creao.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://agent.creao.ai/signup",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "quota": "30 one-time credits + 5 daily credits; $0/mo, no card",
+              "howTo": "Sign up at agent.creao.ai/signup",
+              "limits": [
+                "Email registration only",
+                "No credit card",
+                "1 member free tier",
+                "Standard models only"
+              ],
+              "models": [
+                "Claude",
+                "GPT",
+                "Gemini",
+                "DeepSeek",
+                "MiniMax",
+                "Kimi"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T15:07:34.704Z"
+          },
+          "lastCheckedAt": "2026-12-29T15:07:34.704Z",
+          "gradeReason": "尚未确认能正常调用",
+          "scoreCapped": true
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 69,
+      "scoreBreakdown": {
+        "quotaValue": 65,
+        "availability": 85,
+        "modelCapability": 70,
+        "entryBarrier": 85,
+        "stability": 75
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://creao.ai/",
+          "https://creao.ai/pricing"
+        ],
+        "facts": {
+          "name": "CREAO",
+          "itemId": "ch:creao-2410da",
+          "homepage": "https://creao.ai/",
+          "baseUrl": "",
+          "registerUrl": "https://agent.creao.ai/signup",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "quota": "30 one-time credits + 5 daily credits; $0/mo, no card",
+          "howTo": "Sign up at agent.creao.ai/signup",
+          "limits": [
+            "Email registration only",
+            "No credit card",
+            "1 member free tier",
+            "Standard models only"
+          ],
+          "models": [
+            "Claude",
+            "GPT",
+            "Gemini",
+            "DeepSeek",
+            "MiniMax",
+            "Kimi"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T15:07:34.704Z"
+      },
+      "lastCheckedAt": "2026-12-29T15:07:34.704Z",
+      "gradeReason": "尚未确认能正常调用",
+      "scoreCapped": true
     },
     {
       "id": "ch:rusherai-com",
@@ -16894,7 +17727,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 80,
@@ -16935,11 +17768,12 @@
             "verifiedAt": "2026-12-29T13:50:01.955Z"
           },
           "lastCheckedAt": "2026-12-29T13:50:01.955Z",
+          "gradeReason": "尚未确认能正常调用",
           "scoreCapped": true
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 80,
@@ -16980,6 +17814,7 @@
         "verifiedAt": "2026-12-29T13:50:01.955Z"
       },
       "lastCheckedAt": "2026-12-29T13:50:01.955Z",
+      "gradeReason": "尚未确认能正常调用",
       "scoreCapped": true
     },
     {
@@ -17107,7 +17942,7 @@
           "modelsCount": 5,
           "tags": [],
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 82,
@@ -17145,11 +17980,12 @@
             "verifiedAt": "2026-12-29T14:44:02.124Z"
           },
           "lastCheckedAt": "2026-12-29T14:44:02.124Z",
+          "gradeReason": "尚未确认能正常调用",
           "scoreCapped": true
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 82,
@@ -17187,6 +18023,7 @@
         "verifiedAt": "2026-12-29T14:44:02.124Z"
       },
       "lastCheckedAt": "2026-12-29T14:44:02.124Z",
+      "gradeReason": "尚未确认能正常调用",
       "scoreCapped": true
     },
     {
@@ -17304,11 +18141,117 @@
           "createdAt": "2026-11-09T04:52:07.071Z",
           "updatedAt": "2026-11-09T04:52:07.071Z",
           "modelsCount": 2,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 78,
+          "scoreBreakdown": {
+            "quotaValue": 65,
+            "availability": 85,
+            "modelCapability": 78,
+            "entryBarrier": 85,
+            "stability": 85
+          },
+          "periodTag": "weekly",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://dl.new（官方 FAQ：Is there a free plan? Yes. 10M DeepSeek V4.1 Flash tokens a week, no card, Sign in with GitHub）",
+              "https://directionallylocal.com/"
+            ],
+            "facts": {
+              "name": "Directionally Local（dl.new）",
+              "itemId": "ch:directionallylocal-com",
+              "homepage": "https://directionallylocal.com/",
+              "baseUrl": "",
+              "registerUrl": "https://dl.new",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "免费档每周 10M tokens（限 DeepSeek V4.1 Flash，按 95.5% 缓存率口径折算），免绑卡；每周一 00:00 UTC 重置，用完暂停至重置，不收超额费",
+              "howTo": "安装 dl CLI（curl -fsSL https://dl.new | sh）后运行 dl claude / dl opencode 等，浏览器 GitHub 登录即用；也可在 dl.new/keys 建 key 接入任意 OpenAI SDK 工具",
+              "limits": [
+                "免费档仅 DeepSeek V4.1 Flash（Hy4 Flash/GLM 5.3 Flash 需 Starter 起，Kimi K3.1 需 Plus 起）",
+                "需 GitHub 账号登录",
+                "token 数按 95.5% 缓存率口径统计（缓存输入计 2%）",
+                "候选所称「50M/周、GPT-6 Luna」与官网不符，已按官网更正为 10M/周、DeepSeek V4.1 Flash"
+              ],
+              "models": [
+                "DeepSeek V4.1 Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "DeepSeek V4.1 Flash",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T15:40:53.819Z"
+          },
+          "lastCheckedAt": "2026-12-29T15:40:53.819Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 78,
+      "scoreBreakdown": {
+        "quotaValue": 65,
+        "availability": 85,
+        "modelCapability": 78,
+        "entryBarrier": 85,
+        "stability": 85
+      },
+      "periodTag": "weekly",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://dl.new（官方 FAQ：Is there a free plan? Yes. 10M DeepSeek V4.1 Flash tokens a week, no card, Sign in with GitHub）",
+          "https://directionallylocal.com/"
+        ],
+        "facts": {
+          "name": "Directionally Local（dl.new）",
+          "itemId": "ch:directionallylocal-com",
+          "homepage": "https://directionallylocal.com/",
+          "baseUrl": "",
+          "registerUrl": "https://dl.new",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "免费档每周 10M tokens（限 DeepSeek V4.1 Flash，按 95.5% 缓存率口径折算），免绑卡；每周一 00:00 UTC 重置，用完暂停至重置，不收超额费",
+          "howTo": "安装 dl CLI（curl -fsSL https://dl.new | sh）后运行 dl claude / dl opencode 等，浏览器 GitHub 登录即用；也可在 dl.new/keys 建 key 接入任意 OpenAI SDK 工具",
+          "limits": [
+            "免费档仅 DeepSeek V4.1 Flash（Hy4 Flash/GLM 5.3 Flash 需 Starter 起，Kimi K3.1 需 Plus 起）",
+            "需 GitHub 账号登录",
+            "token 数按 95.5% 缓存率口径统计（缓存输入计 2%）",
+            "候选所称「50M/周、GPT-6 Luna」与官网不符，已按官网更正为 10M/周、DeepSeek V4.1 Flash"
+          ],
+          "models": [
+            "DeepSeek V4.1 Flash"
+          ],
+          "modelDetails": [
+            {
+              "id": "DeepSeek V4.1 Flash",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T15:40:53.819Z"
+      },
+      "lastCheckedAt": "2026-12-29T15:40:53.819Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
     },
     {
       "id": "ch:autoclaw-z-ai",
@@ -17491,7 +18434,7 @@
         }
       ],
       "display": "offline",
-      "grade": "excellent",
+      "grade": "other",
       "score": 74,
       "scoreBreakdown": {
         "quotaValue": 85,
@@ -17518,6 +18461,7 @@
         "verifiedAt": "2026-12-29T12:13:25.977Z"
       },
       "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -17659,11 +18603,103 @@
           "createdAt": "2026-11-08T05:00:58.785Z",
           "updatedAt": "2026-11-08T05:00:58.785Z",
           "modelsCount": 18,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 65,
+          "scoreBreakdown": {
+            "quotaValue": 60,
+            "availability": 75,
+            "modelCapability": 60,
+            "entryBarrier": 65,
+            "stability": 60
+          },
+          "periodTag": "daily",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://deepai.org/chat/ai-code",
+              "https://deepai.org/pricing"
+            ],
+            "facts": {
+              "name": "DeepAI Code",
+              "itemId": "ch:deepai-code-2aca5b",
+              "homepage": "https://deepai.org/chat/ai-code",
+              "baseUrl": "",
+              "registerUrl": "https://deepai.org/chat/ai-code",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "quota": "Up to 250 Theos/day free; 13 unmetered models; ad-supported",
+              "howTo": "Sign in with Google or Apple",
+              "limits": [
+                "Ad-supported",
+                "Models vary by country",
+                "Desktop app Mac/Windows only"
+              ],
+              "models": [
+                "GPT-6 Luna",
+                "GLM 5.3 Flash",
+                "DeepSeek V4.1 Flash",
+                "MiniMax M4"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T15:07:34.704Z"
+          },
+          "lastCheckedAt": "2026-12-29T15:07:34.704Z",
+          "gradeReason": "尚未确认能正常调用",
+          "scoreCapped": false
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 65,
+      "scoreBreakdown": {
+        "quotaValue": 60,
+        "availability": 75,
+        "modelCapability": 60,
+        "entryBarrier": 65,
+        "stability": 60
+      },
+      "periodTag": "daily",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://deepai.org/chat/ai-code",
+          "https://deepai.org/pricing"
+        ],
+        "facts": {
+          "name": "DeepAI Code",
+          "itemId": "ch:deepai-code-2aca5b",
+          "homepage": "https://deepai.org/chat/ai-code",
+          "baseUrl": "",
+          "registerUrl": "https://deepai.org/chat/ai-code",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "quota": "Up to 250 Theos/day free; 13 unmetered models; ad-supported",
+          "howTo": "Sign in with Google or Apple",
+          "limits": [
+            "Ad-supported",
+            "Models vary by country",
+            "Desktop app Mac/Windows only"
+          ],
+          "models": [
+            "GPT-6 Luna",
+            "GLM 5.3 Flash",
+            "DeepSeek V4.1 Flash",
+            "MiniMax M4"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T15:07:34.704Z"
+      },
+      "lastCheckedAt": "2026-12-29T15:07:34.704Z",
+      "gradeReason": "尚未确认能正常调用",
+      "scoreCapped": false
     },
     {
       "id": "ch:perchai-app",
@@ -17944,7 +18980,7 @@
         }
       ],
       "display": "offline",
-      "grade": "excellent",
+      "grade": "other",
       "score": 74,
       "scoreBreakdown": {
         "quotaValue": 85,
@@ -17971,6 +19007,7 @@
         "verifiedAt": "2026-12-29T12:13:25.977Z"
       },
       "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -19135,7 +20172,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 70,
@@ -19176,11 +20213,12 @@
             "verifiedAt": "2026-12-29T14:17:22.839Z"
           },
           "lastCheckedAt": "2026-12-29T14:17:22.839Z",
+          "gradeReason": "尚未确认能正常调用",
           "scoreCapped": true
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 70,
@@ -19221,6 +20259,7 @@
         "verifiedAt": "2026-12-29T14:17:22.839Z"
       },
       "lastCheckedAt": "2026-12-29T14:17:22.839Z",
+      "gradeReason": "尚未确认能正常调用",
       "scoreCapped": true
     },
     {
@@ -19355,7 +20394,7 @@
         }
       ],
       "display": "offline",
-      "grade": "excellent",
+      "grade": "other",
       "score": 74,
       "scoreBreakdown": {
         "quotaValue": 85,
@@ -19382,6 +20421,7 @@
         "verifiedAt": "2026-12-29T12:13:25.977Z"
       },
       "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -19518,7 +20558,7 @@
         }
       ],
       "display": "offline",
-      "grade": "excellent",
+      "grade": "other",
       "score": 74,
       "scoreBreakdown": {
         "quotaValue": 85,
@@ -19545,6 +20585,7 @@
         "verifiedAt": "2026-12-29T12:13:25.977Z"
       },
       "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
     {
@@ -19656,11 +20697,97 @@
           "createdAt": "2026-09-15T05:21:13.828Z",
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 2,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 67,
+          "scoreBreakdown": {
+            "quotaValue": 40,
+            "availability": 85,
+            "modelCapability": 60,
+            "entryBarrier": 95,
+            "stability": 75
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://continue.dev"
+            ],
+            "facts": {
+              "name": "Continue",
+              "itemId": "ch:continue",
+              "homepage": "https://continue.dev",
+              "baseUrl": "",
+              "registerUrl": "",
+              "needsAccount": false,
+              "anonymous": true,
+              "apiCompatible": false,
+              "quota": "Open source, zero cost; no credits — free IDE extension",
+              "howTo": "Download VS Code/JetBrains extension",
+              "limits": [
+                "Open source",
+                "VS Code and JetBrains",
+                "Supports Ollama"
+              ],
+              "models": [
+                "Qwen Coder",
+                "Llama 3.3 70B"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T15:07:34.704Z"
+          },
+          "lastCheckedAt": "2026-12-29T15:07:34.704Z",
+          "gradeReason": "尚未确认能正常调用",
+          "scoreCapped": false
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 67,
+      "scoreBreakdown": {
+        "quotaValue": 40,
+        "availability": 85,
+        "modelCapability": 60,
+        "entryBarrier": 95,
+        "stability": 75
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://continue.dev"
+        ],
+        "facts": {
+          "name": "Continue",
+          "itemId": "ch:continue",
+          "homepage": "https://continue.dev",
+          "baseUrl": "",
+          "registerUrl": "",
+          "needsAccount": false,
+          "anonymous": true,
+          "apiCompatible": false,
+          "quota": "Open source, zero cost; no credits — free IDE extension",
+          "howTo": "Download VS Code/JetBrains extension",
+          "limits": [
+            "Open source",
+            "VS Code and JetBrains",
+            "Supports Ollama"
+          ],
+          "models": [
+            "Qwen Coder",
+            "Llama 3.3 70B"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T15:07:34.704Z"
+      },
+      "lastCheckedAt": "2026-12-29T15:07:34.704Z",
+      "gradeReason": "尚未确认能正常调用",
+      "scoreCapped": false
     },
     {
       "id": "ch:antigravity-google",
@@ -19777,7 +20904,7 @@
           "modelsCount": 2,
           "tags": [],
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 67,
           "scoreBreakdown": {
             "quotaValue": 35,
@@ -19806,6 +20933,7 @@
             "verifiedAt": "2026-12-29T12:26:47.066Z"
           },
           "lastCheckedAt": "2026-12-29T12:26:47.066Z",
+          "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
           "scoreCapped": false
         },
         {
@@ -19859,7 +20987,7 @@
           "modelsCount": 0,
           "tags": [],
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 65,
@@ -19900,11 +21028,12 @@
             "verifiedAt": "2026-12-29T13:02:56.257Z"
           },
           "lastCheckedAt": "2026-12-29T13:02:56.257Z",
+          "gradeReason": "尚未确认能正常调用",
           "scoreCapped": true
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 65,
@@ -19945,6 +21074,7 @@
         "verifiedAt": "2026-12-29T13:02:56.257Z"
       },
       "lastCheckedAt": "2026-12-29T13:02:56.257Z",
+      "gradeReason": "尚未确认能正常调用",
       "scoreCapped": true
     },
     {
@@ -20563,7 +21693,7 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 60,
@@ -20592,6 +21722,7 @@
             "verifiedAt": "2026-12-29T12:26:47.066Z"
           },
           "lastCheckedAt": "2026-12-29T12:26:47.066Z",
+          "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
           "scoreCapped": false
         },
         {
@@ -20647,7 +21778,7 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 55,
@@ -20676,11 +21807,12 @@
             "verifiedAt": "2026-12-29T12:26:47.066Z"
           },
           "lastCheckedAt": "2026-12-29T12:26:47.066Z",
+          "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 55,
@@ -20709,6 +21841,7 @@
         "verifiedAt": "2026-12-29T12:26:47.066Z"
       },
       "lastCheckedAt": "2026-12-29T12:26:47.066Z",
+      "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
       "scoreCapped": false
     },
     {
@@ -20816,7 +21949,7 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 65,
@@ -20862,11 +21995,12 @@
             "verifiedAt": "2026-12-29T12:13:43.715Z"
           },
           "lastCheckedAt": "2026-12-29T12:13:43.715Z",
+          "gradeReason": "尚未确认能正常调用",
           "scoreCapped": true
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 65,
@@ -20912,6 +22046,7 @@
         "verifiedAt": "2026-12-29T12:13:43.715Z"
       },
       "lastCheckedAt": "2026-12-29T12:13:43.715Z",
+      "gradeReason": "尚未确认能正常调用",
       "scoreCapped": true
     },
     {
@@ -21021,7 +22156,7 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 55,
@@ -21060,6 +22195,7 @@
             "verifiedAt": "2026-12-29T14:44:02.124Z"
           },
           "lastCheckedAt": "2026-12-29T14:44:02.124Z",
+          "gradeReason": "尚未确认能正常调用",
           "scoreCapped": true
         },
         {
@@ -21116,7 +22252,7 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 60,
@@ -21155,11 +22291,12 @@
             "verifiedAt": "2026-12-29T14:44:02.124Z"
           },
           "lastCheckedAt": "2026-12-29T14:44:02.124Z",
+          "gradeReason": "尚未确认能正常调用",
           "scoreCapped": true
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 60,
@@ -21198,6 +22335,7 @@
         "verifiedAt": "2026-12-29T14:44:02.124Z"
       },
       "lastCheckedAt": "2026-12-29T14:44:02.124Z",
+      "gradeReason": "尚未确认能正常调用",
       "scoreCapped": true
     },
     {
@@ -22175,7 +23313,7 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 75,
@@ -22214,11 +23352,12 @@
             "verifiedAt": "2026-12-29T14:44:02.124Z"
           },
           "lastCheckedAt": "2026-12-29T14:44:02.124Z",
+          "gradeReason": "尚未确认能正常调用",
           "scoreCapped": true
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 75,
@@ -22257,6 +23396,7 @@
         "verifiedAt": "2026-12-29T14:44:02.124Z"
       },
       "lastCheckedAt": "2026-12-29T14:44:02.124Z",
+      "gradeReason": "尚未确认能正常调用",
       "scoreCapped": true
     },
     {
@@ -22368,7 +23508,7 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 55,
@@ -22397,11 +23537,12 @@
             "verifiedAt": "2026-12-29T12:13:43.715Z"
           },
           "lastCheckedAt": "2026-12-29T12:13:43.715Z",
+          "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
           "scoreCapped": true
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 55,
@@ -22430,6 +23571,7 @@
         "verifiedAt": "2026-12-29T12:13:43.715Z"
       },
       "lastCheckedAt": "2026-12-29T12:13:43.715Z",
+      "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
       "scoreCapped": true
     },
     {
@@ -22698,7 +23840,7 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "excellent",
+          "grade": "other",
           "score": 70,
           "scoreBreakdown": {
             "quotaValue": 55,
@@ -22742,11 +23884,12 @@
             "verifiedAt": "2026-12-29T13:13:14.180Z"
           },
           "lastCheckedAt": "2026-12-29T13:13:14.180Z",
+          "gradeReason": "尚未确认能正常调用",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "excellent",
+      "grade": "other",
       "score": 70,
       "scoreBreakdown": {
         "quotaValue": 55,
@@ -22790,6 +23933,7 @@
         "verifiedAt": "2026-12-29T13:13:14.180Z"
       },
       "lastCheckedAt": "2026-12-29T13:13:14.180Z",
+      "gradeReason": "尚未确认能正常调用",
       "scoreCapped": false
     },
     {
@@ -23114,7 +24258,7 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 55,
@@ -23143,11 +24287,12 @@
             "verifiedAt": "2026-12-29T12:13:43.715Z"
           },
           "lastCheckedAt": "2026-12-29T12:13:43.715Z",
+          "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
           "scoreCapped": true
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 55,
@@ -23176,6 +24321,7 @@
         "verifiedAt": "2026-12-29T12:13:43.715Z"
       },
       "lastCheckedAt": "2026-12-29T12:13:43.715Z",
+      "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
       "scoreCapped": true
     },
     {
@@ -23285,7 +24431,7 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 65,
@@ -23313,11 +24459,12 @@
             "verifiedAt": "2026-12-29T12:13:43.715Z"
           },
           "lastCheckedAt": "2026-12-29T12:13:43.715Z",
+          "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
           "scoreCapped": true
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 65,
@@ -23345,6 +24492,7 @@
         "verifiedAt": "2026-12-29T12:13:43.715Z"
       },
       "lastCheckedAt": "2026-12-29T12:13:43.715Z",
+      "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
       "scoreCapped": true
     },
     {
@@ -23559,7 +24707,7 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "good",
+          "grade": "other",
           "score": 69,
           "scoreBreakdown": {
             "quotaValue": 50,
@@ -23598,11 +24746,12 @@
             "verifiedAt": "2026-12-29T14:44:02.124Z"
           },
           "lastCheckedAt": "2026-12-29T14:44:02.124Z",
+          "gradeReason": "尚未确认能正常调用",
           "scoreCapped": true
         }
       ],
       "display": "active",
-      "grade": "good",
+      "grade": "other",
       "score": 69,
       "scoreBreakdown": {
         "quotaValue": 50,
@@ -23641,6 +24790,7 @@
         "verifiedAt": "2026-12-29T14:44:02.124Z"
       },
       "lastCheckedAt": "2026-12-29T14:44:02.124Z",
+      "gradeReason": "尚未确认能正常调用",
       "scoreCapped": true
     },
     {
@@ -23748,11 +24898,131 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "other",
+          "score": 68,
+          "scoreBreakdown": {
+            "quotaValue": 50,
+            "availability": 90,
+            "modelCapability": 45,
+            "entryBarrier": 85,
+            "stability": 88
+          },
+          "periodTag": "monthly",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://elevenlabs.io/pricing"
+            ],
+            "facts": {
+              "name": "ElevenLabs",
+              "itemId": "ch:elevenlabs-io",
+              "homepage": "https://elevenlabs.io",
+              "baseUrl": "",
+              "registerUrl": "https://elevenlabs.io/app/sign-up",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "Free 档每月 10,000 积分：文字转语音 1 积分/字符（≈1 万字符/月）、语音转文字 330 积分/分钟、音效 200 积分/次、图片每日 3 张；按订阅周期每月刷新，免费档积分不结转",
+              "howTo": "官网邮箱/Google 注册后在网页产品内直接使用（TTS、语音转文字、音效、Voice Design、Music 等）",
+              "limits": [
+                "免费档无商用许可",
+                "免费档积分不结转",
+                "Image & Video 的 API 调用需 Pro 及以上",
+                "语音克隆（Instant Voice Cloning）需 Starter 及以上"
+              ],
+              "models": [
+                "Eleven v4",
+                "Eleven Multilingual v2"
+              ],
+              "modelDetails": [
+                {
+                  "id": "Eleven v4",
+                  "vendor": "ElevenLabs",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Eleven Multilingual v2",
+                  "vendor": "ElevenLabs",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T15:40:53.819Z"
+          },
+          "lastCheckedAt": "2026-12-29T15:40:53.819Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 68,
+      "scoreBreakdown": {
+        "quotaValue": 50,
+        "availability": 90,
+        "modelCapability": 45,
+        "entryBarrier": 85,
+        "stability": 88
+      },
+      "periodTag": "monthly",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://elevenlabs.io/pricing"
+        ],
+        "facts": {
+          "name": "ElevenLabs",
+          "itemId": "ch:elevenlabs-io",
+          "homepage": "https://elevenlabs.io",
+          "baseUrl": "",
+          "registerUrl": "https://elevenlabs.io/app/sign-up",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "Free 档每月 10,000 积分：文字转语音 1 积分/字符（≈1 万字符/月）、语音转文字 330 积分/分钟、音效 200 积分/次、图片每日 3 张；按订阅周期每月刷新，免费档积分不结转",
+          "howTo": "官网邮箱/Google 注册后在网页产品内直接使用（TTS、语音转文字、音效、Voice Design、Music 等）",
+          "limits": [
+            "免费档无商用许可",
+            "免费档积分不结转",
+            "Image & Video 的 API 调用需 Pro 及以上",
+            "语音克隆（Instant Voice Cloning）需 Starter 及以上"
+          ],
+          "models": [
+            "Eleven v4",
+            "Eleven Multilingual v2"
+          ],
+          "modelDetails": [
+            {
+              "id": "Eleven v4",
+              "vendor": "ElevenLabs",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Eleven Multilingual v2",
+              "vendor": "ElevenLabs",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T15:40:53.819Z"
+      },
+      "lastCheckedAt": "2026-12-29T15:40:53.819Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
     },
     {
       "id": "ch:landing-ai",
@@ -24912,7 +26182,7 @@
       "routerStatus": "none"
     }
   ],
-  "contractVersion": 3,
-  "verdictsUpdatedAt": "2026-12-29T14:44:02.124Z",
-  "syncedAt": "2026-12-29T14:44:58.052Z"
+  "contractVersion": 4,
+  "verdictsUpdatedAt": "2026-12-29T15:40:53.819Z",
+  "syncedAt": "2026-12-29T15:41:02.990Z"
 }
