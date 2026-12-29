@@ -16,11 +16,11 @@
     "offline": 23,
     "featured": 8,
     "excellent": 0,
-    "good": 1,
-    "normal": 3,
-    "poor": 0,
-    "other": 116,
-    "none": 31
+    "good": 2,
+    "normal": 4,
+    "poor": 1,
+    "other": 121,
+    "none": 23
   },
   "groups": [
     {
@@ -37,13 +37,11 @@
     }
   ],
   "today": {
-    "date": "2026-12-29",
-    "comparedDate": "2026-12-28",
+    "date": "2026-12-30",
+    "comparedDate": "2026-12-29",
     "hasYesterday": true,
-    "count": 1,
-    "newIds": [
-      "ch:getheli-ru"
-    ]
+    "count": 0,
+    "newIds": []
   },
   "items": [
     {
@@ -19953,11 +19951,117 @@
           "createdAt": "2026-09-15T05:21:13.828Z",
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 7,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 71,
+          "scoreBreakdown": {
+            "quotaValue": 45,
+            "availability": 80,
+            "modelCapability": 80,
+            "entryBarrier": 85,
+            "stability": 90
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://api.sambanova.ai/v1/models",
+              "https://cloud.sambanova.ai"
+            ],
+            "facts": {
+              "name": "SambaNova",
+              "itemId": "ch:sambanova-ai",
+              "homepage": "https://cloud.sambanova.ai",
+              "baseUrl": "https://api.sambanova.ai/v1",
+              "registerUrl": "https://cloud.sambanova.ai/apis",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "未绑定支付方式时为免费层：每模型 20 次/分钟、20 次/天、200,000 tokens/天；绑定支付方式后转为付费 Developer 层",
+              "register": "邮箱注册云账号，免绑卡即可用免费层",
+              "models": [
+                "gpt-oss-120b",
+                "gemma-4-31B-it"
+              ],
+              "modelDetails": [
+                {
+                  "id": "gpt-oss-120b",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": 131072,
+                  "callable": false
+                },
+                {
+                  "id": "gemma-4-31B-it",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": 131072,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T22:06:57.194Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:06:57.194Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 71,
+      "scoreBreakdown": {
+        "quotaValue": 45,
+        "availability": 80,
+        "modelCapability": 80,
+        "entryBarrier": 85,
+        "stability": 90
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://api.sambanova.ai/v1/models",
+          "https://cloud.sambanova.ai"
+        ],
+        "facts": {
+          "name": "SambaNova",
+          "itemId": "ch:sambanova-ai",
+          "homepage": "https://cloud.sambanova.ai",
+          "baseUrl": "https://api.sambanova.ai/v1",
+          "registerUrl": "https://cloud.sambanova.ai/apis",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "未绑定支付方式时为免费层：每模型 20 次/分钟、20 次/天、200,000 tokens/天；绑定支付方式后转为付费 Developer 层",
+          "register": "邮箱注册云账号，免绑卡即可用免费层",
+          "models": [
+            "gpt-oss-120b",
+            "gemma-4-31B-it"
+          ],
+          "modelDetails": [
+            {
+              "id": "gpt-oss-120b",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": 131072,
+              "callable": false
+            },
+            {
+              "id": "gemma-4-31B-it",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": 131072,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T22:06:57.194Z"
+      },
+      "lastCheckedAt": "2026-12-29T22:06:57.194Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:siliconflow-cn",
@@ -20082,11 +20186,133 @@
           "createdAt": "2026-09-15T05:21:13.828Z",
           "updatedAt": "2026-10-18T10:30:06.740Z",
           "modelsCount": 3,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 64,
+          "scoreBreakdown": {
+            "quotaValue": 50,
+            "availability": 80,
+            "modelCapability": 70,
+            "entryBarrier": 45,
+            "stability": 85
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.siliconflow.cn/pricing",
+              "https://api.siliconflow.cn/v1/models"
+            ],
+            "facts": {
+              "name": "硅基流动 SiliconFlow",
+              "itemId": "ch:siliconflow-cn",
+              "homepage": "https://cloud.siliconflow.cn/i/yzsyS3xL",
+              "baseUrl": "https://api.siliconflow.cn/v1",
+              "registerUrl": "https://account.siliconflow.cn/zh/login",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "指定模型免费调用（价格页标注「免费」，如 GLM-Z1-9B-0414、Hunyuan-MT-7B、bge 系列、PaddleOCR-VL-1.5、Kolors 生图、SenseVoiceSmall 语音），按模型限速；具体免费额度上限未公示",
+              "register": "手机号注册并完成实名认证后获取 API Key",
+              "models": [
+                "GLM-Z1-9B-0414",
+                "Hunyuan-MT-7B",
+                "bge-m3"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-Z1-9B-0414",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "Hunyuan-MT-7B",
+                  "vendor": "腾讯",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "bge-m3",
+                  "vendor": "智源研究院",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T22:06:57.194Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:06:57.194Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 64,
+      "scoreBreakdown": {
+        "quotaValue": 50,
+        "availability": 80,
+        "modelCapability": 70,
+        "entryBarrier": 45,
+        "stability": 85
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://www.siliconflow.cn/pricing",
+          "https://api.siliconflow.cn/v1/models"
+        ],
+        "facts": {
+          "name": "硅基流动 SiliconFlow",
+          "itemId": "ch:siliconflow-cn",
+          "homepage": "https://cloud.siliconflow.cn/i/yzsyS3xL",
+          "baseUrl": "https://api.siliconflow.cn/v1",
+          "registerUrl": "https://account.siliconflow.cn/zh/login",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "指定模型免费调用（价格页标注「免费」，如 GLM-Z1-9B-0414、Hunyuan-MT-7B、bge 系列、PaddleOCR-VL-1.5、Kolors 生图、SenseVoiceSmall 语音），按模型限速；具体免费额度上限未公示",
+          "register": "手机号注册并完成实名认证后获取 API Key",
+          "models": [
+            "GLM-Z1-9B-0414",
+            "Hunyuan-MT-7B",
+            "bge-m3"
+          ],
+          "modelDetails": [
+            {
+              "id": "GLM-Z1-9B-0414",
+              "vendor": "智谱",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "Hunyuan-MT-7B",
+              "vendor": "腾讯",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "bge-m3",
+              "vendor": "智源研究院",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T22:06:57.194Z"
+      },
+      "lastCheckedAt": "2026-12-29T22:06:57.194Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:vercel-sh",
@@ -22008,11 +22234,171 @@
           "createdAt": "2026-12-19T08:13:29.759Z",
           "updatedAt": "2026-12-19T08:13:29.759Z",
           "modelsCount": 8,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "good",
+          "score": 84,
+          "scoreBreakdown": {
+            "quotaValue": 75,
+            "availability": 90,
+            "modelCapability": 80,
+            "entryBarrier": 95,
+            "stability": 85
+          },
+          "periodTag": "daily",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.scoutcode.dev/"
+            ],
+            "facts": {
+              "name": "ScoutCode",
+              "itemId": "ch:scoutcode-dev",
+              "homepage": "https://www.scoutcode.dev/",
+              "baseUrl": "",
+              "registerUrl": "https://www.scoutcode.dev/login",
+              "needsAccount": false,
+              "anonymous": true,
+              "callable": true,
+              "quota": "免注册每天 200 次免费模型请求（每分钟至多 10 次）；登录后每天 400 次、每周 $5 免费 credit（免费模型不消耗 credit，只计每日请求数），免绑卡、无试用期",
+              "howTo": "下载安装桌面客户端（Windows/macOS/Linux）直接使用，免注册免绑卡；登录可选（Discord/Google/GitHub 等验证）",
+              "limits": [
+                "部分免费模型可能记录提示词或用于改进模型，勿传输敏感数据"
+              ],
+              "models": [
+                "GPT 6 Luna",
+                "Nemotron 3 Ultra",
+                "Claude Haiku 5.5",
+                "DeepSeek v4.1 Flash 1214",
+                "MiniMax M3.1 Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GPT 6 Luna",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Nemotron 3 Ultra",
+                  "vendor": "NVIDIA",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Claude Haiku 5.5",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "DeepSeek v4.1 Flash 1214",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "MiniMax M3.1 Flash",
+                  "vendor": "MiniMax",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T22:06:57.494Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+          "gradeReason": "主流厂商模型上下文 200K ≥ 200K 且可正常调用"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "good",
+      "score": 84,
+      "scoreBreakdown": {
+        "quotaValue": 75,
+        "availability": 90,
+        "modelCapability": 80,
+        "entryBarrier": 95,
+        "stability": 85
+      },
+      "periodTag": "daily",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://www.scoutcode.dev/"
+        ],
+        "facts": {
+          "name": "ScoutCode",
+          "itemId": "ch:scoutcode-dev",
+          "homepage": "https://www.scoutcode.dev/",
+          "baseUrl": "",
+          "registerUrl": "https://www.scoutcode.dev/login",
+          "needsAccount": false,
+          "anonymous": true,
+          "callable": true,
+          "quota": "免注册每天 200 次免费模型请求（每分钟至多 10 次）；登录后每天 400 次、每周 $5 免费 credit（免费模型不消耗 credit，只计每日请求数），免绑卡、无试用期",
+          "howTo": "下载安装桌面客户端（Windows/macOS/Linux）直接使用，免注册免绑卡；登录可选（Discord/Google/GitHub 等验证）",
+          "limits": [
+            "部分免费模型可能记录提示词或用于改进模型，勿传输敏感数据"
+          ],
+          "models": [
+            "GPT 6 Luna",
+            "Nemotron 3 Ultra",
+            "Claude Haiku 5.5",
+            "DeepSeek v4.1 Flash 1214",
+            "MiniMax M3.1 Flash"
+          ],
+          "modelDetails": [
+            {
+              "id": "GPT 6 Luna",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Nemotron 3 Ultra",
+              "vendor": "NVIDIA",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Claude Haiku 5.5",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "DeepSeek v4.1 Flash 1214",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "MiniMax M3.1 Flash",
+              "vendor": "MiniMax",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T22:06:57.494Z"
+      },
+      "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+      "gradeReason": "主流厂商模型上下文 200K ≥ 200K 且可正常调用"
     },
     {
       "id": "ch:hive-codes",
@@ -23970,7 +24356,60 @@
           "createdAt": "2026-11-12T02:34:29.642Z",
           "updatedAt": "2026-11-12T02:34:29.642Z",
           "modelsCount": 2,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 59,
+          "scoreBreakdown": {
+            "quotaValue": 55,
+            "availability": 80,
+            "modelCapability": 45,
+            "entryBarrier": 45,
+            "stability": 65
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.scnet.cn/home/subject/double11/index.html"
+            ],
+            "facts": {
+              "name": "国家超算互联网 (SCNet)",
+              "itemId": "ch:scnet-cn",
+              "homepage": "https://www.scnet.cn/home/subject/double11/index.html",
+              "baseUrl": "",
+              "registerUrl": "https://www.scnet.cn",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": true,
+              "quota": "新用户注册登录客户端即领 1 亿 Tokens（100,000,000）资源包，仅限客户端内科学计算智能体使用",
+              "howTo": "注册超算互联网账号（手机号）→ 下载登录最新版 SCNet 客户端 → 客户端「新人专享」入口领取 Tokens",
+              "limits": [
+                "需手机号注册超算互联网账号并完成平台身份验证",
+                "需下载登录最新版 SCNet 客户端",
+                "仅限新注册用户，每账号限领一次",
+                "1 亿额度仅限客户端内科学计算智能体使用，不适用于 MaaS API 直接调用"
+              ],
+              "models": [
+                "SCNet-Max",
+                "科学计算智能体"
+              ],
+              "modelDetails": [
+                {
+                  "id": "SCNet-Max",
+                  "vendor": "",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": "2026-12-31"
+            },
+            "verifiedAt": "2026-12-29T22:06:57.494Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -24021,11 +24460,115 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "other",
+          "score": 59,
+          "scoreBreakdown": {
+            "quotaValue": 55,
+            "availability": 80,
+            "modelCapability": 45,
+            "entryBarrier": 45,
+            "stability": 65
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.scnet.cn/home/subject/double11/index.html"
+            ],
+            "facts": {
+              "name": "国家超算互联网 (SCNet)",
+              "itemId": "ch:scnet-cn",
+              "homepage": "https://www.scnet.cn/home/subject/double11/index.html",
+              "baseUrl": "",
+              "registerUrl": "https://www.scnet.cn",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": true,
+              "quota": "新用户注册登录客户端即领 1 亿 Tokens 资源包（年终钜惠活动，活动时间即日起至 12 月 31 日）",
+              "howTo": "注册超算互联网账号 → 下载登录客户端 → 客户端「新人专享」入口领取",
+              "limits": [
+                "需手机号注册并完成平台身份验证",
+                "需下载登录最新版 SCNet 客户端",
+                "仅限新注册用户，每账号限领一次",
+                "额度仅限客户端内使用"
+              ],
+              "models": [
+                "SCNet-Max",
+                "科学计算智能体"
+              ],
+              "modelDetails": [
+                {
+                  "id": "SCNet-Max",
+                  "vendor": "",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": "2026-12-31"
+            },
+            "verifiedAt": "2026-12-29T22:06:57.494Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 59,
+      "scoreBreakdown": {
+        "quotaValue": 55,
+        "availability": 80,
+        "modelCapability": 45,
+        "entryBarrier": 45,
+        "stability": 65
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://www.scnet.cn/home/subject/double11/index.html"
+        ],
+        "facts": {
+          "name": "国家超算互联网 (SCNet)",
+          "itemId": "ch:scnet-cn",
+          "homepage": "https://www.scnet.cn/home/subject/double11/index.html",
+          "baseUrl": "",
+          "registerUrl": "https://www.scnet.cn",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": true,
+          "quota": "新用户注册登录客户端即领 1 亿 Tokens 资源包（年终钜惠活动，活动时间即日起至 12 月 31 日）",
+          "howTo": "注册超算互联网账号 → 下载登录客户端 → 客户端「新人专享」入口领取",
+          "limits": [
+            "需手机号注册并完成平台身份验证",
+            "需下载登录最新版 SCNet 客户端",
+            "仅限新注册用户，每账号限领一次",
+            "额度仅限客户端内使用"
+          ],
+          "models": [
+            "SCNet-Max",
+            "科学计算智能体"
+          ],
+          "modelDetails": [
+            {
+              "id": "SCNet-Max",
+              "vendor": "",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": "2026-12-31"
+        },
+        "verifiedAt": "2026-12-29T22:06:57.494Z"
+      },
+      "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
     },
     {
       "id": "ch:bolt-new",
@@ -26230,11 +26773,179 @@
           "createdAt": "2026-10-16T03:03:47.033Z",
           "updatedAt": "2026-10-16T03:03:47.033Z",
           "modelsCount": 5,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 77,
+          "scoreBreakdown": {
+            "quotaValue": 70,
+            "availability": 80,
+            "modelCapability": 80,
+            "entryBarrier": 85,
+            "stability": 75
+          },
+          "periodTag": "monthly",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://superapp.chat/",
+              "https://superapp.chat/pricing/"
+            ],
+            "facts": {
+              "name": "SuperApp",
+              "itemId": "ch:superapp-chat",
+              "homepage": "https://superapp.chat/",
+              "baseUrl": "",
+              "registerUrl": "https://superapp.chat/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "每月 5,000 credits + 5GB 存储，$0/月，免绑卡；按官方 1,500 credits/$ 折合约 $3.33/月",
+              "howTo": "注册（Google/Apple/邮箱）后使用，自动模型路由；免费档仅 Auto 路由，手动选模型需付费档",
+              "limits": [
+                "纯 C 端 AI 协作 App，无开发者 API / 无公开 Base URL",
+                "免费档仅自动路由，不能手动指定模型",
+                "额度按任务消耗，deep research/视频/大文件分析消耗更快"
+              ],
+              "models": [
+                "Claude",
+                "GPT",
+                "Gemini",
+                "Grok",
+                "Muse"
+              ],
+              "modelDetails": [
+                {
+                  "id": "Claude",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "GPT",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Gemini",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Grok",
+                  "vendor": "xAI",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Muse",
+                  "vendor": "Meta",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T22:45:05.985Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:45:05.985Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 77,
+      "scoreBreakdown": {
+        "quotaValue": 70,
+        "availability": 80,
+        "modelCapability": 80,
+        "entryBarrier": 85,
+        "stability": 75
+      },
+      "periodTag": "monthly",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://superapp.chat/",
+          "https://superapp.chat/pricing/"
+        ],
+        "facts": {
+          "name": "SuperApp",
+          "itemId": "ch:superapp-chat",
+          "homepage": "https://superapp.chat/",
+          "baseUrl": "",
+          "registerUrl": "https://superapp.chat/",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "每月 5,000 credits + 5GB 存储，$0/月，免绑卡；按官方 1,500 credits/$ 折合约 $3.33/月",
+          "howTo": "注册（Google/Apple/邮箱）后使用，自动模型路由；免费档仅 Auto 路由，手动选模型需付费档",
+          "limits": [
+            "纯 C 端 AI 协作 App，无开发者 API / 无公开 Base URL",
+            "免费档仅自动路由，不能手动指定模型",
+            "额度按任务消耗，deep research/视频/大文件分析消耗更快"
+          ],
+          "models": [
+            "Claude",
+            "GPT",
+            "Gemini",
+            "Grok",
+            "Muse"
+          ],
+          "modelDetails": [
+            {
+              "id": "Claude",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "GPT",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Gemini",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Grok",
+              "vendor": "xAI",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Muse",
+              "vendor": "Meta",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T22:45:05.985Z"
+      },
+      "lastCheckedAt": "2026-12-29T22:45:05.985Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
     },
     {
       "id": "ch:workbuddy-ai",
@@ -29863,7 +30574,59 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "poor",
+          "score": 55,
+          "scoreBreakdown": {
+            "quotaValue": 45,
+            "availability": 80,
+            "modelCapability": 40,
+            "entryBarrier": 45,
+            "stability": 65
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp"
+            ],
+            "facts": {
+              "name": "硅基流动",
+              "itemId": "ch:siliconflow-cn-product",
+              "homepage": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
+              "baseUrl": "",
+              "registerUrl": "https://account.siliconflow.cn/zh/login",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": true,
+              "quota": "推荐官计划：完成实名认证后在活动中心「认证专享礼」页面领取 1 张 16 元通用代金券，全平台通用（含 Pro/高速模型），自获得之日起 180 天有效；邀请好友认证再各得 16 元/人",
+              "howTo": "注册并完成实名认证 → 活动中心 → 认证专享礼 → 手动领取代金券",
+              "limits": [
+                "需完成实名认证",
+                "代金券自获得之日起 180 天有效",
+                "活动持续至 2026 年 12 月 31 日",
+                "重复认证不发放奖励"
+              ],
+              "models": [
+                "bge-m3"
+              ],
+              "modelDetails": [
+                {
+                  "id": "bge-m3",
+                  "vendor": "智源研究院",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": "2026-12-31"
+            },
+            "verifiedAt": "2026-12-29T22:06:57.494Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+          "gradeReason": "可调用免费模型上下文 8K < 100K"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -29915,11 +30678,135 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "other",
+          "score": 66,
+          "scoreBreakdown": {
+            "quotaValue": 50,
+            "availability": 85,
+            "modelCapability": 70,
+            "entryBarrier": 45,
+            "stability": 85
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.siliconflow.cn/pricing"
+            ],
+            "facts": {
+              "name": "硅基流动",
+              "itemId": "ch:siliconflow-cn-product",
+              "homepage": "https://www.siliconflow.cn/pricing",
+              "baseUrl": "",
+              "registerUrl": "https://account.siliconflow.cn/zh/login",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": true,
+              "quota": "价格页标注「免费」的指定模型免费调用：对话类 GLM-Z1-9B-0414、Hunyuan-MT-7B，向量类 bge-m3/bge-reranker-v2-m3/bge-large-en-v1.5/bge-large-zh-v1.5，OCR 类 PaddleOCR-VL-1.5，生图类 Kolors，语音类 SenseVoiceSmall，按模型限速",
+              "howTo": "注册并实名认证后通过 API 调用免费模型",
+              "limits": [
+                "需注册并完成实名认证",
+                "按模型限速，免费额度上限未公示"
+              ],
+              "models": [
+                "GLM-Z1-9B-0414",
+                "Hunyuan-MT-7B",
+                "bge-m3",
+                "PaddleOCR-VL-1.5"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-Z1-9B-0414",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Hunyuan-MT-7B",
+                  "vendor": "腾讯",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "bge-m3",
+                  "vendor": "智源研究院",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "PaddleOCR-VL-1.5",
+                  "vendor": "百度",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T22:06:57.494Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+          "gradeReason": "部分模型上下文窗口未知，无法确认是否全部低于 100K"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "poor",
+      "score": 55,
+      "scoreBreakdown": {
+        "quotaValue": 45,
+        "availability": 80,
+        "modelCapability": 40,
+        "entryBarrier": 45,
+        "stability": 65
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp"
+        ],
+        "facts": {
+          "name": "硅基流动",
+          "itemId": "ch:siliconflow-cn-product",
+          "homepage": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
+          "baseUrl": "",
+          "registerUrl": "https://account.siliconflow.cn/zh/login",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": true,
+          "quota": "推荐官计划：完成实名认证后在活动中心「认证专享礼」页面领取 1 张 16 元通用代金券，全平台通用（含 Pro/高速模型），自获得之日起 180 天有效；邀请好友认证再各得 16 元/人",
+          "howTo": "注册并完成实名认证 → 活动中心 → 认证专享礼 → 手动领取代金券",
+          "limits": [
+            "需完成实名认证",
+            "代金券自获得之日起 180 天有效",
+            "活动持续至 2026 年 12 月 31 日",
+            "重复认证不发放奖励"
+          ],
+          "models": [
+            "bge-m3"
+          ],
+          "modelDetails": [
+            {
+              "id": "bge-m3",
+              "vendor": "智源研究院",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": "2026-12-31"
+        },
+        "verifiedAt": "2026-12-29T22:06:57.494Z"
+      },
+      "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+      "gradeReason": "可调用免费模型上下文 8K < 100K"
     },
     {
       "id": "ch:haimian-com",
@@ -34175,11 +35062,131 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "normal",
+          "score": 68,
+          "scoreBreakdown": {
+            "quotaValue": 60,
+            "availability": 80,
+            "modelCapability": 55,
+            "entryBarrier": 85,
+            "stability": 65
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://docs.scaledown.ai/introduction"
+            ],
+            "facts": {
+              "name": "ScaleDown",
+              "itemId": "ch:scaledown-ai",
+              "homepage": "https://docs.scaledown.ai/introduction",
+              "baseUrl": "https://api.scaledown.ai",
+              "registerUrl": "https://scaledown.ai/auth",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": true,
+              "callable": true,
+              "quota": "2026 年 12 月限免：五款专用小模型（Classify/Extract/Toolcall/Summarize/Compress）API 免费使用，自服务创建 API Key",
+              "howTo": "在 scaledown.ai 注册登录，dashboard 自助创建 API Key，API base URL 为 https://api.scaledown.ai",
+              "limits": [
+                "限时免费，官网表述为 free for December，12 月后是否继续免费未说明"
+              ],
+              "models": [
+                "classify",
+                "extract",
+                "toolcall",
+                "summarize",
+                "compress"
+              ],
+              "modelDetails": [
+                {
+                  "id": "compress",
+                  "vendor": "",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "summarize",
+                  "vendor": "",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": "2026-12-31"
+            },
+            "verifiedAt": "2026-12-29T22:06:57.494Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+          "gradeReason": "可调用免费模型上下文 1M ≥ 100K"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "normal",
+      "score": 68,
+      "scoreBreakdown": {
+        "quotaValue": 60,
+        "availability": 80,
+        "modelCapability": 55,
+        "entryBarrier": 85,
+        "stability": 65
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://docs.scaledown.ai/introduction"
+        ],
+        "facts": {
+          "name": "ScaleDown",
+          "itemId": "ch:scaledown-ai",
+          "homepage": "https://docs.scaledown.ai/introduction",
+          "baseUrl": "https://api.scaledown.ai",
+          "registerUrl": "https://scaledown.ai/auth",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": true,
+          "callable": true,
+          "quota": "2026 年 12 月限免：五款专用小模型（Classify/Extract/Toolcall/Summarize/Compress）API 免费使用，自服务创建 API Key",
+          "howTo": "在 scaledown.ai 注册登录，dashboard 自助创建 API Key，API base URL 为 https://api.scaledown.ai",
+          "limits": [
+            "限时免费，官网表述为 free for December，12 月后是否继续免费未说明"
+          ],
+          "models": [
+            "classify",
+            "extract",
+            "toolcall",
+            "summarize",
+            "compress"
+          ],
+          "modelDetails": [
+            {
+              "id": "compress",
+              "vendor": "",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "summarize",
+              "vendor": "",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": "2026-12-31"
+        },
+        "verifiedAt": "2026-12-29T22:06:57.494Z"
+      },
+      "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+      "gradeReason": "可调用免费模型上下文 1M ≥ 100K"
     },
     {
       "id": "ch:somark-cn",
@@ -34286,11 +35293,113 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "other",
+          "score": 70,
+          "scoreBreakdown": {
+            "quotaValue": 60,
+            "availability": 80,
+            "modelCapability": 55,
+            "entryBarrier": 100,
+            "stability": 60
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://somark.cn/oxr",
+              "https://docs.somark.cn/open-source-tools/oxr"
+            ],
+            "facts": {
+              "name": "SoMark OXR",
+              "itemId": "ch:somark-cn",
+              "homepage": "https://somark.cn/oxr",
+              "baseUrl": "https://free-oxr.somark.cn/api/v1",
+              "registerUrl": "https://somark.cn/oxr",
+              "needsAccount": false,
+              "anonymous": true,
+              "apiCompatible": true,
+              "callable": true,
+              "quota": "免费 API，免注册、免 API Key，持续免费开放至服务器承载上限；单次上限 10MB/20 页，可能排队",
+              "howTo": "无需注册，直接调用 free-oxr.somark.cn/api/v1，api_key 可省略或填 dummy",
+              "limits": [
+                "服务可能排队，不保证稳定性，不建议生产环境使用",
+                "单次 10MB/20 页"
+              ],
+              "models": [
+                "OXR"
+              ],
+              "modelDetails": [
+                {
+                  "id": "OXR",
+                  "vendor": "SoMark",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T22:45:05.985Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:45:05.985Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 70,
+      "scoreBreakdown": {
+        "quotaValue": 60,
+        "availability": 80,
+        "modelCapability": 55,
+        "entryBarrier": 100,
+        "stability": 60
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://somark.cn/oxr",
+          "https://docs.somark.cn/open-source-tools/oxr"
+        ],
+        "facts": {
+          "name": "SoMark OXR",
+          "itemId": "ch:somark-cn",
+          "homepage": "https://somark.cn/oxr",
+          "baseUrl": "https://free-oxr.somark.cn/api/v1",
+          "registerUrl": "https://somark.cn/oxr",
+          "needsAccount": false,
+          "anonymous": true,
+          "apiCompatible": true,
+          "callable": true,
+          "quota": "免费 API，免注册、免 API Key，持续免费开放至服务器承载上限；单次上限 10MB/20 页，可能排队",
+          "howTo": "无需注册，直接调用 free-oxr.somark.cn/api/v1，api_key 可省略或填 dummy",
+          "limits": [
+            "服务可能排队，不保证稳定性，不建议生产环境使用",
+            "单次 10MB/20 页"
+          ],
+          "models": [
+            "OXR"
+          ],
+          "modelDetails": [
+            {
+              "id": "OXR",
+              "vendor": "SoMark",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T22:45:05.985Z"
+      },
+      "lastCheckedAt": "2026-12-29T22:45:05.985Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
     },
     {
       "id": "ch:ucloud-cn",
@@ -34736,6 +35845,6 @@
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-29T21:41:08.061Z",
-  "syncedAt": "2026-12-29T21:41:19.231Z"
+  "verdictsUpdatedAt": "2026-12-29T22:45:05.985Z",
+  "syncedAt": "2026-12-29T22:45:17.258Z"
 }
