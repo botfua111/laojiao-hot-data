@@ -12,12 +12,12 @@
       "perk": 54
     },
     "merged": 20,
-    "integrated": 1,
-    "offline": 2,
+    "integrated": 3,
+    "offline": 5,
     "featured": 2,
-    "good": 23,
-    "normal": 0,
-    "none": 134
+    "good": 33,
+    "normal": 1,
+    "none": 123
   },
   "groups": [
     {
@@ -3498,11 +3498,61 @@
           "createdAt": "2026-11-24T01:46:52.796Z",
           "updatedAt": "2026-11-24T01:46:52.796Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://cheapllm.shop"
+            ],
+            "facts": {
+              "name": "cheapllm.shop",
+              "itemId": "ch:cheapllm-shop",
+              "homepage": "https://cheapllm.shop",
+              "baseUrl": "https://cheapllm.shop/v1",
+              "registerUrl": "",
+              "needsAccount": true,
+              "anonymous": false,
+              "models": [
+                "deepseek-v4.1-flash-1017"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T14:15:46.345Z"
+          },
+          "lastCheckedAt": "2026-12-29T14:15:46.345Z",
+          "reason": "官网已把全部模型改为从预付积分扣费，无免费额度（Beta 期免费及 Beta 结束后的每小时免费额度均已取消，无信用请求直接拒绝）"
         }
       ],
-      "display": "active",
-      "routerStatus": "none"
+      "display": "offline",
+      "grade": "good",
+      "score": 74,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 80,
+        "modelCapability": 55,
+        "entryBarrier": 75,
+        "stability": 60
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://100milionseek.top/",
+          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+        ],
+        "facts": {
+          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
+          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "models": [
+            "deepseek-v4.1-flash-free"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:25.977Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "scoreCapped": false
     },
     {
       "id": "ch:beatapi-io",
@@ -3833,7 +3883,8 @@
             "entryBarrier": 100,
             "stability": 40
           },
-          "routerStatus": "none",
+          "routerStatus": "integrated",
+          "routerChannelKey": "builtin:blockrun-ai",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -3874,7 +3925,8 @@
         "entryBarrier": 100,
         "stability": 40
       },
-      "routerStatus": "none",
+      "routerStatus": "integrated",
+      "routerChannelKey": "builtin:blockrun-ai",
       "verification": {
         "method": "agent",
         "evidence": [
@@ -4025,11 +4077,91 @@
           "createdAt": "2026-11-24T01:46:12.986Z",
           "updatedAt": "2026-11-24T01:46:12.986Z",
           "modelsCount": 6,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "good",
+          "score": 75,
+          "scoreBreakdown": {
+            "quotaValue": 65,
+            "availability": 80,
+            "modelCapability": 70,
+            "entryBarrier": 85,
+            "stability": 85
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://ccode.si",
+              "https://api.ccode.si/v1/models（返回 401，baseUrl 可达）"
+            ],
+            "facts": {
+              "name": "CCode",
+              "itemId": "ccode-si",
+              "homepage": "https://ccode.si",
+              "baseUrl": "https://api.ccode.si/v1",
+              "registerUrl": "https://app.ccode.si/signup",
+              "needsAccount": true,
+              "anonymous": false,
+              "quota": "Free 档 $5 使用额度/月，8 款开源模型，免绑卡",
+              "register": "GitHub 账号登录，免绑卡",
+              "models": [
+                "glm-5-3",
+                "kimi-k3-1-pro",
+                "qwen-4-max",
+                "qwen-3-8-max",
+                "deepseek-v4-1-flash",
+                "glm-5-3-flash"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T13:49:56.406Z"
+          },
+          "lastCheckedAt": "2026-12-29T13:49:56.406Z",
+          "scoreCapped": false
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "good",
+      "score": 75,
+      "scoreBreakdown": {
+        "quotaValue": 65,
+        "availability": 80,
+        "modelCapability": 70,
+        "entryBarrier": 85,
+        "stability": 85
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://ccode.si",
+          "https://api.ccode.si/v1/models（返回 401，baseUrl 可达）"
+        ],
+        "facts": {
+          "name": "CCode",
+          "itemId": "ccode-si",
+          "homepage": "https://ccode.si",
+          "baseUrl": "https://api.ccode.si/v1",
+          "registerUrl": "https://app.ccode.si/signup",
+          "needsAccount": true,
+          "anonymous": false,
+          "quota": "Free 档 $5 使用额度/月，8 款开源模型，免绑卡",
+          "register": "GitHub 账号登录，免绑卡",
+          "models": [
+            "glm-5-3",
+            "kimi-k3-1-pro",
+            "qwen-4-max",
+            "qwen-3-8-max",
+            "deepseek-v4-1-flash",
+            "glm-5-3-flash"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T13:49:56.406Z"
+      },
+      "lastCheckedAt": "2026-12-29T13:49:56.406Z",
+      "scoreCapped": false
     },
     {
       "id": "ch:alifenqi-com",
@@ -4394,11 +4526,62 @@
           "createdAt": "2026-11-21T16:04:46.922Z",
           "updatedAt": "2026-11-21T16:04:46.922Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://cent-ai.dev/",
+              "https://www.nodeloc.com/ko/t/118550"
+            ],
+            "facts": {
+              "name": "Cent AI",
+              "itemId": "ch:cent-ai-dev",
+              "homepage": "https://cent-ai.dev/",
+              "baseUrl": "https://api.cent-ai.dev/v1",
+              "registerUrl": "",
+              "needsAccount": true,
+              "anonymous": false,
+              "models": [
+                "hy4-flash:free"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T14:15:46.345Z"
+          },
+          "lastCheckedAt": "2026-12-29T14:15:46.345Z",
+          "reason": "免费期到 2026-11-30 已结束，hy4-flash 现按量付费，不再免费"
         }
       ],
-      "display": "active",
-      "routerStatus": "none"
+      "display": "offline",
+      "grade": "good",
+      "score": 74,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 80,
+        "modelCapability": 55,
+        "entryBarrier": 75,
+        "stability": 60
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://100milionseek.top/",
+          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+        ],
+        "facts": {
+          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
+          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "models": [
+            "deepseek-v4.1-flash-free"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:25.977Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "scoreCapped": false
     },
     {
       "id": "ch:braintrust-dev",
@@ -4519,11 +4702,87 @@
           "createdAt": "2026-11-20T02:53:03.445Z",
           "updatedAt": "2026-11-20T02:53:03.445Z",
           "modelsCount": 4,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "good",
+          "score": 79,
+          "scoreBreakdown": {
+            "quotaValue": 70,
+            "availability": 82,
+            "modelCapability": 80,
+            "entryBarrier": 85,
+            "stability": 88
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.braintrust.dev/pricing",
+              "https://www.braintrust.dev/docs/plans-and-limits",
+              "https://api.braintrust.dev/v1/proxy"
+            ],
+            "facts": {
+              "name": "Braintrust",
+              "itemId": "ch:braintrust-dev",
+              "homepage": "https://www.braintrust.dev/",
+              "baseUrl": "https://api.braintrust.dev/v1/proxy",
+              "registerUrl": "https://www.braintrust.dev/signup",
+              "needsAccount": true,
+              "anonymous": false,
+              "quota": "Starter 免费档 $0/月，每月含 10 Braintrust credits（约合 $10 内置模型额度，不结转），免绑卡；对 Loop、Patterns、Playground 等内置模型功能计费",
+              "register": "邮箱或 Google 账号注册，无需信用卡",
+              "models": [
+                "GPT-5",
+                "Claude 4",
+                "Gemini 2.5"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T14:15:46.345Z"
+          },
+          "lastCheckedAt": "2026-12-29T14:15:46.345Z",
+          "scoreCapped": false
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "good",
+      "score": 79,
+      "scoreBreakdown": {
+        "quotaValue": 70,
+        "availability": 82,
+        "modelCapability": 80,
+        "entryBarrier": 85,
+        "stability": 88
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://www.braintrust.dev/pricing",
+          "https://www.braintrust.dev/docs/plans-and-limits",
+          "https://api.braintrust.dev/v1/proxy"
+        ],
+        "facts": {
+          "name": "Braintrust",
+          "itemId": "ch:braintrust-dev",
+          "homepage": "https://www.braintrust.dev/",
+          "baseUrl": "https://api.braintrust.dev/v1/proxy",
+          "registerUrl": "https://www.braintrust.dev/signup",
+          "needsAccount": true,
+          "anonymous": false,
+          "quota": "Starter 免费档 $0/月，每月含 10 Braintrust credits（约合 $10 内置模型额度，不结转），免绑卡；对 Loop、Patterns、Playground 等内置模型功能计费",
+          "register": "邮箱或 Google 账号注册，无需信用卡",
+          "models": [
+            "GPT-5",
+            "Claude 4",
+            "Gemini 2.5"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T14:15:46.345Z"
+      },
+      "lastCheckedAt": "2026-12-29T14:15:46.345Z",
+      "scoreCapped": false
     },
     {
       "id": "ch:anyapi-ai",
@@ -4882,7 +5141,8 @@
             "entryBarrier": 100,
             "stability": 65
           },
-          "routerStatus": "none",
+          "routerStatus": "integrated",
+          "routerChannelKey": "builtin:apisfreellm-com",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -4921,7 +5181,8 @@
         "entryBarrier": 100,
         "stability": 65
       },
-      "routerStatus": "none",
+      "routerStatus": "integrated",
+      "routerChannelKey": "builtin:apisfreellm-com",
       "verification": {
         "method": "agent",
         "evidence": [
@@ -6831,11 +7092,95 @@
           "createdAt": "2026-11-10T03:01:47.407Z",
           "updatedAt": "2026-11-10T03:01:47.407Z",
           "modelsCount": 8,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "good",
+          "score": 69,
+          "scoreBreakdown": {
+            "quotaValue": 65,
+            "availability": 70,
+            "modelCapability": 75,
+            "entryBarrier": 85,
+            "stability": 45
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://cantrustai.xyz/",
+              "https://cantrustai.xyz/access"
+            ],
+            "facts": {
+              "name": "CanTrustAI",
+              "itemId": "ch:cantrustai-xyz",
+              "homepage": "https://cantrustai.xyz/",
+              "baseUrl": "https://api.cantrustai.xyz/v1",
+              "registerUrl": "https://cantrustai.xyz/",
+              "needsAccount": true,
+              "anonymous": false,
+              "quota": "免费模型不限月用量（每次请求平台补贴最高 $0.01）；用 Google 账号注册送 1,000 欢迎 credits（一次性，用于付费模型）",
+              "register": "邮箱/Google 一键注册，绑个人 Gmail 领 welcome credits，每 Google 账号限领一次",
+              "models": [
+                "DeepSeek V4.1 Flash",
+                "GLM 5.3 Flash",
+                "Claude Haiku 5.5",
+                "GPT-6 Luna",
+                "MiMo V2.6 Flash",
+                "Hy3",
+                "Seedream 5.0 Flash",
+                "Muse Image"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T14:15:46.345Z"
+          },
+          "lastCheckedAt": "2026-12-29T14:15:46.345Z",
+          "scoreCapped": false
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "good",
+      "score": 69,
+      "scoreBreakdown": {
+        "quotaValue": 65,
+        "availability": 70,
+        "modelCapability": 75,
+        "entryBarrier": 85,
+        "stability": 45
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://cantrustai.xyz/",
+          "https://cantrustai.xyz/access"
+        ],
+        "facts": {
+          "name": "CanTrustAI",
+          "itemId": "ch:cantrustai-xyz",
+          "homepage": "https://cantrustai.xyz/",
+          "baseUrl": "https://api.cantrustai.xyz/v1",
+          "registerUrl": "https://cantrustai.xyz/",
+          "needsAccount": true,
+          "anonymous": false,
+          "quota": "免费模型不限月用量（每次请求平台补贴最高 $0.01）；用 Google 账号注册送 1,000 欢迎 credits（一次性，用于付费模型）",
+          "register": "邮箱/Google 一键注册，绑个人 Gmail 领 welcome credits，每 Google 账号限领一次",
+          "models": [
+            "DeepSeek V4.1 Flash",
+            "GLM 5.3 Flash",
+            "Claude Haiku 5.5",
+            "GPT-6 Luna",
+            "MiMo V2.6 Flash",
+            "Hy3",
+            "Seedream 5.0 Flash",
+            "Muse Image"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T14:15:46.345Z"
+      },
+      "lastCheckedAt": "2026-12-29T14:15:46.345Z",
+      "scoreCapped": false
     },
     {
       "id": "ch:indicstack-ai",
@@ -10579,11 +10924,85 @@
           "createdAt": "2026-09-15T05:21:13.828Z",
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 2,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "normal",
+          "score": 58,
+          "scoreBreakdown": {
+            "quotaValue": 45,
+            "availability": 80,
+            "modelCapability": 65,
+            "entryBarrier": 25,
+            "stability": 80
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.cerebras.ai/pricing",
+              "https://www.cerebras.ai/inference",
+              "https://inference-docs.cerebras.ai/console/account-billing"
+            ],
+            "facts": {
+              "name": "Cerebras",
+              "itemId": "ch:cerebras-ai",
+              "homepage": "https://www.cerebras.ai/",
+              "baseUrl": "https://api.cerebras.ai/v1",
+              "registerUrl": "https://cloud.cerebras.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "quota": "新账户一次性赠送 $5 免费推理额度（需添加已验证支付方式），30 天内使用完毕，之后按量付费",
+              "register": "创建账号并添加已验证支付方式（绑卡），免绑卡则无法使用",
+              "models": [
+                "GPT-OSS 120B",
+                "Gemma 4 31B"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T14:15:46.345Z"
+          },
+          "lastCheckedAt": "2026-12-29T14:15:46.345Z",
+          "scoreCapped": false
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "normal",
+      "score": 58,
+      "scoreBreakdown": {
+        "quotaValue": 45,
+        "availability": 80,
+        "modelCapability": 65,
+        "entryBarrier": 25,
+        "stability": 80
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://www.cerebras.ai/pricing",
+          "https://www.cerebras.ai/inference",
+          "https://inference-docs.cerebras.ai/console/account-billing"
+        ],
+        "facts": {
+          "name": "Cerebras",
+          "itemId": "ch:cerebras-ai",
+          "homepage": "https://www.cerebras.ai/",
+          "baseUrl": "https://api.cerebras.ai/v1",
+          "registerUrl": "https://cloud.cerebras.ai/",
+          "needsAccount": true,
+          "anonymous": false,
+          "quota": "新账户一次性赠送 $5 免费推理额度（需添加已验证支付方式），30 天内使用完毕，之后按量付费",
+          "register": "创建账号并添加已验证支付方式（绑卡），免绑卡则无法使用",
+          "models": [
+            "GPT-OSS 120B",
+            "Gemma 4 31B"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T14:15:46.345Z"
+      },
+      "lastCheckedAt": "2026-12-29T14:15:46.345Z",
+      "scoreCapped": false
     },
     {
       "id": "ch:cloudflare-com",
@@ -14595,11 +15014,95 @@
           "createdAt": "2026-12-22T04:43:36.611Z",
           "updatedAt": "2026-12-22T04:43:36.611Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "good",
+          "score": 70,
+          "scoreBreakdown": {
+            "quotaValue": 70,
+            "availability": 85,
+            "modelCapability": 82,
+            "entryBarrier": 75,
+            "stability": 92
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://claude.com/pricing",
+              "https://claude.ai/"
+            ],
+            "facts": {
+              "name": "Claude",
+              "itemId": "ch:claude-ai",
+              "homepage": "https://claude.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://claude.ai/login",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "quota": "免费档 $0，可免费使用 Claude Sonnet 5.6（Claude Haiku 也可，Opus 5.6 仅付费档），用量有上限，按 5 小时滚动窗口和每周窗口重置，具体额度官方未公布，无需绑卡",
+              "howTo": "邮箱或 Google 账号注册后，网页/桌面/移动端直接使用",
+              "limits": [
+                "国内无法直连 claude.ai，地区可用性以官网为准",
+                "免费档不可用 Opus 5.6、Claude Code 等高级功能"
+              ],
+              "models": [
+                "Claude Sonnet 5.6",
+                "Claude Haiku"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T14:17:22.839Z"
+          },
+          "lastCheckedAt": "2026-12-29T14:17:22.839Z",
+          "scoreCapped": true
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "good",
+      "score": 70,
+      "scoreBreakdown": {
+        "quotaValue": 70,
+        "availability": 85,
+        "modelCapability": 82,
+        "entryBarrier": 75,
+        "stability": 92
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://claude.com/pricing",
+          "https://claude.ai/"
+        ],
+        "facts": {
+          "name": "Claude",
+          "itemId": "ch:claude-ai",
+          "homepage": "https://claude.ai/",
+          "baseUrl": "",
+          "registerUrl": "https://claude.ai/login",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "quota": "免费档 $0，可免费使用 Claude Sonnet 5.6（Claude Haiku 也可，Opus 5.6 仅付费档），用量有上限，按 5 小时滚动窗口和每周窗口重置，具体额度官方未公布，无需绑卡",
+          "howTo": "邮箱或 Google 账号注册后，网页/桌面/移动端直接使用",
+          "limits": [
+            "国内无法直连 claude.ai，地区可用性以官网为准",
+            "免费档不可用 Opus 5.6、Claude Code 等高级功能"
+          ],
+          "models": [
+            "Claude Sonnet 5.6",
+            "Claude Haiku"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T14:17:22.839Z"
+      },
+      "lastCheckedAt": "2026-12-29T14:17:22.839Z",
+      "scoreCapped": true
     },
     {
       "id": "ch:gush-cc",
@@ -15542,11 +16045,105 @@
           "createdAt": "2026-11-29T08:39:04.752Z",
           "updatedAt": "2026-11-29T08:39:04.752Z",
           "modelsCount": 6,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "good",
+          "score": 70,
+          "scoreBreakdown": {
+            "quotaValue": 65,
+            "availability": 85,
+            "modelCapability": 75,
+            "entryBarrier": 85,
+            "stability": 85
+          },
+          "periodTag": "monthly",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://ccode.si",
+              "https://ccode.si/pricing"
+            ],
+            "facts": {
+              "name": "CCode",
+              "itemId": "ccode-si-product",
+              "homepage": "https://ccode.si",
+              "baseUrl": "",
+              "registerUrl": "https://app.ccode.si/signup",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "quota": "Free 档 $5 使用额度/月，8 款开源模型，仅限 CCode 官方客户端内使用",
+              "howTo": "官网登录后在 CCode 客户端内使用",
+              "limits": [
+                "GitHub 账号登录，免绑卡",
+                "免费额度仅限 CCode 官方客户端，公开 API 需 Starter/Pro 付费档",
+                "额度每月发放，未用完过期（官网写法与条目不一致，以官网 $5/月 为准）"
+              ],
+              "models": [
+                "Kimi K3.1 Pro",
+                "GLM 5.3",
+                "GLM 5.3 Flash",
+                "Qwen 4 Max",
+                "Qwen 3.8 Max",
+                "DeepSeek V4.1 Flash"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T13:50:01.955Z"
+          },
+          "lastCheckedAt": "2026-12-29T13:50:01.955Z",
+          "scoreCapped": true
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "good",
+      "score": 70,
+      "scoreBreakdown": {
+        "quotaValue": 65,
+        "availability": 85,
+        "modelCapability": 75,
+        "entryBarrier": 85,
+        "stability": 85
+      },
+      "periodTag": "monthly",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://ccode.si",
+          "https://ccode.si/pricing"
+        ],
+        "facts": {
+          "name": "CCode",
+          "itemId": "ccode-si-product",
+          "homepage": "https://ccode.si",
+          "baseUrl": "",
+          "registerUrl": "https://app.ccode.si/signup",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "quota": "Free 档 $5 使用额度/月，8 款开源模型，仅限 CCode 官方客户端内使用",
+          "howTo": "官网登录后在 CCode 客户端内使用",
+          "limits": [
+            "GitHub 账号登录，免绑卡",
+            "免费额度仅限 CCode 官方客户端，公开 API 需 Starter/Pro 付费档",
+            "额度每月发放，未用完过期（官网写法与条目不一致，以官网 $5/月 为准）"
+          ],
+          "models": [
+            "Kimi K3.1 Pro",
+            "GLM 5.3",
+            "GLM 5.3 Flash",
+            "Qwen 4 Max",
+            "Qwen 3.8 Max",
+            "DeepSeek V4.1 Flash"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T13:50:01.955Z"
+      },
+      "lastCheckedAt": "2026-12-29T13:50:01.955Z",
+      "scoreCapped": true
     },
     {
       "id": "ch:creao-ai",
@@ -16207,11 +16804,95 @@
           "createdAt": "2026-11-10T03:01:58.146Z",
           "updatedAt": "2026-11-10T03:01:58.146Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "good",
+          "score": 70,
+          "scoreBreakdown": {
+            "quotaValue": 80,
+            "availability": 85,
+            "modelCapability": 70,
+            "entryBarrier": 85,
+            "stability": 85
+          },
+          "periodTag": "monthly",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://bolt.new/",
+              "https://bolt.new/pricing"
+            ],
+            "facts": {
+              "name": "Bolt.new",
+              "itemId": "bolt-new",
+              "homepage": "https://bolt.new/",
+              "baseUrl": "",
+              "registerUrl": "https://bolt.new/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "quota": "Free 档每月 100 万 tokens，每日 300 千，免费不滚存",
+              "howTo": "官网登录后在 Bolt 内使用",
+              "limits": [
+                "Google、GitHub 或邮箱注册，无需信用卡",
+                "免费额度仅在 Bolt 内使用，不可导出 API",
+                "生成网站带 Bolt 品牌标识"
+              ],
+              "models": [
+                "Claude Sonnet 4.6"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T13:50:01.955Z"
+          },
+          "lastCheckedAt": "2026-12-29T13:50:01.955Z",
+          "scoreCapped": true
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "good",
+      "score": 70,
+      "scoreBreakdown": {
+        "quotaValue": 80,
+        "availability": 85,
+        "modelCapability": 70,
+        "entryBarrier": 85,
+        "stability": 85
+      },
+      "periodTag": "monthly",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://bolt.new/",
+          "https://bolt.new/pricing"
+        ],
+        "facts": {
+          "name": "Bolt.new",
+          "itemId": "bolt-new",
+          "homepage": "https://bolt.new/",
+          "baseUrl": "",
+          "registerUrl": "https://bolt.new/",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "quota": "Free 档每月 100 万 tokens，每日 300 千，免费不滚存",
+          "howTo": "官网登录后在 Bolt 内使用",
+          "limits": [
+            "Google、GitHub 或邮箱注册，无需信用卡",
+            "免费额度仅在 Bolt 内使用，不可导出 API",
+            "生成网站带 Bolt 品牌标识"
+          ],
+          "models": [
+            "Claude Sonnet 4.6"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T13:50:01.955Z"
+      },
+      "lastCheckedAt": "2026-12-29T13:50:01.955Z",
+      "scoreCapped": true
     },
     {
       "id": "ch:clixad-io",
@@ -17062,11 +17743,69 @@
           "createdAt": "2026-11-06T02:34:35.445Z",
           "updatedAt": "2026-11-06T02:34:35.445Z",
           "modelsCount": 2,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://github.com/brittanykemp160-rgb/solace（返回 404）"
+            ],
+            "facts": {
+              "name": "Solace",
+              "itemId": "c1727a6de8",
+              "homepage": "https://github.com/brittanykemp160-rgb/solace",
+              "baseUrl": "",
+              "registerUrl": "",
+              "needsAccount": false,
+              "anonymous": false,
+              "apiCompatible": false,
+              "quota": "免费档每天 5M tokens（条目声称，未核实）",
+              "howTo": "未知",
+              "limits": [
+                "需本地运行其代码",
+                "注册形式未知"
+              ],
+              "models": [
+                "DeepSeek",
+                "Qwen"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T13:50:36.857Z"
+          },
+          "lastCheckedAt": "2026-12-29T13:50:36.857Z",
+          "reason": "GitHub 仓库不存在（404），官网/领取路径不可操作，无法核实免费档"
         }
       ],
-      "display": "active",
-      "routerStatus": "none"
+      "display": "offline",
+      "grade": "good",
+      "score": 74,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 80,
+        "modelCapability": 55,
+        "entryBarrier": 75,
+        "stability": 60
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://100milionseek.top/",
+          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+        ],
+        "facts": {
+          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
+          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "models": [
+            "deepseek-v4.1-flash-free"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:25.977Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "scoreCapped": false
     },
     {
       "id": "ch:zcode-z-ai",
@@ -18228,11 +18967,95 @@
           "createdAt": "2026-09-15T05:21:13.828Z",
           "updatedAt": "2026-09-26T09:29:58.805Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "good",
+          "score": 70,
+          "scoreBreakdown": {
+            "quotaValue": 70,
+            "availability": 82,
+            "modelCapability": 70,
+            "entryBarrier": 75,
+            "stability": 92
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://aistudio.google.com/welcome",
+              "https://toolfolio.com/articles/is-google-ai-studio-free-2026-free-tier-limits"
+            ],
+            "facts": {
+              "name": "Google AI Studio",
+              "itemId": "ch:c0a70555e2",
+              "homepage": "https://aistudio.google.com",
+              "baseUrl": "",
+              "registerUrl": "https://aistudio.google.com",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "quota": "Free tier：个人 Google 账号登录 AI Studio 即可免费交互使用模型，免费模型含 Gemini 4 Hydrogen、Gemini 3.8 Flash 等，高级模型（Gemini 4 Carbon 等）不免费，具体额度按 Google 官方 Free tier 限制",
+              "howTo": "Google 账号登录后在网页端直接对话，无需绑卡",
+              "limits": [
+                "国内无法直连 aistudio.google.com，需自备网络代理",
+                "高级模型（如 Gemini 4 Carbon）不在免费范围内"
+              ],
+              "models": [
+                "Gemini 4 Hydrogen",
+                "Gemini 3.8 Flash"
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T14:17:22.839Z"
+          },
+          "lastCheckedAt": "2026-12-29T14:17:22.839Z",
+          "scoreCapped": true
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "good",
+      "score": 70,
+      "scoreBreakdown": {
+        "quotaValue": 70,
+        "availability": 82,
+        "modelCapability": 70,
+        "entryBarrier": 75,
+        "stability": 92
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://aistudio.google.com/welcome",
+          "https://toolfolio.com/articles/is-google-ai-studio-free-2026-free-tier-limits"
+        ],
+        "facts": {
+          "name": "Google AI Studio",
+          "itemId": "ch:c0a70555e2",
+          "homepage": "https://aistudio.google.com",
+          "baseUrl": "",
+          "registerUrl": "https://aistudio.google.com",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "quota": "Free tier：个人 Google 账号登录 AI Studio 即可免费交互使用模型，免费模型含 Gemini 4 Hydrogen、Gemini 3.8 Flash 等，高级模型（Gemini 4 Carbon 等）不免费，具体额度按 Google 官方 Free tier 限制",
+          "howTo": "Google 账号登录后在网页端直接对话，无需绑卡",
+          "limits": [
+            "国内无法直连 aistudio.google.com，需自备网络代理",
+            "高级模型（如 Gemini 4 Carbon）不在免费范围内"
+          ],
+          "models": [
+            "Gemini 4 Hydrogen",
+            "Gemini 3.8 Flash"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T14:17:22.839Z"
+      },
+      "lastCheckedAt": "2026-12-29T14:17:22.839Z",
+      "scoreCapped": true
     },
     {
       "id": "ch:aider-chat",
@@ -23591,6 +24414,6 @@
     }
   ],
   "contractVersion": 3,
-  "verdictsUpdatedAt": "2026-12-29T13:23:02.813Z",
-  "syncedAt": "2026-12-29T13:23:49.077Z"
+  "verdictsUpdatedAt": "2026-12-29T14:17:22.839Z",
+  "syncedAt": "2026-12-29T14:17:47.883Z"
 }
