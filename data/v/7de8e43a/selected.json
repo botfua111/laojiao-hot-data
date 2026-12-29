@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 26,
+  "count": 27,
   "items": [
+    {
+      "id": "csl2cm1pk19z0lgaaahm9xl5q",
+      "title": "Anthropic 就 Claude Desktop 设备检查模块致歉，承认超范围收集 136 项设备信息",
+      "originalTitle": "Anthropic就Claude桌面版「间谍软件」事件致歉 承认超范围收集信息",
+      "summary": "Anthropic 发布说明确认 Claude Desktop 中加密设备检查模块为 12 月 15 日至 27 日的反欺诈测试，覆盖不到 10% 的免费和付费用户，收集了高达 136 项设备与环境信息。桌面版已删除该模块，iOS 和安卓版将后续移除，服务器端已收集数据也将清除；Anthropic 承认实际运行代码比测试所需收集范围更宽，承诺未来以透明方式告知用户。",
+      "source": {
+        "name": "蓝点网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/csl2cm1pk19z0lgaaahm9xl5q",
+        "original": "https://www.landian.news/archives/156730.html"
+      },
+      "publishedAt": "2026-12-29T05:30:00.000Z",
+      "discoveredAt": "2026-12-29T06:03:01.361Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "原文说明了测试覆盖不到 10% 用户、收集 136 项设备信息的事实，以及模块已删除和服务器数据将清除的处理措施。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/csl2cm1pk19z0lgaaahm9xl5q"
+      }
+    },
+    {
+      "id": "s2u1vho0ccufwlfdjbzk3qz2i",
+      "title": "Claude Desktop 被曝内置设备检查模块，Anthropic 叫停测试并在 20.3155.2 移除",
+      "originalTitle": "突发！Claude被扒出暗中扫描用户电脑，Anthropic紧急叫停",
+      "summary": "独立开发者逆向发现 Claude Desktop 内置代号 Umber Finch 的加密设备检查模块，离线实验中执行 153 次原生系统查询并生成含 136 个字段的报告。Anthropic 技术团队成员 Addy Osmani 称这是针对部分账号的反滥用测试，未读取聊天内容，目前已关闭；研究者确认 Claude Desktop 20.3155.2 已移除该模块。",
+      "source": {
+        "name": "机器之心"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/s2u1vho0ccufwlfdjbzk3qz2i",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083730&idx=1&sn=633802b075981d4df98fda28f8842c0a&chksm=850fa5249d22b5453c55059e51fd85267ffaa5ba95fcea66642c7d37698ecc6711bb5577adc1&xtrack=1"
+      },
+      "publishedAt": "2026-12-29T00:14:24.000Z",
+      "discoveredAt": "2026-12-29T00:20:39.000Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "逆向分析披露了 Claude Desktop 设备检查模块的查询范围与上报方式，也呈现了 Anthropic 的回应和移除版本。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/s2u1vho0ccufwlfdjbzk3qz2i"
+      }
+    },
     {
       "id": "ndx7nnr3pef148djzywk2t2x2",
       "title": "WEX 如何用 Amazon Bedrock AgentCore 构建面向人与智能体的身份感知 MCP 网关",
@@ -577,30 +623,7 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/h4yzl2bnlzq6zcznxdejn848i"
       }
-    },
-    {
-      "id": "hh3fw6mdr1ya9bk9ic8b2hxtj",
-      "title": "Anthropic新版《Claude宪法》因“很大一部分人类”表述引发争议",
-      "originalTitle": "Anthropic给80亿人定生死！新宪法竟只禁杀「很大一部分人类」",
-      "summary": "Anthropic发布新版《Claude宪法》（v2），其中第一条禁止杀害或架空“很大一部分人类”，而非“禁止杀害人类”，引发广泛争议。该宪法仅适用于面向普通人的主线通用版Claude，Anthropic为特定用途训练的专用模型不归此规则管。此外，新版将“不得削弱Anthropic监督和纠正其所创AI模型的能力”列为第3条，排在禁止制造生化核武、攻击电网等条款之前。",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/hh3fw6mdr1ya9bk9ic8b2hxtj",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752720&idx=2&sn=ec45dd8c0686636dc61bfa0dadb2a472&chksm=f0a76deb512120160fbc99affe99dbfad62f74297865d9b3981c2b295f9938669e4bc21fd3bb&xtrack=1"
-      },
-      "publishedAt": "2026-12-27T08:47:33.000Z",
-      "discoveredAt": "2026-12-27T08:53:15.000Z",
-      "category": "opinion",
-      "score": 77,
-      "selected": true,
-      "reason": "原文梳理了新版《Claude宪法》中“很大一部分人类”等模糊表述引发的争议，并指出专用模型不受该宪法约束，读者可借此理解AI安全规则制定中的边界问题。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/hh3fw6mdr1ya9bk9ic8b2hxtj"
-      }
     }
   ],
-  "syncedAt": "2026-12-29T00:15:12.999Z"
+  "syncedAt": "2026-12-29T06:15:08.918Z"
 }
