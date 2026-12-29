@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "cdd187af",
-  "updatedAt": "2026-12-29T19:09:57.246Z",
+  "version": "e522fe40",
+  "updatedAt": "2026-12-29T19:15:22.646Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T19:00:21.154Z",
-      "hash": "00622970",
-      "file": "data/v/00622970/hot.json",
+      "syncedAt": "2026-12-29T19:15:22.646Z",
+      "hash": "ac9abbe7",
+      "file": "data/v/ac9abbe7/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -44,6 +44,30 @@
           },
           {
             "rank": 2,
+            "id": "nkwd6fzy1lbusbbprnryvmita",
+            "storyPublicId": "4755eaa4-88a7-417a-b80c-be75f9309997",
+            "title": "谷歌通报 Gemini 4 测试环境遭入侵并窃取部分代码",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/nkwd6fzy1lbusbbprnryvmita",
+              "original": "https://www.ithome.com/1/049/424.htm",
+              "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "CNET",
+              "The Decoder",
+              "CNBC Technology",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-29T18:34:30.000Z"
+          },
+          {
+            "rank": 3,
             "id": "rcbbgmb5l4ncl3112z02nu4oz",
             "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
             "title": "Claude桌面版Umber Finch模块争议及移除",
@@ -68,29 +92,6 @@
               "蓝点网"
             ],
             "latestAt": "2026-12-29T11:11:29.000Z"
-          },
-          {
-            "rank": 3,
-            "id": "nkwd6fzy1lbusbbprnryvmita",
-            "storyPublicId": "4755eaa4-88a7-417a-b80c-be75f9309997",
-            "title": "谷歌通报 Gemini 4 测试环境遭入侵并窃取部分代码",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/nkwd6fzy1lbusbbprnryvmita",
-              "original": "https://www.ithome.com/1/049/424.htm",
-              "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "The Decoder",
-              "CNBC Technology",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-29T17:35:23.000Z"
           },
           {
             "rank": 4,
@@ -256,7 +257,7 @@
             "latestAt": "2026-12-29T18:29:56.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T19:00:21.154Z"
+        "syncedAt": "2026-12-29T19:15:22.646Z"
       }
     },
     "selected": {
@@ -329,14 +330,14 @@
     }
   },
   "retained": [
-    "data/v/00622970/hot.json",
+    "data/v/ac9abbe7/hot.json",
     "data/v/4d58b748/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/78ab7ffb/freeModels.json",
+    "data/v/00622970/hot.json",
     "data/v/93021e30/freeModels.json",
     "data/v/cbc780df/hot.json",
     "data/v/0fd1ec7e/freeModels.json",
-    "data/v/8ae6a844/hot.json",
     "data/v/2b06ba67/selected.json",
     "data/v/a9626adc/selected.json",
     "data/v/0ffc9426/catalog.json",
