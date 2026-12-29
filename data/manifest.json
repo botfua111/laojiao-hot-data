@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "38723981",
-  "updatedAt": "2026-12-29T00:15:12.999Z",
+  "version": "836820a6",
+  "updatedAt": "2026-12-29T00:15:24.934Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-28T23:30:18.249Z",
-      "hash": "acf918d5",
-      "file": "data/v/acf918d5/hot.json",
+      "syncedAt": "2026-12-29T00:15:24.934Z",
+      "hash": "fd0814b1",
+      "file": "data/v/fd0814b1/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -16,27 +16,28 @@
         "items": [
           {
             "rank": 1,
-            "id": "zbkbakqmjofj3bjcg4412t6y9",
+            "id": "rcbbgmb5l4ncl3112z02nu4oz",
             "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
             "title": "Claude桌面版隐藏设备检测模块引争议",
             "source": {
-              "name": "新智元"
+              "name": "量子位"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/zbkbakqmjofj3bjcg4412t6y9",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752975&idx=3&sn=3f0235ddb5174616f89853bc88d35606&chksm=f070f326f43aeb6aa0c5e2a9c60d85ce74b57948390dc82708b009d8aeda676f950ff5bbf281&xtrack=1",
+              "laojiao-hot": "http://localhost:3000/items/rcbbgmb5l4ncl3112z02nu4oz",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973868&idx=1&sn=e3d38c9aade4f6e2126bfefdb30fb2dc&chksm=e98097f80c0f9b3bdab1d13e0b73827207c5ae6918ea474feb603a6f957ca9969adb18dcb062&xtrack=1",
               "story": "http://localhost:3000/story/8687a1fe-7d62-4c40-8b93-5a0a88e5f132"
             },
-            "sourceCount": 4,
+            "sourceCount": 5,
             "signalCount": 0,
-            "participantCount": 4,
+            "participantCount": 5,
             "sourceNames": [
+              "量子位",
               "The Decoder",
               "新智元",
               "IT之家·人工智能",
               "蓝点网"
             ],
-            "latestAt": "2026-12-28T15:38:17.000Z"
+            "latestAt": "2026-12-29T00:03:59.000Z"
           },
           {
             "rank": 2,
@@ -244,7 +245,7 @@
             "latestAt": "2026-12-28T10:16:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-28T23:30:18.249Z"
+        "syncedAt": "2026-12-29T00:15:24.934Z"
       }
     },
     "selected": {
@@ -302,16 +303,16 @@
     }
   },
   "retained": [
-    "data/v/acf918d5/hot.json",
+    "data/v/fd0814b1/hot.json",
     "data/v/29f5106c/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/fe12e9d3/freeModels.json",
+    "data/v/acf918d5/hot.json",
     "data/v/8cd808c8/selected.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/3fb4e0ee/selected.json",
     "data/v/d549c095/hot.json",
     "data/v/d6b0e29e/freeModels.json",
-    "data/v/fe4fac36/hot.json",
     "data/v/297d66fd/freeModels.json",
     "data/v/a3b07aad/catalog.json"
   ]
