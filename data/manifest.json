@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "90215e2c",
-  "updatedAt": "2026-12-29T10:15:14.698Z",
+  "version": "c961d795",
+  "updatedAt": "2026-12-29T10:30:21.189Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T10:00:20.150Z",
-      "hash": "1496e578",
-      "file": "data/v/1496e578/hot.json",
+      "syncedAt": "2026-12-29T10:30:21.189Z",
+      "hash": "9d3d1913",
+      "file": "data/v/9d3d1913/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,17 +27,18 @@
               "original": "https://www.ithome.com/1/048/819.htm",
               "story": "http://localhost:3000/story/a4aa83df-7918-42d5-bd1d-a43a120dc973"
             },
-            "sourceCount": 5,
+            "sourceCount": 6,
             "signalCount": 0,
-            "participantCount": 5,
+            "participantCount": 6,
             "sourceNames": [
+              "The Decoder",
               "爱范儿",
               "蓝点网",
               "新智元",
               "IT之家·人工智能",
               "9to5Mac"
             ],
-            "latestAt": "2026-12-29T09:15:40.000Z"
+            "latestAt": "2026-12-29T09:35:14.000Z"
           },
           {
             "rank": 2,
@@ -160,6 +161,28 @@
           },
           {
             "rank": 7,
+            "id": "m7liukkfyy1dwz4ztkf56nbyn",
+            "storyPublicId": "7150aa67-658f-4e51-a1b4-60153aef1124",
+            "title": "Amazon AI 医疗助手被诱导泄露潜在漏洞",
+            "source": {
+              "name": "The Decoder"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/m7liukkfyy1dwz4ztkf56nbyn",
+              "original": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+              "story": "http://localhost:3000/story/7150aa67-658f-4e51-a1b4-60153aef1124"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "The Decoder",
+              "Hacker News AI"
+            ],
+            "latestAt": "2026-12-29T10:01:39.000Z"
+          },
+          {
+            "rank": 8,
             "id": "gssurktl0ddbsojvzwwcmsw01",
             "storyPublicId": "25ba5d4c-ede6-42b9-8171-37bd6298e7bc",
             "title": "月之暗面发布首款Flash模型Kimi K3.2 Flash并上线API",
@@ -181,7 +204,7 @@
             "latestAt": "2026-12-29T07:30:00.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "kf3ubwlmn3crr79is2yqlmebv",
             "storyPublicId": "b92c5a89-02c5-4ba0-bfe2-037f2b494b74",
             "title": "特朗普不签署AI芯片出口管制法案，将自动生效",
@@ -204,7 +227,7 @@
             "latestAt": "2026-12-28T15:13:10.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "h1rqtyhjfplro6xnndoz0mabk",
             "storyPublicId": "e25677f2-1687-476f-b450-7c1bbfb9076a",
             "title": "蚂蚁百灵开源 Ling-3.3-flash 多模态模型",
@@ -225,31 +248,9 @@
               "APPSO"
             ],
             "latestAt": "2026-12-28T07:36:00.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "ogfz059bmpcc53i3334rdau1l",
-            "storyPublicId": "78d92517-b2bd-4ec5-9092-b00b37e818dc",
-            "title": "黑客借AI工具攻破50余家支付机构银企直联账户",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/ogfz059bmpcc53i3334rdau1l",
-              "original": "https://www.ithome.com/1/048/031.htm",
-              "story": "http://localhost:3000/story/78d92517-b2bd-4ec5-9092-b00b37e818dc"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "Hacker News AI"
-            ],
-            "latestAt": "2026-12-29T07:57:39.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T10:00:20.150Z"
+        "syncedAt": "2026-12-29T10:30:21.189Z"
       }
     },
     "selected": {
@@ -307,15 +308,15 @@
     }
   },
   "retained": [
-    "data/v/1496e578/hot.json",
+    "data/v/9d3d1913/hot.json",
     "data/v/cd46893b/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/76d14d5d/freeModels.json",
+    "data/v/1496e578/hot.json",
     "data/v/7ac614c6/selected.json",
     "data/v/d3b164b9/freeModels.json",
     "data/v/0c42fec8/hot.json",
     "data/v/6757c1ea/selected.json",
-    "data/v/6471af6d/hot.json",
     "data/v/fe12e9d3/freeModels.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/a3b07aad/catalog.json"
