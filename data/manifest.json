@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "0382153d",
-  "updatedAt": "2026-12-29T03:15:39.178Z",
+  "version": "993cc8f8",
+  "updatedAt": "2026-12-29T04:45:12.985Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T03:15:39.178Z",
-      "hash": "8b7cecc8",
-      "file": "data/v/8b7cecc8/hot.json",
+      "syncedAt": "2026-12-29T04:45:12.985Z",
+      "hash": "776f0b20",
+      "file": "data/v/776f0b20/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -16,6 +16,33 @@
         "items": [
           {
             "rank": 1,
+            "id": "m8la4a9ivd90m6ib7vgqqz5ev",
+            "storyPublicId": "e5f090a8-b4e3-4928-a623-5b1557aeadeb",
+            "title": "谷歌更新政策 限制 Gemini 破解加密",
+            "source": {
+              "name": "Google DeepMind"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/m8la4a9ivd90m6ib7vgqqz5ev",
+              "original": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+              "story": "http://localhost:3000/story/e5f090a8-b4e3-4928-a623-5b1557aeadeb"
+            },
+            "sourceCount": 7,
+            "signalCount": 0,
+            "participantCount": 7,
+            "sourceNames": [
+              "MarkTechPost",
+              "蓝点网",
+              "IT之家·人工智能",
+              "新智元",
+              "机器之心",
+              "The Decoder",
+              "Google DeepMind"
+            ],
+            "latestAt": "2026-12-29T03:48:13.000Z"
+          },
+          {
+            "rank": 2,
             "id": "rcbbgmb5l4ncl3112z02nu4oz",
             "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
             "title": "Claude桌面版隐藏设备检测模块引争议",
@@ -38,32 +65,6 @@
               "蓝点网"
             ],
             "latestAt": "2026-12-29T00:03:59.000Z"
-          },
-          {
-            "rank": 2,
-            "id": "m8la4a9ivd90m6ib7vgqqz5ev",
-            "storyPublicId": "e5f090a8-b4e3-4928-a623-5b1557aeadeb",
-            "title": "谷歌更新政策 限制 Gemini 破解加密",
-            "source": {
-              "name": "Google DeepMind"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/m8la4a9ivd90m6ib7vgqqz5ev",
-              "original": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-              "story": "http://localhost:3000/story/e5f090a8-b4e3-4928-a623-5b1557aeadeb"
-            },
-            "sourceCount": 6,
-            "signalCount": 0,
-            "participantCount": 6,
-            "sourceNames": [
-              "蓝点网",
-              "IT之家·人工智能",
-              "新智元",
-              "机器之心",
-              "The Decoder",
-              "Google DeepMind"
-            ],
-            "latestAt": "2026-12-29T01:45:00.000Z"
           },
           {
             "rank": 3,
@@ -247,7 +248,7 @@
             "latestAt": "2026-12-28T10:16:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T03:15:39.178Z"
+        "syncedAt": "2026-12-29T04:45:12.985Z"
       }
     },
     "selected": {
@@ -305,12 +306,12 @@
     }
   },
   "retained": [
-    "data/v/8b7cecc8/hot.json",
+    "data/v/776f0b20/hot.json",
     "data/v/2377d38e/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/fe12e9d3/freeModels.json",
+    "data/v/8b7cecc8/hot.json",
     "data/v/f3c52fb8/hot.json",
-    "data/v/fd0814b1/hot.json",
     "data/v/96517f45/selected.json",
     "data/v/29f5106c/selected.json",
     "data/v/0ffc9426/catalog.json",
