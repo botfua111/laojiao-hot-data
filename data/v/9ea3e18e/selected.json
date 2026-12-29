@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 40,
+  "count": 43,
   "items": [
+    {
+      "id": "i903p0l88zanqjr6zm61ctyin",
+      "title": "医学领域的AI审计风暴：数千篇论文被公开质疑",
+      "originalTitle": "The great AI audit of medicine",
+      "summary": "AI审计工具在过去30天里公开质疑了13,750篇已发表论文，其中医学领域占5,194篇，成为受冲击最严重的学科。审计发现包括论文使用计算机生成的随机数冒充真实实验数据、重复使用图像等问题。作者指出，许多期刊因不公开原始数据而躲过第一轮审查，一旦这些数据被强制公开，预计将有更多问题暴露。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/i903p0l88zanqjr6zm61ctyin",
+        "original": "https://thedigger.co/p/inside-the-great-ai-audit-of-medicine"
+      },
+      "publishedAt": "2026-12-29T18:59:06.000Z",
+      "discoveredAt": "2026-12-29T19:30:08.356Z",
+      "category": "opinion",
+      "score": 78,
+      "selected": true,
+      "reason": "原文梳理了AI审计工具对生物医学论文的大规模核查结果，并指出期刊数据不透明是问题根源，读者可借此理解这场运动的规模与争议。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/i903p0l88zanqjr6zm61ctyin"
+      }
+    },
+    {
+      "id": "ads0v7hiawfaa150puzqplraf",
+      "title": "匿名作者用AI证明Langlands纲领部分内容，MIT数学家正独立验证",
+      "originalTitle": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+      "summary": "一位匿名作者在GitHub发布了用AI辅助证明Langlands纲领部分内容的提案，仓库包含1800万行代码和近100GB数据。MIT数学家Andrew Sutherland正用AI独立检查该证明，目前未发现错误，审查仍在进行；社交媒体上有猜测认为Anthropic数学家Levent Alpöge是作者，但尚无定论。",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ads0v7hiawfaa150puzqplraf",
+        "original": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+      },
+      "publishedAt": "2026-12-29T19:06:07.000Z",
+      "discoveredAt": "2026-12-29T19:28:01.059Z",
+      "category": "paper",
+      "score": 78,
+      "selected": true,
+      "reason": "原文呈现了匿名AI辅助证明的规模、验证进展与作者猜测，读者可据此了解这一数学成果的现状与争议。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ads0v7hiawfaa150puzqplraf"
+      }
+    },
+    {
+      "id": "ewioqal96rq42jkxd1fp2qbxu",
+      "title": "Rupert 发布开源个人 AI 智能体群框架",
+      "originalTitle": "Show HN: Rupert. Proactive AI agents for my work, health, family, and home",
+      "summary": "Rupert 是一个开源框架，用于构建个人 AI 智能体群，可监控连接、识别变化并主动提醒。它包含 Life、PM、Home、Otto 和 Exchange 等智能体，支持 Anthropic、OpenAI、Google 或 xAI 模型，并可通过演示在本地运行。作者称其个人实例在 30 天内花费约 $27 的模型调用费用。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ewioqal96rq42jkxd1fp2qbxu",
+        "original": "https://github.com/inspectorSlap/Rupert"
+      },
+      "publishedAt": "2026-12-29T14:52:25.000Z",
+      "discoveredAt": "2026-12-29T15:02:05.101Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "原文给出了一个可自建的个人AI智能体群框架，读者可以据此判断它如何改变个人工作与家庭自动化工作流。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ewioqal96rq42jkxd1fp2qbxu"
+      }
+    },
     {
       "id": "qjhbbnxzl1acvszgbguwjer1u",
       "title": "morluto/rea 架构拆解：170 项本地逆向 MCP 工具桥与三栏证据防幻觉机制",
@@ -924,5 +993,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-29T14:00:43.447Z"
+  "syncedAt": "2026-12-29T19:45:18.616Z"
 }
