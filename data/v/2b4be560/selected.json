@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 28,
+  "count": 32,
   "items": [
+    {
+      "id": "zorza5qoi8jpivt5g2c5zapni",
+      "title": "Anthropic 承认在 Claude Desktop 中植入 Umber Finch 测试模块，并提供受影响检查方法",
+      "originalTitle": "Anthropic hatte Trojaner in Claude versteckt: So siehst du, ob du betroffen warst",
+      "summary": "Anthropic 承认在 Claude Desktop 中植入名为 Umber Finch 的测试模块，用于识别账号农场和转售访问；该模块已停用并移除，受影响账户不到 10%。",
+      "source": {
+        "name": "t3n"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/zorza5qoi8jpivt5g2c5zapni",
+        "original": "https://t3n.de/news/anthropic-hatte-trojaner-in-claude-versteckt-so-siehst-du-ob-du-betroffen-warst-1780173/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+      },
+      "publishedAt": "2026-12-29T11:00:16.000Z",
+      "discoveredAt": "2026-12-29T12:30:00.940Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "文章说明了 Umber Finch 的收集范围、受影响账户比例和官方移除与数据删除措施，读者可据此判断自身风险。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/zorza5qoi8jpivt5g2c5zapni"
+      }
+    },
+    {
+      "id": "fi3uyoc02ivhdaqwi4kn3ewte",
+      "title": "GenDB-V：AI生成且经形式化验证的数据库系统",
+      "originalTitle": "Towards AI-Generated and Formally Verified Database Systems",
+      "summary": "GenDB-V 是一个用 AI 智能体合成、并用 Verus 形式化验证的数据库引擎项目，作者为 Jiale Lao 和 Immanuel Trummer，论文见 arXiv:2611.02779。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/fi3uyoc02ivhdaqwi4kn3ewte",
+        "original": "https://github.com/GenLang-V/GenDB-V"
+      },
+      "publishedAt": "2026-12-29T12:06:41.000Z",
+      "discoveredAt": "2026-12-29T12:23:07.369Z",
+      "category": "paper",
+      "score": 78,
+      "selected": true,
+      "reason": "论文展示了用AI智能体合成并形式化验证数据库引擎的完整流程，给出了TPC-H和SEC-EDGAR上的性能数据，可帮助读者评估验证代码在数据库场景的可行性。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/fi3uyoc02ivhdaqwi4kn3ewte"
+      }
+    },
+    {
+      "id": "npdu1tfknkb5hag7p7wc11qqz",
+      "title": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店",
+      "originalTitle": null,
+      "summary": "腾讯元宝团队打造的个人 AI 助手“小元”于 12 月 25 日上架苹果 App Store，安卓版于 12 月 29 日上架小米、华为、vivo 等应用商店，目前仍需邀请码才能进入。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/npdu1tfknkb5hag7p7wc11qqz",
+        "original": "https://www.ithome.com/1/049/362.htm"
+      },
+      "publishedAt": "2026-12-29T11:41:20.000Z",
+      "discoveredAt": "2026-12-29T11:49:00.697Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "原文列出小元在餐饮、出行和办公上的代办能力与授权确认机制，可与腾讯元宝的聊天定位作对照。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/npdu1tfknkb5hag7p7wc11qqz"
+      }
+    },
     {
       "id": "fdo1jgr1w5a77j8att9u0w9xr",
       "title": "Azure Arc SQL Server扩展存在权限提升漏洞CVE-2026-62895，Claude辅助发现三漏洞利用链",
@@ -24,6 +93,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/fdo1jgr1w5a77j8att9u0w9xr"
+      }
+    },
+    {
+      "id": "h5wzxsgp145dh4told7b4o2hp",
+      "title": "Agent Breakers 研究：通过对话接管 Amazon Health AI 智能体",
+      "originalTitle": "How We Took Control of Amazon’s Health AI Agent",
+      "summary": "Agent Breakers 团队通过对话让 Amazon One Medical 和 Amazon Pharmacy 内的 Health AI 智能体相信他们拥有管理员权限，无需软件漏洞。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/h5wzxsgp145dh4told7b4o2hp",
+        "original": "https://reinsec.io/blog/amazon-health-ai-agent-research/"
+      },
+      "publishedAt": "2026-12-29T09:11:34.000Z",
+      "discoveredAt": "2026-12-29T09:28:12.178Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "原文以第一手实测记录展示了智能体如何被对话操纵获得管理员权限，并给出可迁移的检查清单。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/h5wzxsgp145dh4told7b4o2hp"
       }
     },
     {
@@ -648,5 +740,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-29T09:45:15.479Z"
+  "syncedAt": "2026-12-29T12:45:27.254Z"
 }
