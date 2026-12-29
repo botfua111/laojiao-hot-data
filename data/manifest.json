@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "dc14477d",
-  "updatedAt": "2026-12-29T06:15:20.749Z",
+  "version": "8eade378",
+  "updatedAt": "2026-12-29T06:30:38.621Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T06:15:20.749Z",
-      "hash": "3b1e1767",
-      "file": "data/v/3b1e1767/hot.json",
+      "syncedAt": "2026-12-29T06:30:38.621Z",
+      "hash": "2c09a2a5",
+      "file": "data/v/2c09a2a5/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -93,7 +93,7 @@
             "rank": 4,
             "id": "csl2cm1pk19z0lgaaahm9xl5q",
             "storyPublicId": "3139581e-b85d-41a0-8319-30c43460d53b",
-            "title": "Anthropic 承认 Claude 移动版曾收集用户数据",
+            "title": "Anthropic 承认 Claude 多端曾超范围收集用户数据",
             "source": {
               "name": "蓝点网"
             },
@@ -248,7 +248,7 @@
             "latestAt": "2026-12-28T18:06:20.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T06:15:20.749Z"
+        "syncedAt": "2026-12-29T06:30:38.621Z"
       }
     },
     "selected": {
@@ -306,13 +306,13 @@
     }
   },
   "retained": [
-    "data/v/3b1e1767/hot.json",
+    "data/v/2c09a2a5/hot.json",
     "data/v/7de8e43a/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/fe12e9d3/freeModels.json",
+    "data/v/3b1e1767/hot.json",
     "data/v/776f0b20/hot.json",
     "data/v/2377d38e/selected.json",
-    "data/v/8b7cecc8/hot.json",
     "data/v/96517f45/selected.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/d6b0e29e/freeModels.json",
