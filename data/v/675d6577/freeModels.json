@@ -16,11 +16,11 @@
     "offline": 23,
     "featured": 8,
     "excellent": 0,
-    "good": 1,
-    "normal": 2,
-    "poor": 0,
-    "other": 109,
-    "none": 39
+    "good": 2,
+    "normal": 4,
+    "poor": 1,
+    "other": 119,
+    "none": 25
   },
   "groups": [
     {
@@ -37,13 +37,11 @@
     }
   ],
   "today": {
-    "date": "2026-12-29",
-    "comparedDate": "2026-12-28",
+    "date": "2026-12-30",
+    "comparedDate": "2026-12-29",
     "hasYesterday": true,
-    "count": 1,
-    "newIds": [
-      "ch:getheli-ru"
-    ]
+    "count": 0,
+    "newIds": []
   },
   "items": [
     {
@@ -928,11 +926,103 @@
           "createdAt": "2026-12-23T02:28:28.849Z",
           "updatedAt": "2026-12-23T02:28:28.849Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 66,
+          "scoreBreakdown": {
+            "quotaValue": 75,
+            "availability": 80,
+            "modelCapability": 65,
+            "entryBarrier": 45,
+            "stability": 40
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://quotum.org/",
+              "https://quotum.org/models",
+              "https://api.quotum.org/v1/models"
+            ],
+            "facts": {
+              "name": "Quotum",
+              "itemId": "ch:quotum-org",
+              "homepage": "https://quotum.org/",
+              "baseUrl": "https://api.quotum.org/v1",
+              "registerUrl": "https://app.quotum.org/keys",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "每天免费 tokens（2026 年末假期放大至每天 2000 万 DeepSeek tokens，Discord 登录；充值 $10 后每天 4000 万），免费活动至 2027-01-01 00:00 UTC",
+              "register": "Discord 账号登录领取；Discord 账号满 1 个月免绑卡，不满 1 个月须先付费一次",
+              "models": [
+                "officina-deepseek-v4-1-flash-1214-uncensored"
+              ],
+              "modelDetails": [
+                {
+                  "id": "officina-deepseek-v4-1-flash-1214-uncensored",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2027-01-01"
+            },
+            "verifiedAt": "2026-12-29T21:41:07.689Z"
+          },
+          "lastCheckedAt": "2026-12-29T21:41:07.689Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 66,
+      "scoreBreakdown": {
+        "quotaValue": 75,
+        "availability": 80,
+        "modelCapability": 65,
+        "entryBarrier": 45,
+        "stability": 40
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://quotum.org/",
+          "https://quotum.org/models",
+          "https://api.quotum.org/v1/models"
+        ],
+        "facts": {
+          "name": "Quotum",
+          "itemId": "ch:quotum-org",
+          "homepage": "https://quotum.org/",
+          "baseUrl": "https://api.quotum.org/v1",
+          "registerUrl": "https://app.quotum.org/keys",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "每天免费 tokens（2026 年末假期放大至每天 2000 万 DeepSeek tokens，Discord 登录；充值 $10 后每天 4000 万），免费活动至 2027-01-01 00:00 UTC",
+          "register": "Discord 账号登录领取；Discord 账号满 1 个月免绑卡，不满 1 个月须先付费一次",
+          "models": [
+            "officina-deepseek-v4-1-flash-1214-uncensored"
+          ],
+          "modelDetails": [
+            {
+              "id": "officina-deepseek-v4-1-flash-1214-uncensored",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            }
+          ],
+          "expiresAt": "2027-01-01"
+        },
+        "verifiedAt": "2026-12-29T21:41:07.689Z"
+      },
+      "lastCheckedAt": "2026-12-29T21:41:07.689Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:hollow-kz-ci",
@@ -9747,11 +9837,135 @@
           "createdAt": "2026-11-12T02:34:20.860Z",
           "updatedAt": "2026-11-12T02:34:20.860Z",
           "modelsCount": 10,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 67,
+          "scoreBreakdown": {
+            "quotaValue": 70,
+            "availability": 60,
+            "modelCapability": 80,
+            "entryBarrier": 65,
+            "stability": 50
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.respan.ai/",
+              "https://respan.ai/llms.txt",
+              "https://gateway.respan.ai/v1/models"
+            ],
+            "facts": {
+              "name": "RespanAI",
+              "itemId": "ch:respan-ai",
+              "homepage": "https://www.respan.ai/",
+              "baseUrl": "https://gateway.respan.ai/v1",
+              "registerUrl": "https://www.respan.ai/auth/platform",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "免费模型输入输出全免费按 $0 计费、不扣额度，免费套餐每天最多 10 万次请求（官网 Limits 文档写每分钟 412 次，定价页另写每分钟 4200 次，两处不一致）",
+              "register": "Google 或邮箱注册，免绑卡；免费模型注册后即可使用",
+              "models": [
+                "respan/gemini-4-carbon:free",
+                "glm-4.7-flash",
+                "glm-4.5-flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "respan/gemini-4-carbon:free",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "glm-4.7-flash",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "glm-4.5-flash",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T21:41:07.689Z"
+          },
+          "lastCheckedAt": "2026-12-29T21:41:07.689Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 67,
+      "scoreBreakdown": {
+        "quotaValue": 70,
+        "availability": 60,
+        "modelCapability": 80,
+        "entryBarrier": 65,
+        "stability": 50
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://www.respan.ai/",
+          "https://respan.ai/llms.txt",
+          "https://gateway.respan.ai/v1/models"
+        ],
+        "facts": {
+          "name": "RespanAI",
+          "itemId": "ch:respan-ai",
+          "homepage": "https://www.respan.ai/",
+          "baseUrl": "https://gateway.respan.ai/v1",
+          "registerUrl": "https://www.respan.ai/auth/platform",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "免费模型输入输出全免费按 $0 计费、不扣额度，免费套餐每天最多 10 万次请求（官网 Limits 文档写每分钟 412 次，定价页另写每分钟 4200 次，两处不一致）",
+          "register": "Google 或邮箱注册，免绑卡；免费模型注册后即可使用",
+          "models": [
+            "respan/gemini-4-carbon:free",
+            "glm-4.7-flash",
+            "glm-4.5-flash"
+          ],
+          "modelDetails": [
+            {
+              "id": "respan/gemini-4-carbon:free",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "glm-4.7-flash",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "glm-4.5-flash",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T21:41:07.689Z"
+      },
+      "lastCheckedAt": "2026-12-29T21:41:07.689Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:exaone-ai",
@@ -12059,11 +12273,165 @@
           "createdAt": "2026-10-14T02:31:57.104Z",
           "updatedAt": "2026-10-14T02:31:57.104Z",
           "modelsCount": 5,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 67,
+          "scoreBreakdown": {
+            "quotaValue": 55,
+            "availability": 75,
+            "modelCapability": 80,
+            "entryBarrier": 65,
+            "stability": 55
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://river.ai/",
+              "https://river.ai/pricing",
+              "https://api.river.ai/v1/models"
+            ],
+            "facts": {
+              "name": "River AI",
+              "itemId": "ch:river-ai",
+              "homepage": "https://river.ai/",
+              "baseUrl": "https://api.river.ai/v1",
+              "registerUrl": "https://console.river.ai/keys",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "官网首页确认 New Free DeepSeek V4.1 Flash Launch offer 免费；X 分享者称邮箱注册送 $25 额度（官网价格页未公示此注册活动），用完后继续使用需付费绑卡",
+              "register": "邮箱注册领取，免绑卡（额度用完后付费需绑卡）",
+              "models": [
+                "DeepSeek-V4.1-Flash",
+                "GLM-5.3-Flash",
+                "Kimi-K2.6",
+                "Qwen3.8-27B"
+              ],
+              "modelDetails": [
+                {
+                  "id": "DeepSeek-V4.1-Flash",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": 262000,
+                  "callable": false
+                },
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": 262000,
+                  "callable": false
+                },
+                {
+                  "id": "GLM-5.3",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                },
+                {
+                  "id": "Kimi-K2.6",
+                  "vendor": "月之暗面 Kimi",
+                  "mainstream": true,
+                  "contextWindow": 262000,
+                  "callable": false
+                },
+                {
+                  "id": "Qwen3.8-27B",
+                  "vendor": "阿里 Qwen",
+                  "mainstream": true,
+                  "contextWindow": 262000,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T21:41:07.689Z"
+          },
+          "lastCheckedAt": "2026-12-29T21:41:07.689Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 67,
+      "scoreBreakdown": {
+        "quotaValue": 55,
+        "availability": 75,
+        "modelCapability": 80,
+        "entryBarrier": 65,
+        "stability": 55
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://river.ai/",
+          "https://river.ai/pricing",
+          "https://api.river.ai/v1/models"
+        ],
+        "facts": {
+          "name": "River AI",
+          "itemId": "ch:river-ai",
+          "homepage": "https://river.ai/",
+          "baseUrl": "https://api.river.ai/v1",
+          "registerUrl": "https://console.river.ai/keys",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "官网首页确认 New Free DeepSeek V4.1 Flash Launch offer 免费；X 分享者称邮箱注册送 $25 额度（官网价格页未公示此注册活动），用完后继续使用需付费绑卡",
+          "register": "邮箱注册领取，免绑卡（额度用完后付费需绑卡）",
+          "models": [
+            "DeepSeek-V4.1-Flash",
+            "GLM-5.3-Flash",
+            "Kimi-K2.6",
+            "Qwen3.8-27B"
+          ],
+          "modelDetails": [
+            {
+              "id": "DeepSeek-V4.1-Flash",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 262000,
+              "callable": false
+            },
+            {
+              "id": "GLM-5.3-Flash",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": 262000,
+              "callable": false
+            },
+            {
+              "id": "GLM-5.3",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            },
+            {
+              "id": "Kimi-K2.6",
+              "vendor": "月之暗面 Kimi",
+              "mainstream": true,
+              "contextWindow": 262000,
+              "callable": false
+            },
+            {
+              "id": "Qwen3.8-27B",
+              "vendor": "阿里 Qwen",
+              "mainstream": true,
+              "contextWindow": 262000,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T21:41:07.689Z"
+      },
+      "lastCheckedAt": "2026-12-29T21:41:07.689Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:upstage-ai",
@@ -19304,11 +19672,151 @@
           "createdAt": "2026-09-15T05:21:13.828Z",
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 15,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 75,
+          "scoreBreakdown": {
+            "quotaValue": 60,
+            "availability": 85,
+            "modelCapability": 80,
+            "entryBarrier": 85,
+            "stability": 70
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://app.requesty.ai/api-keys",
+              "https://www.requesty.ai/pricing",
+              "https://router.requesty.ai/v1/models"
+            ],
+            "facts": {
+              "name": "Requesty",
+              "itemId": "ch:requesty-ai",
+              "homepage": "https://app.requesty.ai/api-keys",
+              "baseUrl": "https://router.requesty.ai/v1",
+              "registerUrl": "https://app.requesty.ai/api-keys",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "免费模型 $0/token，每天 200 次请求（全部免费模型共享），20 次/分，免信用卡，免费档不过期；付费组织 1000 次/天",
+              "register": "邮箱注册即可，免信用卡",
+              "models": [
+                "google/gemma-4-31b-it",
+                "nvidia/nemotron-3-ultra-550b-a55b",
+                "nvidia/nemotron-3.5-lightning-30b-a3b",
+                "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+              ],
+              "modelDetails": [
+                {
+                  "id": "google/gemma-4-31b-it",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": 131000,
+                  "callable": false
+                },
+                {
+                  "id": "nvidia/nemotron-3-ultra-550b-a55b",
+                  "vendor": "NVIDIA",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                },
+                {
+                  "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+                  "vendor": "NVIDIA",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                },
+                {
+                  "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+                  "vendor": "NVIDIA",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T21:41:07.689Z"
+          },
+          "lastCheckedAt": "2026-12-29T21:41:07.689Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 75,
+      "scoreBreakdown": {
+        "quotaValue": 60,
+        "availability": 85,
+        "modelCapability": 80,
+        "entryBarrier": 85,
+        "stability": 70
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://app.requesty.ai/api-keys",
+          "https://www.requesty.ai/pricing",
+          "https://router.requesty.ai/v1/models"
+        ],
+        "facts": {
+          "name": "Requesty",
+          "itemId": "ch:requesty-ai",
+          "homepage": "https://app.requesty.ai/api-keys",
+          "baseUrl": "https://router.requesty.ai/v1",
+          "registerUrl": "https://app.requesty.ai/api-keys",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "免费模型 $0/token，每天 200 次请求（全部免费模型共享），20 次/分，免信用卡，免费档不过期；付费组织 1000 次/天",
+          "register": "邮箱注册即可，免信用卡",
+          "models": [
+            "google/gemma-4-31b-it",
+            "nvidia/nemotron-3-ultra-550b-a55b",
+            "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+          ],
+          "modelDetails": [
+            {
+              "id": "google/gemma-4-31b-it",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": 131000,
+              "callable": false
+            },
+            {
+              "id": "nvidia/nemotron-3-ultra-550b-a55b",
+              "vendor": "NVIDIA",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            },
+            {
+              "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+              "vendor": "NVIDIA",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            },
+            {
+              "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+              "vendor": "NVIDIA",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T21:41:07.689Z"
+      },
+      "lastCheckedAt": "2026-12-29T21:41:07.689Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:sambanova-ai",
@@ -19443,11 +19951,117 @@
           "createdAt": "2026-09-15T05:21:13.828Z",
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 7,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 71,
+          "scoreBreakdown": {
+            "quotaValue": 45,
+            "availability": 80,
+            "modelCapability": 80,
+            "entryBarrier": 85,
+            "stability": 90
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://api.sambanova.ai/v1/models",
+              "https://cloud.sambanova.ai"
+            ],
+            "facts": {
+              "name": "SambaNova",
+              "itemId": "ch:sambanova-ai",
+              "homepage": "https://cloud.sambanova.ai",
+              "baseUrl": "https://api.sambanova.ai/v1",
+              "registerUrl": "https://cloud.sambanova.ai/apis",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "未绑定支付方式时为免费层：每模型 20 次/分钟、20 次/天、200,000 tokens/天；绑定支付方式后转为付费 Developer 层",
+              "register": "邮箱注册云账号，免绑卡即可用免费层",
+              "models": [
+                "gpt-oss-120b",
+                "gemma-4-31B-it"
+              ],
+              "modelDetails": [
+                {
+                  "id": "gpt-oss-120b",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": 131072,
+                  "callable": false
+                },
+                {
+                  "id": "gemma-4-31B-it",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": 131072,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T22:06:57.194Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:06:57.194Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 71,
+      "scoreBreakdown": {
+        "quotaValue": 45,
+        "availability": 80,
+        "modelCapability": 80,
+        "entryBarrier": 85,
+        "stability": 90
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://api.sambanova.ai/v1/models",
+          "https://cloud.sambanova.ai"
+        ],
+        "facts": {
+          "name": "SambaNova",
+          "itemId": "ch:sambanova-ai",
+          "homepage": "https://cloud.sambanova.ai",
+          "baseUrl": "https://api.sambanova.ai/v1",
+          "registerUrl": "https://cloud.sambanova.ai/apis",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "未绑定支付方式时为免费层：每模型 20 次/分钟、20 次/天、200,000 tokens/天；绑定支付方式后转为付费 Developer 层",
+          "register": "邮箱注册云账号，免绑卡即可用免费层",
+          "models": [
+            "gpt-oss-120b",
+            "gemma-4-31B-it"
+          ],
+          "modelDetails": [
+            {
+              "id": "gpt-oss-120b",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": 131072,
+              "callable": false
+            },
+            {
+              "id": "gemma-4-31B-it",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": 131072,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T22:06:57.194Z"
+      },
+      "lastCheckedAt": "2026-12-29T22:06:57.194Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:siliconflow-cn",
@@ -19572,11 +20186,133 @@
           "createdAt": "2026-09-15T05:21:13.828Z",
           "updatedAt": "2026-10-18T10:30:06.740Z",
           "modelsCount": 3,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 64,
+          "scoreBreakdown": {
+            "quotaValue": 50,
+            "availability": 80,
+            "modelCapability": 70,
+            "entryBarrier": 45,
+            "stability": 85
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.siliconflow.cn/pricing",
+              "https://api.siliconflow.cn/v1/models"
+            ],
+            "facts": {
+              "name": "硅基流动 SiliconFlow",
+              "itemId": "ch:siliconflow-cn",
+              "homepage": "https://cloud.siliconflow.cn/i/yzsyS3xL",
+              "baseUrl": "https://api.siliconflow.cn/v1",
+              "registerUrl": "https://account.siliconflow.cn/zh/login",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "指定模型免费调用（价格页标注「免费」，如 GLM-Z1-9B-0414、Hunyuan-MT-7B、bge 系列、PaddleOCR-VL-1.5、Kolors 生图、SenseVoiceSmall 语音），按模型限速；具体免费额度上限未公示",
+              "register": "手机号注册并完成实名认证后获取 API Key",
+              "models": [
+                "GLM-Z1-9B-0414",
+                "Hunyuan-MT-7B",
+                "bge-m3"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-Z1-9B-0414",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "Hunyuan-MT-7B",
+                  "vendor": "腾讯",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "bge-m3",
+                  "vendor": "智源研究院",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T22:06:57.194Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:06:57.194Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 64,
+      "scoreBreakdown": {
+        "quotaValue": 50,
+        "availability": 80,
+        "modelCapability": 70,
+        "entryBarrier": 45,
+        "stability": 85
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://www.siliconflow.cn/pricing",
+          "https://api.siliconflow.cn/v1/models"
+        ],
+        "facts": {
+          "name": "硅基流动 SiliconFlow",
+          "itemId": "ch:siliconflow-cn",
+          "homepage": "https://cloud.siliconflow.cn/i/yzsyS3xL",
+          "baseUrl": "https://api.siliconflow.cn/v1",
+          "registerUrl": "https://account.siliconflow.cn/zh/login",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "指定模型免费调用（价格页标注「免费」，如 GLM-Z1-9B-0414、Hunyuan-MT-7B、bge 系列、PaddleOCR-VL-1.5、Kolors 生图、SenseVoiceSmall 语音），按模型限速；具体免费额度上限未公示",
+          "register": "手机号注册并完成实名认证后获取 API Key",
+          "models": [
+            "GLM-Z1-9B-0414",
+            "Hunyuan-MT-7B",
+            "bge-m3"
+          ],
+          "modelDetails": [
+            {
+              "id": "GLM-Z1-9B-0414",
+              "vendor": "智谱",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "Hunyuan-MT-7B",
+              "vendor": "腾讯",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "bge-m3",
+              "vendor": "智源研究院",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T22:06:57.194Z"
+      },
+      "lastCheckedAt": "2026-12-29T22:06:57.194Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:vercel-sh",
@@ -21498,11 +22234,171 @@
           "createdAt": "2026-12-19T08:13:29.759Z",
           "updatedAt": "2026-12-19T08:13:29.759Z",
           "modelsCount": 8,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "good",
+          "score": 84,
+          "scoreBreakdown": {
+            "quotaValue": 75,
+            "availability": 90,
+            "modelCapability": 80,
+            "entryBarrier": 95,
+            "stability": 85
+          },
+          "periodTag": "daily",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.scoutcode.dev/"
+            ],
+            "facts": {
+              "name": "ScoutCode",
+              "itemId": "ch:scoutcode-dev",
+              "homepage": "https://www.scoutcode.dev/",
+              "baseUrl": "",
+              "registerUrl": "https://www.scoutcode.dev/login",
+              "needsAccount": false,
+              "anonymous": true,
+              "callable": true,
+              "quota": "免注册每天 200 次免费模型请求（每分钟至多 10 次）；登录后每天 400 次、每周 $5 免费 credit（免费模型不消耗 credit，只计每日请求数），免绑卡、无试用期",
+              "howTo": "下载安装桌面客户端（Windows/macOS/Linux）直接使用，免注册免绑卡；登录可选（Discord/Google/GitHub 等验证）",
+              "limits": [
+                "部分免费模型可能记录提示词或用于改进模型，勿传输敏感数据"
+              ],
+              "models": [
+                "GPT 6 Luna",
+                "Nemotron 3 Ultra",
+                "Claude Haiku 5.5",
+                "DeepSeek v4.1 Flash 1214",
+                "MiniMax M3.1 Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GPT 6 Luna",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Nemotron 3 Ultra",
+                  "vendor": "NVIDIA",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Claude Haiku 5.5",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "DeepSeek v4.1 Flash 1214",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "MiniMax M3.1 Flash",
+                  "vendor": "MiniMax",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T22:06:57.494Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+          "gradeReason": "主流厂商模型上下文 200K ≥ 200K 且可正常调用"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "good",
+      "score": 84,
+      "scoreBreakdown": {
+        "quotaValue": 75,
+        "availability": 90,
+        "modelCapability": 80,
+        "entryBarrier": 95,
+        "stability": 85
+      },
+      "periodTag": "daily",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://www.scoutcode.dev/"
+        ],
+        "facts": {
+          "name": "ScoutCode",
+          "itemId": "ch:scoutcode-dev",
+          "homepage": "https://www.scoutcode.dev/",
+          "baseUrl": "",
+          "registerUrl": "https://www.scoutcode.dev/login",
+          "needsAccount": false,
+          "anonymous": true,
+          "callable": true,
+          "quota": "免注册每天 200 次免费模型请求（每分钟至多 10 次）；登录后每天 400 次、每周 $5 免费 credit（免费模型不消耗 credit，只计每日请求数），免绑卡、无试用期",
+          "howTo": "下载安装桌面客户端（Windows/macOS/Linux）直接使用，免注册免绑卡；登录可选（Discord/Google/GitHub 等验证）",
+          "limits": [
+            "部分免费模型可能记录提示词或用于改进模型，勿传输敏感数据"
+          ],
+          "models": [
+            "GPT 6 Luna",
+            "Nemotron 3 Ultra",
+            "Claude Haiku 5.5",
+            "DeepSeek v4.1 Flash 1214",
+            "MiniMax M3.1 Flash"
+          ],
+          "modelDetails": [
+            {
+              "id": "GPT 6 Luna",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Nemotron 3 Ultra",
+              "vendor": "NVIDIA",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Claude Haiku 5.5",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "DeepSeek v4.1 Flash 1214",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "MiniMax M3.1 Flash",
+              "vendor": "MiniMax",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T22:06:57.494Z"
+      },
+      "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+      "gradeReason": "主流厂商模型上下文 200K ≥ 200K 且可正常调用"
     },
     {
       "id": "ch:hive-codes",
@@ -22947,11 +23843,177 @@
           "createdAt": "2026-11-20T02:51:15.176Z",
           "updatedAt": "2026-11-22T14:41:03.431Z",
           "modelsCount": 8,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 75,
+          "scoreBreakdown": {
+            "quotaValue": 70,
+            "availability": 85,
+            "modelCapability": 80,
+            "entryBarrier": 65,
+            "stability": 65
+          },
+          "periodTag": "weekly",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://rusherai.com/",
+              "https://rusherai.com/signup?ref=RUSHDTXH74"
+            ],
+            "facts": {
+              "name": "RusherAI",
+              "itemId": "ch:rusherai-com",
+              "homepage": "https://rusherai.com/",
+              "baseUrl": "",
+              "registerUrl": "https://rusherai.com/signup?ref=RUSHDTXH74",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "每周免费 50,000,000 Tokens，每周自动刷新，永久免费，邀请好友每位另得 5,000,000 Tokens",
+              "howTo": "邮箱或 Google 注册，网页聊天即可使用",
+              "limits": [
+                "仅网页聊天，无公开 API，接不进客户端",
+                "广告支持的免费服务，条款与限制可能变化"
+              ],
+              "models": [
+                "GPT 6 Astra",
+                "Claude Opus 5.5",
+                "Claude Sonnet 5.5",
+                "GLM 5.2",
+                "Kimi K3"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GPT 6 Astra",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Claude Opus 5.5",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Claude Sonnet 5.5",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "GLM 5.2",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Kimi K3",
+                  "vendor": "月之暗面 Kimi",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T21:41:08.061Z"
+          },
+          "lastCheckedAt": "2026-12-29T21:41:08.061Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 75,
+      "scoreBreakdown": {
+        "quotaValue": 70,
+        "availability": 85,
+        "modelCapability": 80,
+        "entryBarrier": 65,
+        "stability": 65
+      },
+      "periodTag": "weekly",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://rusherai.com/",
+          "https://rusherai.com/signup?ref=RUSHDTXH74"
+        ],
+        "facts": {
+          "name": "RusherAI",
+          "itemId": "ch:rusherai-com",
+          "homepage": "https://rusherai.com/",
+          "baseUrl": "",
+          "registerUrl": "https://rusherai.com/signup?ref=RUSHDTXH74",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "每周免费 50,000,000 Tokens，每周自动刷新，永久免费，邀请好友每位另得 5,000,000 Tokens",
+          "howTo": "邮箱或 Google 注册，网页聊天即可使用",
+          "limits": [
+            "仅网页聊天，无公开 API，接不进客户端",
+            "广告支持的免费服务，条款与限制可能变化"
+          ],
+          "models": [
+            "GPT 6 Astra",
+            "Claude Opus 5.5",
+            "Claude Sonnet 5.5",
+            "GLM 5.2",
+            "Kimi K3"
+          ],
+          "modelDetails": [
+            {
+              "id": "GPT 6 Astra",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Claude Opus 5.5",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Claude Sonnet 5.5",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "GLM 5.2",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Kimi K3",
+              "vendor": "月之暗面 Kimi",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T21:41:08.061Z"
+      },
+      "lastCheckedAt": "2026-12-29T21:41:08.061Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
     },
     {
       "id": "ch:mimo-mi-com-product",
@@ -23294,7 +24356,60 @@
           "createdAt": "2026-11-12T02:34:29.642Z",
           "updatedAt": "2026-11-12T02:34:29.642Z",
           "modelsCount": 2,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 59,
+          "scoreBreakdown": {
+            "quotaValue": 55,
+            "availability": 80,
+            "modelCapability": 45,
+            "entryBarrier": 45,
+            "stability": 65
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.scnet.cn/home/subject/double11/index.html"
+            ],
+            "facts": {
+              "name": "国家超算互联网 (SCNet)",
+              "itemId": "ch:scnet-cn",
+              "homepage": "https://www.scnet.cn/home/subject/double11/index.html",
+              "baseUrl": "",
+              "registerUrl": "https://www.scnet.cn",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": true,
+              "quota": "新用户注册登录客户端即领 1 亿 Tokens（100,000,000）资源包，仅限客户端内科学计算智能体使用",
+              "howTo": "注册超算互联网账号（手机号）→ 下载登录最新版 SCNet 客户端 → 客户端「新人专享」入口领取 Tokens",
+              "limits": [
+                "需手机号注册超算互联网账号并完成平台身份验证",
+                "需下载登录最新版 SCNet 客户端",
+                "仅限新注册用户，每账号限领一次",
+                "1 亿额度仅限客户端内科学计算智能体使用，不适用于 MaaS API 直接调用"
+              ],
+              "models": [
+                "SCNet-Max",
+                "科学计算智能体"
+              ],
+              "modelDetails": [
+                {
+                  "id": "SCNet-Max",
+                  "vendor": "",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": "2026-12-31"
+            },
+            "verifiedAt": "2026-12-29T22:06:57.494Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -23345,11 +24460,115 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "other",
+          "score": 59,
+          "scoreBreakdown": {
+            "quotaValue": 55,
+            "availability": 80,
+            "modelCapability": 45,
+            "entryBarrier": 45,
+            "stability": 65
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.scnet.cn/home/subject/double11/index.html"
+            ],
+            "facts": {
+              "name": "国家超算互联网 (SCNet)",
+              "itemId": "ch:scnet-cn",
+              "homepage": "https://www.scnet.cn/home/subject/double11/index.html",
+              "baseUrl": "",
+              "registerUrl": "https://www.scnet.cn",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": true,
+              "quota": "新用户注册登录客户端即领 1 亿 Tokens 资源包（年终钜惠活动，活动时间即日起至 12 月 31 日）",
+              "howTo": "注册超算互联网账号 → 下载登录客户端 → 客户端「新人专享」入口领取",
+              "limits": [
+                "需手机号注册并完成平台身份验证",
+                "需下载登录最新版 SCNet 客户端",
+                "仅限新注册用户，每账号限领一次",
+                "额度仅限客户端内使用"
+              ],
+              "models": [
+                "SCNet-Max",
+                "科学计算智能体"
+              ],
+              "modelDetails": [
+                {
+                  "id": "SCNet-Max",
+                  "vendor": "",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": "2026-12-31"
+            },
+            "verifiedAt": "2026-12-29T22:06:57.494Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 59,
+      "scoreBreakdown": {
+        "quotaValue": 55,
+        "availability": 80,
+        "modelCapability": 45,
+        "entryBarrier": 45,
+        "stability": 65
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://www.scnet.cn/home/subject/double11/index.html"
+        ],
+        "facts": {
+          "name": "国家超算互联网 (SCNet)",
+          "itemId": "ch:scnet-cn",
+          "homepage": "https://www.scnet.cn/home/subject/double11/index.html",
+          "baseUrl": "",
+          "registerUrl": "https://www.scnet.cn",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": true,
+          "quota": "新用户注册登录客户端即领 1 亿 Tokens 资源包（年终钜惠活动，活动时间即日起至 12 月 31 日）",
+          "howTo": "注册超算互联网账号 → 下载登录客户端 → 客户端「新人专享」入口领取",
+          "limits": [
+            "需手机号注册并完成平台身份验证",
+            "需下载登录最新版 SCNet 客户端",
+            "仅限新注册用户，每账号限领一次",
+            "额度仅限客户端内使用"
+          ],
+          "models": [
+            "SCNet-Max",
+            "科学计算智能体"
+          ],
+          "modelDetails": [
+            {
+              "id": "SCNet-Max",
+              "vendor": "",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": "2026-12-31"
+        },
+        "verifiedAt": "2026-12-29T22:06:57.494Z"
+      },
+      "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
     },
     {
       "id": "ch:bolt-new",
@@ -28001,11 +29220,111 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "other",
+          "score": 68,
+          "scoreBreakdown": {
+            "quotaValue": 50,
+            "availability": 85,
+            "modelCapability": 75,
+            "entryBarrier": 65,
+            "stability": 70
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://docs.qwenwork.cn/activity/desktop-activation-benefit"
+            ],
+            "facts": {
+              "name": "阿里 千问办公",
+              "itemId": "ch:qwenwork-cn",
+              "homepage": "https://docs.qwenwork.cn/activity/desktop-activation-benefit",
+              "baseUrl": "",
+              "registerUrl": "https://qwenwork.cn/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "首次激活千问办公桌面端：付费会员用户送 500 积分（有效期 30 天），非付费用户送个人基础版会员（有效期 30 天）",
+              "howTo": "下载桌面端、登录并发起任务，系统校验后自动到账",
+              "limits": [
+                "仅首次激活桌面端的新任务用户；此前已激活过无法参与",
+                "积分 30 天有效，不结转不折现"
+              ],
+              "models": [
+                "Qwen"
+              ],
+              "modelDetails": [
+                {
+                  "id": "Qwen",
+                  "vendor": "阿里 Qwen",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T21:41:08.061Z"
+          },
+          "lastCheckedAt": "2026-12-29T21:41:08.061Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 68,
+      "scoreBreakdown": {
+        "quotaValue": 50,
+        "availability": 85,
+        "modelCapability": 75,
+        "entryBarrier": 65,
+        "stability": 70
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://docs.qwenwork.cn/activity/desktop-activation-benefit"
+        ],
+        "facts": {
+          "name": "阿里 千问办公",
+          "itemId": "ch:qwenwork-cn",
+          "homepage": "https://docs.qwenwork.cn/activity/desktop-activation-benefit",
+          "baseUrl": "",
+          "registerUrl": "https://qwenwork.cn/",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "首次激活千问办公桌面端：付费会员用户送 500 积分（有效期 30 天），非付费用户送个人基础版会员（有效期 30 天）",
+          "howTo": "下载桌面端、登录并发起任务，系统校验后自动到账",
+          "limits": [
+            "仅首次激活桌面端的新任务用户；此前已激活过无法参与",
+            "积分 30 天有效，不结转不折现"
+          ],
+          "models": [
+            "Qwen"
+          ],
+          "modelDetails": [
+            {
+              "id": "Qwen",
+              "vendor": "阿里 Qwen",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T21:41:08.061Z"
+      },
+      "lastCheckedAt": "2026-12-29T21:41:08.061Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
     },
     {
       "id": "ch:qoder-cn",
@@ -28108,11 +29427,125 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "other",
+          "score": 68,
+          "scoreBreakdown": {
+            "quotaValue": 50,
+            "availability": 85,
+            "modelCapability": 75,
+            "entryBarrier": 65,
+            "stability": 70
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://docs.qoder.cn/product-overview/billing-description"
+            ],
+            "facts": {
+              "name": "阿里云 Qoder",
+              "itemId": "ch:qoder-cn",
+              "homepage": "https://docs.qoder.cn/product-overview/billing-description",
+              "baseUrl": "",
+              "registerUrl": "https://qoder.cn/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "个人体验版免费：含 2 周 Pro 试用及 300 Credits",
+              "howTo": "注册账号后使用个人体验版",
+              "limits": [
+                "仅体验版额度有限，含补全次数限制"
+              ],
+              "models": [
+                "GLM 5.1",
+                "DeepSeek V4"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM 5.1",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "DeepSeek V4",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T21:41:08.061Z"
+          },
+          "lastCheckedAt": "2026-12-29T21:41:08.061Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 68,
+      "scoreBreakdown": {
+        "quotaValue": 50,
+        "availability": 85,
+        "modelCapability": 75,
+        "entryBarrier": 65,
+        "stability": 70
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://docs.qoder.cn/product-overview/billing-description"
+        ],
+        "facts": {
+          "name": "阿里云 Qoder",
+          "itemId": "ch:qoder-cn",
+          "homepage": "https://docs.qoder.cn/product-overview/billing-description",
+          "baseUrl": "",
+          "registerUrl": "https://qoder.cn/",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "个人体验版免费：含 2 周 Pro 试用及 300 Credits",
+          "howTo": "注册账号后使用个人体验版",
+          "limits": [
+            "仅体验版额度有限，含补全次数限制"
+          ],
+          "models": [
+            "GLM 5.1",
+            "DeepSeek V4"
+          ],
+          "modelDetails": [
+            {
+              "id": "GLM 5.1",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "DeepSeek V4",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T21:41:08.061Z"
+      },
+      "lastCheckedAt": "2026-12-29T21:41:08.061Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
     },
     {
       "id": "ch:aliyun-com",
@@ -28973,7 +30406,59 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "poor",
+          "score": 55,
+          "scoreBreakdown": {
+            "quotaValue": 45,
+            "availability": 80,
+            "modelCapability": 40,
+            "entryBarrier": 45,
+            "stability": 65
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp"
+            ],
+            "facts": {
+              "name": "硅基流动",
+              "itemId": "ch:siliconflow-cn-product",
+              "homepage": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
+              "baseUrl": "",
+              "registerUrl": "https://account.siliconflow.cn/zh/login",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": true,
+              "quota": "推荐官计划：完成实名认证后在活动中心「认证专享礼」页面领取 1 张 16 元通用代金券，全平台通用（含 Pro/高速模型），自获得之日起 180 天有效；邀请好友认证再各得 16 元/人",
+              "howTo": "注册并完成实名认证 → 活动中心 → 认证专享礼 → 手动领取代金券",
+              "limits": [
+                "需完成实名认证",
+                "代金券自获得之日起 180 天有效",
+                "活动持续至 2026 年 12 月 31 日",
+                "重复认证不发放奖励"
+              ],
+              "models": [
+                "bge-m3"
+              ],
+              "modelDetails": [
+                {
+                  "id": "bge-m3",
+                  "vendor": "智源研究院",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": "2026-12-31"
+            },
+            "verifiedAt": "2026-12-29T22:06:57.494Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+          "gradeReason": "可调用免费模型上下文 8K < 100K"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -29025,11 +30510,135 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "other",
+          "score": 66,
+          "scoreBreakdown": {
+            "quotaValue": 50,
+            "availability": 85,
+            "modelCapability": 70,
+            "entryBarrier": 45,
+            "stability": 85
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.siliconflow.cn/pricing"
+            ],
+            "facts": {
+              "name": "硅基流动",
+              "itemId": "ch:siliconflow-cn-product",
+              "homepage": "https://www.siliconflow.cn/pricing",
+              "baseUrl": "",
+              "registerUrl": "https://account.siliconflow.cn/zh/login",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": true,
+              "quota": "价格页标注「免费」的指定模型免费调用：对话类 GLM-Z1-9B-0414、Hunyuan-MT-7B，向量类 bge-m3/bge-reranker-v2-m3/bge-large-en-v1.5/bge-large-zh-v1.5，OCR 类 PaddleOCR-VL-1.5，生图类 Kolors，语音类 SenseVoiceSmall，按模型限速",
+              "howTo": "注册并实名认证后通过 API 调用免费模型",
+              "limits": [
+                "需注册并完成实名认证",
+                "按模型限速，免费额度上限未公示"
+              ],
+              "models": [
+                "GLM-Z1-9B-0414",
+                "Hunyuan-MT-7B",
+                "bge-m3",
+                "PaddleOCR-VL-1.5"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-Z1-9B-0414",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Hunyuan-MT-7B",
+                  "vendor": "腾讯",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "bge-m3",
+                  "vendor": "智源研究院",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "PaddleOCR-VL-1.5",
+                  "vendor": "百度",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T22:06:57.494Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+          "gradeReason": "部分模型上下文窗口未知，无法确认是否全部低于 100K"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "poor",
+      "score": 55,
+      "scoreBreakdown": {
+        "quotaValue": 45,
+        "availability": 80,
+        "modelCapability": 40,
+        "entryBarrier": 45,
+        "stability": 65
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp"
+        ],
+        "facts": {
+          "name": "硅基流动",
+          "itemId": "ch:siliconflow-cn-product",
+          "homepage": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
+          "baseUrl": "",
+          "registerUrl": "https://account.siliconflow.cn/zh/login",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": true,
+          "quota": "推荐官计划：完成实名认证后在活动中心「认证专享礼」页面领取 1 张 16 元通用代金券，全平台通用（含 Pro/高速模型），自获得之日起 180 天有效；邀请好友认证再各得 16 元/人",
+          "howTo": "注册并完成实名认证 → 活动中心 → 认证专享礼 → 手动领取代金券",
+          "limits": [
+            "需完成实名认证",
+            "代金券自获得之日起 180 天有效",
+            "活动持续至 2026 年 12 月 31 日",
+            "重复认证不发放奖励"
+          ],
+          "models": [
+            "bge-m3"
+          ],
+          "modelDetails": [
+            {
+              "id": "bge-m3",
+              "vendor": "智源研究院",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": "2026-12-31"
+        },
+        "verifiedAt": "2026-12-29T22:06:57.494Z"
+      },
+      "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+      "gradeReason": "可调用免费模型上下文 8K < 100K"
     },
     {
       "id": "ch:haimian-com",
@@ -33044,11 +34653,145 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "normal",
+          "score": 79,
+          "scoreBreakdown": {
+            "quotaValue": 80,
+            "availability": 85,
+            "modelCapability": 60,
+            "entryBarrier": 85,
+            "stability": 85
+          },
+          "periodTag": "monthly",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.rime.ai/pricing"
+            ],
+            "facts": {
+              "name": "Rime",
+              "itemId": "ch:rime-ai",
+              "homepage": "https://www.rime.ai/pricing",
+              "baseUrl": "",
+              "registerUrl": "https://app.rime.ai/signup/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "每月 $50 免费用量，每月自动续期，免绑卡，可用于全部模型",
+              "howTo": "注册账号后使用 Free 计划",
+              "limits": [
+                "免费额度每月刷新不结转",
+                "语音模型按分钟计量"
+              ],
+              "models": [
+                "Prism",
+                "Mist v3",
+                "Coda v2",
+                "Rime STT"
+              ],
+              "modelDetails": [
+                {
+                  "id": "Prism",
+                  "vendor": "Rime",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Mist v3",
+                  "vendor": "Rime",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Coda v2",
+                  "vendor": "Rime",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T21:41:08.061Z"
+          },
+          "lastCheckedAt": "2026-12-29T21:41:08.061Z",
+          "gradeReason": "可调用免费模型上下文 1M ≥ 100K"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "normal",
+      "score": 79,
+      "scoreBreakdown": {
+        "quotaValue": 80,
+        "availability": 85,
+        "modelCapability": 60,
+        "entryBarrier": 85,
+        "stability": 85
+      },
+      "periodTag": "monthly",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://www.rime.ai/pricing"
+        ],
+        "facts": {
+          "name": "Rime",
+          "itemId": "ch:rime-ai",
+          "homepage": "https://www.rime.ai/pricing",
+          "baseUrl": "",
+          "registerUrl": "https://app.rime.ai/signup/",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "每月 $50 免费用量，每月自动续期，免绑卡，可用于全部模型",
+          "howTo": "注册账号后使用 Free 计划",
+          "limits": [
+            "免费额度每月刷新不结转",
+            "语音模型按分钟计量"
+          ],
+          "models": [
+            "Prism",
+            "Mist v3",
+            "Coda v2",
+            "Rime STT"
+          ],
+          "modelDetails": [
+            {
+              "id": "Prism",
+              "vendor": "Rime",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Mist v3",
+              "vendor": "Rime",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Coda v2",
+              "vendor": "Rime",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T21:41:08.061Z"
+      },
+      "lastCheckedAt": "2026-12-29T21:41:08.061Z",
+      "gradeReason": "可调用免费模型上下文 1M ≥ 100K"
     },
     {
       "id": "ch:scaledown-ai",
@@ -33151,11 +34894,131 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "normal",
+          "score": 68,
+          "scoreBreakdown": {
+            "quotaValue": 60,
+            "availability": 80,
+            "modelCapability": 55,
+            "entryBarrier": 85,
+            "stability": 65
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://docs.scaledown.ai/introduction"
+            ],
+            "facts": {
+              "name": "ScaleDown",
+              "itemId": "ch:scaledown-ai",
+              "homepage": "https://docs.scaledown.ai/introduction",
+              "baseUrl": "https://api.scaledown.ai",
+              "registerUrl": "https://scaledown.ai/auth",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": true,
+              "callable": true,
+              "quota": "2026 年 12 月限免：五款专用小模型（Classify/Extract/Toolcall/Summarize/Compress）API 免费使用，自服务创建 API Key",
+              "howTo": "在 scaledown.ai 注册登录，dashboard 自助创建 API Key，API base URL 为 https://api.scaledown.ai",
+              "limits": [
+                "限时免费，官网表述为 free for December，12 月后是否继续免费未说明"
+              ],
+              "models": [
+                "classify",
+                "extract",
+                "toolcall",
+                "summarize",
+                "compress"
+              ],
+              "modelDetails": [
+                {
+                  "id": "compress",
+                  "vendor": "",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "summarize",
+                  "vendor": "",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": "2026-12-31"
+            },
+            "verifiedAt": "2026-12-29T22:06:57.494Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+          "gradeReason": "可调用免费模型上下文 1M ≥ 100K"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "normal",
+      "score": 68,
+      "scoreBreakdown": {
+        "quotaValue": 60,
+        "availability": 80,
+        "modelCapability": 55,
+        "entryBarrier": 85,
+        "stability": 65
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://docs.scaledown.ai/introduction"
+        ],
+        "facts": {
+          "name": "ScaleDown",
+          "itemId": "ch:scaledown-ai",
+          "homepage": "https://docs.scaledown.ai/introduction",
+          "baseUrl": "https://api.scaledown.ai",
+          "registerUrl": "https://scaledown.ai/auth",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": true,
+          "callable": true,
+          "quota": "2026 年 12 月限免：五款专用小模型（Classify/Extract/Toolcall/Summarize/Compress）API 免费使用，自服务创建 API Key",
+          "howTo": "在 scaledown.ai 注册登录，dashboard 自助创建 API Key，API base URL 为 https://api.scaledown.ai",
+          "limits": [
+            "限时免费，官网表述为 free for December，12 月后是否继续免费未说明"
+          ],
+          "models": [
+            "classify",
+            "extract",
+            "toolcall",
+            "summarize",
+            "compress"
+          ],
+          "modelDetails": [
+            {
+              "id": "compress",
+              "vendor": "",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "summarize",
+              "vendor": "",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": "2026-12-31"
+        },
+        "verifiedAt": "2026-12-29T22:06:57.494Z"
+      },
+      "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+      "gradeReason": "可调用免费模型上下文 1M ≥ 100K"
     },
     {
       "id": "ch:somark-cn",
@@ -33712,6 +35575,6 @@
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-29T21:12:24.864Z",
-  "syncedAt": "2026-12-29T21:12:36.367Z"
+  "verdictsUpdatedAt": "2026-12-29T22:21:19.174Z",
+  "syncedAt": "2026-12-29T22:33:40.707Z"
 }
