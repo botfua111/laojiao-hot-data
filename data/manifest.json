@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "34411aef",
-  "updatedAt": "2026-12-29T13:23:49.077Z",
+  "version": "25704e73",
+  "updatedAt": "2026-12-29T13:30:14.080Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T13:15:38.618Z",
-      "hash": "a7a41192",
-      "file": "data/v/a7a41192/hot.json",
+      "syncedAt": "2026-12-29T13:30:14.080Z",
+      "hash": "3d9421fc",
+      "file": "data/v/3d9421fc/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -168,9 +168,31 @@
           },
           {
             "rank": 7,
+            "id": "mgvf4pxnxi27jddw8v5f058hj",
+            "storyPublicId": "f32e9ac3-4739-4333-a6bb-bbc850c0b8c7",
+            "title": "智元机器人发布 NORA 首发预告",
+            "source": {
+              "name": "APPSO"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/mgvf4pxnxi27jddw8v5f058hj",
+              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124090&idx=1&sn=40cf7f11718f5676bcae21c90661d615&chksm=bcf28b4bcb91bb4728106aced5d456ced39684c6f46a3b0c079207b82ec7333662fbe1c107e6&xtrack=1",
+              "story": "http://localhost:3000/story/f32e9ac3-4739-4333-a6bb-bbc850c0b8c7"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "APPSO",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-29T12:12:02.000Z"
+          },
+          {
+            "rank": 8,
             "id": "tn6us848nju1mz8972grpe26k",
             "storyPublicId": "e6b53d9d-e07d-428b-8cf3-612ffab86acd",
-            "title": "Anthropic关闭Claude Desktop反欺诈检测测试并删除数据",
+            "title": "Anthropic关闭Claude反欺诈检测测试并删除数据",
             "source": {
               "name": "APPSO"
             },
@@ -189,7 +211,7 @@
             "latestAt": "2026-12-29T09:45:00.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "whdy1ncesvoywn1uvpr59r1tt",
             "storyPublicId": "b26e2a64-3f00-4966-8e2d-f491add36fe7",
             "title": "蚂蚁灵波完成60亿元A轮融资",
@@ -211,7 +233,7 @@
             "latestAt": "2026-12-29T08:30:33.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "csl2cm1pk19z0lgaaahm9xl5q",
             "storyPublicId": "3139581e-b85d-41a0-8319-30c43460d53b",
             "title": "Anthropic 承认 Claude 多端曾超范围收集用户数据",
@@ -231,31 +253,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-29T05:30:00.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "m7liukkfyy1dwz4ztkf56nbyn",
-            "storyPublicId": "7150aa67-658f-4e51-a1b4-60153aef1124",
-            "title": "Amazon AI 医疗助手被诱导泄露潜在漏洞",
-            "source": {
-              "name": "The Decoder"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/m7liukkfyy1dwz4ztkf56nbyn",
-              "original": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
-              "story": "http://localhost:3000/story/7150aa67-658f-4e51-a1b4-60153aef1124"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "The Decoder",
-              "Hacker News AI"
-            ],
-            "latestAt": "2026-12-29T10:01:39.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T13:15:38.618Z"
+        "syncedAt": "2026-12-29T13:30:14.080Z"
       }
     },
     "selected": {
@@ -325,15 +325,15 @@
     }
   },
   "retained": [
-    "data/v/a7a41192/hot.json",
+    "data/v/3d9421fc/hot.json",
     "data/v/a7c2cfff/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/0a307386/freeModels.json",
+    "data/v/a7a41192/hot.json",
     "data/v/61a84abf/freeModels.json",
     "data/v/2b4be560/selected.json",
     "data/v/7d844caa/hot.json",
     "data/v/2348294c/freeModels.json",
-    "data/v/4cf49637/hot.json",
     "data/v/295fb63a/selected.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/a3b07aad/catalog.json"
