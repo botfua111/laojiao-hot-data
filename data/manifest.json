@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "3952af1e",
-  "updatedAt": "2026-12-29T15:41:02.990Z",
+  "version": "5d56478e",
+  "updatedAt": "2026-12-29T15:45:15.382Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T15:00:15.096Z",
-      "hash": "eeaa31db",
-      "file": "data/v/eeaa31db/hot.json",
+      "syncedAt": "2026-12-29T15:45:15.382Z",
+      "hash": "4fc48024",
+      "file": "data/v/4fc48024/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -190,6 +190,28 @@
           },
           {
             "rank": 8,
+            "id": "mpovpibgm5e2h8v6hqsnmorw6",
+            "storyPublicId": "c8e8a83c-72fb-4e89-b587-0243db8c7b21",
+            "title": "索尼更新PlayStation隐私政策：玩家数据可用于AI训练",
+            "source": {
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/mpovpibgm5e2h8v6hqsnmorw6",
+              "original": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+              "story": "http://localhost:3000/story/c8e8a83c-72fb-4e89-b587-0243db8c7b21"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "The Verge · AI",
+              "Hacker News AI"
+            ],
+            "latestAt": "2026-12-29T13:57:14.000Z"
+          },
+          {
+            "rank": 9,
             "id": "mgvf4pxnxi27jddw8v5f058hj",
             "storyPublicId": "f32e9ac3-4739-4333-a6bb-bbc850c0b8c7",
             "title": "智元机器人发布 NORA 首发预告",
@@ -211,7 +233,7 @@
             "latestAt": "2026-12-29T12:12:02.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "tn6us848nju1mz8972grpe26k",
             "storyPublicId": "e6b53d9d-e07d-428b-8cf3-612ffab86acd",
             "title": "Anthropic关闭Claude反欺诈检测测试并删除数据",
@@ -231,31 +253,9 @@
               "APPSO"
             ],
             "latestAt": "2026-12-29T09:45:00.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "whdy1ncesvoywn1uvpr59r1tt",
-            "storyPublicId": "b26e2a64-3f00-4966-8e2d-f491add36fe7",
-            "title": "蚂蚁灵波完成60亿元A轮融资",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/whdy1ncesvoywn1uvpr59r1tt",
-              "original": "https://www.ithome.com/1/048/937.htm",
-              "story": "http://localhost:3000/story/b26e2a64-3f00-4966-8e2d-f491add36fe7"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "Hacker News AI",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-29T08:30:33.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T15:00:15.096Z"
+        "syncedAt": "2026-12-29T15:45:15.382Z"
       }
     },
     "selected": {
@@ -328,15 +328,15 @@
     }
   },
   "retained": [
-    "data/v/eeaa31db/hot.json",
+    "data/v/4fc48024/hot.json",
     "data/v/4d58b748/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/865c3560/freeModels.json",
+    "data/v/eeaa31db/hot.json",
     "data/v/c85329e1/freeModels.json",
     "data/v/39bc54fc/freeModels.json",
     "data/v/2b06ba67/selected.json",
     "data/v/9f9ae5bb/hot.json",
-    "data/v/3d9421fc/hot.json",
     "data/v/a9626adc/selected.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/a3b07aad/catalog.json"
