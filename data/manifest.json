@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "a003e0c3",
-  "updatedAt": "2026-12-29T20:36:52.032Z",
+  "version": "2f885b8c",
+  "updatedAt": "2026-12-29T20:45:28.185Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T19:15:22.646Z",
-      "hash": "ac9abbe7",
-      "file": "data/v/ac9abbe7/hot.json",
+      "syncedAt": "2026-12-29T20:45:28.185Z",
+      "hash": "cf2e2a6c",
+      "file": "data/v/cf2e2a6c/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -254,10 +254,10 @@
               "Hacker News AI",
               "CNBC Technology"
             ],
-            "latestAt": "2026-12-29T18:29:56.000Z"
+            "latestAt": "2026-12-29T19:56:54.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T19:15:22.646Z"
+        "syncedAt": "2026-12-29T20:45:28.185Z"
       }
     },
     "selected": {
@@ -330,16 +330,16 @@
     }
   },
   "retained": [
-    "data/v/ac9abbe7/hot.json",
+    "data/v/cf2e2a6c/hot.json",
     "data/v/7f5e20a8/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/959e4446/freeModels.json",
+    "data/v/ac9abbe7/hot.json",
     "data/v/9224bdd0/freeModels.json",
     "data/v/4c8411de/freeModels.json",
     "data/v/9ea3e18e/selected.json",
     "data/v/03d778ca/selected.json",
     "data/v/00622970/hot.json",
-    "data/v/cbc780df/hot.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/a3b07aad/catalog.json"
   ]
