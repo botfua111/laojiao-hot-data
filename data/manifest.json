@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "cec9d3d7",
-  "updatedAt": "2026-12-29T07:30:17.941Z",
+  "version": "6d2098c3",
+  "updatedAt": "2026-12-29T07:45:17.059Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T07:30:17.941Z",
-      "hash": "52e26819",
-      "file": "data/v/52e26819/hot.json",
+      "syncedAt": "2026-12-29T07:45:17.059Z",
+      "hash": "a994da12",
+      "file": "data/v/a994da12/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -114,6 +114,28 @@
           },
           {
             "rank": 5,
+            "id": "gssurktl0ddbsojvzwwcmsw01",
+            "storyPublicId": "25ba5d4c-ede6-42b9-8171-37bd6298e7bc",
+            "title": "月之暗面发布首款Flash模型Kimi K3.2 Flash并上线API",
+            "source": {
+              "name": "月之暗面 Kimi"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/gssurktl0ddbsojvzwwcmsw01",
+              "original": "https://mp.weixin.qq.com/s/y3ARlOFyQjcdhjWur7eg4g",
+              "story": "http://localhost:3000/story/25ba5d4c-ede6-42b9-8171-37bd6298e7bc"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "蓝点网",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-29T07:30:00.000Z"
+          },
+          {
+            "rank": 6,
             "id": "kf3ubwlmn3crr79is2yqlmebv",
             "storyPublicId": "b92c5a89-02c5-4ba0-bfe2-037f2b494b74",
             "title": "特朗普不签署AI芯片出口管制法案，将自动生效",
@@ -136,7 +158,7 @@
             "latestAt": "2026-12-28T15:13:10.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "h1rqtyhjfplro6xnndoz0mabk",
             "storyPublicId": "e25677f2-1687-476f-b450-7c1bbfb9076a",
             "title": "蚂蚁百灵开源 Ling-3.3-flash 多模态模型",
@@ -159,10 +181,10 @@
             "latestAt": "2026-12-28T07:36:00.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "n9f0qwd6uy6ivp5pu3b8cnyt6",
             "storyPublicId": "6bbd358e-fd8d-4ab8-84a3-b1f03fb411bf",
-            "title": "GPT-6.2 Astra 纽约客标题比赛 74% 败给人类",
+            "title": "GPT-6.2 Astra 纽约客漫画配文盲测 74% 败给人类",
             "source": {
               "name": "The Decoder"
             },
@@ -181,7 +203,7 @@
             "latestAt": "2026-12-29T06:40:25.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "oy6zkjgtax8776wj97achfhpx",
             "storyPublicId": "4c249c90-67c5-47a2-9e4b-8f2d370e3912",
             "title": "筷子科技发布 ViCoBench 商业视频模型评测基准",
@@ -204,7 +226,7 @@
             "latestAt": "2026-12-28T02:32:19.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "wnrcytghsp2uagpjq01ye5wik",
             "storyPublicId": "bb5d6efc-7d9f-4dd8-9ce9-28a85ed1abdd",
             "title": "OpenAI 两次发布 BSD 猜想预印本，仍待验证",
@@ -225,31 +247,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-28T09:00:00.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "gfg67md4hrvfm1thkw2cn3yr0",
-            "storyPublicId": "92435b29-9765-44d7-a156-1009afaf61db",
-            "title": "腾讯混元发布 Hypa 物理世界智能体及 Hy4-Hypa 模型",
-            "source": {
-              "name": "腾讯混元"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/gfg67md4hrvfm1thkw2cn3yr0",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499502&idx=1&sn=5dfa8307511b786ef8de93a3451bacbe&chksm=c18de0a394d7b87ad9a9ac43981035b1f30d84cc866936bc5ada376ffe6991774a18bc6702a7&xtrack=1",
-              "story": "http://localhost:3000/story/92435b29-9765-44d7-a156-1009afaf61db"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "腾讯混元"
-            ],
-            "latestAt": "2026-12-28T14:47:01.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T07:30:17.941Z"
+        "syncedAt": "2026-12-29T07:45:17.059Z"
       }
     },
     "selected": {
@@ -307,14 +307,14 @@
     }
   },
   "retained": [
-    "data/v/52e26819/hot.json",
+    "data/v/a994da12/hot.json",
     "data/v/6757c1ea/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/d3b164b9/freeModels.json",
+    "data/v/52e26819/hot.json",
     "data/v/26810b63/hot.json",
     "data/v/e671f898/selected.json",
     "data/v/fe12e9d3/freeModels.json",
-    "data/v/2c09a2a5/hot.json",
     "data/v/7de8e43a/selected.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/d6b0e29e/freeModels.json",
