@@ -13,14 +13,14 @@
     },
     "merged": 20,
     "integrated": 3,
-    "offline": 13,
-    "featured": 2,
+    "offline": 14,
+    "featured": 4,
     "excellent": 0,
     "good": 1,
-    "normal": 0,
+    "normal": 1,
     "poor": 0,
-    "other": 74,
-    "none": 82
+    "other": 78,
+    "none": 75
   },
   "groups": [
     {
@@ -3751,11 +3751,117 @@
           "createdAt": "2026-12-01T03:13:29.006Z",
           "updatedAt": "2026-12-01T03:13:29.006Z",
           "modelsCount": 9,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "featured",
+          "score": 79,
+          "scoreBreakdown": {
+            "quotaValue": 75,
+            "availability": 85,
+            "modelCapability": 80,
+            "entryBarrier": 85,
+            "stability": 60
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://inferway.ai/",
+              "https://api.inferway.ai/v1/models"
+            ],
+            "facts": {
+              "name": "Inferway",
+              "itemId": "ch:inferway-ai",
+              "homepage": "https://inferway.ai/",
+              "baseUrl": "https://api.inferway.ai/v1",
+              "registerUrl": "https://inferway.ai/sign-up",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": true,
+              "quota": "Uncensored 系列模型每天免费 150 万 tokens，每天刷新",
+              "register": "邮箱注册，免绑卡；匿名请求实测可通",
+              "models": [
+                "Qwen3.8 27B Uncensored",
+                "Qwen4 35B-A3B Uncensored"
+              ],
+              "modelDetails": [
+                {
+                  "id": "Qwen3.8 27B Uncensored",
+                  "vendor": "阿里 Qwen",
+                  "mainstream": true,
+                  "contextWindow": 262144,
+                  "callable": true
+                },
+                {
+                  "id": "Qwen4 35B-A3B Uncensored",
+                  "vendor": "阿里 Qwen",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T18:19:02.891Z"
+          },
+          "lastCheckedAt": "2026-12-29T18:19:02.891Z",
+          "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "featured",
+      "score": 79,
+      "scoreBreakdown": {
+        "quotaValue": 75,
+        "availability": 85,
+        "modelCapability": 80,
+        "entryBarrier": 85,
+        "stability": 60
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://inferway.ai/",
+          "https://api.inferway.ai/v1/models"
+        ],
+        "facts": {
+          "name": "Inferway",
+          "itemId": "ch:inferway-ai",
+          "homepage": "https://inferway.ai/",
+          "baseUrl": "https://api.inferway.ai/v1",
+          "registerUrl": "https://inferway.ai/sign-up",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": true,
+          "quota": "Uncensored 系列模型每天免费 150 万 tokens，每天刷新",
+          "register": "邮箱注册，免绑卡；匿名请求实测可通",
+          "models": [
+            "Qwen3.8 27B Uncensored",
+            "Qwen4 35B-A3B Uncensored"
+          ],
+          "modelDetails": [
+            {
+              "id": "Qwen3.8 27B Uncensored",
+              "vendor": "阿里 Qwen",
+              "mainstream": true,
+              "contextWindow": 262144,
+              "callable": true
+            },
+            {
+              "id": "Qwen4 35B-A3B Uncensored",
+              "vendor": "阿里 Qwen",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T18:19:02.891Z"
+      },
+      "lastCheckedAt": "2026-12-29T18:19:02.891Z",
+      "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用"
     },
     {
       "id": "ch:teleai-com-cn",
@@ -5501,11 +5607,84 @@
           "createdAt": "2026-11-23T04:55:48.468Z",
           "updatedAt": "2026-11-23T05:03:46.217Z",
           "modelsCount": 13,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://api.alifenqi.com:8188/v1/models",
+              "https://api.alifenqi.com:8188/app/"
+            ],
+            "facts": {
+              "name": "海狸云筑",
+              "itemId": "ch:alifenqi-com",
+              "homepage": "https://api.alifenqi.com:8188/app/",
+              "baseUrl": "https://api.alifenqi.com:8188",
+              "registerUrl": "",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "注册送 100 积分（邀请码另送 100）",
+              "register": "邮箱注册",
+              "models": [
+                "MiniMax-H3 -免费",
+                "DeepSeek-V4-flash",
+                "DeepSeek-V4-pro"
+              ],
+              "modelDetails": [
+                {
+                  "id": "MiniMax-H3 -免费",
+                  "vendor": "MiniMax",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "DeepSeek-V4-flash",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T18:19:02.891Z"
+          },
+          "lastCheckedAt": "2026-12-29T18:19:02.891Z",
+          "reason": "baseUrl https://api.alifenqi.com:8188 端口拒绝连接（fetch/curl/网页抓取三个出口均连不上），服务当前不可用"
         }
       ],
-      "display": "active",
-      "routerStatus": "none"
+      "display": "offline",
+      "grade": "other",
+      "score": 74,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 80,
+        "modelCapability": 55,
+        "entryBarrier": 75,
+        "stability": 60
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://100milionseek.top/",
+          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+        ],
+        "facts": {
+          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
+          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "models": [
+            "deepseek-v4.1-flash-free"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:25.977Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "scoreCapped": false
     },
     {
       "id": "ch:packet-ai",
@@ -7659,11 +7838,119 @@
           "createdAt": "2026-11-13T03:06:58.135Z",
           "updatedAt": "2026-11-13T03:06:58.135Z",
           "modelsCount": 2,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 82,
+          "scoreBreakdown": {
+            "quotaValue": 85,
+            "availability": 80,
+            "modelCapability": 75,
+            "entryBarrier": 85,
+            "stability": 85
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://api.ifm.ai/v1/models",
+              "https://docs.ifm.ai/docs/limits.md",
+              "https://ifm.ai/k2/"
+            ],
+            "facts": {
+              "name": "IFM K2 Horizon",
+              "itemId": "ch:ifm-ai",
+              "homepage": "https://platform.ifm.ai/",
+              "baseUrl": "https://api.ifm.ai/v1",
+              "registerUrl": "https://platform.ifm.ai/api-keys",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "每个 API Key 每天 10,000,000 tokens（输入+输出合计），UTC 00:00 重置，超限 429",
+              "register": "邮箱注册账号后创建 API Key，无需绑卡",
+              "models": [
+                "IFM/K2-Horizon-375B-A23B",
+                "IFM/Jais-3-32B"
+              ],
+              "modelDetails": [
+                {
+                  "id": "IFM/K2-Horizon-375B-A23B",
+                  "vendor": "IFM",
+                  "mainstream": false,
+                  "contextWindow": 524288,
+                  "callable": false
+                },
+                {
+                  "id": "IFM/Jais-3-32B",
+                  "vendor": "IFM",
+                  "mainstream": false,
+                  "contextWindow": 131072,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T18:19:02.891Z"
+          },
+          "lastCheckedAt": "2026-12-29T18:19:02.891Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 82,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 80,
+        "modelCapability": 75,
+        "entryBarrier": 85,
+        "stability": 85
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://api.ifm.ai/v1/models",
+          "https://docs.ifm.ai/docs/limits.md",
+          "https://ifm.ai/k2/"
+        ],
+        "facts": {
+          "name": "IFM K2 Horizon",
+          "itemId": "ch:ifm-ai",
+          "homepage": "https://platform.ifm.ai/",
+          "baseUrl": "https://api.ifm.ai/v1",
+          "registerUrl": "https://platform.ifm.ai/api-keys",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "每个 API Key 每天 10,000,000 tokens（输入+输出合计），UTC 00:00 重置，超限 429",
+          "register": "邮箱注册账号后创建 API Key，无需绑卡",
+          "models": [
+            "IFM/K2-Horizon-375B-A23B",
+            "IFM/Jais-3-32B"
+          ],
+          "modelDetails": [
+            {
+              "id": "IFM/K2-Horizon-375B-A23B",
+              "vendor": "IFM",
+              "mainstream": false,
+              "contextWindow": 524288,
+              "callable": false
+            },
+            {
+              "id": "IFM/Jais-3-32B",
+              "vendor": "IFM",
+              "mainstream": false,
+              "contextWindow": 131072,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T18:19:02.891Z"
+      },
+      "lastCheckedAt": "2026-12-29T18:19:02.891Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:llmtr-com",
@@ -14837,11 +15124,117 @@
           "createdAt": "2026-09-15T05:21:13.828Z",
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 21,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 67,
+          "scoreBreakdown": {
+            "quotaValue": 60,
+            "availability": 70,
+            "modelCapability": 50,
+            "entryBarrier": 85,
+            "stability": 85
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://kilocode.ai",
+              "https://api.kilo.ai/api/gateway/models"
+            ],
+            "facts": {
+              "name": "Kilo Code",
+              "itemId": "ch:kilo-ai",
+              "homepage": "https://kilocode.ai",
+              "baseUrl": "https://api.kilo.ai/api/gateway",
+              "registerUrl": "https://app.kilo.ai",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "Auto Free 免费档：免费模型轮换调用，免费档限速 200 次/小时，无需信用卡",
+              "register": "注册登录后在 VS Code/JetBrains/CLI 客户端或 Cloud 使用",
+              "models": [
+                "kilo-auto/free",
+                "upstage/solar-mini-4-5-free"
+              ],
+              "modelDetails": [
+                {
+                  "id": "kilo-auto/free",
+                  "vendor": "Kilo",
+                  "mainstream": false,
+                  "contextWindow": 256000,
+                  "callable": false
+                },
+                {
+                  "id": "upstage/solar-mini-4-5-free",
+                  "vendor": "Upstage",
+                  "mainstream": false,
+                  "contextWindow": 524288,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T18:19:02.891Z"
+          },
+          "lastCheckedAt": "2026-12-29T18:19:02.891Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 67,
+      "scoreBreakdown": {
+        "quotaValue": 60,
+        "availability": 70,
+        "modelCapability": 50,
+        "entryBarrier": 85,
+        "stability": 85
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://kilocode.ai",
+          "https://api.kilo.ai/api/gateway/models"
+        ],
+        "facts": {
+          "name": "Kilo Code",
+          "itemId": "ch:kilo-ai",
+          "homepage": "https://kilocode.ai",
+          "baseUrl": "https://api.kilo.ai/api/gateway",
+          "registerUrl": "https://app.kilo.ai",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "Auto Free 免费档：免费模型轮换调用，免费档限速 200 次/小时，无需信用卡",
+          "register": "注册登录后在 VS Code/JetBrains/CLI 客户端或 Cloud 使用",
+          "models": [
+            "kilo-auto/free",
+            "upstage/solar-mini-4-5-free"
+          ],
+          "modelDetails": [
+            {
+              "id": "kilo-auto/free",
+              "vendor": "Kilo",
+              "mainstream": false,
+              "contextWindow": 256000,
+              "callable": false
+            },
+            {
+              "id": "upstage/solar-mini-4-5-free",
+              "vendor": "Upstage",
+              "mainstream": false,
+              "contextWindow": 524288,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T18:19:02.891Z"
+      },
+      "lastCheckedAt": "2026-12-29T18:19:02.891Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:llm7-io",
@@ -14982,11 +15375,117 @@
           "createdAt": "2026-09-15T05:21:13.828Z",
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 5,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "normal",
+          "score": 69,
+          "scoreBreakdown": {
+            "quotaValue": 45,
+            "availability": 85,
+            "modelCapability": 70,
+            "entryBarrier": 100,
+            "stability": 50
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://llm7.io",
+              "https://api.llm7.io/v1/models"
+            ],
+            "facts": {
+              "name": "LLM7",
+              "itemId": "ch:llm7-io",
+              "homepage": "https://llm7.io",
+              "baseUrl": "https://api.llm7.io/v1",
+              "registerUrl": "",
+              "needsAccount": false,
+              "anonymous": true,
+              "callable": true,
+              "quota": "免注册直接调用，免费档限速 10 次/分钟（带 tokens 40 次/分钟）",
+              "register": "免注册，匿名即可调用",
+              "models": [
+                "gpt-oss:20b",
+                "gpt-oss:120b"
+              ],
+              "modelDetails": [
+                {
+                  "id": "gpt-oss:20b",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": 128000,
+                  "callable": true
+                },
+                {
+                  "id": "gpt-oss:120b",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": 131000,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T18:19:02.891Z"
+          },
+          "lastCheckedAt": "2026-12-29T18:19:02.891Z",
+          "gradeReason": "可调用免费模型上下文 128K ≥ 100K"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "normal",
+      "score": 69,
+      "scoreBreakdown": {
+        "quotaValue": 45,
+        "availability": 85,
+        "modelCapability": 70,
+        "entryBarrier": 100,
+        "stability": 50
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://llm7.io",
+          "https://api.llm7.io/v1/models"
+        ],
+        "facts": {
+          "name": "LLM7",
+          "itemId": "ch:llm7-io",
+          "homepage": "https://llm7.io",
+          "baseUrl": "https://api.llm7.io/v1",
+          "registerUrl": "",
+          "needsAccount": false,
+          "anonymous": true,
+          "callable": true,
+          "quota": "免注册直接调用，免费档限速 10 次/分钟（带 tokens 40 次/分钟）",
+          "register": "免注册，匿名即可调用",
+          "models": [
+            "gpt-oss:20b",
+            "gpt-oss:120b"
+          ],
+          "modelDetails": [
+            {
+              "id": "gpt-oss:20b",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": 128000,
+              "callable": true
+            },
+            {
+              "id": "gpt-oss:120b",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": 131000,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T18:19:02.891Z"
+      },
+      "lastCheckedAt": "2026-12-29T18:19:02.891Z",
+      "gradeReason": "可调用免费模型上下文 128K ≥ 100K"
     },
     {
       "id": "ch:mistral-ai",
@@ -27896,11 +28395,127 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "other",
+          "score": 65,
+          "scoreBreakdown": {
+            "quotaValue": 50,
+            "availability": 80,
+            "modelCapability": 45,
+            "entryBarrier": 85,
+            "stability": 85
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://landing.ai/pricing-agentic-apis"
+            ],
+            "facts": {
+              "name": "LandingAI",
+              "itemId": "ch:landing-ai",
+              "homepage": "https://landing.ai/pricing-agentic-apis",
+              "baseUrl": "",
+              "registerUrl": "https://ade.landing.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "新用户注册送 1000 积分（$1=100 积分，约 ¥67），一次性",
+              "howTo": "注册账号后在 Explore 档使用，无需信用卡",
+              "limits": [
+                "需注册账号",
+                "免信用卡"
+              ],
+              "models": [
+                "DPT-3 Pro",
+                "DPT-3 Verity"
+              ],
+              "modelDetails": [
+                {
+                  "id": "DPT-3 Pro",
+                  "vendor": "LandingAI",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "DPT-3 Verity",
+                  "vendor": "LandingAI",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T18:19:03.164Z"
+          },
+          "lastCheckedAt": "2026-12-29T18:19:03.164Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 65,
+      "scoreBreakdown": {
+        "quotaValue": 50,
+        "availability": 80,
+        "modelCapability": 45,
+        "entryBarrier": 85,
+        "stability": 85
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://landing.ai/pricing-agentic-apis"
+        ],
+        "facts": {
+          "name": "LandingAI",
+          "itemId": "ch:landing-ai",
+          "homepage": "https://landing.ai/pricing-agentic-apis",
+          "baseUrl": "",
+          "registerUrl": "https://ade.landing.ai/",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "新用户注册送 1000 积分（$1=100 积分，约 ¥67），一次性",
+          "howTo": "注册账号后在 Explore 档使用，无需信用卡",
+          "limits": [
+            "需注册账号",
+            "免信用卡"
+          ],
+          "models": [
+            "DPT-3 Pro",
+            "DPT-3 Verity"
+          ],
+          "modelDetails": [
+            {
+              "id": "DPT-3 Pro",
+              "vendor": "LandingAI",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "DPT-3 Verity",
+              "vendor": "LandingAI",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T18:19:03.164Z"
+      },
+      "lastCheckedAt": "2026-12-29T18:19:03.164Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
     },
     {
       "id": "ch:livekit-com",
@@ -28003,11 +28618,129 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "featured",
+          "score": 77,
+          "scoreBreakdown": {
+            "quotaValue": 60,
+            "availability": 85,
+            "modelCapability": 80,
+            "entryBarrier": 85,
+            "stability": 85
+          },
+          "periodTag": "monthly",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://livekit.com/pricing",
+              "https://livekit.com/pricing/inference"
+            ],
+            "facts": {
+              "name": "LiveKit",
+              "itemId": "ch:livekit-com",
+              "homepage": "https://livekit.com/pricing",
+              "baseUrl": "",
+              "registerUrl": "https://cloud.livekit.io",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "Build 档每月 $2.50 推理额度（约 50 分钟智能体通话），每月自动发放",
+              "howTo": "注册 cloud.livekit.io 账号，Build 档免费，无需信用卡",
+              "limits": [
+                "需注册账号",
+                "免信用卡"
+              ],
+              "models": [
+                "DeepSeek-V4.1 Flash 1017",
+                "Google Gemini 3 Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "DeepSeek-V4.1 Flash 1017",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": 1048576,
+                  "callable": true
+                },
+                {
+                  "id": "Google Gemini 3 Flash",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T18:19:03.164Z"
+          },
+          "lastCheckedAt": "2026-12-29T18:19:03.164Z",
+          "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "featured",
+      "score": 77,
+      "scoreBreakdown": {
+        "quotaValue": 60,
+        "availability": 85,
+        "modelCapability": 80,
+        "entryBarrier": 85,
+        "stability": 85
+      },
+      "periodTag": "monthly",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://livekit.com/pricing",
+          "https://livekit.com/pricing/inference"
+        ],
+        "facts": {
+          "name": "LiveKit",
+          "itemId": "ch:livekit-com",
+          "homepage": "https://livekit.com/pricing",
+          "baseUrl": "",
+          "registerUrl": "https://cloud.livekit.io",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "Build 档每月 $2.50 推理额度（约 50 分钟智能体通话），每月自动发放",
+          "howTo": "注册 cloud.livekit.io 账号，Build 档免费，无需信用卡",
+          "limits": [
+            "需注册账号",
+            "免信用卡"
+          ],
+          "models": [
+            "DeepSeek-V4.1 Flash 1017",
+            "Google Gemini 3 Flash"
+          ],
+          "modelDetails": [
+            {
+              "id": "DeepSeek-V4.1 Flash 1017",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 1048576,
+              "callable": true
+            },
+            {
+              "id": "Google Gemini 3 Flash",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T18:19:03.164Z"
+      },
+      "lastCheckedAt": "2026-12-29T18:19:03.164Z",
+      "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用"
     },
     {
       "id": "ch:nace-ai",
@@ -28952,6 +29685,6 @@
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-29T17:39:20.486Z",
-  "syncedAt": "2026-12-29T17:39:40.502Z"
+  "verdictsUpdatedAt": "2026-12-29T18:31:31.539Z",
+  "syncedAt": "2026-12-29T18:40:42.581Z"
 }
