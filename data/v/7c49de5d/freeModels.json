@@ -13,14 +13,14 @@
     },
     "merged": 20,
     "integrated": 3,
-    "offline": 23,
+    "offline": 24,
     "featured": 8,
     "excellent": 0,
     "good": 2,
     "normal": 4,
     "poor": 1,
-    "other": 121,
-    "none": 23
+    "other": 126,
+    "none": 18
   },
   "groups": [
     {
@@ -1629,11 +1629,151 @@
           "createdAt": "2026-12-19T08:13:37.516Z",
           "updatedAt": "2026-12-19T08:13:37.516Z",
           "modelsCount": 4,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 84,
+          "scoreBreakdown": {
+            "quotaValue": 85,
+            "availability": 85,
+            "modelCapability": 85,
+            "entryBarrier": 85,
+            "stability": 70
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://silvrai.net/",
+              "https://silvrai.net/free",
+              "https://api.silvrai.net/v1/models"
+            ],
+            "facts": {
+              "name": "SilvR AI",
+              "itemId": "ch:silvrai-net",
+              "homepage": "https://silvrai.net/",
+              "baseUrl": "https://api.silvrai.net/v1",
+              "registerUrl": "https://dashboard.silvrai.net",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "免费档每天 $3.5 额度，每日重置，可用于全部模型，免绑卡，无期限",
+              "register": "注册账号后在 dashboard 获取 API key，免绑卡",
+              "models": [
+                "claude-opus-5-5",
+                "claude-sonnet-5-5",
+                "claude-fable-5-2",
+                "deepseek-v4-pro"
+              ],
+              "modelDetails": [
+                {
+                  "id": "claude-opus-5-5",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                },
+                {
+                  "id": "claude-sonnet-5-5",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                },
+                {
+                  "id": "claude-fable-5-2",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                },
+                {
+                  "id": "deepseek-v4-pro",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": 1048576,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T23:06:16.548Z"
+          },
+          "lastCheckedAt": "2026-12-29T23:06:16.548Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 84,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 85,
+        "modelCapability": 85,
+        "entryBarrier": 85,
+        "stability": 70
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://silvrai.net/",
+          "https://silvrai.net/free",
+          "https://api.silvrai.net/v1/models"
+        ],
+        "facts": {
+          "name": "SilvR AI",
+          "itemId": "ch:silvrai-net",
+          "homepage": "https://silvrai.net/",
+          "baseUrl": "https://api.silvrai.net/v1",
+          "registerUrl": "https://dashboard.silvrai.net",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "免费档每天 $3.5 额度，每日重置，可用于全部模型，免绑卡，无期限",
+          "register": "注册账号后在 dashboard 获取 API key，免绑卡",
+          "models": [
+            "claude-opus-5-5",
+            "claude-sonnet-5-5",
+            "claude-fable-5-2",
+            "deepseek-v4-pro"
+          ],
+          "modelDetails": [
+            {
+              "id": "claude-opus-5-5",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            },
+            {
+              "id": "claude-sonnet-5-5",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            },
+            {
+              "id": "claude-fable-5-2",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            },
+            {
+              "id": "deepseek-v4-pro",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 1048576,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T23:06:16.548Z"
+      },
+      "lastCheckedAt": "2026-12-29T23:06:16.548Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:munito-ai",
@@ -4523,11 +4663,103 @@
           "createdAt": "2026-12-03T14:45:06.864Z",
           "updatedAt": "2026-12-03T14:45:06.864Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 69,
+          "scoreBreakdown": {
+            "quotaValue": 50,
+            "availability": 85,
+            "modelCapability": 65,
+            "entryBarrier": 85,
+            "stability": 65
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://subq.ai/",
+              "https://subq.ai/pricing",
+              "https://api.subq.ai/v1/models"
+            ],
+            "facts": {
+              "name": "SubQ Savant",
+              "itemId": "ch:subq-ai",
+              "homepage": "https://subq.ai/",
+              "baseUrl": "https://api.subq.ai/v1",
+              "registerUrl": "https://console.subq.ai",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "新注册领 $15 免费额度，前 1 万名先到先得，推广额度可能过期",
+              "register": "邮箱注册，在 console.subq.ai 创建 API Key",
+              "models": [
+                "subq-savant-1.4"
+              ],
+              "modelDetails": [
+                {
+                  "id": "subq-savant-1.4",
+                  "vendor": "Subquadratic",
+                  "mainstream": false,
+                  "contextWindow": 4000000,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T23:06:16.548Z"
+          },
+          "lastCheckedAt": "2026-12-29T23:06:16.548Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 69,
+      "scoreBreakdown": {
+        "quotaValue": 50,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 85,
+        "stability": 65
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://subq.ai/",
+          "https://subq.ai/pricing",
+          "https://api.subq.ai/v1/models"
+        ],
+        "facts": {
+          "name": "SubQ Savant",
+          "itemId": "ch:subq-ai",
+          "homepage": "https://subq.ai/",
+          "baseUrl": "https://api.subq.ai/v1",
+          "registerUrl": "https://console.subq.ai",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "新注册领 $15 免费额度，前 1 万名先到先得，推广额度可能过期",
+          "register": "邮箱注册，在 console.subq.ai 创建 API Key",
+          "models": [
+            "subq-savant-1.4"
+          ],
+          "modelDetails": [
+            {
+              "id": "subq-savant-1.4",
+              "vendor": "Subquadratic",
+              "mainstream": false,
+              "contextWindow": 4000000,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T23:06:16.548Z"
+      },
+      "lastCheckedAt": "2026-12-29T23:06:16.548Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:inferway-ai",
@@ -4886,7 +5118,33 @@
           "createdAt": "2026-11-29T08:38:56.098Z",
           "updatedAt": "2026-11-29T08:38:56.098Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.teleai.com.cn/"
+            ],
+            "facts": {
+              "name": "中国电信天翼AI",
+              "itemId": "ch:teleai-com-cn",
+              "homepage": "https://www.teleai.com.cn/",
+              "baseUrl": "https://api-maas.teleai.com.cn/v1",
+              "registerUrl": "https://www.teleai.com.cn/",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "限时领 10 亿 Tokens 资源包券（已过期）",
+              "models": [
+                "Xing4.1-Preview"
+              ],
+              "modelDetails": [],
+              "expiresAt": "2026-12-15"
+            },
+            "verifiedAt": "2026-12-29T23:06:16.548Z"
+          },
+          "lastCheckedAt": "2026-12-29T23:06:16.548Z",
+          "reason": "活动时间 2026-11-27 至 12-15 23:59 已结束，当前（12-30）活动已过期，无法领取"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -4936,11 +5194,65 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.teleai.com.cn/doc/Db1uOUi4PRXb2ZXtHaNv/cbJTcY905Q1b3lIA8FZV"
+            ],
+            "facts": {
+              "name": "中国电信天翼AI星辰",
+              "itemId": "ch:teleai-com-cn",
+              "homepage": "https://www.teleai.com.cn/",
+              "baseUrl": "https://api-maas.teleai.com.cn/v1",
+              "registerUrl": "https://www.teleai.com.cn/doc/Db1uOUi4PRXb2ZXtHaNv/cbJTcY905Q1b3lIA8FZV",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "1 亿 Token（领取页已失效）",
+              "models": [
+                "Xing4.1-Preview"
+              ],
+              "modelDetails": [],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T23:06:16.548Z"
+          },
+          "lastCheckedAt": "2026-12-29T23:06:16.548Z",
+          "reason": "领取文档页返回 404（页面走丢），领取入口已失效，无法领取"
         }
       ],
-      "display": "active",
-      "routerStatus": "none"
+      "display": "offline",
+      "grade": "other",
+      "score": 74,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 80,
+        "modelCapability": 55,
+        "entryBarrier": 75,
+        "stability": 60
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://100milionseek.top/",
+          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+        ],
+        "facts": {
+          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
+          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "models": [
+            "deepseek-v4.1-flash-free"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:25.977Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "scoreCapped": false
     },
     {
       "id": "ch:dots-ai",
@@ -8510,11 +8822,181 @@
           "createdAt": "2026-11-14T15:53:37.805Z",
           "updatedAt": "2026-11-14T15:53:37.805Z",
           "modelsCount": 11,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 73,
+          "scoreBreakdown": {
+            "quotaValue": 55,
+            "availability": 85,
+            "modelCapability": 80,
+            "entryBarrier": 85,
+            "stability": 65
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://telnyx.com",
+              "https://api.telnyx.com/v2/ai/openai/models"
+            ],
+            "facts": {
+              "name": "Telnyx",
+              "itemId": "ch:telnyx-com",
+              "homepage": "https://telnyx.com",
+              "baseUrl": "https://api.telnyx.com/v2/ai/openai",
+              "registerUrl": "https://telnyx.com/sign-up",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "新用户注册 Pretrial 账号自动获得 $25 AI 额度，按量抵扣，用完即止",
+              "register": "邮箱注册，魔法链接登录，无需信用卡",
+              "models": [
+                "deepseek-v4-1-flash-1017",
+                "glm-5.3",
+                "kimi-k3.1",
+                "minimax-m3",
+                "qwen-3-8-27b",
+                "gemma-4-26b"
+              ],
+              "modelDetails": [
+                {
+                  "id": "deepseek-v4-1-flash-1017",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "glm-5.3",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "kimi-k3.1",
+                  "vendor": "月之暗面 Kimi",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "minimax-m3",
+                  "vendor": "MiniMax",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "qwen-3-8-27b",
+                  "vendor": "阿里 Qwen",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "gemma-4-26b",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T23:06:16.548Z"
+          },
+          "lastCheckedAt": "2026-12-29T23:06:16.548Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 73,
+      "scoreBreakdown": {
+        "quotaValue": 55,
+        "availability": 85,
+        "modelCapability": 80,
+        "entryBarrier": 85,
+        "stability": 65
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://telnyx.com",
+          "https://api.telnyx.com/v2/ai/openai/models"
+        ],
+        "facts": {
+          "name": "Telnyx",
+          "itemId": "ch:telnyx-com",
+          "homepage": "https://telnyx.com",
+          "baseUrl": "https://api.telnyx.com/v2/ai/openai",
+          "registerUrl": "https://telnyx.com/sign-up",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "新用户注册 Pretrial 账号自动获得 $25 AI 额度，按量抵扣，用完即止",
+          "register": "邮箱注册，魔法链接登录，无需信用卡",
+          "models": [
+            "deepseek-v4-1-flash-1017",
+            "glm-5.3",
+            "kimi-k3.1",
+            "minimax-m3",
+            "qwen-3-8-27b",
+            "gemma-4-26b"
+          ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4-1-flash-1017",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "glm-5.3",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "kimi-k3.1",
+              "vendor": "月之暗面 Kimi",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "minimax-m3",
+              "vendor": "MiniMax",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "qwen-3-8-27b",
+              "vendor": "阿里 Qwen",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "gemma-4-26b",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T23:06:16.548Z"
+      },
+      "lastCheckedAt": "2026-12-29T23:06:16.548Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:maas-api-unisound-com",
@@ -12154,11 +12636,183 @@
           "createdAt": "2026-10-15T09:20:14.456Z",
           "updatedAt": "2026-10-15T09:20:14.456Z",
           "modelsCount": 6,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 63,
+          "scoreBreakdown": {
+            "quotaValue": 35,
+            "availability": 75,
+            "modelCapability": 80,
+            "entryBarrier": 85,
+            "stability": 50
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://tokenharbor.ai",
+              "https://tokenharbor.ai/pricing",
+              "https://tokenharbor.ai/v1/models"
+            ],
+            "facts": {
+              "name": "TokenHarbor",
+              "itemId": "ch:tokenharbor-ai",
+              "homepage": "https://tokenharbor.ai",
+              "baseUrl": "https://tokenharbor.ai/v1",
+              "registerUrl": "https://tokenharbor.ai",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "免费档 $0/月，:free 结尾模型走 free allowance（7 天滚动重置），免费额度美元金额官网未公开",
+              "register": "免费注册即可用，免绑卡",
+              "models": [
+                "deepseek-v4.1-flash:free",
+                "deepseek-v4-flash:free",
+                "qwen3.8-flash:free",
+                "mimo-v2.6-flash:free",
+                "claude-haiku-5.5:free",
+                "th-rudder:free"
+              ],
+              "modelDetails": [
+                {
+                  "id": "deepseek-v4.1-flash:free",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "deepseek-v4-flash:free",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "qwen3.8-flash:free",
+                  "vendor": "阿里 Qwen",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "mimo-v2.6-flash:free",
+                  "vendor": "小米",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "claude-haiku-5.5:free",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "th-rudder:free",
+                  "vendor": "",
+                  "mainstream": null,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T23:06:16.548Z"
+          },
+          "lastCheckedAt": "2026-12-29T23:06:16.548Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 63,
+      "scoreBreakdown": {
+        "quotaValue": 35,
+        "availability": 75,
+        "modelCapability": 80,
+        "entryBarrier": 85,
+        "stability": 50
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://tokenharbor.ai",
+          "https://tokenharbor.ai/pricing",
+          "https://tokenharbor.ai/v1/models"
+        ],
+        "facts": {
+          "name": "TokenHarbor",
+          "itemId": "ch:tokenharbor-ai",
+          "homepage": "https://tokenharbor.ai",
+          "baseUrl": "https://tokenharbor.ai/v1",
+          "registerUrl": "https://tokenharbor.ai",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "免费档 $0/月，:free 结尾模型走 free allowance（7 天滚动重置），免费额度美元金额官网未公开",
+          "register": "免费注册即可用，免绑卡",
+          "models": [
+            "deepseek-v4.1-flash:free",
+            "deepseek-v4-flash:free",
+            "qwen3.8-flash:free",
+            "mimo-v2.6-flash:free",
+            "claude-haiku-5.5:free",
+            "th-rudder:free"
+          ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash:free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "deepseek-v4-flash:free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "qwen3.8-flash:free",
+              "vendor": "阿里 Qwen",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "mimo-v2.6-flash:free",
+              "vendor": "小米",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "claude-haiku-5.5:free",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "th-rudder:free",
+              "vendor": "",
+              "mainstream": null,
+              "contextWindow": null,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T23:06:16.548Z"
+      },
+      "lastCheckedAt": "2026-12-29T23:06:16.548Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:river-ai",
@@ -35845,6 +36499,6 @@
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-29T22:45:05.985Z",
-  "syncedAt": "2026-12-29T22:45:17.258Z"
+  "verdictsUpdatedAt": "2026-12-29T23:29:20.636Z",
+  "syncedAt": "2026-12-29T23:29:53.538Z"
 }
