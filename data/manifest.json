@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "aef936d9",
-  "updatedAt": "2026-12-29T23:30:24.459Z",
+  "version": "a86917a1",
+  "updatedAt": "2026-12-29T23:30:36.322Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T23:15:34.081Z",
-      "hash": "db3ceab6",
-      "file": "data/v/db3ceab6/hot.json",
+      "syncedAt": "2026-12-29T23:30:36.322Z",
+      "hash": "346e8132",
+      "file": "data/v/346e8132/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -38,7 +38,7 @@
               "CNBC Technology",
               "IT之家·人工智能"
             ],
-            "latestAt": "2026-12-29T22:33:17.000Z"
+            "latestAt": "2026-12-29T23:21:57.000Z"
           },
           {
             "rank": 2,
@@ -99,7 +99,7 @@
             "rank": 4,
             "id": "csl2cm1pk19z0lgaaahm9xl5q",
             "storyPublicId": "3139581e-b85d-41a0-8319-30c43460d53b",
-            "title": "Anthropic 承认 Claude 多端曾超范围收集用户数据",
+            "title": "Anthropic 承认 Claude 多端超范围收集用户数据",
             "source": {
               "name": "蓝点网"
             },
@@ -257,7 +257,7 @@
             "latestAt": "2026-12-29T13:57:14.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T23:15:34.081Z"
+        "syncedAt": "2026-12-29T23:30:36.322Z"
       }
     },
     "selected": {
@@ -330,15 +330,15 @@
     }
   },
   "retained": [
-    "data/v/db3ceab6/hot.json",
+    "data/v/346e8132/hot.json",
     "data/v/4ecaac83/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/7c49de5d/freeModels.json",
+    "data/v/db3ceab6/hot.json",
     "data/v/7f5e20a8/selected.json",
     "data/v/010fdf4b/freeModels.json",
     "data/v/835866c1/hot.json",
     "data/v/30740e62/freeModels.json",
-    "data/v/a872987c/hot.json",
     "data/v/9ea3e18e/selected.json",
     "data/v/0ffc9426/catalog.json",
     "data/v/a3b07aad/catalog.json"
