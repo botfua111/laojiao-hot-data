@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "cbad2a2a",
-  "updatedAt": "2026-12-29T23:06:27.750Z",
+  "version": "c2e49aee",
+  "updatedAt": "2026-12-29T23:15:34.081Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T22:45:35.460Z",
-      "hash": "835866c1",
-      "file": "data/v/835866c1/hot.json",
+      "syncedAt": "2026-12-29T23:15:34.081Z",
+      "hash": "db3ceab6",
+      "file": "data/v/db3ceab6/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -97,6 +97,30 @@
           },
           {
             "rank": 4,
+            "id": "csl2cm1pk19z0lgaaahm9xl5q",
+            "storyPublicId": "3139581e-b85d-41a0-8319-30c43460d53b",
+            "title": "Anthropic 承认 Claude 多端曾超范围收集用户数据",
+            "source": {
+              "name": "蓝点网"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/csl2cm1pk19z0lgaaahm9xl5q",
+              "original": "https://www.landian.news/archives/156730.html",
+              "story": "http://localhost:3000/story/3139581e-b85d-41a0-8319-30c43460d53b"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "CNET",
+              "The Decoder",
+              "蓝点网",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-29T22:15:22.000Z"
+          },
+          {
+            "rank": 5,
             "id": "gssurktl0ddbsojvzwwcmsw01",
             "storyPublicId": "25ba5d4c-ede6-42b9-8171-37bd6298e7bc",
             "title": "月之暗面发布首款Flash模型Kimi K3.2 Flash并上线API",
@@ -120,7 +144,7 @@
             "latestAt": "2026-12-29T07:30:00.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "id": "tn6us848nju1mz8972grpe26k",
             "storyPublicId": "e6b53d9d-e07d-428b-8cf3-612ffab86acd",
             "title": "Anthropic关闭Claude反欺诈检测测试并删除数据",
@@ -141,29 +165,6 @@
               "APPSO"
             ],
             "latestAt": "2026-12-29T15:55:32.000Z"
-          },
-          {
-            "rank": 6,
-            "id": "csl2cm1pk19z0lgaaahm9xl5q",
-            "storyPublicId": "3139581e-b85d-41a0-8319-30c43460d53b",
-            "title": "Anthropic 承认 Claude 多端曾超范围收集用户数据",
-            "source": {
-              "name": "蓝点网"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/csl2cm1pk19z0lgaaahm9xl5q",
-              "original": "https://www.landian.news/archives/156730.html",
-              "story": "http://localhost:3000/story/3139581e-b85d-41a0-8319-30c43460d53b"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "The Decoder",
-              "蓝点网",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-29T14:02:07.000Z"
           },
           {
             "rank": 7,
@@ -256,7 +257,7 @@
             "latestAt": "2026-12-29T13:57:14.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T22:45:35.460Z"
+        "syncedAt": "2026-12-29T23:15:34.081Z"
       }
     },
     "selected": {
@@ -329,14 +330,14 @@
     }
   },
   "retained": [
-    "data/v/835866c1/hot.json",
+    "data/v/db3ceab6/hot.json",
     "data/v/7f5e20a8/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/010fdf4b/freeModels.json",
+    "data/v/835866c1/hot.json",
     "data/v/30740e62/freeModels.json",
     "data/v/74d81629/freeModels.json",
     "data/v/a872987c/hot.json",
-    "data/v/cf2e2a6c/hot.json",
     "data/v/9ea3e18e/selected.json",
     "data/v/03d778ca/selected.json",
     "data/v/0ffc9426/catalog.json",
