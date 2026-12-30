@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "9ad87820",
-  "updatedAt": "2026-12-30T07:30:22.191Z",
+  "version": "58182d1d",
+  "updatedAt": "2026-12-30T07:30:34.589Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T06:45:49.683Z",
-      "hash": "aab2d986",
-      "file": "data/v/aab2d986/hot.json",
+      "syncedAt": "2026-12-30T07:30:34.589Z",
+      "hash": "26197c5b",
+      "file": "data/v/26197c5b/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -191,6 +191,28 @@
           },
           {
             "rank": 8,
+            "id": "ixog78frz17eyrlxlqwt74dwj",
+            "storyPublicId": "ec14b39d-b78b-46ff-ae16-6236e4b9ee2d",
+            "title": "阿里发布 Qwen-Audio-4 系列语音模型",
+            "source": {
+              "name": "雷峰网"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ixog78frz17eyrlxlqwt74dwj",
+              "original": "https://www.leiphone.com/category/industrynews/kG0ksZLC5dfaEqBr.html",
+              "story": "http://localhost:3000/story/ec14b39d-b78b-46ff-ae16-6236e4b9ee2d"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "雷峰网"
+            ],
+            "latestAt": "2026-12-30T04:20:19.000Z"
+          },
+          {
+            "rank": 9,
             "id": "gssurktl0ddbsojvzwwcmsw01",
             "storyPublicId": "25ba5d4c-ede6-42b9-8171-37bd6298e7bc",
             "title": "月之暗面发布首款Flash模型Kimi K3.2 Flash并上线API",
@@ -214,7 +236,7 @@
             "latestAt": "2026-12-29T07:30:00.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "y45ajeyof0j8s44ltanoz6yzb",
             "storyPublicId": "67b6868b-4d81-444b-97de-d40761feef9d",
             "title": "月之暗面推出 Kimi 生命科学套件",
@@ -234,31 +256,9 @@
               "月之暗面 Kimi"
             ],
             "latestAt": "2026-12-30T03:28:49.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "deehk37xm36fioqac2lftg8ms",
-            "storyPublicId": "0334c41b-4d29-4fd9-8f2f-dd1cbb18b14d",
-            "title": "Unsloth 量化v3.5首发Qwen4，16GB可跑",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/deehk37xm36fioqac2lftg8ms",
-              "original": "https://www.ithome.com/1/049/661.htm",
-              "story": "http://localhost:3000/story/0334c41b-4d29-4fd9-8f2f-dd1cbb18b14d"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "魔搭ModelScope社区"
-            ],
-            "latestAt": "2026-12-30T04:57:54.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T06:45:49.683Z"
+        "syncedAt": "2026-12-30T07:30:34.589Z"
       }
     },
     "selected": {
@@ -331,16 +331,16 @@
     }
   },
   "retained": [
-    "data/v/aab2d986/hot.json",
+    "data/v/26197c5b/hot.json",
     "data/v/10e89a88/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/99810135/freeModels.json",
+    "data/v/aab2d986/hot.json",
     "data/v/f95bdbe5/selected.json",
     "data/v/2181992c/freeModels.json",
     "data/v/1c5aeb7a/freeModels.json",
     "data/v/1a52f072/hot.json",
     "data/v/ced9380a/selected.json",
-    "data/v/36911274/hot.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/0ffc9426/catalog.json"
   ]
