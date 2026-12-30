@@ -13,14 +13,14 @@
     },
     "merged": 20,
     "integrated": 3,
-    "offline": 26,
-    "featured": 9,
+    "offline": 24,
+    "featured": 12,
     "excellent": 0,
     "good": 2,
     "normal": 5,
     "poor": 1,
     "other": 138,
-    "none": 4
+    "none": 1
   },
   "groups": [
     {
@@ -11614,11 +11614,103 @@
           "createdAt": "2026-10-31T03:06:29.188Z",
           "updatedAt": "2026-10-31T03:06:29.188Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 81,
+          "scoreBreakdown": {
+            "quotaValue": 85,
+            "availability": 80,
+            "modelCapability": 80,
+            "entryBarrier": 85,
+            "stability": 65
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://tokenjuice.ai/",
+              "https://3520.net/free-cargo/18634.html",
+              "https://github.com/2951461586/Tokenjuice-Register-Tool"
+            ],
+            "facts": {
+              "name": "TokenJuice",
+              "itemId": "ch:tokenjuice-ai",
+              "homepage": "https://tokenjuice.ai/",
+              "baseUrl": "https://api.tokenjuice.ai/v1",
+              "registerUrl": "https://tokenjuice.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "研究预览期免费，使用不限量，无单账号配额（共享容量，设有防滥用流量限制）",
+              "register": "邮箱注册，收一次性登录链接邮件即可使用，无需信用卡、无需手机号、无需绑卡",
+              "models": [
+                "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+              ],
+              "modelDetails": [
+                {
+                  "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": 262144,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-30T01:48:48.249Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:48:48.249Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 81,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 80,
+        "modelCapability": 80,
+        "entryBarrier": 85,
+        "stability": 65
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://tokenjuice.ai/",
+          "https://3520.net/free-cargo/18634.html",
+          "https://github.com/2951461586/Tokenjuice-Register-Tool"
+        ],
+        "facts": {
+          "name": "TokenJuice",
+          "itemId": "ch:tokenjuice-ai",
+          "homepage": "https://tokenjuice.ai/",
+          "baseUrl": "https://api.tokenjuice.ai/v1",
+          "registerUrl": "https://tokenjuice.ai/",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "研究预览期免费，使用不限量，无单账号配额（共享容量，设有防滥用流量限制）",
+          "register": "邮箱注册，收一次性登录链接邮件即可使用，无需信用卡、无需手机号、无需绑卡",
+          "models": [
+            "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+          ],
+          "modelDetails": [
+            {
+              "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 262144,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-30T01:48:48.249Z"
+      },
+      "lastCheckedAt": "2026-12-30T01:48:48.249Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:ark-cn-beijing-volces-com",
@@ -11926,11 +12018,119 @@
           "createdAt": "2026-10-22T09:43:17.368Z",
           "updatedAt": "2026-10-22T09:43:17.368Z",
           "modelsCount": 2,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 71,
+          "scoreBreakdown": {
+            "quotaValue": 80,
+            "availability": 65,
+            "modelCapability": 85,
+            "entryBarrier": 45,
+            "stability": 65
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://maas.xfyun.cn",
+              "https://toutiao.com/article/7700759583615305000",
+              "https://bricksub.com/d/iflytek-spark-x26-1b-free-tokens"
+            ],
+            "facts": {
+              "name": "讯飞星辰（科大讯飞）",
+              "itemId": "ch:xfyun-cn",
+              "homepage": "https://maas.xfyun.cn",
+              "baseUrl": "https://maas.xfyun.cn/v2",
+              "registerUrl": "https://maas.xfyun.cn/modelSquare/base/2628905721051136",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "新用户注册登录可领 10亿 tokens 免费体验额度（Spark-X2.6 系列），31 天有效，每账号限领一次",
+              "register": "需手机号注册 + 个人实名认证（含人脸识别），领取弹窗默认勾选自动续扣需手动取消",
+              "models": [
+                "Spark-X2.6",
+                "Spark-X2.6-4B"
+              ],
+              "modelDetails": [
+                {
+                  "id": "Spark-X2.6",
+                  "vendor": "讯飞 星火",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                },
+                {
+                  "id": "Spark-X2.6-4B",
+                  "vendor": "讯飞 星火",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2026-12-31"
+            },
+            "verifiedAt": "2026-12-30T01:48:48.249Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:48:48.249Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 71,
+      "scoreBreakdown": {
+        "quotaValue": 80,
+        "availability": 65,
+        "modelCapability": 85,
+        "entryBarrier": 45,
+        "stability": 65
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://maas.xfyun.cn",
+          "https://toutiao.com/article/7700759583615305000",
+          "https://bricksub.com/d/iflytek-spark-x26-1b-free-tokens"
+        ],
+        "facts": {
+          "name": "讯飞星辰（科大讯飞）",
+          "itemId": "ch:xfyun-cn",
+          "homepage": "https://maas.xfyun.cn",
+          "baseUrl": "https://maas.xfyun.cn/v2",
+          "registerUrl": "https://maas.xfyun.cn/modelSquare/base/2628905721051136",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "新用户注册登录可领 10亿 tokens 免费体验额度（Spark-X2.6 系列），31 天有效，每账号限领一次",
+          "register": "需手机号注册 + 个人实名认证（含人脸识别），领取弹窗默认勾选自动续扣需手动取消",
+          "models": [
+            "Spark-X2.6",
+            "Spark-X2.6-4B"
+          ],
+          "modelDetails": [
+            {
+              "id": "Spark-X2.6",
+              "vendor": "讯飞 星火",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            },
+            {
+              "id": "Spark-X2.6-4B",
+              "vendor": "讯飞 星火",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            }
+          ],
+          "expiresAt": "2026-12-31"
+        },
+        "verifiedAt": "2026-12-30T01:48:48.249Z"
+      },
+      "lastCheckedAt": "2026-12-30T01:48:48.249Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:freeaiapikey-com",
@@ -27579,7 +27779,36 @@
           "createdAt": "2026-12-26T10:01:33.314Z",
           "updatedAt": "2026-12-26T10:01:33.314Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai/"
+            ],
+            "facts": {
+              "name": "ZCode 圣诞礼包",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://zcode.z.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "圣诞礼包，每账号领 1 亿 GLM-5.4 Token，12 月 25 日 23:00 至 12 月 28 日 09:00 在 ZCode 的 Start Plan 中使用",
+              "howTo": "",
+              "limits": [
+                "限时礼包，已过期"
+              ],
+              "models": [],
+              "modelDetails": [],
+              "expiresAt": "2026-12-28"
+            },
+            "verifiedAt": "2026-12-30T01:48:30.686Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+          "reason": "ZCode 圣诞 GLM-5.4 1 亿 Token 礼包，Token 限 12 月 25 日 23:00 至 12 月 28 日 09:00 使用，现已过期（当前 12 月 30 日）"
         },
         {
           "sourceId": "aitasker-channels",
@@ -28146,7 +28375,36 @@
           "createdAt": "2026-11-09T04:52:09.033Z",
           "updatedAt": "2026-11-09T04:52:09.033Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai/"
+            ],
+            "facts": {
+              "name": "ZCode 周末包",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://zcode.z.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "周末包第八轮：每人 5 亿 GLM-5.3-Flash Token，11 月 6 日 23:00 生效，11 月 9 日 09:00 到期清零",
+              "howTo": "",
+              "limits": [
+                "已过期"
+              ],
+              "models": [],
+              "modelDetails": [],
+              "expiresAt": "2026-11-09"
+            },
+            "verifiedAt": "2026-12-30T01:48:30.686Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+          "reason": "ZCode 周末包第八轮（5 亿 GLM-5.3-Flash Token），额度 11 月 6 日 23:00 生效、11 月 9 日 09:00 到期清零，早已过期"
         },
         {
           "sourceId": "aitasker-channels",
@@ -28198,7 +28456,70 @@
           "createdAt": "2026-11-05T23:47:05.969Z",
           "updatedAt": "2026-11-05T23:47:05.969Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "featured",
+          "score": 83,
+          "scoreBreakdown": {
+            "quotaValue": 85,
+            "availability": 80,
+            "modelCapability": 85,
+            "entryBarrier": 85,
+            "stability": 75
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai",
+              "https://zcode.z.ai/cn/docs/configuration",
+              "https://www.aipromonow.com/promos/zcode-global-build-glm53-flash-3e8-oct27-2026"
+            ],
+            "facts": {
+              "name": "ZCode（智谱）",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai",
+              "baseUrl": "",
+              "registerUrl": "https://zcode.z.ai",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "每天 3 亿 GLM-5.3-Flash Tokens，每晚 19:00 起在 ZCode 客户端内领取，当晚 23:00 生效、次日 09:00 到期清零",
+              "howTo": "ZCode 客户端内领取（Global Building，模型选 GLM-5.3-Flash）",
+              "limits": [
+                "仅限 ZCode 客户端内使用，不可导出 API Key",
+                "免费账号可领，无需邀请、无需绑卡",
+                "额度当天清零不累计，须更新到最新版客户端",
+                "官方未公布结束日期"
+              ],
+              "models": [
+                "GLM-5.4",
+                "GLM-5.3-Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": true
+                },
+                {
+                  "id": "GLM-5.4",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-30T01:48:30.686Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+          "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -28250,39 +28571,131 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "featured",
+          "score": 78,
+          "scoreBreakdown": {
+            "quotaValue": 70,
+            "availability": 80,
+            "modelCapability": 85,
+            "entryBarrier": 85,
+            "stability": 75
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai/cn/docs/configuration"
+            ],
+            "facts": {
+              "name": "ZCode 新用户 5 天体验",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai",
+              "baseUrl": "",
+              "registerUrl": "https://zcode.z.ai/cn/docs/configuration",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "新用户登录 ZCode 后领取体验套餐（Start Plan），为期 5 天，每天 800 万 token（GLM-5.4 300 万/日 + GLM-5.3-Flash 500 万/日）",
+              "howTo": "ZCode 客户端登录领取体验套餐",
+              "limits": [
+                "仅限 5 天，期满失效，非长期每天都有",
+                "仅限 ZCode 客户端内使用"
+              ],
+              "models": [
+                "GLM-5.4",
+                "GLM-5.3-Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.4",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": true
+                },
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-30T01:48:30.686Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+          "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用"
         }
       ],
-      "display": "offline",
-      "grade": "other",
-      "score": 74,
+      "display": "active",
+      "grade": "featured",
+      "score": 83,
       "scoreBreakdown": {
         "quotaValue": 85,
         "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "modelCapability": 85,
+        "entryBarrier": 85,
+        "stability": 75
       },
+      "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://zcode.z.ai",
+          "https://zcode.z.ai/cn/docs/configuration",
+          "https://www.aipromonow.com/promos/zcode-global-build-glm53-flash-3e8-oct27-2026"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "ZCode（智谱）",
+          "itemId": "ch:zcode-z-ai",
+          "homepage": "https://zcode.z.ai",
+          "baseUrl": "",
+          "registerUrl": "https://zcode.z.ai",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "每天 3 亿 GLM-5.3-Flash Tokens，每晚 19:00 起在 ZCode 客户端内领取，当晚 23:00 生效、次日 09:00 到期清零",
+          "howTo": "ZCode 客户端内领取（Global Building，模型选 GLM-5.3-Flash）",
+          "limits": [
+            "仅限 ZCode 客户端内使用，不可导出 API Key",
+            "免费账号可领，无需邀请、无需绑卡",
+            "额度当天清零不累计，须更新到最新版客户端",
+            "官方未公布结束日期"
+          ],
           "models": [
-            "deepseek-v4.1-flash-free"
+            "GLM-5.4",
+            "GLM-5.3-Flash"
+          ],
+          "modelDetails": [
+            {
+              "id": "GLM-5.3-Flash",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": true
+            },
+            {
+              "id": "GLM-5.4",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            }
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T01:48:30.686Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
-      "scoreCapped": false
+      "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+      "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用"
     },
     {
       "id": "ch:superapp-chat",
@@ -28678,7 +29091,77 @@
           "createdAt": "2026-12-16T02:30:13.475Z",
           "updatedAt": "2026-12-16T02:30:13.475Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "featured",
+          "score": 78,
+          "scoreBreakdown": {
+            "quotaValue": 70,
+            "availability": 80,
+            "modelCapability": 85,
+            "entryBarrier": 85,
+            "stability": 70
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.workbuddy.ai/",
+              "https://bricksub.com/d/workbuddy-deepseek-v41-flash-free",
+              "https://juejin.cn/post/7722767952169205796"
+            ],
+            "facts": {
+              "name": "WorkBuddy 国际版",
+              "itemId": "ch:workbuddy-ai",
+              "homepage": "https://www.workbuddy.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://www.workbuddy.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "DeepSeek V4.1 Flash-1214 限免，调用不扣积分；另有 Hy4 flash 限时免费",
+              "howTo": "下载 workbuddy.ai 客户端或网页版登录，模型切到 DeepSeek-V4.1-Flash-1214",
+              "limits": [
+                "仅国际版 workbuddy.ai，非 workbuddy.cn",
+                "只免 DeepSeek-V4.1-Flash 一个模型，其他模型及联网搜索/沙箱等附加能力按积分计",
+                "免费期延长到 2026-12-31"
+              ],
+              "models": [
+                "DeepSeek-V4.1-Flash-1214",
+                "Hy3",
+                "Hy4 preview"
+              ],
+              "modelDetails": [
+                {
+                  "id": "DeepSeek-V4.1-Flash-1214",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": true
+                },
+                {
+                  "id": "Hy4 preview",
+                  "vendor": "腾讯 混元",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "Hy3",
+                  "vendor": "腾讯 混元",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2026-12-31"
+            },
+            "verifiedAt": "2026-12-30T01:48:30.686Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+          "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用"
         },
         {
           "sourceId": "aitasker-channels",
@@ -28773,36 +29256,76 @@
           "reason": "该免费窗口已过期：条目自述 Hy3 全天免费、Hy4 preview 每日 23:00–次日 8:00 免费均「至 2026-10-31」，今天是 2026-12-30，已过去近两个月；2026-11-17 国际版客户端实测的 20 款模型列表里已无混元 Hy3 与 Hy4 preview（Hy3 仅在国内版曾延至 2026-11-15），当前限免对象改成了新上架的 Hy4 flash（国内版公告延期至 2026-12-31）。原条目记录的是已结束的活动与已下线的模型，故下线。"
         }
       ],
-      "display": "offline",
-      "grade": "other",
-      "score": 74,
+      "display": "active",
+      "grade": "featured",
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
+        "quotaValue": 70,
         "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "modelCapability": 85,
+        "entryBarrier": 85,
+        "stability": 70
       },
+      "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://www.workbuddy.ai/",
+          "https://bricksub.com/d/workbuddy-deepseek-v41-flash-free",
+          "https://juejin.cn/post/7722767952169205796"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
-          "models": [
-            "deepseek-v4.1-flash-free"
+          "name": "WorkBuddy 国际版",
+          "itemId": "ch:workbuddy-ai",
+          "homepage": "https://www.workbuddy.ai/",
+          "baseUrl": "",
+          "registerUrl": "https://www.workbuddy.ai/",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "DeepSeek V4.1 Flash-1214 限免，调用不扣积分；另有 Hy4 flash 限时免费",
+          "howTo": "下载 workbuddy.ai 客户端或网页版登录，模型切到 DeepSeek-V4.1-Flash-1214",
+          "limits": [
+            "仅国际版 workbuddy.ai，非 workbuddy.cn",
+            "只免 DeepSeek-V4.1-Flash 一个模型，其他模型及联网搜索/沙箱等附加能力按积分计",
+            "免费期延长到 2026-12-31"
           ],
-          "expiresAt": ""
+          "models": [
+            "DeepSeek-V4.1-Flash-1214",
+            "Hy3",
+            "Hy4 preview"
+          ],
+          "modelDetails": [
+            {
+              "id": "DeepSeek-V4.1-Flash-1214",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": true
+            },
+            {
+              "id": "Hy4 preview",
+              "vendor": "腾讯 混元",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "Hy3",
+              "vendor": "腾讯 混元",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            }
+          ],
+          "expiresAt": "2026-12-31"
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T01:48:30.686Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
-      "scoreCapped": false
+      "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+      "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用"
     },
     {
       "id": "ch:huaweicloud-com",
@@ -38773,14 +39296,118 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "featured",
+          "score": 76,
+          "scoreBreakdown": {
+            "quotaValue": 60,
+            "availability": 85,
+            "modelCapability": 85,
+            "entryBarrier": 85,
+            "stability": 70
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zed.dev/docs/account/plans-and-pricing",
+              "https://developers.openai.com/api/docs/models/gpt-6-luna.md"
+            ],
+            "facts": {
+              "name": "Zed",
+              "itemId": "ch:zed-dev",
+              "homepage": "https://zed.dev",
+              "baseUrl": "",
+              "registerUrl": "https://zed.dev/docs/account/plans-and-pricing",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "Zed Pro 14 天试用，含 $5 的 GPT-6 Luna 模型额度和无限 Edit Predictions，免绑卡",
+              "howTo": "在 Zed 编辑器内开始 Pro 试用",
+              "limits": [
+                "试用期 14 天",
+                "试用期仅 GPT-6 Luna 一个托管模型",
+                "试用结束自动转 Zed Free，无需取消"
+              ],
+              "models": [
+                "GPT-6 Luna"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GPT-6 Luna",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": 1050000,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-30T01:48:30.686Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+          "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "featured",
+      "score": 76,
+      "scoreBreakdown": {
+        "quotaValue": 60,
+        "availability": 85,
+        "modelCapability": 85,
+        "entryBarrier": 85,
+        "stability": 70
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://zed.dev/docs/account/plans-and-pricing",
+          "https://developers.openai.com/api/docs/models/gpt-6-luna.md"
+        ],
+        "facts": {
+          "name": "Zed",
+          "itemId": "ch:zed-dev",
+          "homepage": "https://zed.dev",
+          "baseUrl": "",
+          "registerUrl": "https://zed.dev/docs/account/plans-and-pricing",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "Zed Pro 14 天试用，含 $5 的 GPT-6 Luna 模型额度和无限 Edit Predictions，免绑卡",
+          "howTo": "在 Zed 编辑器内开始 Pro 试用",
+          "limits": [
+            "试用期 14 天",
+            "试用期仅 GPT-6 Luna 一个托管模型",
+            "试用结束自动转 Zed Free，无需取消"
+          ],
+          "models": [
+            "GPT-6 Luna"
+          ],
+          "modelDetails": [
+            {
+              "id": "GPT-6 Luna",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": 1050000,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-30T01:48:30.686Z"
+      },
+      "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+      "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用"
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-30T01:28:04.065Z",
-  "syncedAt": "2026-12-30T01:28:36.497Z"
+  "verdictsUpdatedAt": "2026-12-30T01:56:54.356Z",
+  "syncedAt": "2026-12-30T01:57:16.680Z"
 }
