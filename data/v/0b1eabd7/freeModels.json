@@ -19124,11 +19124,11 @@
           "tags": [],
           "display": "active",
           "grade": "other",
-          "score": 70,
+          "score": 71,
           "scoreBreakdown": {
             "quotaValue": 40,
             "availability": 85,
-            "modelCapability": 80,
+            "modelCapability": 85,
             "entryBarrier": 85,
             "stability": 80
           },
@@ -19136,40 +19136,57 @@
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://platform.deepseek.com/api_keys",
-              "https://api.deepseek.com/v1/models"
+              "https://api-docs.deepseek.com/quick_start/pricing",
+              "https://api.deepseek.com/v1/models",
+              "https://platform.deepseek.com/api_keys"
             ],
             "facts": {
               "name": "DeepSeek 深度求索",
-              "itemId": "ch:deepseek",
+              "itemId": "ch:deepseek-com",
               "homepage": "https://platform.deepseek.com/api_keys",
               "baseUrl": "https://api.deepseek.com/v1",
               "registerUrl": "https://platform.deepseek.com/api_keys",
               "needsAccount": true,
               "anonymous": false,
-              "quota": "Credits on registration (amount not specified on page)",
-              "register": "email registration",
+              "callable": false,
+              "quota": "新用户注册赠送 credits（平台页展示有注册赠送，数额未公布，以控制台显示为准）；赠送用尽后按量计费（峰谷分时，缓存命中低至 2%）",
+              "register": "邮箱注册即可，无需实名/绑卡",
               "models": [
-                "DeepSeek V4 Flash",
-                "DeepSeek V4 Pro",
-                "DeepSeek V4 Flash Vision"
+                "deepseek-flash",
+                "deepseek-v4-pro"
+              ],
+              "modelDetails": [
+                {
+                  "id": "deepseek-flash",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                },
+                {
+                  "id": "deepseek-v4-pro",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                }
               ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T15:07:34.727Z"
+            "verifiedAt": "2026-12-30T05:42:00.967Z"
           },
-          "lastCheckedAt": "2026-12-29T15:07:34.727Z",
+          "lastCheckedAt": "2026-12-30T05:42:00.967Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 70,
+      "score": 71,
       "scoreBreakdown": {
         "quotaValue": 40,
         "availability": 85,
-        "modelCapability": 80,
+        "modelCapability": 85,
         "entryBarrier": 85,
         "stability": 80
       },
@@ -19177,29 +19194,46 @@
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://platform.deepseek.com/api_keys",
-          "https://api.deepseek.com/v1/models"
+          "https://api-docs.deepseek.com/quick_start/pricing",
+          "https://api.deepseek.com/v1/models",
+          "https://platform.deepseek.com/api_keys"
         ],
         "facts": {
           "name": "DeepSeek 深度求索",
-          "itemId": "ch:deepseek",
+          "itemId": "ch:deepseek-com",
           "homepage": "https://platform.deepseek.com/api_keys",
           "baseUrl": "https://api.deepseek.com/v1",
           "registerUrl": "https://platform.deepseek.com/api_keys",
           "needsAccount": true,
           "anonymous": false,
-          "quota": "Credits on registration (amount not specified on page)",
-          "register": "email registration",
+          "callable": false,
+          "quota": "新用户注册赠送 credits（平台页展示有注册赠送，数额未公布，以控制台显示为准）；赠送用尽后按量计费（峰谷分时，缓存命中低至 2%）",
+          "register": "邮箱注册即可，无需实名/绑卡",
           "models": [
-            "DeepSeek V4 Flash",
-            "DeepSeek V4 Pro",
-            "DeepSeek V4 Flash Vision"
+            "deepseek-flash",
+            "deepseek-v4-pro"
+          ],
+          "modelDetails": [
+            {
+              "id": "deepseek-flash",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            },
+            {
+              "id": "deepseek-v4-pro",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            }
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T15:07:34.727Z"
+        "verifiedAt": "2026-12-30T05:42:00.967Z"
       },
-      "lastCheckedAt": "2026-12-29T15:07:34.727Z",
+      "lastCheckedAt": "2026-12-30T05:42:00.967Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -42366,6 +42400,6 @@
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-30T05:10:18.353Z",
-  "syncedAt": "2026-12-30T05:10:32.495Z"
+  "verdictsUpdatedAt": "2026-12-30T06:03:39.239Z",
+  "syncedAt": "2026-12-30T06:03:50.947Z"
 }
