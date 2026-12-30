@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 57,
+  "count": 55,
   "items": [
+    {
+      "id": "mquyo2mx39ovpaivfxwkoyloe",
+      "title": "Claude被曝暗藏两套间谍软件，Anthropic面临美国律所调查与欧洲GDPR行动",
+      "originalTitle": "Claude被曝暗藏185种「木马」！暗藏两套「间谍软件」狂扫78项隐私",
+      "summary": "开发者逆向工程发现，Anthropic在道歉并删除被曝光的Umber Finch文件后，Claude桌面版和Claude Code安装包中仍暗藏另外两套设备指纹采集系统Sift和Glistening Summit。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/mquyo2mx39ovpaivfxwkoyloe",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753533&idx=2&sn=1165b8a7e58c5bc373bb137c8ca77dfb&chksm=f077a2c778aedbef3050fc7dbe03c06e8ba26f559527cb60492680b1f51fced4e622f1ae4e6f&xtrack=1"
+      },
+      "publishedAt": "2026-12-30T23:03:35.000Z",
+      "discoveredAt": "2026-12-30T23:09:25.000Z",
+      "category": "industry",
+      "score": 80,
+      "selected": true,
+      "reason": "开发者逆向工程发现Claude桌面版和Claude Code安装包中仍暗藏两套设备指纹采集系统，且代码专门跳过韩国IP，事件已引发美国律所调查和欧洲GDPR行动。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/mquyo2mx39ovpaivfxwkoyloe"
+      }
+    },
     {
       "id": "pdxyc5nfz6slwsgvm9n0v53op",
       "title": "作者把 Qwen4-35B 做成 7 个开箱即用镜像，覆盖 12G 到 5090 显卡",
@@ -139,29 +162,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/r2vadlnl8bgo4ce77rdptmmb0"
-      }
-    },
-    {
-      "id": "sdvda4l3wghaixdqqv6nx2d65",
-      "title": "实测 WorkBuddy 电脑操控功能，演示 20 张发票录入与画图软件操作",
-      "originalTitle": "【最多推荐】WorkBuddy又放大招，期待已久的电脑操控能力终于来了(3/4/833)",
-      "summary": "博主晓凡实测 WorkBuddy 前段时间上线的电脑操控（Computer Use）功能，用发票录入、成绩录入、操作画图软件等案例演示其在没有接口的软件上的操作效果。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/sdvda4l3wghaixdqqv6nx2d65",
-        "original": "https://www.cnblogs.com/xiezhr/p/24116401"
-      },
-      "publishedAt": "2026-12-30T00:25:00.000Z",
-      "discoveredAt": "2026-12-30T09:38:01.266Z",
-      "category": "tip",
-      "score": 80,
-      "selected": true,
-      "reason": "作者用报销录入、成绩录入和绘图三个实操案例，展示了无接口老系统场景下电脑操控功能的可用边界。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/sdvda4l3wghaixdqqv6nx2d65"
       }
     },
     {
@@ -1246,52 +1246,6 @@
       }
     },
     {
-      "id": "s0xunatv6nqyui67j59is4j6v",
-      "title": "菲尔兹奖得主Tsimerman谈Alpöge与Claude的黎曼猜想证明",
-      "originalTitle": "黎曼猜想还能这么证？昔日学生和Claude这招，连菲奖得主都没想到！",
-      "summary": "菲尔兹奖得主Jacob Tsimerman在访谈中讲述了他研读学生Levent Alpöge与Claude合作完成的黎曼猜想形式化证明的经历。该证明用Lean语言编写，最初约1700万行代码，后精简至约7.6万行，并于11月21日通过Lean和Mathlib社区核验。",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/s0xunatv6nqyui67j59is4j6v",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752835&idx=2&sn=ece51825d42c47a0af5de7ebcb430123&chksm=f05bd8cdaea9eedbbb8504b0834c02c89eb5e46cbcf24fa4902b5a7960aa5e4412476c1268f0&xtrack=1"
-      },
-      "publishedAt": "2026-12-27T22:41:16.000Z",
-      "discoveredAt": "2026-12-27T22:49:14.000Z",
-      "category": "opinion",
-      "score": 76,
-      "selected": true,
-      "reason": "这篇解读通过菲尔兹奖得主Tsimerman的视角，展示了Claude参与的黎曼猜想形式化证明中的关键数学思路，以及人类数学家如何理解AI辅助的证明。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/s0xunatv6nqyui67j59is4j6v"
-      }
-    },
-    {
-      "id": "j7zw1q8g4ah2f2sqj404qxzgg",
-      "title": "OpenAI 提交完整强BSD猜想数学手稿，此前弱版已获Lean形式化验证",
-      "originalTitle": "再获菲奖级成果？OpenAI攻克完整强BSD猜想",
-      "summary": "OpenAI 向 GitHub 推送 6 篇数学手稿，宣称攻克千禧难题之一的完整强BSD猜想。12月19日的4篇论文已证出弱版BSD，12月25日的新手稿填补首项系数c并推广至高维阿贝尔簇，但审核栏仍标着「未核查」；此前MIT数学家Andrew Sutherland对弱版BSD跑通了226.6万行Lean形式化代码和48项检查。",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/j7zw1q8g4ah2f2sqj404qxzgg",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752812&idx=1&sn=e4b4baf8d4f0c992883bf64cbeb24fdd&chksm=f12ebf5dc659364bc850e7da87cb0e7047073e78188294f74d7d8aca29a49e2fc65c6c0e00ac&is_red_dot=1&req_id=1798412603659488"
-      },
-      "publishedAt": "2026-12-27T12:59:40.000Z",
-      "discoveredAt": "2026-12-27T23:04:13.000Z",
-      "category": "ai-models",
-      "score": 88,
-      "selected": true,
-      "reason": "原文呈现了OpenAI在BSD猜想上的连续进展与未核查状态，读者可据此判断AI数学证明的当前边界。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/j7zw1q8g4ah2f2sqj404qxzgg"
-      }
-    },
-    {
       "id": "fpl09ace5xr9fpomsqv4l8z73",
       "title": "Fermion Research 开源 Neutrino-2：26.4B 循环推理模型压缩至 4.8GB，九项评测保留原版 98.8% 得分",
       "originalTitle": "Neutrino-2 开源： 26.4B 压缩至 4.8 GB，九项评测保留原版 98.8% 得分",
@@ -1315,5 +1269,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-30T20:45:29.296Z"
+  "syncedAt": "2026-12-30T23:15:05.849Z"
 }
