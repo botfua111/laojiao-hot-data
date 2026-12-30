@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 3,
-  "updatedAt": "2026-12-30T16:13:54.725Z",
+  "version": 4,
+  "updatedAt": "2026-12-30T17:25:27.073Z",
   "items": [
     {
       "itemId": "ch:100milionseek-top",
@@ -875,7 +875,7 @@
       "gradeLabel": "一般",
       "score": 69,
       "display": "active",
-      "routerStatus": "none",
+      "routerStatus": "integrated",
       "baseUrl": "https://api.llm7.io/v1",
       "homepage": "https://llm7.io",
       "omrProviderIds": [
@@ -2646,5 +2646,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-30T16:14:00.803Z"
+  "syncedAt": "2026-12-30T17:25:32.219Z"
 }
