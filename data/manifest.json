@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "0f6676f0",
-  "updatedAt": "2026-12-30T16:14:00.755Z",
+  "version": "35a15c66",
+  "updatedAt": "2026-12-30T16:15:35.135Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T16:00:30.582Z",
-      "hash": "d3e3c73b",
-      "file": "data/v/d3e3c73b/hot.json",
+      "syncedAt": "2026-12-30T16:15:35.135Z",
+      "hash": "0509ae1e",
+      "file": "data/v/0509ae1e/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,18 +27,18 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083984&idx=1&sn=44e596ba942f1cbaab18b52092018dff&chksm=8556f5d89c6c3fe83e6d5a4bc52c0991ba0bc21fc28abf8663280d1d54175edba9af1c70b3ab&xtrack=1",
               "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
             },
-            "sourceCount": 13,
+            "sourceCount": 14,
             "signalCount": 0,
-            "participantCount": 13,
+            "participantCount": 14,
             "sourceNames": [
               "The Verge · AI",
+              "The New Stack",
               "Hacker News AI",
               "The Decoder",
               "雷峰网",
               "蓝点网",
               "爱范儿",
-              "APPSO",
-              "量子位"
+              "APPSO"
             ],
             "latestAt": "2026-12-30T14:28:47.000Z"
           },
@@ -262,7 +262,7 @@
             "latestAt": "2026-12-30T07:33:55.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T16:00:30.582Z"
+        "syncedAt": "2026-12-30T16:15:35.135Z"
       }
     },
     "selected": {
@@ -341,14 +341,14 @@
     }
   },
   "retained": [
-    "data/v/d3e3c73b/hot.json",
+    "data/v/0509ae1e/hot.json",
     "data/v/fa226c0d/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/e39dd99a/freeModels.json",
+    "data/v/d3e3c73b/hot.json",
     "data/v/a2ed2d1c/freeModels.json",
     "data/v/fa0352d3/hot.json",
     "data/v/e9c93f34/selected.json",
-    "data/v/7dc02d13/hot.json",
     "data/v/4ff10c63/freeModels.json",
     "data/v/f65d305a/selected.json",
     "data/v/9b8739aa/catalog.json",
