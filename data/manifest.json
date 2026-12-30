@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "1452580b",
-  "updatedAt": "2026-12-30T10:53:05.214Z",
+  "version": "d63a514f",
+  "updatedAt": "2026-12-30T11:00:47.399Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T10:30:28.920Z",
-      "hash": "f106dd17",
-      "file": "data/v/f106dd17/hot.json",
+      "syncedAt": "2026-12-30T11:00:47.399Z",
+      "hash": "810488ae",
+      "file": "data/v/810488ae/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,20 +27,20 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083984&idx=1&sn=44e596ba942f1cbaab18b52092018dff&chksm=8556f5d89c6c3fe83e6d5a4bc52c0991ba0bc21fc28abf8663280d1d54175edba9af1c70b3ab&xtrack=1",
               "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
             },
-            "sourceCount": 11,
+            "sourceCount": 12,
             "signalCount": 0,
-            "participantCount": 11,
+            "participantCount": 12,
             "sourceNames": [
+              "The Decoder",
+              "雷峰网",
               "蓝点网",
               "爱范儿",
               "APPSO",
               "量子位",
               "IT之家·人工智能",
-              "机器之心",
-              "新智元",
-              "Hacker News AI"
+              "机器之心"
             ],
-            "latestAt": "2026-12-30T04:00:00.000Z"
+            "latestAt": "2026-12-30T10:08:23.000Z"
           },
           {
             "rank": 2,
@@ -262,7 +262,7 @@
             "latestAt": "2026-12-29T23:31:46.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T10:30:28.920Z"
+        "syncedAt": "2026-12-30T11:00:47.399Z"
       }
     },
     "selected": {
@@ -335,15 +335,15 @@
     }
   },
   "retained": [
-    "data/v/f106dd17/hot.json",
+    "data/v/810488ae/hot.json",
     "data/v/b09abd90/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/f82cf7a1/freeModels.json",
+    "data/v/f106dd17/hot.json",
     "data/v/f76c0b89/freeModels.json",
     "data/v/4f2755cf/hot.json",
     "data/v/66bbdd34/selected.json",
     "data/v/fbd8e155/selected.json",
-    "data/v/54591bdb/hot.json",
     "data/v/9d3406a1/freeModels.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/0ffc9426/catalog.json"
