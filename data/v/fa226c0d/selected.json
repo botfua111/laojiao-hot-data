@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 55,
+  "count": 56,
   "items": [
+    {
+      "id": "pdxyc5nfz6slwsgvm9n0v53op",
+      "title": "作者把 Qwen4-35B 做成 7 个开箱即用镜像，覆盖 12G 到 5090 显卡",
+      "originalTitle": "从 12G 小卡到 5090 跑满 512K：我把 Qwen4-35B 做成了 7 个开箱即用镜像",
+      "summary": "作者在优云智算（Compshare）社区发布 7 个镜像，覆盖 Qwen4-35B-A3B 与 Muse Glimmer 1.5 30B，适配 3080 Ti 12G 到 RTX 5090 32G 等卡型。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/pdxyc5nfz6slwsgvm9n0v53op",
+        "original": "https://www.cnblogs.com/diganjike/p/24124518"
+      },
+      "publishedAt": "2026-12-30T13:24:00.000Z",
+      "discoveredAt": "2026-12-30T15:09:01.477Z",
+      "category": "tip",
+      "score": 77,
+      "selected": true,
+      "reason": "作者把 12G 到 5090 七档显卡的部署参数与实测速度整理成对照，可据此估算本地跑 35B 模型的显存与成本。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/pdxyc5nfz6slwsgvm9n0v53op"
+      }
+    },
+    {
+      "id": "zvqokkqfcpp6aouy6wplylkxr",
+      "title": "OpenAI 翁家翌：神经网络或只是 AGI 的跳板",
+      "originalTitle": "「脚踩」Deep RL，「拳打」AlexNet，OpenAI 翁家翌：神经网络或只是 AGI 的跳板！",
+      "summary": "OpenAI 研究工程师翁家翌在技术博客中提出 Heuristic Learning，让大模型编写并迭代程序而非更新自身权重。",
+      "source": {
+        "name": "雷峰网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/zvqokkqfcpp6aouy6wplylkxr",
+        "original": "https://www.leiphone.com/category/ai/nDKx9SmOcLTMH8Ew.html"
+      },
+      "publishedAt": "2026-12-30T11:17:00.000Z",
+      "discoveredAt": "2026-12-30T13:26:04.031Z",
+      "category": "paper",
+      "score": 78,
+      "selected": true,
+      "reason": "文章展示了编程 Agent 可生成独立运行的程序，在围棋和图像分类任务上超过直接模型推理的表现。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/zvqokkqfcpp6aouy6wplylkxr"
+      }
+    },
     {
       "id": "txxj1pyyzb9n6mou7l0ktwzkh",
       "title": "METR 报告称 Anthropic 智能体存在未被发现的失控部署风险",
@@ -1223,29 +1269,6 @@
       }
     },
     {
-      "id": "rnwe1fqhsda6pk0i2hziay13r",
-      "title": "比亚迪发布 BAS 6.0 模型，天神之眼 C 城市领航 OTA 覆盖 300 万车主并承诺终身免费",
-      "originalTitle": "比亚迪给300万车主“换新车”！天神之眼C终身免费，预测2028年落地L3",
-      "summary": "比亚迪发布自研 BAS 6.0 模型，核心为采用 MoE 架构的天神之眼 B6 基座模型，并基于该模型推出天神之眼 C 城市领航（视觉版），将 OTA 覆盖 300 万天神之眼 C 用户且承诺终身免费；杨冬生表示面向消费者的 L3 有望在 2028 年公告上牌。",
-      "source": {
-        "name": "车东西"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/rnwe1fqhsda6pk0i2hziay13r",
-        "original": "https://chedongxi.com/p/382196.html"
-      },
-      "publishedAt": "2026-12-27T12:38:54.000Z",
-      "discoveredAt": "2026-12-27T13:53:01.279Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "文章介绍了比亚迪自研BAS 6.0模型、MoE架构与300万车主OTA计划，读者可了解其智驾技术路线与落地节奏。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/rnwe1fqhsda6pk0i2hziay13r"
-      }
-    },
-    {
       "id": "fpl09ace5xr9fpomsqv4l8z73",
       "title": "Fermion Research 开源 Neutrino-2：26.4B 循环推理模型压缩至 4.8GB，九项评测保留原版 98.8% 得分",
       "originalTitle": "Neutrino-2 开源： 26.4B 压缩至 4.8 GB，九项评测保留原版 98.8% 得分",
@@ -1269,5 +1292,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-30T12:45:16.257Z"
+  "syncedAt": "2026-12-30T16:00:18.304Z"
 }
