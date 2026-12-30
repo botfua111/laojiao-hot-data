@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29T06:59:21.230Z",
+  "updatedAt": "2026-12-30T06:48:06.146Z",
   "stats": {
-    "channels": 159,
-    "offers": 188,
-    "api": 97,
+    "channels": 160,
+    "offers": 189,
+    "api": 98,
     "product": 62,
-    "rawOffers": 188,
+    "rawOffers": 189,
     "bySource": {
-      "channel": 134,
+      "channel": 135,
       "perk": 54
     },
     "merged": 20,
@@ -19,7 +19,7 @@
     "good": 2,
     "normal": 7,
     "poor": 1,
-    "other": 128,
+    "other": 129,
     "none": 0
   },
   "groups": [
@@ -27,7 +27,7 @@
       "key": "api",
       "name": "可当 API 调用",
       "desc": "有 Base URL 或开放接口，能直接接进自己的程序",
-      "count": 97
+      "count": 98
     },
     {
       "key": "product",
@@ -40,10 +40,219 @@
     "date": "2026-12-30",
     "comparedDate": "2026-12-29",
     "hasYesterday": true,
-    "count": 0,
-    "newIds": []
+    "count": 1,
+    "newIds": [
+      "ch:prod-adaptionlabs-ai"
+    ]
   },
   "items": [
+    {
+      "id": "ch:prod-adaptionlabs-ai",
+      "source": "channel",
+      "sources": [
+        "channel"
+      ],
+      "group": "api",
+      "name": "Adaption Labs",
+      "title": "Adaption Labs",
+      "summary": "官方平台新年活动，邀请链接注册。API 为 OpenAI 兼容格式（/chat/completions，Bearer Key 鉴权）。建议标签：API、免信用卡、OpenAI兼容",
+      "quota": "新年活动：通过邀请链接用邮箱注册，注册页显示 +250 Credits；注册并验证邮箱后账户余额 1,250 Credits，永不过期，免绑卡。",
+      "models": [
+        "deepseek-v4.1-flash-1017"
+      ],
+      "modelsCount": 1,
+      "tags": [],
+      "icon": "https://adaptionlabs.ai/opengraph-image.jpg?opengraph-image.3aqn3xi9hyrlx.jpg",
+      "url": "https://adaptionlabs.ai/app/auth/referral?ref=1cf743364078f46510bbac13",
+      "hot": false,
+      "createdAt": "2026-12-30T06:48:06.146Z",
+      "updatedAt": "2026-12-30T06:48:06.146Z",
+      "offersCount": 1,
+      "baseUrl": "https://api.prod.adaptionlabs.ai/api/v1",
+      "apiKeyUrl": "",
+      "docsUrl": "https://adaptionlabs.ai/",
+      "envVar": "",
+      "exampleModel": "",
+      "maxContext": "",
+      "rateLimit": "",
+      "modalities": [],
+      "requirement": "",
+      "openaiCompatible": false,
+      "noCard": false,
+      "noSignup": false,
+      "limits": [
+        "注册形式：邮箱注册，不要用 Google 一键登录，国家选 United States。",
+        "免绑卡，不用充值。",
+        "注册后需去邮箱点验证链接，并填写姓名、语言（English）、国家（United States）后进后台。",
+        "余额在 Settings > Payment details 查看；API Key 在 Settings > API keys 创建。"
+      ],
+      "note": "官方平台新年活动，邀请链接注册。API 为 OpenAI 兼容格式（/chat/completions，Bearer Key 鉴权）。建议标签：API、免信用卡、OpenAI兼容",
+      "expiresAt": "",
+      "evidenceUrl": "https://adaptionlabs.ai/",
+      "about": [],
+      "period": "",
+      "periodName": "",
+      "amountText": "",
+      "amountNote": "",
+      "valueCny": null,
+      "howTo": "",
+      "scope": "",
+      "validity": "",
+      "deadline": "",
+      "verifiedAt": "",
+      "verifiedSource": "",
+      "claimUrl": "",
+      "provider": "",
+      "offers": [
+        {
+          "sourceId": "aitasker-channels",
+          "baseUrl": "https://api.prod.adaptionlabs.ai/api/v1",
+          "apiKeyUrl": "",
+          "docsUrl": "https://adaptionlabs.ai/",
+          "envVar": "",
+          "exampleModel": "",
+          "maxContext": "",
+          "rateLimit": "",
+          "modalities": [],
+          "requirement": "",
+          "openaiCompatible": false,
+          "noCard": false,
+          "noSignup": false,
+          "limits": [
+            "注册形式：邮箱注册，不要用 Google 一键登录，国家选 United States。",
+            "免绑卡，不用充值。",
+            "注册后需去邮箱点验证链接，并填写姓名、语言（English）、国家（United States）后进后台。",
+            "余额在 Settings > Payment details 查看；API Key 在 Settings > API keys 创建。"
+          ],
+          "note": "官方平台新年活动，邀请链接注册。API 为 OpenAI 兼容格式（/chat/completions，Bearer Key 鉴权）。建议标签：API、免信用卡、OpenAI兼容",
+          "expiresAt": "",
+          "evidenceUrl": "https://adaptionlabs.ai/",
+          "about": [],
+          "period": "",
+          "periodName": "",
+          "amountText": "",
+          "amountNote": "",
+          "valueCny": null,
+          "howTo": "",
+          "scope": "",
+          "validity": "",
+          "deadline": "",
+          "verifiedAt": "",
+          "verifiedSource": "",
+          "claimUrl": "",
+          "provider": "",
+          "key": "ch:adaption-labs-6aa0fb",
+          "source": "channel",
+          "group": "api",
+          "name": "Adaption Labs",
+          "title": "Adaption Labs",
+          "summary": "官方平台新年活动，邀请链接注册。API 为 OpenAI 兼容格式（/chat/completions，Bearer Key 鉴权）。建议标签：API、免信用卡、OpenAI兼容",
+          "quota": "新年活动：通过邀请链接用邮箱注册，注册页显示 +250 Credits；注册并验证邮箱后账户余额 1,250 Credits，永不过期，免绑卡。",
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "icon": "https://adaptionlabs.ai/opengraph-image.jpg?opengraph-image.3aqn3xi9hyrlx.jpg",
+          "url": "https://adaptionlabs.ai/app/auth/referral?ref=1cf743364078f46510bbac13",
+          "hot": false,
+          "createdAt": "2026-12-30T06:48:06.146Z",
+          "updatedAt": "2026-12-30T06:48:06.146Z",
+          "modelsCount": 1,
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 70,
+          "scoreBreakdown": {
+            "quotaValue": 82,
+            "availability": 65,
+            "modelCapability": 50,
+            "entryBarrier": 80,
+            "stability": 70
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://adaptionlabs.ai/app/auth/referral?ref=1cf743364078f46510bbac13",
+              "https://api.prod.adaptionlabs.ai/api/v1"
+            ],
+            "facts": {
+              "name": "Adaption Labs",
+              "itemId": "ch:prod-adaptionlabs-ai",
+              "homepage": "https://adaptionlabs.ai",
+              "baseUrl": "https://api.prod.adaptionlabs.ai/api/v1",
+              "registerUrl": "https://adaptionlabs.ai/app/auth/referral?ref=1cf743364078f46510bbac13",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "新年活动：邀请链接邮箱注册，注册页显示 +250 Credits，验证邮箱后余额 1,250 Credits，永不过期，免绑卡",
+              "register": "邮箱注册（不用 Google 一键登录），需验证邮箱，填姓名/语言/国家（United States），免绑卡",
+              "models": [
+                "deepseek-v4.1-flash-1017"
+              ],
+              "modelDetails": [
+                {
+                  "id": "deepseek-v4.1-flash-1017",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-30T07:32:31.585Z"
+          },
+          "lastCheckedAt": "2026-12-30T07:32:31.585Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+        }
+      ],
+      "display": "active",
+      "grade": "other",
+      "score": 70,
+      "scoreBreakdown": {
+        "quotaValue": 82,
+        "availability": 65,
+        "modelCapability": 50,
+        "entryBarrier": 80,
+        "stability": 70
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://adaptionlabs.ai/app/auth/referral?ref=1cf743364078f46510bbac13",
+          "https://api.prod.adaptionlabs.ai/api/v1"
+        ],
+        "facts": {
+          "name": "Adaption Labs",
+          "itemId": "ch:prod-adaptionlabs-ai",
+          "homepage": "https://adaptionlabs.ai",
+          "baseUrl": "https://api.prod.adaptionlabs.ai/api/v1",
+          "registerUrl": "https://adaptionlabs.ai/app/auth/referral?ref=1cf743364078f46510bbac13",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "新年活动：邀请链接邮箱注册，注册页显示 +250 Credits，验证邮箱后余额 1,250 Credits，永不过期，免绑卡",
+          "register": "邮箱注册（不用 Google 一键登录），需验证邮箱，填姓名/语言/国家（United States），免绑卡",
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-1017",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-30T07:32:31.585Z"
+      },
+      "lastCheckedAt": "2026-12-30T07:32:31.585Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+    },
     {
       "id": "ch:getheli-ru",
       "source": "channel",
@@ -42728,6 +42937,6 @@
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-30T06:10:27.273Z",
-  "syncedAt": "2026-12-30T06:10:40.613Z"
+  "verdictsUpdatedAt": "2026-12-30T07:32:31.585Z",
+  "syncedAt": "2026-12-30T07:32:50.502Z"
 }
