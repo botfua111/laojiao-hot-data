@@ -19,16 +19,16 @@
       "signalCount": 0,
       "participantCount": 14,
       "sourceNames": [
+        "CNBC Technology",
         "The Verge · AI",
         "The New Stack",
         "Hacker News AI",
         "The Decoder",
         "雷峰网",
         "蓝点网",
-        "爱范儿",
-        "APPSO"
+        "爱范儿"
       ],
-      "latestAt": "2026-12-30T14:28:47.000Z"
+      "latestAt": "2026-12-30T17:20:35.000Z"
     },
     {
       "rank": 2,
@@ -82,6 +82,53 @@
     },
     {
       "rank": 4,
+      "id": "f5s1dcs1ldjhm7q19oxh2k2yi",
+      "storyPublicId": "90e52621-1bd6-4ff9-a773-860ba7201069",
+      "title": "Meta AI负责人道歉并称贬低人类言论是思想实验",
+      "source": {
+        "name": "CNN Business Tech"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/f5s1dcs1ldjhm7q19oxh2k2yi",
+        "original": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
+        "story": "http://localhost:3000/story/90e52621-1bd6-4ff9-a773-860ba7201069"
+      },
+      "sourceCount": 4,
+      "signalCount": 0,
+      "participantCount": 4,
+      "sourceNames": [
+        "Hacker News AI",
+        "The Decoder",
+        "CNN Business Tech",
+        "The Verge · AI"
+      ],
+      "latestAt": "2026-12-30T17:19:20.000Z"
+    },
+    {
+      "rank": 5,
+      "id": "kwsa7dw1zttnsscxf7jgbkka0",
+      "storyPublicId": "817c30d8-5ac1-478c-81f1-fa3a0cec91a1",
+      "title": "Anthropic 因 SpaceX 滥用模型训练 Grok 而切断员工权限",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/kwsa7dw1zttnsscxf7jgbkka0",
+        "original": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+        "story": "http://localhost:3000/story/817c30d8-5ac1-478c-81f1-fa3a0cec91a1"
+      },
+      "sourceCount": 3,
+      "signalCount": 0,
+      "participantCount": 3,
+      "sourceNames": [
+        "Hacker News AI",
+        "The Decoder",
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-30T18:09:34.000Z"
+    },
+    {
+      "rank": 6,
       "id": "ct88da4u8i9ne4nwvmw15hqzl",
       "storyPublicId": "a4aa83df-7918-42d5-bd1d-a43a120dc973",
       "title": "OpenAI 为 Codex Cloud 增加 iPhone/iPad 应用实时预览",
@@ -93,9 +140,9 @@
         "original": "https://www.ithome.com/1/048/819.htm",
         "story": "http://localhost:3000/story/a4aa83df-7918-42d5-bd1d-a43a120dc973"
       },
-      "sourceCount": 8,
+      "sourceCount": 7,
       "signalCount": 0,
-      "participantCount": 8,
+      "participantCount": 7,
       "sourceNames": [
         "The Decoder",
         "爱范儿",
@@ -103,13 +150,12 @@
         "蓝点网",
         "机器之心",
         "新智元",
-        "IT之家·人工智能",
-        "9to5Mac"
+        "IT之家·人工智能"
       ],
       "latestAt": "2026-12-29T09:35:14.000Z"
     },
     {
-      "rank": 5,
+      "rank": 7,
       "id": "tn6us848nju1mz8972grpe26k",
       "storyPublicId": "e6b53d9d-e07d-428b-8cf3-612ffab86acd",
       "title": "Anthropic终止Claude桌面端反欺诈测试并删除数据",
@@ -131,51 +177,6 @@
         "APPSO"
       ],
       "latestAt": "2026-12-30T08:25:00.000Z"
-    },
-    {
-      "rank": 6,
-      "id": "f5s1dcs1ldjhm7q19oxh2k2yi",
-      "storyPublicId": "90e52621-1bd6-4ff9-a773-860ba7201069",
-      "title": "Meta AI 负责人为贬低人类言论道歉",
-      "source": {
-        "name": "CNN Business Tech"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/f5s1dcs1ldjhm7q19oxh2k2yi",
-        "original": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
-        "story": "http://localhost:3000/story/90e52621-1bd6-4ff9-a773-860ba7201069"
-      },
-      "sourceCount": 3,
-      "signalCount": 0,
-      "participantCount": 3,
-      "sourceNames": [
-        "The Decoder",
-        "CNN Business Tech",
-        "The Verge · AI"
-      ],
-      "latestAt": "2026-12-30T09:41:34.000Z"
-    },
-    {
-      "rank": 7,
-      "id": "kwsa7dw1zttnsscxf7jgbkka0",
-      "storyPublicId": "817c30d8-5ac1-478c-81f1-fa3a0cec91a1",
-      "title": "Anthropic 因 SpaceX 滥用模型训练 Grok 而切断员工权限",
-      "source": {
-        "name": "The Decoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/kwsa7dw1zttnsscxf7jgbkka0",
-        "original": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-        "story": "http://localhost:3000/story/817c30d8-5ac1-478c-81f1-fa3a0cec91a1"
-      },
-      "sourceCount": 2,
-      "signalCount": 0,
-      "participantCount": 2,
-      "sourceNames": [
-        "The Decoder",
-        "IT之家·人工智能"
-      ],
-      "latestAt": "2026-12-30T17:35:15.000Z"
     },
     {
       "rank": 8,
@@ -248,5 +249,5 @@
       "latestAt": "2026-12-30T09:00:00.000Z"
     }
   ],
-  "syncedAt": "2026-12-30T18:15:29.458Z"
+  "syncedAt": "2026-12-30T19:00:25.552Z"
 }

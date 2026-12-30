@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "22d60108",
-  "updatedAt": "2026-12-30T18:52:56.130Z",
+  "version": "fdb9e981",
+  "updatedAt": "2026-12-30T19:00:25.552Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T18:45:30.222Z",
-      "hash": "7e8cf4e1",
-      "file": "data/v/7e8cf4e1/hot.json",
+      "syncedAt": "2026-12-30T19:00:25.552Z",
+      "hash": "ede897c4",
+      "file": "data/v/ede897c4/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -152,9 +152,9 @@
               "original": "https://www.ithome.com/1/048/819.htm",
               "story": "http://localhost:3000/story/a4aa83df-7918-42d5-bd1d-a43a120dc973"
             },
-            "sourceCount": 8,
+            "sourceCount": 7,
             "signalCount": 0,
-            "participantCount": 8,
+            "participantCount": 7,
             "sourceNames": [
               "The Decoder",
               "爱范儿",
@@ -162,8 +162,7 @@
               "蓝点网",
               "机器之心",
               "新智元",
-              "IT之家·人工智能",
-              "9to5Mac"
+              "IT之家·人工智能"
             ],
             "latestAt": "2026-12-29T09:35:14.000Z"
           },
@@ -262,7 +261,7 @@
             "latestAt": "2026-12-30T09:00:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T18:45:30.222Z"
+        "syncedAt": "2026-12-30T19:00:25.552Z"
       }
     },
     "selected": {
@@ -341,13 +340,13 @@
     }
   },
   "retained": [
-    "data/v/7e8cf4e1/hot.json",
+    "data/v/ede897c4/hot.json",
     "data/v/dc4fd580/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/1109eac8/freeModels.json",
+    "data/v/7e8cf4e1/hot.json",
     "data/v/e68f78da/freeModels.json",
     "data/v/295f0d42/hot.json",
-    "data/v/98b5ce0b/hot.json",
     "data/v/fa226c0d/selected.json",
     "data/v/f127f1f2/freeModels.json",
     "data/v/e9c93f34/selected.json",
