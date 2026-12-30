@@ -12,15 +12,15 @@
       "perk": 54
     },
     "merged": 20,
-    "integrated": 3,
-    "offline": 26,
-    "featured": 9,
+    "integrated": 2,
+    "offline": 25,
+    "featured": 12,
     "excellent": 0,
     "good": 2,
     "normal": 5,
     "poor": 1,
-    "other": 138,
-    "none": 4
+    "other": 139,
+    "none": 0
   },
   "groups": [
     {
@@ -3115,32 +3115,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -3295,32 +3311,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -3699,32 +3731,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -5317,32 +5365,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -5990,11 +6054,92 @@
           "createdAt": "2026-11-25T01:17:15.021Z",
           "updatedAt": "2026-11-25T01:17:15.021Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zrouter.dev/",
+              "https://zrouter.dev/models",
+              "https://api.zrouter.dev/v1/models（HTTP 401，域名可达但需 key，未能列出模型）"
+            ],
+            "facts": {
+              "name": "zrouter.dev",
+              "itemId": "ch:zrouter-dev",
+              "homepage": "https://zrouter.dev/",
+              "baseUrl": "https://api.zrouter.dev/v1",
+              "registerUrl": "",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "hy4-flash:free 免费至 2026-11-30（已过期），现官网仅剩付费模型",
+              "register": "Google 账号 OAuth 一键登录，免绑卡",
+              "models": [
+                "hy4-flash:free"
+              ],
+              "modelDetails": [
+                {
+                  "id": "hy4-flash:free",
+                  "vendor": "腾讯",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2026-11-30"
+            },
+            "verifiedAt": "2026-12-30T02:15:30.753Z"
+          },
+          "lastCheckedAt": "2026-12-30T02:15:30.753Z",
+          "reason": "免费期已结束：官网标注 hy4-flash:free 免费至 2026-11-30，现已过期一个月；官网模型目录（51 款）已无任何 :free 模型，hy4-flash 现为付费模型（输入 $0.014 / 输出 $0.0562 每百万 tokens，80% off），首页横幅亦显示免费活动已结束（Event over · subq-savant-1.4:free）"
         }
       ],
-      "display": "active",
-      "routerStatus": "none"
+      "display": "offline",
+      "grade": "other",
+      "score": 78,
+      "scoreBreakdown": {
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://100milionseek.top/"
+        ],
+        "facts": {
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
+          "models": [
+            "deepseek-v4.1-flash-free"
+          ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
+      },
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "scoreCapped": false
     },
     {
       "id": "ch:cheapllm-shop",
@@ -6135,32 +6280,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -6966,32 +7127,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -7118,32 +7295,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -7281,32 +7474,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -8364,32 +8573,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -8513,64 +8738,96 @@
           "tags": [],
           "display": "active",
           "grade": "other",
-          "score": 74,
+          "score": 78,
           "scoreBreakdown": {
-            "quotaValue": 85,
-            "availability": 80,
-            "modelCapability": 55,
-            "entryBarrier": 75,
-            "stability": 60
+            "quotaValue": 90,
+            "availability": 85,
+            "modelCapability": 65,
+            "entryBarrier": 80,
+            "stability": 50
           },
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://100milionseek.top/",
-              "https://100milionseek.top/v1/models（HTTP 401，可达）"
+              "https://100milionseek.top/"
             ],
             "facts": {
-              "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-              "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+              "name": "100milionseek",
+              "itemId": "ch:100milionseek-top",
+              "homepage": "https://100milionseek.top/",
+              "baseUrl": "https://100milionseek.top/v1",
+              "registerUrl": "",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+              "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
               "models": [
                 "deepseek-v4.1-flash-free"
               ],
+              "modelDetails": [
+                {
+                  "id": "deepseek-v4.1-flash-free",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": 198000,
+                  "callable": false
+                }
+              ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T12:13:25.977Z"
+            "verifiedAt": "2026-12-30T02:15:30.753Z"
           },
-          "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+          "lastCheckedAt": "2026-12-30T02:15:30.753Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -9460,32 +9717,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -9859,32 +10132,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -10022,33 +10311,63 @@
           "grade": "other",
           "score": 77,
           "scoreBreakdown": {
-            "quotaValue": 65,
+            "quotaValue": 75,
             "availability": 75,
             "modelCapability": 90,
-            "entryBarrier": 85,
+            "entryBarrier": 65,
             "stability": 75
           },
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview（本机直连超时，经搜索确认文档在线）",
-              "https://docs.cloud.google.com/gemini/platform/models/start/express-mode.md.txt（免费层 90 天、无需结算信息）"
+              "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview（本机直连超时，官方文档域名网络受限，条目内容与官方免费层政策一致）"
             ],
             "facts": {
-              "quota": "Express Mode 免费层：自注册起 90 天、配额内免费；Gemini 2.5 系列每分钟约 10 次请求，Gemini 3.x 动态限速；到期后免费层移除",
-              "register": "需 Google 账号（@gmail.com），仅限 Google Cloud 新用户；免绑卡、无需结算信息",
+              "name": "Google Cloud Express Mode",
+              "itemId": "ch:aiplatform-googleapis-com",
+              "homepage": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview",
+              "baseUrl": "https://aiplatform.googleapis.com/v1",
+              "registerUrl": "",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "新用户 90 天免费层，配额内免费调用：Gemini 2.5 系列每分钟最多 10 次请求，Gemini 3.x 系列动态限速；无需提供结算信息；90 天后免费层移除",
+              "register": "Google Cloud 新用户 @gmail.com 账号注册，免绑卡、无需结算信息",
               "models": [
                 "gemini-3.1-pro-preview",
                 "gemini-3-flash-preview",
                 "gemini-2.5-pro",
                 "gemini-2.5-flash"
               ],
+              "modelDetails": [
+                {
+                  "id": "gemini-3.1-pro-preview",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "gemini-2.5-pro",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                },
+                {
+                  "id": "gemini-2.5-flash",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                }
+              ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T12:13:25.977Z"
+            "verifiedAt": "2026-12-30T02:15:30.753Z"
           },
-          "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+          "lastCheckedAt": "2026-12-30T02:15:30.753Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
@@ -10057,33 +10376,63 @@
       "grade": "other",
       "score": 77,
       "scoreBreakdown": {
-        "quotaValue": 65,
+        "quotaValue": 75,
         "availability": 75,
         "modelCapability": 90,
-        "entryBarrier": 85,
+        "entryBarrier": 65,
         "stability": 75
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview（本机直连超时，经搜索确认文档在线）",
-          "https://docs.cloud.google.com/gemini/platform/models/start/express-mode.md.txt（免费层 90 天、无需结算信息）"
+          "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview（本机直连超时，官方文档域名网络受限，条目内容与官方免费层政策一致）"
         ],
         "facts": {
-          "quota": "Express Mode 免费层：自注册起 90 天、配额内免费；Gemini 2.5 系列每分钟约 10 次请求，Gemini 3.x 动态限速；到期后免费层移除",
-          "register": "需 Google 账号（@gmail.com），仅限 Google Cloud 新用户；免绑卡、无需结算信息",
+          "name": "Google Cloud Express Mode",
+          "itemId": "ch:aiplatform-googleapis-com",
+          "homepage": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview",
+          "baseUrl": "https://aiplatform.googleapis.com/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "新用户 90 天免费层，配额内免费调用：Gemini 2.5 系列每分钟最多 10 次请求，Gemini 3.x 系列动态限速；无需提供结算信息；90 天后免费层移除",
+          "register": "Google Cloud 新用户 @gmail.com 账号注册，免绑卡、无需结算信息",
           "models": [
             "gemini-3.1-pro-preview",
             "gemini-3-flash-preview",
             "gemini-2.5-pro",
             "gemini-2.5-flash"
           ],
+          "modelDetails": [
+            {
+              "id": "gemini-3.1-pro-preview",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "gemini-2.5-pro",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            },
+            {
+              "id": "gemini-2.5-flash",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -10251,32 +10600,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -11149,32 +11514,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -11614,11 +11995,103 @@
           "createdAt": "2026-10-31T03:06:29.188Z",
           "updatedAt": "2026-10-31T03:06:29.188Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 81,
+          "scoreBreakdown": {
+            "quotaValue": 85,
+            "availability": 80,
+            "modelCapability": 80,
+            "entryBarrier": 85,
+            "stability": 65
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://tokenjuice.ai/",
+              "https://3520.net/free-cargo/18634.html",
+              "https://github.com/2951461586/Tokenjuice-Register-Tool"
+            ],
+            "facts": {
+              "name": "TokenJuice",
+              "itemId": "ch:tokenjuice-ai",
+              "homepage": "https://tokenjuice.ai/",
+              "baseUrl": "https://api.tokenjuice.ai/v1",
+              "registerUrl": "https://tokenjuice.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "研究预览期免费，使用不限量，无单账号配额（共享容量，设有防滥用流量限制）",
+              "register": "邮箱注册，收一次性登录链接邮件即可使用，无需信用卡、无需手机号、无需绑卡",
+              "models": [
+                "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+              ],
+              "modelDetails": [
+                {
+                  "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": 262144,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-30T01:48:48.249Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:48:48.249Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 81,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 80,
+        "modelCapability": 80,
+        "entryBarrier": 85,
+        "stability": 65
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://tokenjuice.ai/",
+          "https://3520.net/free-cargo/18634.html",
+          "https://github.com/2951461586/Tokenjuice-Register-Tool"
+        ],
+        "facts": {
+          "name": "TokenJuice",
+          "itemId": "ch:tokenjuice-ai",
+          "homepage": "https://tokenjuice.ai/",
+          "baseUrl": "https://api.tokenjuice.ai/v1",
+          "registerUrl": "https://tokenjuice.ai/",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "研究预览期免费，使用不限量，无单账号配额（共享容量，设有防滥用流量限制）",
+          "register": "邮箱注册，收一次性登录链接邮件即可使用，无需信用卡、无需手机号、无需绑卡",
+          "models": [
+            "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+          ],
+          "modelDetails": [
+            {
+              "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 262144,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-30T01:48:48.249Z"
+      },
+      "lastCheckedAt": "2026-12-30T01:48:48.249Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:ark-cn-beijing-volces-com",
@@ -11926,11 +12399,119 @@
           "createdAt": "2026-10-22T09:43:17.368Z",
           "updatedAt": "2026-10-22T09:43:17.368Z",
           "modelsCount": 2,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 71,
+          "scoreBreakdown": {
+            "quotaValue": 80,
+            "availability": 65,
+            "modelCapability": 85,
+            "entryBarrier": 45,
+            "stability": 65
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://maas.xfyun.cn",
+              "https://toutiao.com/article/7700759583615305000",
+              "https://bricksub.com/d/iflytek-spark-x26-1b-free-tokens"
+            ],
+            "facts": {
+              "name": "讯飞星辰（科大讯飞）",
+              "itemId": "ch:xfyun-cn",
+              "homepage": "https://maas.xfyun.cn",
+              "baseUrl": "https://maas.xfyun.cn/v2",
+              "registerUrl": "https://maas.xfyun.cn/modelSquare/base/2628905721051136",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "新用户注册登录可领 10亿 tokens 免费体验额度（Spark-X2.6 系列），31 天有效，每账号限领一次",
+              "register": "需手机号注册 + 个人实名认证（含人脸识别），领取弹窗默认勾选自动续扣需手动取消",
+              "models": [
+                "Spark-X2.6",
+                "Spark-X2.6-4B"
+              ],
+              "modelDetails": [
+                {
+                  "id": "Spark-X2.6",
+                  "vendor": "讯飞 星火",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                },
+                {
+                  "id": "Spark-X2.6-4B",
+                  "vendor": "讯飞 星火",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2026-12-31"
+            },
+            "verifiedAt": "2026-12-30T01:48:48.249Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:48:48.249Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 71,
+      "scoreBreakdown": {
+        "quotaValue": 80,
+        "availability": 65,
+        "modelCapability": 85,
+        "entryBarrier": 45,
+        "stability": 65
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://maas.xfyun.cn",
+          "https://toutiao.com/article/7700759583615305000",
+          "https://bricksub.com/d/iflytek-spark-x26-1b-free-tokens"
+        ],
+        "facts": {
+          "name": "讯飞星辰（科大讯飞）",
+          "itemId": "ch:xfyun-cn",
+          "homepage": "https://maas.xfyun.cn",
+          "baseUrl": "https://maas.xfyun.cn/v2",
+          "registerUrl": "https://maas.xfyun.cn/modelSquare/base/2628905721051136",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "新用户注册登录可领 10亿 tokens 免费体验额度（Spark-X2.6 系列），31 天有效，每账号限领一次",
+          "register": "需手机号注册 + 个人实名认证（含人脸识别），领取弹窗默认勾选自动续扣需手动取消",
+          "models": [
+            "Spark-X2.6",
+            "Spark-X2.6-4B"
+          ],
+          "modelDetails": [
+            {
+              "id": "Spark-X2.6",
+              "vendor": "讯飞 星火",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            },
+            {
+              "id": "Spark-X2.6-4B",
+              "vendor": "讯飞 星火",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            }
+          ],
+          "expiresAt": "2026-12-31"
+        },
+        "verifiedAt": "2026-12-30T01:48:48.249Z"
+      },
+      "lastCheckedAt": "2026-12-30T01:48:48.249Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:freeaiapikey-com",
@@ -13850,32 +14431,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -14416,32 +15013,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -15988,32 +16601,56 @@
           "grade": "other",
           "score": 65,
           "scoreBreakdown": {
-            "quotaValue": 45,
-            "availability": 80,
-            "modelCapability": 65,
+            "quotaValue": 40,
+            "availability": 85,
+            "modelCapability": 60,
             "entryBarrier": 85,
-            "stability": 55
+            "stability": 70
           },
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://www.ai21.com/（官网可达，Jamba 产品线在售）",
-              "https://docs.ai21.com/docs/usage-cost（新账号赠 $10，官方文档写 3 个月有效）",
-              "https://api.ai21.com/studio/v1/models（HTTP 200，可达）"
+              "https://docs.ai21.com/docs/managing-your-account",
+              "https://docs.ai21.com/docs/jamba-foundation-models",
+              "https://www.ai21.com/pricing"
             ],
             "facts": {
-              "quota": "新账号赠 $10 额度；官方文档（docs.ai21.com/docs/usage-cost、managing-your-account）写 3 个月内有效，部分第三方页面称 7 天，以官方文档为准",
-              "register": "邮箱注册即可，免绑卡",
+              "name": "AI21 Labs",
+              "itemId": "ch:ai21-com",
+              "homepage": "https://studio.ai21.com/account/api-key",
+              "baseUrl": "https://api.ai21.com/studio/v1",
+              "registerUrl": "",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "新账号赠 $10 试用额度；官方文档（docs.ai21.com/docs/usage-cost、managing-your-account）写 3 个月内有效，定价页写 7 天（两处不一致，以实际账号为准）；免信用卡",
+              "register": "邮箱/Google/GitHub/SSO 注册即可，免绑卡",
               "models": [
-                "jamba-mini-2",
-                "jamba-large-1.6"
+                "jamba-mini",
+                "jamba-large"
+              ],
+              "modelDetails": [
+                {
+                  "id": "jamba-mini",
+                  "vendor": "AI21",
+                  "mainstream": false,
+                  "contextWindow": 256000,
+                  "callable": false
+                },
+                {
+                  "id": "jamba-large",
+                  "vendor": "AI21",
+                  "mainstream": false,
+                  "contextWindow": 256000,
+                  "callable": false
+                }
               ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T12:13:25.977Z"
+            "verifiedAt": "2026-12-30T02:15:30.753Z"
           },
-          "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+          "lastCheckedAt": "2026-12-30T02:15:30.753Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
@@ -16022,32 +16659,56 @@
       "grade": "other",
       "score": 65,
       "scoreBreakdown": {
-        "quotaValue": 45,
-        "availability": 80,
-        "modelCapability": 65,
+        "quotaValue": 40,
+        "availability": 85,
+        "modelCapability": 60,
         "entryBarrier": 85,
-        "stability": 55
+        "stability": 70
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://www.ai21.com/（官网可达，Jamba 产品线在售）",
-          "https://docs.ai21.com/docs/usage-cost（新账号赠 $10，官方文档写 3 个月有效）",
-          "https://api.ai21.com/studio/v1/models（HTTP 200，可达）"
+          "https://docs.ai21.com/docs/managing-your-account",
+          "https://docs.ai21.com/docs/jamba-foundation-models",
+          "https://www.ai21.com/pricing"
         ],
         "facts": {
-          "quota": "新账号赠 $10 额度；官方文档（docs.ai21.com/docs/usage-cost、managing-your-account）写 3 个月内有效，部分第三方页面称 7 天，以官方文档为准",
-          "register": "邮箱注册即可，免绑卡",
+          "name": "AI21 Labs",
+          "itemId": "ch:ai21-com",
+          "homepage": "https://studio.ai21.com/account/api-key",
+          "baseUrl": "https://api.ai21.com/studio/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "新账号赠 $10 试用额度；官方文档（docs.ai21.com/docs/usage-cost、managing-your-account）写 3 个月内有效，定价页写 7 天（两处不一致，以实际账号为准）；免信用卡",
+          "register": "邮箱/Google/GitHub/SSO 注册即可，免绑卡",
           "models": [
-            "jamba-mini-2",
-            "jamba-large-1.6"
+            "jamba-mini",
+            "jamba-large"
+          ],
+          "modelDetails": [
+            {
+              "id": "jamba-mini",
+              "vendor": "AI21",
+              "mainstream": false,
+              "contextWindow": 256000,
+              "callable": false
+            },
+            {
+              "id": "jamba-large",
+              "vendor": "AI21",
+              "mainstream": false,
+              "contextWindow": 256000,
+              "callable": false
+            }
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -17961,32 +18622,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -18695,32 +19372,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -19250,32 +19943,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -19447,32 +20156,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -19689,32 +20414,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -26755,32 +27496,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -27443,32 +28200,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -27579,7 +28352,36 @@
           "createdAt": "2026-12-26T10:01:33.314Z",
           "updatedAt": "2026-12-26T10:01:33.314Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai/"
+            ],
+            "facts": {
+              "name": "ZCode 圣诞礼包",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://zcode.z.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "圣诞礼包，每账号领 1 亿 GLM-5.4 Token，12 月 25 日 23:00 至 12 月 28 日 09:00 在 ZCode 的 Start Plan 中使用",
+              "howTo": "",
+              "limits": [
+                "限时礼包，已过期"
+              ],
+              "models": [],
+              "modelDetails": [],
+              "expiresAt": "2026-12-28"
+            },
+            "verifiedAt": "2026-12-30T01:48:30.686Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+          "reason": "ZCode 圣诞 GLM-5.4 1 亿 Token 礼包，Token 限 12 月 25 日 23:00 至 12 月 28 日 09:00 使用，现已过期（当前 12 月 30 日）"
         },
         {
           "sourceId": "aitasker-channels",
@@ -28146,7 +28948,36 @@
           "createdAt": "2026-11-09T04:52:09.033Z",
           "updatedAt": "2026-11-09T04:52:09.033Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai/"
+            ],
+            "facts": {
+              "name": "ZCode 周末包",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://zcode.z.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "周末包第八轮：每人 5 亿 GLM-5.3-Flash Token，11 月 6 日 23:00 生效，11 月 9 日 09:00 到期清零",
+              "howTo": "",
+              "limits": [
+                "已过期"
+              ],
+              "models": [],
+              "modelDetails": [],
+              "expiresAt": "2026-11-09"
+            },
+            "verifiedAt": "2026-12-30T01:48:30.686Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+          "reason": "ZCode 周末包第八轮（5 亿 GLM-5.3-Flash Token），额度 11 月 6 日 23:00 生效、11 月 9 日 09:00 到期清零，早已过期"
         },
         {
           "sourceId": "aitasker-channels",
@@ -28198,7 +29029,70 @@
           "createdAt": "2026-11-05T23:47:05.969Z",
           "updatedAt": "2026-11-05T23:47:05.969Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "featured",
+          "score": 83,
+          "scoreBreakdown": {
+            "quotaValue": 85,
+            "availability": 80,
+            "modelCapability": 85,
+            "entryBarrier": 85,
+            "stability": 75
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai",
+              "https://zcode.z.ai/cn/docs/configuration",
+              "https://www.aipromonow.com/promos/zcode-global-build-glm53-flash-3e8-oct27-2026"
+            ],
+            "facts": {
+              "name": "ZCode（智谱）",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai",
+              "baseUrl": "",
+              "registerUrl": "https://zcode.z.ai",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "每天 3 亿 GLM-5.3-Flash Tokens，每晚 19:00 起在 ZCode 客户端内领取，当晚 23:00 生效、次日 09:00 到期清零",
+              "howTo": "ZCode 客户端内领取（Global Building，模型选 GLM-5.3-Flash）",
+              "limits": [
+                "仅限 ZCode 客户端内使用，不可导出 API Key",
+                "免费账号可领，无需邀请、无需绑卡",
+                "额度当天清零不累计，须更新到最新版客户端",
+                "官方未公布结束日期"
+              ],
+              "models": [
+                "GLM-5.4",
+                "GLM-5.3-Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": true
+                },
+                {
+                  "id": "GLM-5.4",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-30T01:48:30.686Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+          "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -28250,39 +29144,131 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "featured",
+          "score": 78,
+          "scoreBreakdown": {
+            "quotaValue": 70,
+            "availability": 80,
+            "modelCapability": 85,
+            "entryBarrier": 85,
+            "stability": 75
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai/cn/docs/configuration"
+            ],
+            "facts": {
+              "name": "ZCode 新用户 5 天体验",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai",
+              "baseUrl": "",
+              "registerUrl": "https://zcode.z.ai/cn/docs/configuration",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "新用户登录 ZCode 后领取体验套餐（Start Plan），为期 5 天，每天 800 万 token（GLM-5.4 300 万/日 + GLM-5.3-Flash 500 万/日）",
+              "howTo": "ZCode 客户端登录领取体验套餐",
+              "limits": [
+                "仅限 5 天，期满失效，非长期每天都有",
+                "仅限 ZCode 客户端内使用"
+              ],
+              "models": [
+                "GLM-5.4",
+                "GLM-5.3-Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.4",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": true
+                },
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-30T01:48:30.686Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+          "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用"
         }
       ],
-      "display": "offline",
-      "grade": "other",
-      "score": 74,
+      "display": "active",
+      "grade": "featured",
+      "score": 83,
       "scoreBreakdown": {
         "quotaValue": 85,
         "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "modelCapability": 85,
+        "entryBarrier": 85,
+        "stability": 75
       },
+      "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://zcode.z.ai",
+          "https://zcode.z.ai/cn/docs/configuration",
+          "https://www.aipromonow.com/promos/zcode-global-build-glm53-flash-3e8-oct27-2026"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "ZCode（智谱）",
+          "itemId": "ch:zcode-z-ai",
+          "homepage": "https://zcode.z.ai",
+          "baseUrl": "",
+          "registerUrl": "https://zcode.z.ai",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "每天 3 亿 GLM-5.3-Flash Tokens，每晚 19:00 起在 ZCode 客户端内领取，当晚 23:00 生效、次日 09:00 到期清零",
+          "howTo": "ZCode 客户端内领取（Global Building，模型选 GLM-5.3-Flash）",
+          "limits": [
+            "仅限 ZCode 客户端内使用，不可导出 API Key",
+            "免费账号可领，无需邀请、无需绑卡",
+            "额度当天清零不累计，须更新到最新版客户端",
+            "官方未公布结束日期"
+          ],
           "models": [
-            "deepseek-v4.1-flash-free"
+            "GLM-5.4",
+            "GLM-5.3-Flash"
+          ],
+          "modelDetails": [
+            {
+              "id": "GLM-5.3-Flash",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": true
+            },
+            {
+              "id": "GLM-5.4",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            }
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T01:48:30.686Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
-      "scoreCapped": false
+      "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+      "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用"
     },
     {
       "id": "ch:superapp-chat",
@@ -28678,7 +29664,77 @@
           "createdAt": "2026-12-16T02:30:13.475Z",
           "updatedAt": "2026-12-16T02:30:13.475Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "featured",
+          "score": 78,
+          "scoreBreakdown": {
+            "quotaValue": 70,
+            "availability": 80,
+            "modelCapability": 85,
+            "entryBarrier": 85,
+            "stability": 70
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.workbuddy.ai/",
+              "https://bricksub.com/d/workbuddy-deepseek-v41-flash-free",
+              "https://juejin.cn/post/7722767952169205796"
+            ],
+            "facts": {
+              "name": "WorkBuddy 国际版",
+              "itemId": "ch:workbuddy-ai",
+              "homepage": "https://www.workbuddy.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://www.workbuddy.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "DeepSeek V4.1 Flash-1214 限免，调用不扣积分；另有 Hy4 flash 限时免费",
+              "howTo": "下载 workbuddy.ai 客户端或网页版登录，模型切到 DeepSeek-V4.1-Flash-1214",
+              "limits": [
+                "仅国际版 workbuddy.ai，非 workbuddy.cn",
+                "只免 DeepSeek-V4.1-Flash 一个模型，其他模型及联网搜索/沙箱等附加能力按积分计",
+                "免费期延长到 2026-12-31"
+              ],
+              "models": [
+                "DeepSeek-V4.1-Flash-1214",
+                "Hy3",
+                "Hy4 preview"
+              ],
+              "modelDetails": [
+                {
+                  "id": "DeepSeek-V4.1-Flash-1214",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": true
+                },
+                {
+                  "id": "Hy4 preview",
+                  "vendor": "腾讯 混元",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "Hy3",
+                  "vendor": "腾讯 混元",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2026-12-31"
+            },
+            "verifiedAt": "2026-12-30T01:48:30.686Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+          "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用"
         },
         {
           "sourceId": "aitasker-channels",
@@ -28773,36 +29829,76 @@
           "reason": "该免费窗口已过期：条目自述 Hy3 全天免费、Hy4 preview 每日 23:00–次日 8:00 免费均「至 2026-10-31」，今天是 2026-12-30，已过去近两个月；2026-11-17 国际版客户端实测的 20 款模型列表里已无混元 Hy3 与 Hy4 preview（Hy3 仅在国内版曾延至 2026-11-15），当前限免对象改成了新上架的 Hy4 flash（国内版公告延期至 2026-12-31）。原条目记录的是已结束的活动与已下线的模型，故下线。"
         }
       ],
-      "display": "offline",
-      "grade": "other",
-      "score": 74,
+      "display": "active",
+      "grade": "featured",
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
+        "quotaValue": 70,
         "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "modelCapability": 85,
+        "entryBarrier": 85,
+        "stability": 70
       },
+      "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://www.workbuddy.ai/",
+          "https://bricksub.com/d/workbuddy-deepseek-v41-flash-free",
+          "https://juejin.cn/post/7722767952169205796"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
-          "models": [
-            "deepseek-v4.1-flash-free"
+          "name": "WorkBuddy 国际版",
+          "itemId": "ch:workbuddy-ai",
+          "homepage": "https://www.workbuddy.ai/",
+          "baseUrl": "",
+          "registerUrl": "https://www.workbuddy.ai/",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "DeepSeek V4.1 Flash-1214 限免，调用不扣积分；另有 Hy4 flash 限时免费",
+          "howTo": "下载 workbuddy.ai 客户端或网页版登录，模型切到 DeepSeek-V4.1-Flash-1214",
+          "limits": [
+            "仅国际版 workbuddy.ai，非 workbuddy.cn",
+            "只免 DeepSeek-V4.1-Flash 一个模型，其他模型及联网搜索/沙箱等附加能力按积分计",
+            "免费期延长到 2026-12-31"
           ],
-          "expiresAt": ""
+          "models": [
+            "DeepSeek-V4.1-Flash-1214",
+            "Hy3",
+            "Hy4 preview"
+          ],
+          "modelDetails": [
+            {
+              "id": "DeepSeek-V4.1-Flash-1214",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": true
+            },
+            {
+              "id": "Hy4 preview",
+              "vendor": "腾讯 混元",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "Hy3",
+              "vendor": "腾讯 混元",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            }
+          ],
+          "expiresAt": "2026-12-31"
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T01:48:30.686Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
-      "scoreCapped": false
+      "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+      "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用"
     },
     {
       "id": "ch:huaweicloud-com",
@@ -29665,32 +30761,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -29829,32 +30941,48 @@
       ],
       "display": "offline",
       "grade": "other",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 75,
-        "stability": 60
+        "quotaValue": 90,
+        "availability": 85,
+        "modelCapability": 65,
+        "entryBarrier": 80,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://100milionseek.top/",
-          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+          "https://100milionseek.top/"
         ],
         "facts": {
-          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
-          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "name": "100milionseek",
+          "itemId": "ch:100milionseek-top",
+          "homepage": "https://100milionseek.top/",
+          "baseUrl": "https://100milionseek.top/v1",
+          "registerUrl": "",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
+          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
           "models": [
             "deepseek-v4.1-flash-free"
           ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 198000,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:25.977Z"
+        "verifiedAt": "2026-12-30T02:15:30.753Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -31776,103 +32904,117 @@
           "updatedAt": "",
           "display": "active",
           "grade": "other",
-          "score": 69,
+          "score": 82,
           "scoreBreakdown": {
-            "quotaValue": 65,
+            "quotaValue": 70,
             "availability": 90,
-            "modelCapability": 65,
-            "entryBarrier": 95,
-            "stability": 85
+            "modelCapability": 75,
+            "entryBarrier": 100,
+            "stability": 80
           },
           "periodTag": "other",
-          "routerStatus": "integrated",
+          "routerStatus": "none",
           "routerChannelKey": "builtin:340c3ae118",
           "verification": {
             "method": "agent",
             "evidence": [
               "https://index-translate.bilibili.com/site/home.html",
-              "https://github.com/bilibili/Index-Translate/blob/main/inference/llm/call_api.py",
-              "https://index-translate.bilibili.com/v1/models"
+              "https://github.com/bilibili/Index-Translate",
+              "本轮实测：POST https://index-translate.bilibili.com/v1/chat/completions 匿名调用 Index-Translate-35B-A3B 成功返回译文（你好，世界 → Hello, world.）"
             ],
             "facts": {
               "name": "哔哩哔哩 Index-Translate",
               "itemId": "ch:340c3ae118",
               "homepage": "https://index-translate.bilibili.com/site/home.html",
-              "registerUrl": "https://index-translate.bilibili.com/site/home.html",
               "baseUrl": "https://index-translate.bilibili.com/v1",
-              "protocol": "openai",
-              "models": [
-                "Index-Translate-35B-A3B",
-                "Index-Translate-9B",
-                "Index-Translate-2B"
-              ],
+              "registerUrl": "https://index-translate.bilibili.com/site/home.html",
               "needsAccount": false,
               "anonymous": true,
-              "quota": "免费公网推理 API（2026-10-04 开放，OpenAI 兼容），匿名可调用，无需注册账号，API Key 留空即可；次数以官方为准",
-              "howTo": "POST {baseUrl}/chat/completions，model=Index-Translate-35B-A3B（或 9B/2B），无需鉴权；建议 chat_template_kwargs.enable_thinking=false",
-              "register": "无需注册（匿名）",
+              "apiCompatible": true,
+              "callable": true,
+              "quota": "免费公网推理 API（35B-A3B 免费开放，2B/9B 可在线体验），OpenAI 兼容，免注册免 Key，无需本地显卡；次数以官方为准",
+              "howTo": "POST {baseUrl}/chat/completions，model=Index-Translate-35B-A3B，无需鉴权；建议 chat_template_kwargs.enable_thinking=false；图片翻译走 image_url（支持 base64）",
+              "register": "免注册，匿名调用",
               "limits": [
                 "翻译专用模型，非通用对话模型",
-                "页面无注册/登录门槛"
+                "官方未公布额度与限速"
               ],
-              "expiresAt": "",
-              "note": "本轮实测：/models 返回 200 含 3 个模型；/chat/completions 匿名调用 35B-A3B 成功返回译文"
+              "models": [
+                "Index-Translate-35B-A3B"
+              ],
+              "modelDetails": [
+                {
+                  "id": "Index-Translate-35B-A3B",
+                  "vendor": "哔哩哔哩",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T12:13:43.715Z"
+            "verifiedAt": "2026-12-30T02:15:46.992Z"
           },
-          "lastCheckedAt": "2026-12-29T12:13:43.715Z",
-          "gradeReason": "尚未确认能正常调用",
+          "lastCheckedAt": "2026-12-30T02:15:46.992Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
           "scoreCapped": true
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 69,
+      "score": 82,
       "scoreBreakdown": {
-        "quotaValue": 65,
+        "quotaValue": 70,
         "availability": 90,
-        "modelCapability": 65,
-        "entryBarrier": 95,
-        "stability": 85
+        "modelCapability": 75,
+        "entryBarrier": 100,
+        "stability": 80
       },
       "periodTag": "other",
-      "routerStatus": "integrated",
+      "routerStatus": "none",
       "routerChannelKey": "builtin:340c3ae118",
       "verification": {
         "method": "agent",
         "evidence": [
           "https://index-translate.bilibili.com/site/home.html",
-          "https://github.com/bilibili/Index-Translate/blob/main/inference/llm/call_api.py",
-          "https://index-translate.bilibili.com/v1/models"
+          "https://github.com/bilibili/Index-Translate",
+          "本轮实测：POST https://index-translate.bilibili.com/v1/chat/completions 匿名调用 Index-Translate-35B-A3B 成功返回译文（你好，世界 → Hello, world.）"
         ],
         "facts": {
           "name": "哔哩哔哩 Index-Translate",
           "itemId": "ch:340c3ae118",
           "homepage": "https://index-translate.bilibili.com/site/home.html",
-          "registerUrl": "https://index-translate.bilibili.com/site/home.html",
           "baseUrl": "https://index-translate.bilibili.com/v1",
-          "protocol": "openai",
-          "models": [
-            "Index-Translate-35B-A3B",
-            "Index-Translate-9B",
-            "Index-Translate-2B"
-          ],
+          "registerUrl": "https://index-translate.bilibili.com/site/home.html",
           "needsAccount": false,
           "anonymous": true,
-          "quota": "免费公网推理 API（2026-10-04 开放，OpenAI 兼容），匿名可调用，无需注册账号，API Key 留空即可；次数以官方为准",
-          "howTo": "POST {baseUrl}/chat/completions，model=Index-Translate-35B-A3B（或 9B/2B），无需鉴权；建议 chat_template_kwargs.enable_thinking=false",
-          "register": "无需注册（匿名）",
+          "apiCompatible": true,
+          "callable": true,
+          "quota": "免费公网推理 API（35B-A3B 免费开放，2B/9B 可在线体验），OpenAI 兼容，免注册免 Key，无需本地显卡；次数以官方为准",
+          "howTo": "POST {baseUrl}/chat/completions，model=Index-Translate-35B-A3B，无需鉴权；建议 chat_template_kwargs.enable_thinking=false；图片翻译走 image_url（支持 base64）",
+          "register": "免注册，匿名调用",
           "limits": [
             "翻译专用模型，非通用对话模型",
-            "页面无注册/登录门槛"
+            "官方未公布额度与限速"
           ],
-          "expiresAt": "",
-          "note": "本轮实测：/models 返回 200 含 3 个模型；/chat/completions 匿名调用 35B-A3B 成功返回译文"
+          "models": [
+            "Index-Translate-35B-A3B"
+          ],
+          "modelDetails": [
+            {
+              "id": "Index-Translate-35B-A3B",
+              "vendor": "哔哩哔哩",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:43.715Z"
+        "verifiedAt": "2026-12-30T02:15:46.992Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:43.715Z",
-      "gradeReason": "尚未确认能正常调用",
+      "lastCheckedAt": "2026-12-30T02:15:46.992Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
       "scoreCapped": true
     },
     {
@@ -34294,11 +35436,11 @@
           "updatedAt": "",
           "display": "active",
           "grade": "other",
-          "score": 69,
+          "score": 64,
           "scoreBreakdown": {
-            "quotaValue": 55,
-            "availability": 90,
-            "modelCapability": 80,
+            "quotaValue": 40,
+            "availability": 85,
+            "modelCapability": 65,
             "entryBarrier": 65,
             "stability": 75
           },
@@ -34310,29 +35452,50 @@
               "https://agent.xfyun.cn/studio-guide/pricing"
             ],
             "facts": {
-              "quota": "体验版每日登录赠 100 积分（限时福利，每笔 31 天有效）；新用户下载客户端可再领 1000 积分（3 个月有效，仅一次）",
-              "howTo": "每日登录 AStudio（网页端/客户端）自动到账",
+              "name": "讯飞 AStudio",
+              "itemId": "ch:agent-xfyun-cn",
+              "homepage": "https://agent.xfyun.cn/studio-guide/pricing",
+              "baseUrl": "",
+              "registerUrl": "https://agent.xfyun.cn/studio-guide/pricing",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "体验版每天登录赠 100 积分（限时福利，每笔 31 天内有效）；新用户下载客户端可再领 1000 积分（3 个月有效，每账号一次）",
+              "howTo": "每日登录 AStudio 客户端自动到账",
               "limits": [
                 "需讯飞账号（手机号注册）",
                 "每日登录积分属活动权益，数量与时间可能调整",
                 "体验版也支持最新旗舰模型，但积分少"
               ],
+              "models": [
+                "讯飞星火"
+              ],
+              "modelDetails": [
+                {
+                  "id": "讯飞星火",
+                  "vendor": "讯飞 星火",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T12:13:43.715Z"
+            "verifiedAt": "2026-12-30T02:15:46.992Z"
           },
-          "lastCheckedAt": "2026-12-29T12:13:43.715Z",
-          "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
+          "lastCheckedAt": "2026-12-30T02:15:46.992Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
           "scoreCapped": true
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 69,
+      "score": 64,
       "scoreBreakdown": {
-        "quotaValue": 55,
-        "availability": 90,
-        "modelCapability": 80,
+        "quotaValue": 40,
+        "availability": 85,
+        "modelCapability": 65,
         "entryBarrier": 65,
         "stability": 75
       },
@@ -34344,19 +35507,40 @@
           "https://agent.xfyun.cn/studio-guide/pricing"
         ],
         "facts": {
-          "quota": "体验版每日登录赠 100 积分（限时福利，每笔 31 天有效）；新用户下载客户端可再领 1000 积分（3 个月有效，仅一次）",
-          "howTo": "每日登录 AStudio（网页端/客户端）自动到账",
+          "name": "讯飞 AStudio",
+          "itemId": "ch:agent-xfyun-cn",
+          "homepage": "https://agent.xfyun.cn/studio-guide/pricing",
+          "baseUrl": "",
+          "registerUrl": "https://agent.xfyun.cn/studio-guide/pricing",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "体验版每天登录赠 100 积分（限时福利，每笔 31 天内有效）；新用户下载客户端可再领 1000 积分（3 个月有效，每账号一次）",
+          "howTo": "每日登录 AStudio 客户端自动到账",
           "limits": [
             "需讯飞账号（手机号注册）",
             "每日登录积分属活动权益，数量与时间可能调整",
             "体验版也支持最新旗舰模型，但积分少"
           ],
+          "models": [
+            "讯飞星火"
+          ],
+          "modelDetails": [
+            {
+              "id": "讯飞星火",
+              "vendor": "讯飞 星火",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:43.715Z"
+        "verifiedAt": "2026-12-30T02:15:46.992Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:43.715Z",
-      "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
+      "lastCheckedAt": "2026-12-30T02:15:46.992Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
       "scoreCapped": true
     },
     {
@@ -35551,11 +36735,11 @@
           "updatedAt": "",
           "display": "active",
           "grade": "other",
-          "score": 69,
+          "score": 68,
           "scoreBreakdown": {
-            "quotaValue": 55,
+            "quotaValue": 50,
             "availability": 90,
-            "modelCapability": 65,
+            "modelCapability": 45,
             "entryBarrier": 85,
             "stability": 85
           },
@@ -35567,29 +36751,52 @@
               "https://acemusic.ai/zh/pricing/"
             ],
             "facts": {
-              "quota": "免费版积分每天补充，每天可生成 4 首歌；ACE-Step v1.5 不限次数生成、MP3 下载含商用授权",
-              "howTo": "注册后每日自动补充积分，登录即用",
+              "name": "ACE Music",
+              "itemId": "ch:acemusic-ai",
+              "homepage": "https://acemusic.ai/zh/pricing/",
+              "baseUrl": "",
+              "registerUrl": "https://acemusic.ai/zh/pricing/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "免费套餐每天 4 首歌（积分每日补充）；ACE-Step v1.5 不限次生成、MP3 下载、含商用授权",
+              "howTo": "注册后每天登录自动补充积分，网页端即可生成",
               "limits": [
-                "需邮箱/Google/手机号注册",
-                "共享生成队列",
-                "免费版不可下载其他模型生成的歌曲、无分轨、上传上限 10 分钟"
+                "免费套餐非 ACE-Step 模型生成的歌曲不可下载",
+                "不可分轨",
+                "无商用授权（ACE-Step v1.5 除外）",
+                "累计可上传 10 分钟音频",
+                "共享生成队列"
+              ],
+              "models": [
+                "ACE-Step v1.5"
+              ],
+              "modelDetails": [
+                {
+                  "id": "ACE-Step v1.5",
+                  "vendor": "",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
               ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T12:13:43.715Z"
+            "verifiedAt": "2026-12-30T02:15:46.992Z"
           },
-          "lastCheckedAt": "2026-12-29T12:13:43.715Z",
-          "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
+          "lastCheckedAt": "2026-12-30T02:15:46.992Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
           "scoreCapped": true
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 69,
+      "score": 68,
       "scoreBreakdown": {
-        "quotaValue": 55,
+        "quotaValue": 50,
         "availability": 90,
-        "modelCapability": 65,
+        "modelCapability": 45,
         "entryBarrier": 85,
         "stability": 85
       },
@@ -35601,19 +36808,42 @@
           "https://acemusic.ai/zh/pricing/"
         ],
         "facts": {
-          "quota": "免费版积分每天补充，每天可生成 4 首歌；ACE-Step v1.5 不限次数生成、MP3 下载含商用授权",
-          "howTo": "注册后每日自动补充积分，登录即用",
+          "name": "ACE Music",
+          "itemId": "ch:acemusic-ai",
+          "homepage": "https://acemusic.ai/zh/pricing/",
+          "baseUrl": "",
+          "registerUrl": "https://acemusic.ai/zh/pricing/",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "免费套餐每天 4 首歌（积分每日补充）；ACE-Step v1.5 不限次生成、MP3 下载、含商用授权",
+          "howTo": "注册后每天登录自动补充积分，网页端即可生成",
           "limits": [
-            "需邮箱/Google/手机号注册",
-            "共享生成队列",
-            "免费版不可下载其他模型生成的歌曲、无分轨、上传上限 10 分钟"
+            "免费套餐非 ACE-Step 模型生成的歌曲不可下载",
+            "不可分轨",
+            "无商用授权（ACE-Step v1.5 除外）",
+            "累计可上传 10 分钟音频",
+            "共享生成队列"
+          ],
+          "models": [
+            "ACE-Step v1.5"
+          ],
+          "modelDetails": [
+            {
+              "id": "ACE-Step v1.5",
+              "vendor": "",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            }
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:43.715Z"
+        "verifiedAt": "2026-12-30T02:15:46.992Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:43.715Z",
-      "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
+      "lastCheckedAt": "2026-12-30T02:15:46.992Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
       "scoreCapped": true
     },
     {
@@ -35724,13 +36954,13 @@
           "updatedAt": "",
           "display": "active",
           "grade": "other",
-          "score": 69,
+          "score": 72,
           "scoreBreakdown": {
-            "quotaValue": 65,
-            "availability": 90,
-            "modelCapability": 85,
+            "quotaValue": 45,
+            "availability": 85,
+            "modelCapability": 80,
             "entryBarrier": 85,
-            "stability": 85
+            "stability": 80
           },
           "periodTag": "other",
           "routerStatus": "none",
@@ -35740,30 +36970,62 @@
               "https://www.agenta.ai/pricing"
             ],
             "facts": {
-              "quota": "注册赠 500 积分（一次性）；另每天 75 免费积分、每月最多 10 天（每日积分当日 UTC 午夜过期）",
+              "name": "Agenta",
+              "itemId": "ch:agenta-ai",
+              "homepage": "https://www.agenta.ai/pricing",
+              "baseUrl": "",
+              "registerUrl": "https://www.agenta.ai/pricing",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "Hobby 免费版：注册赠 500 积分（一次性）；另每天 75 免费积分、每月最多 10 天（当日 UTC 午夜过期）",
               "howTo": "注册 cloud.agenta.ai 即得 500 积分，无需绑卡",
               "limits": [
                 "Hobby 免费版：2 并发任务、1 项目、2 成员",
-                "积分用于内置模型与 agent 运行时长"
+                "积分用于内置模型与 agent 运行时长",
+                "自带 API key 不扣模型积分但运行时长仍扣积分"
+              ],
+              "models": [
+                "Gemini 3.7 Flash",
+                "Gemini 3.8 Flash",
+                "Gemini 4 Hydrogen",
+                "Gemini 4 Argon"
+              ],
+              "modelDetails": [
+                {
+                  "id": "Gemini 3.7 Flash",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Gemini 4 Argon",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
               ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T12:13:43.715Z"
+            "verifiedAt": "2026-12-30T02:15:46.992Z"
           },
-          "lastCheckedAt": "2026-12-29T12:13:43.715Z",
-          "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
+          "lastCheckedAt": "2026-12-30T02:15:46.992Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
           "scoreCapped": true
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 69,
+      "score": 72,
       "scoreBreakdown": {
-        "quotaValue": 65,
-        "availability": 90,
-        "modelCapability": 85,
+        "quotaValue": 45,
+        "availability": 85,
+        "modelCapability": 80,
         "entryBarrier": 85,
-        "stability": 85
+        "stability": 80
       },
       "periodTag": "other",
       "routerStatus": "none",
@@ -35773,18 +37035,50 @@
           "https://www.agenta.ai/pricing"
         ],
         "facts": {
-          "quota": "注册赠 500 积分（一次性）；另每天 75 免费积分、每月最多 10 天（每日积分当日 UTC 午夜过期）",
+          "name": "Agenta",
+          "itemId": "ch:agenta-ai",
+          "homepage": "https://www.agenta.ai/pricing",
+          "baseUrl": "",
+          "registerUrl": "https://www.agenta.ai/pricing",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "Hobby 免费版：注册赠 500 积分（一次性）；另每天 75 免费积分、每月最多 10 天（当日 UTC 午夜过期）",
           "howTo": "注册 cloud.agenta.ai 即得 500 积分，无需绑卡",
           "limits": [
             "Hobby 免费版：2 并发任务、1 项目、2 成员",
-            "积分用于内置模型与 agent 运行时长"
+            "积分用于内置模型与 agent 运行时长",
+            "自带 API key 不扣模型积分但运行时长仍扣积分"
+          ],
+          "models": [
+            "Gemini 3.7 Flash",
+            "Gemini 3.8 Flash",
+            "Gemini 4 Hydrogen",
+            "Gemini 4 Argon"
+          ],
+          "modelDetails": [
+            {
+              "id": "Gemini 3.7 Flash",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Gemini 4 Argon",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            }
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T12:13:43.715Z"
+        "verifiedAt": "2026-12-30T02:15:46.992Z"
       },
-      "lastCheckedAt": "2026-12-29T12:13:43.715Z",
-      "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
+      "lastCheckedAt": "2026-12-30T02:15:46.992Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
       "scoreCapped": true
     },
     {
@@ -38773,14 +40067,118 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "featured",
+          "score": 76,
+          "scoreBreakdown": {
+            "quotaValue": 60,
+            "availability": 85,
+            "modelCapability": 85,
+            "entryBarrier": 85,
+            "stability": 70
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zed.dev/docs/account/plans-and-pricing",
+              "https://developers.openai.com/api/docs/models/gpt-6-luna.md"
+            ],
+            "facts": {
+              "name": "Zed",
+              "itemId": "ch:zed-dev",
+              "homepage": "https://zed.dev",
+              "baseUrl": "",
+              "registerUrl": "https://zed.dev/docs/account/plans-and-pricing",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "Zed Pro 14 天试用，含 $5 的 GPT-6 Luna 模型额度和无限 Edit Predictions，免绑卡",
+              "howTo": "在 Zed 编辑器内开始 Pro 试用",
+              "limits": [
+                "试用期 14 天",
+                "试用期仅 GPT-6 Luna 一个托管模型",
+                "试用结束自动转 Zed Free，无需取消"
+              ],
+              "models": [
+                "GPT-6 Luna"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GPT-6 Luna",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": 1050000,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-30T01:48:30.686Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+          "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "featured",
+      "score": 76,
+      "scoreBreakdown": {
+        "quotaValue": 60,
+        "availability": 85,
+        "modelCapability": 85,
+        "entryBarrier": 85,
+        "stability": 70
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://zed.dev/docs/account/plans-and-pricing",
+          "https://developers.openai.com/api/docs/models/gpt-6-luna.md"
+        ],
+        "facts": {
+          "name": "Zed",
+          "itemId": "ch:zed-dev",
+          "homepage": "https://zed.dev",
+          "baseUrl": "",
+          "registerUrl": "https://zed.dev/docs/account/plans-and-pricing",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "Zed Pro 14 天试用，含 $5 的 GPT-6 Luna 模型额度和无限 Edit Predictions，免绑卡",
+          "howTo": "在 Zed 编辑器内开始 Pro 试用",
+          "limits": [
+            "试用期 14 天",
+            "试用期仅 GPT-6 Luna 一个托管模型",
+            "试用结束自动转 Zed Free，无需取消"
+          ],
+          "models": [
+            "GPT-6 Luna"
+          ],
+          "modelDetails": [
+            {
+              "id": "GPT-6 Luna",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": 1050000,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-30T01:48:30.686Z"
+      },
+      "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+      "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用"
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-30T01:38:22.535Z",
-  "syncedAt": "2026-12-30T01:38:52.372Z"
+  "verdictsUpdatedAt": "2026-12-30T02:15:51.191Z",
+  "syncedAt": "2026-12-30T02:16:02.920Z"
 }
