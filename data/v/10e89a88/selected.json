@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 48,
+  "count": 49,
   "items": [
+    {
+      "id": "g97s0a5hu1p5j2d57l5m0nnid",
+      "title": "AI 学术打假时代来了，连诺奖得主都被公开处刑",
+      "originalTitle": null,
+      "summary": "一名数学系学生借助 GPT 6.3 Astra 检查 MIT 校长 Sally Kornbluth 参与的卵巢癌论文，发现图 5e 中数据点数量与 20 名患者样本不一致。",
+      "source": {
+        "name": "APPSO"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/g97s0a5hu1p5j2d57l5m0nnid",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124184&idx=1&sn=8886ee11ac2348b865978b6fa8a30031&chksm=bcdbabc975e380ebc81d14f962bfdab73986581cbd1238440e13a9bdcb6729e4332ede61aab5&xtrack=1"
+      },
+      "publishedAt": "2026-12-30T07:13:35.000Z",
+      "discoveredAt": "2026-12-30T07:20:43.000Z",
+      "category": "opinion",
+      "score": 78,
+      "selected": true,
+      "reason": "文章汇总了多起 AI 辅助学术数据核查案例，并讨论了透明度、误判风险与学术评价体系对科研诚信的影响。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/g97s0a5hu1p5j2d57l5m0nnid"
+      }
+    },
     {
       "id": "lryhw44v3dvp6i6vxwxct4hvg",
       "title": "ru-skydive v1.1.0 发布：原生 Rust Windows AI 智能体，WAA 84.5% 并支持 MCP 服务器",
@@ -1108,5 +1131,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-30T02:45:33.437Z"
+  "syncedAt": "2026-12-30T07:30:22.191Z"
 }
