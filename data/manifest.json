@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "50bacc70",
-  "updatedAt": "2026-12-30T05:15:14.726Z",
+  "version": "3d8858c6",
+  "updatedAt": "2026-12-30T05:30:14.638Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T05:15:14.726Z",
-      "hash": "36911274",
-      "file": "data/v/36911274/hot.json",
+      "syncedAt": "2026-12-30T05:30:14.638Z",
+      "hash": "1a52f072",
+      "file": "data/v/1a52f072/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -240,7 +240,7 @@
             "rank": 10,
             "id": "deehk37xm36fioqac2lftg8ms",
             "storyPublicId": "0334c41b-4d29-4fd9-8f2f-dd1cbb18b14d",
-            "title": "Unsloth 发布 Qwen4 新量化 GGUF：动态量化 v3.5",
+            "title": "Unsloth 量化v3.5首发Qwen4，16GB可跑",
             "source": {
               "name": "IT之家·人工智能"
             },
@@ -259,7 +259,7 @@
             "latestAt": "2026-12-30T04:57:54.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T05:15:14.726Z"
+        "syncedAt": "2026-12-30T05:30:14.638Z"
       }
     },
     "selected": {
@@ -332,13 +332,13 @@
     }
   },
   "retained": [
-    "data/v/36911274/hot.json",
+    "data/v/1a52f072/hot.json",
     "data/v/005e5e26/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/2a9980e3/freeModels.json",
+    "data/v/36911274/hot.json",
     "data/v/fa91a56b/hot.json",
     "data/v/92279332/freeModels.json",
-    "data/v/26a22228/hot.json",
     "data/v/5a091557/freeModels.json",
     "data/v/1f4bfabb/selected.json",
     "data/v/e6e45ddb/selected.json",
