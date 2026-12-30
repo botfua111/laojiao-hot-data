@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 5,
-  "updatedAt": "2026-12-30T11:44:10.328Z",
+  "version": 6,
+  "updatedAt": "2026-12-30T11:47:17.516Z",
   "channels": [
     {
       "key": "builtin:340c3ae118",
@@ -32,24 +32,6 @@
       "registerUrl": "https://apisfreellm.com/",
       "needAccount": false,
       "sourceItemId": "ch:apisfreellm-com",
-      "note": "",
-      "group": "api"
-    },
-    {
-      "key": "builtin:blockrun-ai",
-      "name": "BlockRun",
-      "baseUrl": "https://blockrun.ai/api/v1",
-      "protocol": "openai",
-      "models": [
-        "nvidia/nemotron-3-super-120b",
-        "poolside/laguna-xs-2.1",
-        "stepfun/step-5-preview",
-        "nvidia/minimax-m3.1-flash"
-      ],
-      "homepage": "https://blockrun.ai",
-      "registerUrl": "https://blockrun.ai",
-      "needAccount": false,
-      "sourceItemId": "ch:blockrun-ai",
       "note": "",
       "group": "api"
     },
@@ -121,27 +103,6 @@
       "group": "api"
     },
     {
-      "key": "builtin:amd-com-cn",
-      "name": "AMD Radeon 云（Token Factory）",
-      "baseUrl": "https://developer.amd.com.cn/radeon/api/v1",
-      "protocol": "openai",
-      "models": [
-        "DeepSeek-V4-Flash",
-        "DeepSeek-V4.1-Flash",
-        "Qwen4-35B-A3B",
-        "Muse-Glimmer-1.5-30B",
-        "Qwen3.8-Flash-Next",
-        "GLM-5.3-Flash",
-        "MiniCPM-V-4.7-35B-A3B"
-      ],
-      "homepage": "https://developer.amd.com.cn/radeon/tokenfactory",
-      "registerUrl": "https://developer.amd.com.cn/radeon/tokenfactory",
-      "needAccount": true,
-      "sourceItemId": "ch:amd-com-cn",
-      "note": "",
-      "group": "api"
-    },
-    {
       "key": "builtin:ant-ling-com",
       "name": "蚂蚁百灵（Ant Ling）",
       "baseUrl": "https://api.ant-ling.com/v1",
@@ -176,51 +137,6 @@
       "registerUrl": "https://maas.antdigital.com/invite/S9XYHZJE",
       "needAccount": true,
       "sourceItemId": "ch:antdigital-com",
-      "note": "",
-      "group": "api"
-    },
-    {
-      "key": "builtin:anyapi-ai",
-      "name": "AnyAPI.ai",
-      "baseUrl": "https://api.anyapi.ai/v1",
-      "protocol": "openai",
-      "models": [
-        "Claude Opus 5.5",
-        "Claude Fable 5.1",
-        "Claude Sonnet 4.6",
-        "Claude Haiku 4.5",
-        "Gemini 3.8 Flash",
-        "Gemini 2.5 Pro",
-        "DeepSeek V4.1 Flash",
-        "DeepSeek V4 Pro",
-        "Kimi K3",
-        "Seed 2.1 Turbo",
-        "Llama 4 Maverick",
-        "Mistral Medium 3.5",
-        "Gemma 3n 4B",
-        "Ling 3.0 Flash Fin",
-        "MiniMax M3"
-      ],
-      "homepage": "https://anyapi.ai/",
-      "registerUrl": "https://anyapi.ai/",
-      "needAccount": true,
-      "sourceItemId": "ch:anyapi-ai",
-      "note": "",
-      "group": "api"
-    },
-    {
-      "key": "builtin:agnes-ai-1ca322",
-      "name": "Agnes AI",
-      "baseUrl": "https://apihub.agnes-ai.com/v1",
-      "protocol": "openai",
-      "models": [
-        "agnes-2.5-flash",
-        "agnes-3.0-flash"
-      ],
-      "homepage": "https://agnes-ai.com",
-      "registerUrl": "https://platform.agnes-ai.com/",
-      "needAccount": true,
-      "sourceItemId": "ch:agnes-ai-1ca322",
       "note": "",
       "group": "api"
     },
@@ -275,41 +191,6 @@
       "registerUrl": "https://www.volcengine.com/product/ark",
       "needAccount": true,
       "sourceItemId": "ch:ark-cn-beijing-volces-com",
-      "note": "",
-      "group": "api"
-    },
-    {
-      "key": "builtin:beatapi-io",
-      "name": "BeatAPI",
-      "baseUrl": "https://api.beatapi.io/v1",
-      "protocol": "openai",
-      "models": [
-        "deepseek-v4.1-flash-free",
-        "glm-5.3-flash-free",
-        "hy4-flash-free"
-      ],
-      "homepage": "https://beatapi.io",
-      "registerUrl": "https://beatapi.io",
-      "needAccount": true,
-      "sourceItemId": "ch:beatapi-io",
-      "note": "",
-      "group": "api"
-    },
-    {
-      "key": "builtin:bigmodel-cn",
-      "name": "智谱 Z.ai",
-      "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
-      "protocol": "openai",
-      "models": [
-        "GLM 4.7 Flash",
-        "GLM 4.5 Flash",
-        "GLM 4.6 Flash",
-        "GLM 4 Flash"
-      ],
-      "homepage": "https://bigmodel.cn",
-      "registerUrl": "https://bigmodel.cn",
-      "needAccount": true,
-      "sourceItemId": "ch:bigmodel-cn",
       "note": "",
       "group": "api"
     },
@@ -550,23 +431,6 @@
       "group": "api"
     },
     {
-      "key": "builtin:generativelanguage-googleapis-com",
-      "name": "谷歌 AI Studio",
-      "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai",
-      "protocol": "openai",
-      "models": [
-        "Gemini 2.5 Flash",
-        "Gemini 3.7 Flash",
-        "Gemini 3.5 Flash"
-      ],
-      "homepage": "https://aistudio.google.com/",
-      "registerUrl": "https://aistudio.google.com/app/apikey",
-      "needAccount": true,
-      "sourceItemId": "ch:generativelanguage-googleapis-com",
-      "note": "",
-      "group": "api"
-    },
-    {
       "key": "builtin:getheli-ru",
       "name": "Heli",
       "baseUrl": "https://getheli.ru/v1",
@@ -603,27 +467,6 @@
       "registerUrl": "https://www.grexlabs.in/",
       "needAccount": false,
       "sourceItemId": "ch:grexlabs-in",
-      "note": "",
-      "group": "api"
-    },
-    {
-      "key": "builtin:groq-com",
-      "name": "Groq",
-      "baseUrl": "https://api.groq.com/openai/v1",
-      "protocol": "openai",
-      "models": [
-        "GPT-OSS 120B",
-        "GPT-OSS 20B",
-        "GPT-OSS Safeguard 20B",
-        "Qwen 3.8 27B",
-        "Qwen 3.6 27B",
-        "Groq Compound",
-        "Groq Compound Mini"
-      ],
-      "homepage": "https://groq.com/",
-      "registerUrl": "https://console.groq.com/keys",
-      "needAccount": true,
-      "sourceItemId": "ch:groq-com",
       "note": "",
       "group": "api"
     },
@@ -697,23 +540,6 @@
       "group": "api"
     },
     {
-      "key": "builtin:inferbase-ai",
-      "name": "Inferbase",
-      "baseUrl": "https://api.inferbase.ai/v1",
-      "protocol": "openai",
-      "models": [
-        "deepseek-v4-1-flash",
-        "deepseek-r1",
-        "baai-bge-m3"
-      ],
-      "homepage": "https://inferbase.ai/",
-      "registerUrl": "https://inferbase.ai/register",
-      "needAccount": true,
-      "sourceItemId": "ch:inferbase-ai",
-      "note": "",
-      "group": "api"
-    },
-    {
       "key": "builtin:inferway-ai",
       "name": "Inferway",
       "baseUrl": "https://api.inferway.ai/v1",
@@ -726,39 +552,6 @@
       "registerUrl": "https://inferway.ai/sign-up",
       "needAccount": true,
       "sourceItemId": "ch:inferway-ai",
-      "note": "",
-      "group": "api"
-    },
-    {
-      "key": "builtin:integrate-api-nvidia-com",
-      "name": "英伟达 NIM",
-      "baseUrl": "https://integrate.api.nvidia.com/v1",
-      "protocol": "openai",
-      "models": [
-        "kimi-k3",
-        "nemotron-3-ultra-550b-a55b",
-        "deepseek-v4-pro-0813"
-      ],
-      "homepage": "https://build.nvidia.com/",
-      "registerUrl": "https://build.nvidia.com/settings/api-keys",
-      "needAccount": true,
-      "sourceItemId": "ch:integrate-api-nvidia-com",
-      "note": "",
-      "group": "api"
-    },
-    {
-      "key": "builtin:kado-so",
-      "name": "Kado",
-      "baseUrl": "https://api.kado.so/v1",
-      "protocol": "openai",
-      "models": [
-        "kado",
-        "kado-overflow"
-      ],
-      "homepage": "https://kado.so",
-      "registerUrl": "https://kado.so/sign-up",
-      "needAccount": true,
-      "sourceItemId": "ch:kado-so",
       "note": "",
       "group": "api"
     },
@@ -877,71 +670,6 @@
       "group": "api"
     },
     {
-      "key": "builtin:models-mixlayer-ai",
-      "name": "Mixlayer",
-      "baseUrl": "https://models.mixlayer.ai/v1",
-      "protocol": "openai",
-      "models": [
-        "qwen/qwen3.5-4b-free"
-      ],
-      "homepage": "https://www.mixlayer.com/",
-      "registerUrl": "https://console.mixlayer.com/app/api-keys",
-      "needAccount": true,
-      "sourceItemId": "ch:models-mixlayer-ai",
-      "note": "",
-      "group": "api"
-    },
-    {
-      "key": "builtin:modelscope-cn",
-      "name": "ModelScope 魔搭",
-      "baseUrl": "https://api-inference.modelscope.cn/v1",
-      "protocol": "openai",
-      "models": [
-        "deepseek-ai/DeepSeek-V4-Flash",
-        "Qwen/Qwen3.5-397B-A17B",
-        "ZhipuAI/GLM-5.2",
-        "MiniMax/MiniMax-M3"
-      ],
-      "homepage": "https://modelscope.cn",
-      "registerUrl": "https://modelscope.cn",
-      "needAccount": true,
-      "sourceItemId": "ch:modelscope-cn",
-      "note": "",
-      "group": "api"
-    },
-    {
-      "key": "builtin:munito-ai",
-      "name": "Munito AI",
-      "baseUrl": "https://api.munito.ai/inference/v1",
-      "protocol": "openai",
-      "models": [
-        "deepseek-v4.1-flash-1017",
-        "gemma-4-12b"
-      ],
-      "homepage": "https://munito.ai/",
-      "registerUrl": "https://console.munito.ai/registration",
-      "needAccount": true,
-      "sourceItemId": "ch:munito-ai",
-      "note": "",
-      "group": "api"
-    },
-    {
-      "key": "builtin:oai-endpoints-kepler-ai-cloud-ovh-net",
-      "name": "OVHcloud AI",
-      "baseUrl": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
-      "protocol": "openai",
-      "models": [
-        "Olala-v1.0-mini-7A1B",
-        "whisper-large-v3"
-      ],
-      "homepage": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
-      "registerUrl": "https://console.eu.ovhcloud.com/",
-      "needAccount": false,
-      "sourceItemId": "ch:oai-endpoints-kepler-ai-cloud-ovh-net",
-      "note": "",
-      "group": "api"
-    },
-    {
       "key": "builtin:opencode-ai",
       "name": "OpenCode Zen",
       "baseUrl": "https://opencode.ai/zen/v1",
@@ -971,24 +699,6 @@
       "registerUrl": "https://openminds.one/",
       "needAccount": true,
       "sourceItemId": "ch:openminds-one",
-      "note": "",
-      "group": "api"
-    },
-    {
-      "key": "builtin:openrouter-ai",
-      "name": "OpenRouter",
-      "baseUrl": "https://openrouter.ai/api/v1",
-      "protocol": "openai",
-      "models": [
-        "z-ai/glm-5.3:free",
-        "nvidia/nemotron-3-ultra-550b-a55b:free",
-        "google/gemma-4-31b-it:free",
-        "openrouter/free"
-      ],
-      "homepage": "https://openrouter.ai",
-      "registerUrl": "https://openrouter.ai",
-      "needAccount": true,
-      "sourceItemId": "ch:openrouter-ai",
       "note": "",
       "group": "api"
     },
@@ -1118,24 +828,6 @@
       "group": "api"
     },
     {
-      "key": "builtin:requesty-ai",
-      "name": "Requesty",
-      "baseUrl": "https://router.requesty.ai/v1",
-      "protocol": "openai",
-      "models": [
-        "google/gemma-4-31b-it",
-        "nvidia/nemotron-3-ultra-550b-a55b",
-        "nvidia/nemotron-3.5-lightning-30b-a3b",
-        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
-      ],
-      "homepage": "https://app.requesty.ai/api-keys",
-      "registerUrl": "https://app.requesty.ai/api-keys",
-      "needAccount": true,
-      "sourceItemId": "ch:requesty-ai",
-      "note": "",
-      "group": "api"
-    },
-    {
       "key": "builtin:respan-ai",
       "name": "RespanAI",
       "baseUrl": "https://gateway.respan.ai/v1",
@@ -1204,23 +896,6 @@
       "sourceItemId": "ch:scaledown-ai",
       "note": "",
       "group": "product"
-    },
-    {
-      "key": "builtin:siliconflow-cn",
-      "name": "硅基流动 SiliconFlow",
-      "baseUrl": "https://api.siliconflow.cn/v1",
-      "protocol": "openai",
-      "models": [
-        "GLM-Z1-9B-0414",
-        "Hunyuan-MT-7B",
-        "bge-m3"
-      ],
-      "homepage": "https://cloud.siliconflow.cn/i/yzsyS3xL",
-      "registerUrl": "https://account.siliconflow.cn/zh/login",
-      "needAccount": true,
-      "sourceItemId": "ch:siliconflow-cn",
-      "note": "",
-      "group": "api"
     },
     {
       "key": "builtin:silvrai-net",
@@ -1307,26 +982,6 @@
       "group": "api"
     },
     {
-      "key": "builtin:tokenharbor-ai",
-      "name": "TokenHarbor",
-      "baseUrl": "https://tokenharbor.ai/v1",
-      "protocol": "openai",
-      "models": [
-        "deepseek-v4.1-flash:free",
-        "deepseek-v4-flash:free",
-        "qwen3.8-flash:free",
-        "mimo-v2.6-flash:free",
-        "claude-haiku-5.5:free",
-        "th-rudder:free"
-      ],
-      "homepage": "https://tokenharbor.ai",
-      "registerUrl": "https://tokenharbor.ai",
-      "needAccount": true,
-      "sourceItemId": "ch:tokenharbor-ai",
-      "note": "",
-      "group": "api"
-    },
-    {
       "key": "builtin:tokenjuice-ai",
       "name": "TokenJuice",
       "baseUrl": "https://api.tokenjuice.ai/v1",
@@ -1379,26 +1034,6 @@
       "group": "api"
     },
     {
-      "key": "builtin:vercel-sh",
-      "name": "Vercel AI Gateway",
-      "baseUrl": "https://ai-gateway.vercel.sh/v1",
-      "protocol": "openai",
-      "models": [
-        "nvidia/nemotron-3.5-lightning-free",
-        "reflection/beam-contributor",
-        "stealth/glyph-cluster",
-        "recursive/flint-v1.1",
-        "langchain/raven-1",
-        "fish-audio/s3-pro-free"
-      ],
-      "homepage": "https://vercel.com/ai-gateway",
-      "registerUrl": "https://vercel.com/signup",
-      "needAccount": true,
-      "sourceItemId": "ch:vercel-sh",
-      "note": "",
-      "group": "api"
-    },
-    {
       "key": "builtin:vikasit-ai",
       "name": "Vikasit AI",
       "baseUrl": "https://api.vikasit.ai/v1",
@@ -1412,23 +1047,6 @@
       "sourceItemId": "ch:vikasit-ai",
       "note": "核实当时 https://api.vikasit.ai/v1/models 与 /v1/chat/completions 均返回 502（nginx Bad Gateway），域名存活但 API 服务当时异常，本次未实测调用成功",
       "group": "api"
-    },
-    {
-      "key": "builtin:wiki-agnes-ai-cn",
-      "name": "Agnes AI",
-      "baseUrl": "https://api.agnes-ai.cn/v1",
-      "protocol": "openai",
-      "models": [
-        "agnes-3.0-flash",
-        "agnes-image-2.5-flash",
-        "agnes-video-2.5-flash"
-      ],
-      "homepage": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
-      "registerUrl": "https://platform.agnes-ai.cn",
-      "needAccount": true,
-      "sourceItemId": "ch:wiki-agnes-ai-cn",
-      "note": "",
-      "group": "product"
     },
     {
       "key": "builtin:xfyun-cn",
@@ -1447,5 +1065,5 @@
       "group": "api"
     }
   ],
-  "syncedAt": "2026-12-30T11:44:16.699Z"
+  "syncedAt": "2026-12-30T11:47:25.342Z"
 }
