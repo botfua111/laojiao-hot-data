@@ -1,33 +1,33 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29T06:59:21.230Z",
+  "updatedAt": "2026-12-30T06:48:06.146Z",
   "stats": {
-    "channels": 159,
-    "offers": 188,
-    "api": 97,
+    "channels": 160,
+    "offers": 189,
+    "api": 98,
     "product": 62,
-    "rawOffers": 188,
+    "rawOffers": 189,
     "bySource": {
-      "channel": 134,
+      "channel": 135,
       "perk": 54
     },
     "merged": 20,
     "integrated": 0,
     "offline": 26,
-    "featured": 19,
+    "featured": 20,
     "excellent": 1,
     "good": 2,
     "normal": 7,
     "poor": 1,
-    "other": 129,
-    "none": 0
+    "other": 128,
+    "none": 1
   },
   "groups": [
     {
       "key": "api",
       "name": "可当 API 调用",
       "desc": "有 Base URL 或开放接口，能直接接进自己的程序",
-      "count": 97
+      "count": 98
     },
     {
       "key": "product",
@@ -40,10 +40,129 @@
     "date": "2026-12-30",
     "comparedDate": "2026-12-29",
     "hasYesterday": true,
-    "count": 0,
-    "newIds": []
+    "count": 1,
+    "newIds": [
+      "ch:prod-adaptionlabs-ai"
+    ]
   },
   "items": [
+    {
+      "id": "ch:prod-adaptionlabs-ai",
+      "source": "channel",
+      "sources": [
+        "channel"
+      ],
+      "group": "api",
+      "name": "Adaption Labs",
+      "title": "Adaption Labs",
+      "summary": "官方平台新年活动，邀请链接注册。API 为 OpenAI 兼容格式（/chat/completions，Bearer Key 鉴权）。建议标签：API、免信用卡、OpenAI兼容",
+      "quota": "新年活动：通过邀请链接用邮箱注册，注册页显示 +250 Credits；注册并验证邮箱后账户余额 1,250 Credits，永不过期，免绑卡。",
+      "models": [
+        "deepseek-v4.1-flash-1017"
+      ],
+      "modelsCount": 1,
+      "tags": [],
+      "icon": "https://adaptionlabs.ai/opengraph-image.jpg?opengraph-image.3aqn3xi9hyrlx.jpg",
+      "url": "https://adaptionlabs.ai/app/auth/referral?ref=1cf743364078f46510bbac13",
+      "hot": false,
+      "createdAt": "2026-12-30T06:48:06.146Z",
+      "updatedAt": "2026-12-30T06:48:06.146Z",
+      "offersCount": 1,
+      "baseUrl": "https://api.prod.adaptionlabs.ai/api/v1",
+      "apiKeyUrl": "",
+      "docsUrl": "https://adaptionlabs.ai/",
+      "envVar": "",
+      "exampleModel": "",
+      "maxContext": "",
+      "rateLimit": "",
+      "modalities": [],
+      "requirement": "",
+      "openaiCompatible": false,
+      "noCard": false,
+      "noSignup": false,
+      "limits": [
+        "注册形式：邮箱注册，不要用 Google 一键登录，国家选 United States。",
+        "免绑卡，不用充值。",
+        "注册后需去邮箱点验证链接，并填写姓名、语言（English）、国家（United States）后进后台。",
+        "余额在 Settings > Payment details 查看；API Key 在 Settings > API keys 创建。"
+      ],
+      "note": "官方平台新年活动，邀请链接注册。API 为 OpenAI 兼容格式（/chat/completions，Bearer Key 鉴权）。建议标签：API、免信用卡、OpenAI兼容",
+      "expiresAt": "",
+      "evidenceUrl": "https://adaptionlabs.ai/",
+      "about": [],
+      "period": "",
+      "periodName": "",
+      "amountText": "",
+      "amountNote": "",
+      "valueCny": null,
+      "howTo": "",
+      "scope": "",
+      "validity": "",
+      "deadline": "",
+      "verifiedAt": "",
+      "verifiedSource": "",
+      "claimUrl": "",
+      "provider": "",
+      "offers": [
+        {
+          "sourceId": "aitasker-channels",
+          "baseUrl": "https://api.prod.adaptionlabs.ai/api/v1",
+          "apiKeyUrl": "",
+          "docsUrl": "https://adaptionlabs.ai/",
+          "envVar": "",
+          "exampleModel": "",
+          "maxContext": "",
+          "rateLimit": "",
+          "modalities": [],
+          "requirement": "",
+          "openaiCompatible": false,
+          "noCard": false,
+          "noSignup": false,
+          "limits": [
+            "注册形式：邮箱注册，不要用 Google 一键登录，国家选 United States。",
+            "免绑卡，不用充值。",
+            "注册后需去邮箱点验证链接，并填写姓名、语言（English）、国家（United States）后进后台。",
+            "余额在 Settings > Payment details 查看；API Key 在 Settings > API keys 创建。"
+          ],
+          "note": "官方平台新年活动，邀请链接注册。API 为 OpenAI 兼容格式（/chat/completions，Bearer Key 鉴权）。建议标签：API、免信用卡、OpenAI兼容",
+          "expiresAt": "",
+          "evidenceUrl": "https://adaptionlabs.ai/",
+          "about": [],
+          "period": "",
+          "periodName": "",
+          "amountText": "",
+          "amountNote": "",
+          "valueCny": null,
+          "howTo": "",
+          "scope": "",
+          "validity": "",
+          "deadline": "",
+          "verifiedAt": "",
+          "verifiedSource": "",
+          "claimUrl": "",
+          "provider": "",
+          "key": "ch:adaption-labs-6aa0fb",
+          "source": "channel",
+          "group": "api",
+          "name": "Adaption Labs",
+          "title": "Adaption Labs",
+          "summary": "官方平台新年活动，邀请链接注册。API 为 OpenAI 兼容格式（/chat/completions，Bearer Key 鉴权）。建议标签：API、免信用卡、OpenAI兼容",
+          "quota": "新年活动：通过邀请链接用邮箱注册，注册页显示 +250 Credits；注册并验证邮箱后账户余额 1,250 Credits，永不过期，免绑卡。",
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "icon": "https://adaptionlabs.ai/opengraph-image.jpg?opengraph-image.3aqn3xi9hyrlx.jpg",
+          "url": "https://adaptionlabs.ai/app/auth/referral?ref=1cf743364078f46510bbac13",
+          "hot": false,
+          "createdAt": "2026-12-30T06:48:06.146Z",
+          "updatedAt": "2026-12-30T06:48:06.146Z",
+          "modelsCount": 1,
+          "tags": []
+        }
+      ],
+      "display": "active",
+      "routerStatus": "none"
+    },
     {
       "id": "ch:getheli-ru",
       "source": "channel",
@@ -26336,91 +26455,137 @@
           "tags": [],
           "display": "active",
           "grade": "other",
-          "score": 67,
+          "score": 71,
           "scoreBreakdown": {
-            "quotaValue": 50,
+            "quotaValue": 65,
             "availability": 85,
-            "modelCapability": 50,
+            "modelCapability": 45,
             "entryBarrier": 85,
-            "stability": 75
+            "stability": 85
           },
           "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://dashpup.ai/",
-              "https://dashpup.ai/pricing"
+              "https://dashpup.ai/（2026-12-30 直抓核实：新工作区 $100 免费额度、免绑卡、不过期可结转，活动在）",
+              "https://dashpup.ai/pricing（Free 计划 $100 免费额度 + 每连 1 工具送 $10（至多 10 个）+ 推荐 10,000 积分；Team $50/月 20,000 积分）",
+              "https://aiagentslist.io/agents/dash（转述 Dash 帮助中心：模型选择器为 Anthropic Claude Opus / Sonnet，付费计划管理员可选模型与 thinking 档位，免费工作区用固定模型）",
+              "https://theaiagentindex.com/agents/dash（官方不公布免费档固定模型型号）"
             ],
             "facts": {
               "name": "Dash",
-              "itemId": "ch:dash-dde43f",
+              "itemId": "ch:dashpup-ai",
               "homepage": "https://dashpup.ai/",
               "baseUrl": "",
               "registerUrl": "https://app.dashpup.ai/login",
               "needsAccount": true,
               "anonymous": false,
               "apiCompatible": false,
-              "quota": "$100 free credits one-time, no card, never expire, roll over",
-              "howTo": "Sign up via Slack, Teams, text, or email",
+              "callable": true,
+              "quota": "新工作区注册即送 $100 免费额度（免绑卡、永不过期、未用可结转）；每连接 1 个工具再送 $10（至多 10 个）；推荐新团队双方各得 10,000 积分（约 $25）",
+              "howTo": "在 Slack / Microsoft Teams / 短信 / 邮箱或网页聊天注册工作区即得，无需信用卡",
               "limits": [
-                "No credit card",
-                "Free credits never expire",
-                "Unused credits roll over",
-                "Platform-internal use only"
+                "额度仅限平台内使用，无公开模型 API",
+                "免费工作区使用固定模型，官方不披露具体型号，管理员不可选",
+                "付费计划（$50/月）管理员可选用 Anthropic Claude Opus / Sonnet 并调 thinking 档位",
+                "发送/写入类操作需审批确认",
+                "按积分计费：快速任务 100–400、工作流 500–1500、项目 2000–6000、图片 60/张、会议 200/20 分钟"
               ],
-              "models": [],
+              "models": [
+                "Claude Opus",
+                "Claude Sonnet"
+              ],
+              "modelDetails": [
+                {
+                  "id": "Claude Opus",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "Claude Sonnet",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T15:07:34.704Z"
+            "verifiedAt": "2026-12-30T06:10:27.273Z"
           },
-          "lastCheckedAt": "2026-12-29T15:07:34.704Z",
-          "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
+          "lastCheckedAt": "2026-12-30T06:10:27.273Z",
+          "gradeReason": "尚未确认能正常调用",
           "scoreCapped": false
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 67,
+      "score": 71,
       "scoreBreakdown": {
-        "quotaValue": 50,
+        "quotaValue": 65,
         "availability": 85,
-        "modelCapability": 50,
+        "modelCapability": 45,
         "entryBarrier": 85,
-        "stability": 75
+        "stability": 85
       },
       "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://dashpup.ai/",
-          "https://dashpup.ai/pricing"
+          "https://dashpup.ai/（2026-12-30 直抓核实：新工作区 $100 免费额度、免绑卡、不过期可结转，活动在）",
+          "https://dashpup.ai/pricing（Free 计划 $100 免费额度 + 每连 1 工具送 $10（至多 10 个）+ 推荐 10,000 积分；Team $50/月 20,000 积分）",
+          "https://aiagentslist.io/agents/dash（转述 Dash 帮助中心：模型选择器为 Anthropic Claude Opus / Sonnet，付费计划管理员可选模型与 thinking 档位，免费工作区用固定模型）",
+          "https://theaiagentindex.com/agents/dash（官方不公布免费档固定模型型号）"
         ],
         "facts": {
           "name": "Dash",
-          "itemId": "ch:dash-dde43f",
+          "itemId": "ch:dashpup-ai",
           "homepage": "https://dashpup.ai/",
           "baseUrl": "",
           "registerUrl": "https://app.dashpup.ai/login",
           "needsAccount": true,
           "anonymous": false,
           "apiCompatible": false,
-          "quota": "$100 free credits one-time, no card, never expire, roll over",
-          "howTo": "Sign up via Slack, Teams, text, or email",
+          "callable": true,
+          "quota": "新工作区注册即送 $100 免费额度（免绑卡、永不过期、未用可结转）；每连接 1 个工具再送 $10（至多 10 个）；推荐新团队双方各得 10,000 积分（约 $25）",
+          "howTo": "在 Slack / Microsoft Teams / 短信 / 邮箱或网页聊天注册工作区即得，无需信用卡",
           "limits": [
-            "No credit card",
-            "Free credits never expire",
-            "Unused credits roll over",
-            "Platform-internal use only"
+            "额度仅限平台内使用，无公开模型 API",
+            "免费工作区使用固定模型，官方不披露具体型号，管理员不可选",
+            "付费计划（$50/月）管理员可选用 Anthropic Claude Opus / Sonnet 并调 thinking 档位",
+            "发送/写入类操作需审批确认",
+            "按积分计费：快速任务 100–400、工作流 500–1500、项目 2000–6000、图片 60/张、会议 200/20 分钟"
           ],
-          "models": [],
+          "models": [
+            "Claude Opus",
+            "Claude Sonnet"
+          ],
+          "modelDetails": [
+            {
+              "id": "Claude Opus",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "Claude Sonnet",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T15:07:34.704Z"
+        "verifiedAt": "2026-12-30T06:10:27.273Z"
       },
-      "lastCheckedAt": "2026-12-29T15:07:34.704Z",
-      "gradeReason": "没有可核实的模型信息（缺少 models / modelDetails）",
+      "lastCheckedAt": "2026-12-30T06:10:27.273Z",
+      "gradeReason": "尚未确认能正常调用",
       "scoreCapped": false
     },
     {
@@ -29410,100 +29575,382 @@
           "modelsCount": 18,
           "tags": [],
           "display": "active",
-          "grade": "other",
-          "score": 65,
+          "grade": "featured",
+          "score": 79,
           "scoreBreakdown": {
-            "quotaValue": 60,
-            "availability": 75,
-            "modelCapability": 60,
-            "entryBarrier": 65,
-            "stability": 60
+            "quotaValue": 78,
+            "availability": 70,
+            "modelCapability": 90,
+            "entryBarrier": 88,
+            "stability": 70
           },
           "periodTag": "daily",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://deepai.org/chat/ai-code",
-              "https://deepai.org/pricing"
+              "https://deepai.org/chat/ai-code（官网产品页；本机直连被重置，经搜索快照核实）",
+              "https://deepai.org/zh-hans/chat/ai-code（官网中文页快照：免费账户每天最多 250 Theos（约 12 次 Claude Fable 5.2 请求），13 个不计量模型不消耗 Theos，前沿模型单次消耗表含厂商归属）",
+              "https://deepai.org/pricing（Pro 每日 265 Theos，比免费多 15；已购 Theos 解锁其余模型）",
+              "https://saibodan.com/deals/deepai-code-free-agent（2026-12-20 核验：10 款不限量 + 每日 250 Theos，长期有效无截止日）",
+              "https://freebuff.com/blog/deepai-theos-vs-freebuff-free-hours（独立实测：250 Theos 折算各旗舰次数；2026-11 免费档曾路由到 stealth 模型 Crouton Alpha，11-10 已修复）"
             ],
             "facts": {
               "name": "DeepAI Code",
-              "itemId": "ch:deepai-code-2aca5b",
+              "itemId": "ch:deepai-org",
               "homepage": "https://deepai.org/chat/ai-code",
               "baseUrl": "",
               "registerUrl": "https://deepai.org/chat/ai-code",
               "needsAccount": true,
               "anonymous": false,
               "apiCompatible": false,
-              "quota": "Up to 250 Theos/day free; 13 unmetered models; ad-supported",
-              "howTo": "Sign in with Google or Apple",
+              "callable": true,
+              "quota": "免费账号每天最高 250 Theos 用于前沿模型（约 12 次 Claude Fable 5.2 请求；按国家/地区不同，社区实测 35–250），另有 10–13 个不限量免费模型（GPT-6 Luna、Claude Haiku 5.5、GLM 5.3 Flash、DeepSeek V4.1 Flash 等）；额度自上次发放满 24 小时刷新、不结转；广告支持，免绑卡、免 API Key",
+              "howTo": "下载桌面端（macOS 13+ / Windows x64·Arm / Linux AppImage·deb）并用 Google / Apple / 邮箱注册免费账号登录即用",
               "limits": [
-                "Ad-supported",
-                "Models vary by country",
-                "Desktop app Mac/Windows only"
+                "仅桌面端，无 CLI / 网页版 / 手机版",
+                "免费模型阵容与每日 Theos 按国家/地区不同",
+                "机房 / VPN 出口 IP 会被风控（401 not available with a VPN），本机直连 deepai.org 即被重置",
+                "提示词与相关文件内容会发送给模型处理；开 Sync 聊天记录备份到账号",
+                "前沿模型为 DeepAI 内置接入名，2026-11 曾曝出与底层模型不一致，官方 11-10 后已修复",
+                "Pro（$9.99/月）每日 265 Theos、去广告、解锁全部模型"
               ],
               "models": [
-                "GPT-6 Luna",
-                "GLM 5.3 Flash",
-                "DeepSeek V4.1 Flash",
-                "MiniMax M4"
+                "gpt-6-luna",
+                "gpt-6.1-sol",
+                "gpt-6-astra",
+                "claude-opus-5-5",
+                "claude-fable-5-2",
+                "claude-sonnet-5-5",
+                "claude-haiku-5-5",
+                "gemini-4-argon",
+                "glm-5.3-flash",
+                "deepseek-v4.1-flash",
+                "kimi-k3",
+                "minimax-m4",
+                "muse-wonder",
+                "mimo-2.6-flash",
+                "mimo-2.6-pro",
+                "qwen-3.8-max-prime",
+                "deepai-cyber"
+              ],
+              "modelDetails": [
+                {
+                  "id": "gpt-6-luna",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": 1050000,
+                  "callable": true
+                },
+                {
+                  "id": "gpt-6.1-sol",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": 1050000,
+                  "callable": true
+                },
+                {
+                  "id": "gpt-6-astra",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": 1050000,
+                  "callable": true
+                },
+                {
+                  "id": "claude-opus-5-5",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": true
+                },
+                {
+                  "id": "claude-fable-5-2",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": true
+                },
+                {
+                  "id": "claude-sonnet-5-5",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": true
+                },
+                {
+                  "id": "claude-haiku-5-5",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": true
+                },
+                {
+                  "id": "gemini-4-argon",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": 1048576,
+                  "callable": true
+                },
+                {
+                  "id": "glm-5.3-flash",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": 1049000,
+                  "callable": true
+                },
+                {
+                  "id": "deepseek-v4.1-flash",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": 1050000,
+                  "callable": true
+                },
+                {
+                  "id": "kimi-k3",
+                  "vendor": "月之暗面 Kimi",
+                  "mainstream": true,
+                  "contextWindow": 1113088,
+                  "callable": true
+                },
+                {
+                  "id": "minimax-m4",
+                  "vendor": "MiniMax",
+                  "mainstream": true,
+                  "contextWindow": 1048576,
+                  "callable": true
+                },
+                {
+                  "id": "muse-wonder",
+                  "vendor": "Meta",
+                  "mainstream": true,
+                  "contextWindow": 1048576,
+                  "callable": true
+                },
+                {
+                  "id": "mimo-2.6-flash",
+                  "vendor": "小米",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "mimo-2.6-pro",
+                  "vendor": "小米",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "qwen-3.8-max-prime",
+                  "vendor": "阿里 Qwen",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "deepai-cyber",
+                  "vendor": "DeepAI",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
               ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T15:07:34.704Z"
+            "verifiedAt": "2026-12-30T06:10:27.273Z"
           },
-          "lastCheckedAt": "2026-12-29T15:07:34.704Z",
-          "gradeReason": "尚未确认能正常调用",
+          "lastCheckedAt": "2026-12-30T06:10:27.273Z",
+          "gradeReason": "主流厂商模型上下文 1.11M ≥ 1M 且可正常调用",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "other",
-      "score": 65,
+      "grade": "featured",
+      "score": 79,
       "scoreBreakdown": {
-        "quotaValue": 60,
-        "availability": 75,
-        "modelCapability": 60,
-        "entryBarrier": 65,
-        "stability": 60
+        "quotaValue": 78,
+        "availability": 70,
+        "modelCapability": 90,
+        "entryBarrier": 88,
+        "stability": 70
       },
       "periodTag": "daily",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://deepai.org/chat/ai-code",
-          "https://deepai.org/pricing"
+          "https://deepai.org/chat/ai-code（官网产品页；本机直连被重置，经搜索快照核实）",
+          "https://deepai.org/zh-hans/chat/ai-code（官网中文页快照：免费账户每天最多 250 Theos（约 12 次 Claude Fable 5.2 请求），13 个不计量模型不消耗 Theos，前沿模型单次消耗表含厂商归属）",
+          "https://deepai.org/pricing（Pro 每日 265 Theos，比免费多 15；已购 Theos 解锁其余模型）",
+          "https://saibodan.com/deals/deepai-code-free-agent（2026-12-20 核验：10 款不限量 + 每日 250 Theos，长期有效无截止日）",
+          "https://freebuff.com/blog/deepai-theos-vs-freebuff-free-hours（独立实测：250 Theos 折算各旗舰次数；2026-11 免费档曾路由到 stealth 模型 Crouton Alpha，11-10 已修复）"
         ],
         "facts": {
           "name": "DeepAI Code",
-          "itemId": "ch:deepai-code-2aca5b",
+          "itemId": "ch:deepai-org",
           "homepage": "https://deepai.org/chat/ai-code",
           "baseUrl": "",
           "registerUrl": "https://deepai.org/chat/ai-code",
           "needsAccount": true,
           "anonymous": false,
           "apiCompatible": false,
-          "quota": "Up to 250 Theos/day free; 13 unmetered models; ad-supported",
-          "howTo": "Sign in with Google or Apple",
+          "callable": true,
+          "quota": "免费账号每天最高 250 Theos 用于前沿模型（约 12 次 Claude Fable 5.2 请求；按国家/地区不同，社区实测 35–250），另有 10–13 个不限量免费模型（GPT-6 Luna、Claude Haiku 5.5、GLM 5.3 Flash、DeepSeek V4.1 Flash 等）；额度自上次发放满 24 小时刷新、不结转；广告支持，免绑卡、免 API Key",
+          "howTo": "下载桌面端（macOS 13+ / Windows x64·Arm / Linux AppImage·deb）并用 Google / Apple / 邮箱注册免费账号登录即用",
           "limits": [
-            "Ad-supported",
-            "Models vary by country",
-            "Desktop app Mac/Windows only"
+            "仅桌面端，无 CLI / 网页版 / 手机版",
+            "免费模型阵容与每日 Theos 按国家/地区不同",
+            "机房 / VPN 出口 IP 会被风控（401 not available with a VPN），本机直连 deepai.org 即被重置",
+            "提示词与相关文件内容会发送给模型处理；开 Sync 聊天记录备份到账号",
+            "前沿模型为 DeepAI 内置接入名，2026-11 曾曝出与底层模型不一致，官方 11-10 后已修复",
+            "Pro（$9.99/月）每日 265 Theos、去广告、解锁全部模型"
           ],
           "models": [
-            "GPT-6 Luna",
-            "GLM 5.3 Flash",
-            "DeepSeek V4.1 Flash",
-            "MiniMax M4"
+            "gpt-6-luna",
+            "gpt-6.1-sol",
+            "gpt-6-astra",
+            "claude-opus-5-5",
+            "claude-fable-5-2",
+            "claude-sonnet-5-5",
+            "claude-haiku-5-5",
+            "gemini-4-argon",
+            "glm-5.3-flash",
+            "deepseek-v4.1-flash",
+            "kimi-k3",
+            "minimax-m4",
+            "muse-wonder",
+            "mimo-2.6-flash",
+            "mimo-2.6-pro",
+            "qwen-3.8-max-prime",
+            "deepai-cyber"
+          ],
+          "modelDetails": [
+            {
+              "id": "gpt-6-luna",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": 1050000,
+              "callable": true
+            },
+            {
+              "id": "gpt-6.1-sol",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": 1050000,
+              "callable": true
+            },
+            {
+              "id": "gpt-6-astra",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": 1050000,
+              "callable": true
+            },
+            {
+              "id": "claude-opus-5-5",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": true
+            },
+            {
+              "id": "claude-fable-5-2",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": true
+            },
+            {
+              "id": "claude-sonnet-5-5",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": true
+            },
+            {
+              "id": "claude-haiku-5-5",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": true
+            },
+            {
+              "id": "gemini-4-argon",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": 1048576,
+              "callable": true
+            },
+            {
+              "id": "glm-5.3-flash",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": 1049000,
+              "callable": true
+            },
+            {
+              "id": "deepseek-v4.1-flash",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 1050000,
+              "callable": true
+            },
+            {
+              "id": "kimi-k3",
+              "vendor": "月之暗面 Kimi",
+              "mainstream": true,
+              "contextWindow": 1113088,
+              "callable": true
+            },
+            {
+              "id": "minimax-m4",
+              "vendor": "MiniMax",
+              "mainstream": true,
+              "contextWindow": 1048576,
+              "callable": true
+            },
+            {
+              "id": "muse-wonder",
+              "vendor": "Meta",
+              "mainstream": true,
+              "contextWindow": 1048576,
+              "callable": true
+            },
+            {
+              "id": "mimo-2.6-flash",
+              "vendor": "小米",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "mimo-2.6-pro",
+              "vendor": "小米",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "qwen-3.8-max-prime",
+              "vendor": "阿里 Qwen",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "deepai-cyber",
+              "vendor": "DeepAI",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            }
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T15:07:34.704Z"
+        "verifiedAt": "2026-12-30T06:10:27.273Z"
       },
-      "lastCheckedAt": "2026-12-29T15:07:34.704Z",
-      "gradeReason": "尚未确认能正常调用",
+      "lastCheckedAt": "2026-12-30T06:10:27.273Z",
+      "gradeReason": "主流厂商模型上下文 1.11M ≥ 1M 且可正常调用",
       "scoreCapped": false
     },
     {
@@ -42400,6 +42847,6 @@
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-30T06:03:39.239Z",
-  "syncedAt": "2026-12-30T06:03:50.947Z"
+  "verdictsUpdatedAt": "2026-12-30T07:20:01.668Z",
+  "syncedAt": "2026-12-30T07:20:13.773Z"
 }
