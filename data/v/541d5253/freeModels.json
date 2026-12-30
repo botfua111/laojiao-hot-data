@@ -12,14 +12,14 @@
       "perk": 54
     },
     "merged": 20,
-    "integrated": 2,
+    "integrated": 1,
     "offline": 25,
-    "featured": 13,
+    "featured": 16,
     "excellent": 1,
     "good": 2,
     "normal": 5,
     "poor": 1,
-    "other": 137,
+    "other": 134,
     "none": 0
   },
   "groups": [
@@ -6531,82 +6531,130 @@
           "tags": [],
           "display": "active",
           "grade": "other",
-          "score": 69,
+          "score": 74,
           "scoreBreakdown": {
-            "quotaValue": 55,
-            "availability": 75,
-            "modelCapability": 85,
+            "quotaValue": 70,
+            "availability": 80,
+            "modelCapability": 75,
             "entryBarrier": 85,
-            "stability": 40
+            "stability": 50
           },
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://beatapi.io/（HTTP 200，官网可达，免费模型宣传）",
-              "https://api.beatapi.io/v1/text/models（HTTP 200，模型目录在列 deepseek-v4.1-flash-free / glm-5.3-flash-free / hy4.1-flash-free）"
+              "https://beatapi.io",
+              "https://api.beatapi.io/v1/text/models"
             ],
             "facts": {
               "name": "BeatAPI",
               "itemId": "ch:beatapi-io",
               "homepage": "https://beatapi.io",
               "baseUrl": "https://api.beatapi.io/v1",
-              "registerUrl": "https://beatapi.io/dashboard/apikeys",
+              "registerUrl": "",
               "needsAccount": true,
               "anonymous": false,
-              "quota": "三个免费模型输入输出均为 $0，无需充值；首次充值前每账号每分钟 1 次成功请求，充值后每分钟 10 次；免费额度随时可能限量或下线",
-              "register": "邮箱注册获取 API Key，无需绑卡",
+              "callable": false,
+              "quota": "三个免费模型输入输出均为 $0，无需充值；首次充值前每账号每分钟 1 次成功请求",
+              "register": "邮箱注册 API Key",
               "models": [
                 "deepseek-v4.1-flash-free",
                 "glm-5.3-flash-free",
-                "hy4.1-flash-free"
+                "hy4-flash-free"
+              ],
+              "modelDetails": [
+                {
+                  "id": "deepseek-v4.1-flash-free",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "glm-5.3-flash-free",
+                  "vendor": "Zhipu",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "hy4-flash-free",
+                  "vendor": "Tencent",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
               ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T13:13:13.394Z"
+            "verifiedAt": "2026-12-30T03:09:54.704Z"
           },
-          "lastCheckedAt": "2026-12-29T13:13:13.394Z",
+          "lastCheckedAt": "2026-12-30T03:09:54.704Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 69,
+      "score": 74,
       "scoreBreakdown": {
-        "quotaValue": 55,
-        "availability": 75,
-        "modelCapability": 85,
+        "quotaValue": 70,
+        "availability": 80,
+        "modelCapability": 75,
         "entryBarrier": 85,
-        "stability": 40
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://beatapi.io/（HTTP 200，官网可达，免费模型宣传）",
-          "https://api.beatapi.io/v1/text/models（HTTP 200，模型目录在列 deepseek-v4.1-flash-free / glm-5.3-flash-free / hy4.1-flash-free）"
+          "https://beatapi.io",
+          "https://api.beatapi.io/v1/text/models"
         ],
         "facts": {
           "name": "BeatAPI",
           "itemId": "ch:beatapi-io",
           "homepage": "https://beatapi.io",
           "baseUrl": "https://api.beatapi.io/v1",
-          "registerUrl": "https://beatapi.io/dashboard/apikeys",
+          "registerUrl": "",
           "needsAccount": true,
           "anonymous": false,
-          "quota": "三个免费模型输入输出均为 $0，无需充值；首次充值前每账号每分钟 1 次成功请求，充值后每分钟 10 次；免费额度随时可能限量或下线",
-          "register": "邮箱注册获取 API Key，无需绑卡",
+          "callable": false,
+          "quota": "三个免费模型输入输出均为 $0，无需充值；首次充值前每账号每分钟 1 次成功请求",
+          "register": "邮箱注册 API Key",
           "models": [
             "deepseek-v4.1-flash-free",
             "glm-5.3-flash-free",
-            "hy4.1-flash-free"
+            "hy4-flash-free"
+          ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "glm-5.3-flash-free",
+              "vendor": "Zhipu",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "hy4-flash-free",
+              "vendor": "Tencent",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            }
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T13:13:13.394Z"
+        "verifiedAt": "2026-12-30T03:09:54.704Z"
       },
-      "lastCheckedAt": "2026-12-29T13:13:13.394Z",
+      "lastCheckedAt": "2026-12-30T03:09:54.704Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -7958,90 +8006,322 @@
           "tags": [],
           "display": "active",
           "grade": "other",
-          "score": 78,
+          "score": 80,
           "scoreBreakdown": {
             "quotaValue": 85,
-            "availability": 90,
-            "modelCapability": 60,
-            "entryBarrier": 70,
-            "stability": 70
+            "availability": 80,
+            "modelCapability": 85,
+            "entryBarrier": 85,
+            "stability": 50
           },
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://anyapi.ai/pricing（Free 档 $0/月：ANY Tokens 100K/天、No credit card required）",
-              "https://docs.anyapi.ai/（官方文档 Pricing & Plans：100,000 AnyTokens/day for free）",
-              "https://api.anyapi.ai/v1/models（返回 401，端点可达）",
-              "https://anyapi.ai/（模型页含 Qwen3.8 27B (free)、Ling 3.0 Flash Fin (free) 等 free 级模型）"
+              "https://anyapi.ai/pricing",
+              "https://api.anyapi.ai/v1"
             ],
             "facts": {
               "name": "AnyAPI.ai",
               "itemId": "ch:anyapi-ai",
               "homepage": "https://anyapi.ai/",
               "baseUrl": "https://api.anyapi.ai/v1",
-              "registerUrl": "https://dash.anyapi.ai/",
+              "registerUrl": "",
               "needsAccount": true,
               "anonymous": false,
-              "quota": "免费档 $0/月：每天 100,000 AnyTokens（1 AnyToken 约 1000 tokens，每天清零不结转），可用全部 free 级模型，免绑卡；免费档限流且无 SLA",
-              "register": "控制台 dash.anyapi.ai 注册（官网未写明邮箱或第三方登录形式，需注册实测确认）",
+              "callable": false,
+              "quota": "免费档 $0/月，每天 100,000 AnyTokens（约 1 亿 tokens），每 24 小时自动刷新，不结转，免信用卡，免费档限 100 次/分钟",
+              "register": "邮箱注册",
               "models": [
-                "Qwen3.8 27B (free)",
-                "Ling 3.0 Flash Fin (free)",
-                "Ling 3.0 Flash Sante (free)",
-                "Gemma 3n 4B (free)",
-                "Xiaomi MiMo-V2.6-Flash"
+                "Claude Opus 5.5",
+                "Claude Fable 5.1",
+                "Claude Sonnet 4.6",
+                "Claude Haiku 4.5",
+                "Gemini 3.8 Flash",
+                "Gemini 2.5 Pro",
+                "DeepSeek V4.1 Flash",
+                "DeepSeek V4 Pro",
+                "Kimi K3",
+                "Seed 2.1 Turbo",
+                "Llama 4 Maverick",
+                "Mistral Medium 3.5",
+                "Gemma 3n 4B",
+                "Ling 3.0 Flash Fin",
+                "MiniMax M3"
+              ],
+              "modelDetails": [
+                {
+                  "id": "Claude Opus 5.5",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "Claude Fable 5.1",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "Claude Sonnet 4.6",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "Claude Haiku 4.5",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "Gemini 3.8 Flash",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "Gemini 2.5 Pro",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "DeepSeek V4.1 Flash",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "DeepSeek V4 Pro",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "Kimi K3",
+                  "vendor": "Moonshot",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "Seed 2.1 Turbo",
+                  "vendor": "ByteDance",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "Llama 4 Maverick",
+                  "vendor": "Meta",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "Mistral Medium 3.5",
+                  "vendor": "Mistral",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "Gemma 3n 4B",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "Ling 3.0 Flash Fin",
+                  "vendor": "",
+                  "mainstream": null,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "MiniMax M3",
+                  "vendor": "MiniMax",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
               ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T13:02:56.169Z"
+            "verifiedAt": "2026-12-30T03:09:54.704Z"
           },
-          "lastCheckedAt": "2026-12-29T13:02:56.169Z",
+          "lastCheckedAt": "2026-12-30T03:09:54.704Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 78,
+      "score": 80,
       "scoreBreakdown": {
         "quotaValue": 85,
-        "availability": 90,
-        "modelCapability": 60,
-        "entryBarrier": 70,
-        "stability": 70
+        "availability": 80,
+        "modelCapability": 85,
+        "entryBarrier": 85,
+        "stability": 50
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://anyapi.ai/pricing（Free 档 $0/月：ANY Tokens 100K/天、No credit card required）",
-          "https://docs.anyapi.ai/（官方文档 Pricing & Plans：100,000 AnyTokens/day for free）",
-          "https://api.anyapi.ai/v1/models（返回 401，端点可达）",
-          "https://anyapi.ai/（模型页含 Qwen3.8 27B (free)、Ling 3.0 Flash Fin (free) 等 free 级模型）"
+          "https://anyapi.ai/pricing",
+          "https://api.anyapi.ai/v1"
         ],
         "facts": {
           "name": "AnyAPI.ai",
           "itemId": "ch:anyapi-ai",
           "homepage": "https://anyapi.ai/",
           "baseUrl": "https://api.anyapi.ai/v1",
-          "registerUrl": "https://dash.anyapi.ai/",
+          "registerUrl": "",
           "needsAccount": true,
           "anonymous": false,
-          "quota": "免费档 $0/月：每天 100,000 AnyTokens（1 AnyToken 约 1000 tokens，每天清零不结转），可用全部 free 级模型，免绑卡；免费档限流且无 SLA",
-          "register": "控制台 dash.anyapi.ai 注册（官网未写明邮箱或第三方登录形式，需注册实测确认）",
+          "callable": false,
+          "quota": "免费档 $0/月，每天 100,000 AnyTokens（约 1 亿 tokens），每 24 小时自动刷新，不结转，免信用卡，免费档限 100 次/分钟",
+          "register": "邮箱注册",
           "models": [
-            "Qwen3.8 27B (free)",
-            "Ling 3.0 Flash Fin (free)",
-            "Ling 3.0 Flash Sante (free)",
-            "Gemma 3n 4B (free)",
-            "Xiaomi MiMo-V2.6-Flash"
+            "Claude Opus 5.5",
+            "Claude Fable 5.1",
+            "Claude Sonnet 4.6",
+            "Claude Haiku 4.5",
+            "Gemini 3.8 Flash",
+            "Gemini 2.5 Pro",
+            "DeepSeek V4.1 Flash",
+            "DeepSeek V4 Pro",
+            "Kimi K3",
+            "Seed 2.1 Turbo",
+            "Llama 4 Maverick",
+            "Mistral Medium 3.5",
+            "Gemma 3n 4B",
+            "Ling 3.0 Flash Fin",
+            "MiniMax M3"
+          ],
+          "modelDetails": [
+            {
+              "id": "Claude Opus 5.5",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "Claude Fable 5.1",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "Claude Sonnet 4.6",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "Claude Haiku 4.5",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "Gemini 3.8 Flash",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "Gemini 2.5 Pro",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "DeepSeek V4.1 Flash",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "DeepSeek V4 Pro",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "Kimi K3",
+              "vendor": "Moonshot",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "Seed 2.1 Turbo",
+              "vendor": "ByteDance",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "Llama 4 Maverick",
+              "vendor": "Meta",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "Mistral Medium 3.5",
+              "vendor": "Mistral",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "Gemma 3n 4B",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "Ling 3.0 Flash Fin",
+              "vendor": "",
+              "mainstream": null,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "MiniMax M3",
+              "vendor": "MiniMax",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            }
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T13:02:56.169Z"
+        "verifiedAt": "2026-12-30T03:09:54.704Z"
       },
-      "lastCheckedAt": "2026-12-29T13:02:56.169Z",
+      "lastCheckedAt": "2026-12-30T03:09:54.704Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -8163,83 +8443,101 @@
           "tags": [],
           "display": "active",
           "grade": "other",
-          "score": 80,
+          "score": 79,
           "scoreBreakdown": {
-            "quotaValue": 85,
-            "availability": 95,
-            "modelCapability": 45,
+            "quotaValue": 90,
+            "availability": 90,
+            "modelCapability": 50,
             "entryBarrier": 100,
-            "stability": 65
+            "stability": 40
           },
-          "routerStatus": "integrated",
+          "routerStatus": "none",
           "routerChannelKey": "builtin:apisfreellm-com",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://apisfreellm.com/（官网全文核实：no key, no signup, no payment；10,000 requests or 10,000,000 tokens per day per IP，00:00 UTC 重置；32K 上下文）",
-              "https://api.apisfreellm.com/v1/models（HTTP 200）",
-              "实测：POST https://api.apisfreellm.com/v1/chat/completions（Bearer free，model free-ai）返回 200 与 chat.completion 响应"
+              "https://apisfreellm.com/",
+              "https://api.apisfreellm.com/v1"
             ],
             "facts": {
               "name": "APIsFreeLLM",
               "itemId": "ch:apisfreellm-com",
               "homepage": "https://apisfreellm.com/",
               "baseUrl": "https://api.apisfreellm.com/v1",
-              "registerUrl": "https://apisfreellm.com/",
+              "registerUrl": "",
               "needsAccount": false,
               "anonymous": true,
-              "quota": "每天 10,000 次请求或 10,000,000 tokens（先到为准，按 IP 限流，00:00 UTC 重置），长期免费；无 key，任意字符串可作 API Key；1 req/s、2 并发、32K 上下文、16K 输出",
-              "register": "免注册免 key，匿名可用",
+              "callable": true,
+              "quota": "每天免费 10,000 次请求或 1,000 万 tokens（先到为准），每天 00:00 UTC 重置，无需注册、无需 API Key、无需绑卡，长期免费",
+              "register": "无需注册，任意字符串可作 API Key",
               "models": [
                 "free-ai"
               ],
+              "modelDetails": [
+                {
+                  "id": "free-ai",
+                  "vendor": "",
+                  "mainstream": null,
+                  "contextWindow": 32768,
+                  "callable": true
+                }
+              ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T13:02:56.169Z"
+            "verifiedAt": "2026-12-30T03:09:54.704Z"
           },
-          "lastCheckedAt": "2026-12-29T13:02:56.169Z",
-          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+          "lastCheckedAt": "2026-12-30T03:09:54.704Z",
+          "gradeReason": "存在厂商未知的免费模型，无法判定是否主流厂商（待补全 vendor）",
           "scoreCapped": false
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 80,
+      "score": 79,
       "scoreBreakdown": {
-        "quotaValue": 85,
-        "availability": 95,
-        "modelCapability": 45,
+        "quotaValue": 90,
+        "availability": 90,
+        "modelCapability": 50,
         "entryBarrier": 100,
-        "stability": 65
+        "stability": 40
       },
-      "routerStatus": "integrated",
+      "routerStatus": "none",
       "routerChannelKey": "builtin:apisfreellm-com",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://apisfreellm.com/（官网全文核实：no key, no signup, no payment；10,000 requests or 10,000,000 tokens per day per IP，00:00 UTC 重置；32K 上下文）",
-          "https://api.apisfreellm.com/v1/models（HTTP 200）",
-          "实测：POST https://api.apisfreellm.com/v1/chat/completions（Bearer free，model free-ai）返回 200 与 chat.completion 响应"
+          "https://apisfreellm.com/",
+          "https://api.apisfreellm.com/v1"
         ],
         "facts": {
           "name": "APIsFreeLLM",
           "itemId": "ch:apisfreellm-com",
           "homepage": "https://apisfreellm.com/",
           "baseUrl": "https://api.apisfreellm.com/v1",
-          "registerUrl": "https://apisfreellm.com/",
+          "registerUrl": "",
           "needsAccount": false,
           "anonymous": true,
-          "quota": "每天 10,000 次请求或 10,000,000 tokens（先到为准，按 IP 限流，00:00 UTC 重置），长期免费；无 key，任意字符串可作 API Key；1 req/s、2 并发、32K 上下文、16K 输出",
-          "register": "免注册免 key，匿名可用",
+          "callable": true,
+          "quota": "每天免费 10,000 次请求或 1,000 万 tokens（先到为准），每天 00:00 UTC 重置，无需注册、无需 API Key、无需绑卡，长期免费",
+          "register": "无需注册，任意字符串可作 API Key",
           "models": [
             "free-ai"
           ],
+          "modelDetails": [
+            {
+              "id": "free-ai",
+              "vendor": "",
+              "mainstream": null,
+              "contextWindow": 32768,
+              "callable": true
+            }
+          ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T13:02:56.169Z"
+        "verifiedAt": "2026-12-30T03:09:54.704Z"
       },
-      "lastCheckedAt": "2026-12-29T13:02:56.169Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "lastCheckedAt": "2026-12-30T03:09:54.704Z",
+      "gradeReason": "存在厂商未知的免费模型，无法判定是否主流厂商（待补全 vendor）",
       "scoreCapped": false
     },
     {
@@ -12297,80 +12595,98 @@
           "tags": [],
           "display": "active",
           "grade": "other",
-          "score": 77,
+          "score": 71,
           "scoreBreakdown": {
-            "quotaValue": 70,
-            "availability": 85,
-            "modelCapability": 85,
-            "entryBarrier": 55,
-            "stability": 90
+            "quotaValue": 75,
+            "availability": 80,
+            "modelCapability": 70,
+            "entryBarrier": 45,
+            "stability": 80
           },
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://www.volcengine.com/product/ark（HTTP 200，火山方舟官方平台页在，免费额度/协作奖励计划宣传）",
-              "https://ark.cn-beijing.volces.com/api/v3/chat/completions（返回 401 鉴权错误，端点可达）"
+              "https://www.volcengine.com/product/ark",
+              "https://ark.cn-beijing.volces.com/api/v3"
             ],
             "facts": {
               "name": "火山方舟（火山引擎）",
               "itemId": "ch:ark-cn-beijing-volces-com",
               "homepage": "https://www.volcengine.com/product/ark",
               "baseUrl": "https://ark.cn-beijing.volces.com/api/v3",
-              "registerUrl": "https://console.volcengine.com/auth/signup",
+              "registerUrl": "",
               "needsAccount": true,
               "anonymous": false,
-              "quota": "安心体验模式赠送 50 万 tokens 一次性额度（用完自动暂停）；注册即得免费推理额度按模型计算；协作奖励计划每日单模型最高 500 万免费 tokens（需参与数据协作）",
+              "callable": false,
+              "quota": "安心体验模式赠送 50 万 tokens 一次性额度；注册即得免费推理额度；协作奖励计划个人每日单模型最多 200 万免费 tokens",
               "register": "手机号注册火山引擎账号，继续使用需实名认证，免绑卡",
               "models": [
-                "Doubao-Seed-Evolving",
-                "Doubao-Seed-2.1-pro"
+                "Doubao-Seed-Evolving"
+              ],
+              "modelDetails": [
+                {
+                  "id": "Doubao-Seed-Evolving",
+                  "vendor": "ByteDance",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
               ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T13:13:13.394Z"
+            "verifiedAt": "2026-12-30T03:09:54.704Z"
           },
-          "lastCheckedAt": "2026-12-29T13:13:13.394Z",
+          "lastCheckedAt": "2026-12-30T03:09:54.704Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
           "scoreCapped": false
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 77,
+      "score": 71,
       "scoreBreakdown": {
-        "quotaValue": 70,
-        "availability": 85,
-        "modelCapability": 85,
-        "entryBarrier": 55,
-        "stability": 90
+        "quotaValue": 75,
+        "availability": 80,
+        "modelCapability": 70,
+        "entryBarrier": 45,
+        "stability": 80
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://www.volcengine.com/product/ark（HTTP 200，火山方舟官方平台页在，免费额度/协作奖励计划宣传）",
-          "https://ark.cn-beijing.volces.com/api/v3/chat/completions（返回 401 鉴权错误，端点可达）"
+          "https://www.volcengine.com/product/ark",
+          "https://ark.cn-beijing.volces.com/api/v3"
         ],
         "facts": {
           "name": "火山方舟（火山引擎）",
           "itemId": "ch:ark-cn-beijing-volces-com",
           "homepage": "https://www.volcengine.com/product/ark",
           "baseUrl": "https://ark.cn-beijing.volces.com/api/v3",
-          "registerUrl": "https://console.volcengine.com/auth/signup",
+          "registerUrl": "",
           "needsAccount": true,
           "anonymous": false,
-          "quota": "安心体验模式赠送 50 万 tokens 一次性额度（用完自动暂停）；注册即得免费推理额度按模型计算；协作奖励计划每日单模型最高 500 万免费 tokens（需参与数据协作）",
+          "callable": false,
+          "quota": "安心体验模式赠送 50 万 tokens 一次性额度；注册即得免费推理额度；协作奖励计划个人每日单模型最多 200 万免费 tokens",
           "register": "手机号注册火山引擎账号，继续使用需实名认证，免绑卡",
           "models": [
-            "Doubao-Seed-Evolving",
-            "Doubao-Seed-2.1-pro"
+            "Doubao-Seed-Evolving"
+          ],
+          "modelDetails": [
+            {
+              "id": "Doubao-Seed-Evolving",
+              "vendor": "ByteDance",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            }
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T13:13:13.394Z"
+        "verifiedAt": "2026-12-30T03:09:54.704Z"
       },
-      "lastCheckedAt": "2026-12-29T13:13:13.394Z",
+      "lastCheckedAt": "2026-12-30T03:09:54.704Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false
     },
@@ -25658,105 +25974,175 @@
           "tags": [],
           "display": "active",
           "grade": "other",
-          "score": 69,
+          "score": 80,
           "scoreBreakdown": {
-            "quotaValue": 70,
+            "quotaValue": 85,
             "availability": 85,
             "modelCapability": 80,
-            "entryBarrier": 85,
+            "entryBarrier": 60,
             "stability": 85
           },
-          "periodTag": "daily",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://argoai.top/（官网全文核实：Scout 档 Free forever——每天 1M uncensored tokens + 1M censored tokens；FAQ 确认 Scout is free forever, no card）",
-              "官网模型选择器列示可用模型：Qwen Symbiosis v2、Palamedes、Cerberus、Muse Glimmer、GPT-6.3 Astra、Kimi K3.1 Pro"
+              "https://argoai.top/"
             ],
             "facts": {
               "name": "Argo",
               "itemId": "ch:argoai-top",
               "homepage": "https://argoai.top/",
               "baseUrl": "",
-              "registerUrl": "https://argoai.top/",
+              "registerUrl": "",
               "needsAccount": true,
               "anonymous": false,
               "apiCompatible": false,
-              "quota": "Scout 免费档永久免费：每天 100 万 uncensored tokens + 100 万 censored tokens，附一台自带浏览器的云电脑；候选条目所写\"每天 1000 万/2500 万\"与官网不符，官网 Scout 档为每天各 100 万（付费档 Navigator $7.50/月 50M/天、Desktop $17.50/月 不限量）",
-              "howTo": "官网 Start free → Google 账号登录 → 选择 Scout 免费档，为每个 bot 选模型",
+              "callable": true,
+              "quota": "Scout 免费档永久免费：无审查模型每天 100 万 tokens，其他模型每天 250 万 tokens（以官网页面为准，条目所称 1000 万/2500 万与页面不符）",
+              "howTo": "Google 账号登录 argoai.top，在 Scout 应用内使用",
               "limits": [
-                "须年满 18 岁",
-                "无公开 API，模型内置在应用内使用",
-                "无审查模型，内容责任自负",
-                "付费档暂只收加密货币（免费档无需付款）"
+                "Google 账号注册",
+                "须确认年满 18 岁",
+                "无公开 API，模型内置在应用内使用"
               ],
               "models": [
-                "GPT-6.3 Astra",
-                "Kimi K3.1 Pro",
-                "Qwen Symbiosis v2",
-                "Palamedes",
-                "Cerberus",
-                "Muse Glimmer"
+                "DeepSeek（无审查版）",
+                "GLM（无审查版）",
+                "MiniMax（无审查版）",
+                "Grok 系列",
+                "GPT-6 Astra"
+              ],
+              "modelDetails": [
+                {
+                  "id": "DeepSeek（无审查版）",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "GLM（无审查版）",
+                  "vendor": "Zhipu",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "MiniMax（无审查版）",
+                  "vendor": "MiniMax",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Grok 系列",
+                  "vendor": "xAI",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "GPT-6 Astra",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
               ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T13:02:56.257Z"
+            "verifiedAt": "2026-12-30T03:09:55.206Z"
           },
-          "lastCheckedAt": "2026-12-29T13:02:56.257Z",
-          "gradeReason": "尚未确认能正常调用",
+          "lastCheckedAt": "2026-12-30T03:09:55.206Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
           "scoreCapped": true
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 69,
+      "score": 80,
       "scoreBreakdown": {
-        "quotaValue": 70,
+        "quotaValue": 85,
         "availability": 85,
         "modelCapability": 80,
-        "entryBarrier": 85,
+        "entryBarrier": 60,
         "stability": 85
       },
-      "periodTag": "daily",
+      "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://argoai.top/（官网全文核实：Scout 档 Free forever——每天 1M uncensored tokens + 1M censored tokens；FAQ 确认 Scout is free forever, no card）",
-          "官网模型选择器列示可用模型：Qwen Symbiosis v2、Palamedes、Cerberus、Muse Glimmer、GPT-6.3 Astra、Kimi K3.1 Pro"
+          "https://argoai.top/"
         ],
         "facts": {
           "name": "Argo",
           "itemId": "ch:argoai-top",
           "homepage": "https://argoai.top/",
           "baseUrl": "",
-          "registerUrl": "https://argoai.top/",
+          "registerUrl": "",
           "needsAccount": true,
           "anonymous": false,
           "apiCompatible": false,
-          "quota": "Scout 免费档永久免费：每天 100 万 uncensored tokens + 100 万 censored tokens，附一台自带浏览器的云电脑；候选条目所写\"每天 1000 万/2500 万\"与官网不符，官网 Scout 档为每天各 100 万（付费档 Navigator $7.50/月 50M/天、Desktop $17.50/月 不限量）",
-          "howTo": "官网 Start free → Google 账号登录 → 选择 Scout 免费档，为每个 bot 选模型",
+          "callable": true,
+          "quota": "Scout 免费档永久免费：无审查模型每天 100 万 tokens，其他模型每天 250 万 tokens（以官网页面为准，条目所称 1000 万/2500 万与页面不符）",
+          "howTo": "Google 账号登录 argoai.top，在 Scout 应用内使用",
           "limits": [
-            "须年满 18 岁",
-            "无公开 API，模型内置在应用内使用",
-            "无审查模型，内容责任自负",
-            "付费档暂只收加密货币（免费档无需付款）"
+            "Google 账号注册",
+            "须确认年满 18 岁",
+            "无公开 API，模型内置在应用内使用"
           ],
           "models": [
-            "GPT-6.3 Astra",
-            "Kimi K3.1 Pro",
-            "Qwen Symbiosis v2",
-            "Palamedes",
-            "Cerberus",
-            "Muse Glimmer"
+            "DeepSeek（无审查版）",
+            "GLM（无审查版）",
+            "MiniMax（无审查版）",
+            "Grok 系列",
+            "GPT-6 Astra"
+          ],
+          "modelDetails": [
+            {
+              "id": "DeepSeek（无审查版）",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "GLM（无审查版）",
+              "vendor": "Zhipu",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "MiniMax（无审查版）",
+              "vendor": "MiniMax",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Grok 系列",
+              "vendor": "xAI",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "GPT-6 Astra",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            }
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T13:02:56.257Z"
+        "verifiedAt": "2026-12-30T03:09:55.206Z"
       },
-      "lastCheckedAt": "2026-12-29T13:02:56.257Z",
-      "gradeReason": "尚未确认能正常调用",
+      "lastCheckedAt": "2026-12-30T03:09:55.206Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
       "scoreCapped": true
     },
     {
@@ -27164,12 +27550,12 @@
           "modelsCount": 1,
           "tags": [],
           "display": "active",
-          "grade": "other",
-          "score": 69,
+          "grade": "featured",
+          "score": 84,
           "scoreBreakdown": {
             "quotaValue": 80,
             "availability": 85,
-            "modelCapability": 70,
+            "modelCapability": 85,
             "entryBarrier": 85,
             "stability": 85
           },
@@ -27178,44 +27564,54 @@
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://bolt.new/",
-              "https://bolt.new/pricing"
+              "https://bolt.new/pricing",
+              "https://bolt.new/blog/claude-sonnet-4-6-in-bolt"
             ],
             "facts": {
               "name": "Bolt.new",
-              "itemId": "bolt-new",
+              "itemId": "ch:bolt-new",
               "homepage": "https://bolt.new/",
               "baseUrl": "",
-              "registerUrl": "https://bolt.new/",
+              "registerUrl": "",
               "needsAccount": true,
               "anonymous": false,
               "apiCompatible": false,
-              "quota": "Free 档每月 100 万 tokens，每日 300 千，免费不滚存",
-              "howTo": "官网登录后在 Bolt 内使用",
+              "callable": true,
+              "quota": "免费档每月 100 万 tokens，每日上限 30 万 tokens，免费额度不滚存，无需信用卡",
+              "howTo": "Google、GitHub 或邮箱注册后，在 Bolt.new 内直接使用，无需单独领取",
               "limits": [
-                "Google、GitHub 或邮箱注册，无需信用卡",
                 "免费额度仅在 Bolt 内使用，不可导出 API",
+                "需 Google/GitHub 或邮箱注册",
                 "生成网站带 Bolt 品牌标识"
               ],
               "models": [
-                "Claude Sonnet 4.6"
+                "claude-sonnet-4.6"
+              ],
+              "modelDetails": [
+                {
+                  "id": "claude-sonnet-4.6",
+                  "vendor": "Anthropic",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
               ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T13:50:01.955Z"
+            "verifiedAt": "2026-12-30T03:40:49.452Z"
           },
-          "lastCheckedAt": "2026-12-29T13:50:01.955Z",
-          "gradeReason": "尚未确认能正常调用",
+          "lastCheckedAt": "2026-12-30T03:40:49.452Z",
+          "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用",
           "scoreCapped": true
         }
       ],
       "display": "active",
-      "grade": "other",
-      "score": 69,
+      "grade": "featured",
+      "score": 84,
       "scoreBreakdown": {
         "quotaValue": 80,
         "availability": 85,
-        "modelCapability": 70,
+        "modelCapability": 85,
         "entryBarrier": 85,
         "stability": 85
       },
@@ -27224,34 +27620,44 @@
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://bolt.new/",
-          "https://bolt.new/pricing"
+          "https://bolt.new/pricing",
+          "https://bolt.new/blog/claude-sonnet-4-6-in-bolt"
         ],
         "facts": {
           "name": "Bolt.new",
-          "itemId": "bolt-new",
+          "itemId": "ch:bolt-new",
           "homepage": "https://bolt.new/",
           "baseUrl": "",
-          "registerUrl": "https://bolt.new/",
+          "registerUrl": "",
           "needsAccount": true,
           "anonymous": false,
           "apiCompatible": false,
-          "quota": "Free 档每月 100 万 tokens，每日 300 千，免费不滚存",
-          "howTo": "官网登录后在 Bolt 内使用",
+          "callable": true,
+          "quota": "免费档每月 100 万 tokens，每日上限 30 万 tokens，免费额度不滚存，无需信用卡",
+          "howTo": "Google、GitHub 或邮箱注册后，在 Bolt.new 内直接使用，无需单独领取",
           "limits": [
-            "Google、GitHub 或邮箱注册，无需信用卡",
             "免费额度仅在 Bolt 内使用，不可导出 API",
+            "需 Google/GitHub 或邮箱注册",
             "生成网站带 Bolt 品牌标识"
           ],
           "models": [
-            "Claude Sonnet 4.6"
+            "claude-sonnet-4.6"
+          ],
+          "modelDetails": [
+            {
+              "id": "claude-sonnet-4.6",
+              "vendor": "Anthropic",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            }
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T13:50:01.955Z"
+        "verifiedAt": "2026-12-30T03:40:49.452Z"
       },
-      "lastCheckedAt": "2026-12-29T13:50:01.955Z",
-      "gradeReason": "尚未确认能正常调用",
+      "lastCheckedAt": "2026-12-30T03:40:49.452Z",
+      "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用",
       "scoreCapped": true
     },
     {
@@ -30914,22 +31320,22 @@
           "modelsCount": 1,
           "tags": [],
           "display": "active",
-          "grade": "other",
-          "score": 69,
+          "grade": "featured",
+          "score": 75,
           "scoreBreakdown": {
             "quotaValue": 70,
-            "availability": 82,
-            "modelCapability": 70,
+            "availability": 80,
+            "modelCapability": 80,
             "entryBarrier": 75,
-            "stability": 92
+            "stability": 65
           },
           "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://aistudio.google.com/welcome",
-              "https://toolfolio.com/articles/is-google-ai-studio-free-2026-free-tier-limits"
+              "https://freetokens.fyi/zh/channels/google-ai-studio",
+              "https://aistudio.google.com/learn/gemini-3-7-flash-developer-guide"
             ],
             "facts": {
               "name": "Google AI Studio",
@@ -30940,42 +31346,68 @@
               "needsAccount": true,
               "anonymous": false,
               "apiCompatible": false,
-              "quota": "Free tier：个人 Google 账号登录 AI Studio 即可免费交互使用模型，免费模型含 Gemini 4 Hydrogen、Gemini 3.8 Flash 等，高级模型（Gemini 4 Carbon 等）不免费，具体额度按 Google 官方 Free tier 限制",
-              "howTo": "Google 账号登录后在网页端直接对话，无需绑卡",
+              "callable": true,
+              "quota": "产品内免费交互使用；免费层级按项目设限，太平洋时间午夜重置，每日有配额",
+              "howTo": "用 Google 账号登录 AI Studio 即可在产品内免费对话，无需绑卡",
               "limits": [
-                "国内无法直连 aistudio.google.com，需自备网络代理",
-                "高级模型（如 Gemini 4 Carbon）不在免费范围内"
+                "需 Google 账号",
+                "在中国、香港或澳门不可用（需梯子）",
+                "免费模型会轮换，如 gemini-3.7-flash 于 2026-10-08 已下架"
               ],
               "models": [
-                "Gemini 4 Hydrogen",
-                "Gemini 3.8 Flash"
+                "gemini-3.8-flash",
+                "gemini-3.6-flash",
+                "gemini-3.5-flash-lite"
+              ],
+              "modelDetails": [
+                {
+                  "id": "gemini-3.8-flash",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "gemini-3.6-flash",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "gemini-3.5-flash-lite",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
               ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T14:17:22.839Z"
+            "verifiedAt": "2026-12-30T03:40:49.452Z"
           },
-          "lastCheckedAt": "2026-12-29T14:17:22.839Z",
-          "gradeReason": "尚未确认能正常调用",
+          "lastCheckedAt": "2026-12-30T03:40:49.452Z",
+          "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用",
           "scoreCapped": true
         }
       ],
       "display": "active",
-      "grade": "other",
-      "score": 69,
+      "grade": "featured",
+      "score": 75,
       "scoreBreakdown": {
         "quotaValue": 70,
-        "availability": 82,
-        "modelCapability": 70,
+        "availability": 80,
+        "modelCapability": 80,
         "entryBarrier": 75,
-        "stability": 92
+        "stability": 65
       },
       "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://aistudio.google.com/welcome",
-          "https://toolfolio.com/articles/is-google-ai-studio-free-2026-free-tier-limits"
+          "https://freetokens.fyi/zh/channels/google-ai-studio",
+          "https://aistudio.google.com/learn/gemini-3-7-flash-developer-guide"
         ],
         "facts": {
           "name": "Google AI Studio",
@@ -30986,22 +31418,48 @@
           "needsAccount": true,
           "anonymous": false,
           "apiCompatible": false,
-          "quota": "Free tier：个人 Google 账号登录 AI Studio 即可免费交互使用模型，免费模型含 Gemini 4 Hydrogen、Gemini 3.8 Flash 等，高级模型（Gemini 4 Carbon 等）不免费，具体额度按 Google 官方 Free tier 限制",
-          "howTo": "Google 账号登录后在网页端直接对话，无需绑卡",
+          "callable": true,
+          "quota": "产品内免费交互使用；免费层级按项目设限，太平洋时间午夜重置，每日有配额",
+          "howTo": "用 Google 账号登录 AI Studio 即可在产品内免费对话，无需绑卡",
           "limits": [
-            "国内无法直连 aistudio.google.com，需自备网络代理",
-            "高级模型（如 Gemini 4 Carbon）不在免费范围内"
+            "需 Google 账号",
+            "在中国、香港或澳门不可用（需梯子）",
+            "免费模型会轮换，如 gemini-3.7-flash 于 2026-10-08 已下架"
           ],
           "models": [
-            "Gemini 4 Hydrogen",
-            "Gemini 3.8 Flash"
+            "gemini-3.8-flash",
+            "gemini-3.6-flash",
+            "gemini-3.5-flash-lite"
+          ],
+          "modelDetails": [
+            {
+              "id": "gemini-3.8-flash",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "gemini-3.6-flash",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "gemini-3.5-flash-lite",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            }
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T14:17:22.839Z"
+        "verifiedAt": "2026-12-30T03:40:49.452Z"
       },
-      "lastCheckedAt": "2026-12-29T14:17:22.839Z",
-      "gradeReason": "尚未确认能正常调用",
+      "lastCheckedAt": "2026-12-30T03:40:49.452Z",
+      "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用",
       "scoreCapped": true
     },
     {
@@ -31794,12 +32252,12 @@
           "tags": [],
           "display": "active",
           "grade": "other",
-          "score": 69,
+          "score": 82,
           "scoreBreakdown": {
-            "quotaValue": 65,
+            "quotaValue": 85,
             "availability": 85,
-            "modelCapability": 70,
-            "entryBarrier": 75,
+            "modelCapability": 80,
+            "entryBarrier": 65,
             "stability": 90
           },
           "periodTag": "other",
@@ -31807,34 +32265,51 @@
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://colab.research.google.com（HTTP 200，Sign in 页可达）",
-              "第三方佐证：https://taofai.com/resources/colab、https://freakyjolly.com/google-colab-free-gpu-limits（免费层 T4 16GB、会话最长约 12 小时、额度动态分配不公开）"
+              "https://colab.research.google.com"
             ],
             "facts": {
               "name": "Google Colab",
               "itemId": "ch:antigravity-google",
               "homepage": "https://colab.research.google.com",
               "baseUrl": "",
-              "registerUrl": "https://colab.research.google.com",
+              "registerUrl": "",
               "needsAccount": true,
               "anonymous": false,
               "apiCompatible": false,
-              "quota": "免费层可连 T4 GPU（16GB 显存，会话最长约 12 小时，闲置约 90 分钟断开）；无公开固定额度，按资源情况动态分配，重度使用会被临时限制（常见约一天恢复）",
-              "howTo": "Google 账号登录 → 新建笔记本 → 运行时 → 更改运行时类型 → T4 GPU",
+              "callable": true,
+              "quota": "免费 T4 GPU，浏览器免费 GPU，做微调与实验；会话次数有限",
+              "howTo": "用 Google 账号登录 colab.research.google.com 即可使用",
               "limits": [
-                "需 Google 账号（国内访问需网络代理）",
-                "免费层不保证 GPU 可用（忙时连不上）",
-                "Python 笔记本形态，非聊天产品"
+                "会话次数有限",
+                "Python 笔记本",
+                "无公开 API，模型内置在应用内"
               ],
               "models": [
-                "Gemini（Colab 内置 AI 助手）"
+                "Gemini Helium",
+                "Gemini Hydrogen"
+              ],
+              "modelDetails": [
+                {
+                  "id": "Gemini Helium",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Gemini Hydrogen",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
               ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T13:02:56.257Z"
+            "verifiedAt": "2026-12-30T03:09:55.206Z"
           },
-          "lastCheckedAt": "2026-12-29T13:02:56.257Z",
-          "gradeReason": "尚未确认能正常调用",
+          "lastCheckedAt": "2026-12-30T03:09:55.206Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
           "scoreCapped": true
         }
       ],
@@ -36602,13 +37077,13 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "other",
-          "score": 70,
+          "grade": "featured",
+          "score": 67,
           "scoreBreakdown": {
             "quotaValue": 55,
-            "availability": 80,
-            "modelCapability": 85,
-            "entryBarrier": 60,
+            "availability": 70,
+            "modelCapability": 80,
+            "entryBarrier": 65,
             "stability": 70
           },
           "periodTag": "other",
@@ -36616,48 +37091,71 @@
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM（官方活动页在，GLM Coding Plan 7 天体验卡 2000 积分，仅限从未订阅用户每人一次）",
-              "https://docs.bigmodel.cn/cn/coding-plan/premium-trail-card（官方文档：2000 积分、7 天有效、支持 GLM-5.4/5.3/5.3-Flash）"
+              "https://docs.bigmodel.cn/cn/coding-plan/premium-trail-card",
+              "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM"
             ],
             "facts": {
-              "name": "智谱 GLM Coding Plan",
+              "name": "智谱 GLM Coding Plan 免费领 7 天体验卡",
               "itemId": "ch:bigmodel-cn-product",
-              "homepage": "https://bigmodel.cn",
+              "homepage": "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM",
               "baseUrl": "",
               "registerUrl": "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM",
               "needsAccount": true,
               "anonymous": false,
               "apiCompatible": false,
-              "quota": "7 天体验卡 2000 体验积分，领取后立即生效、至领取日后第 7 天，未用积分到期失效；每日限量发放、活动页未公布总截止",
-              "howTo": "登录 bigmodel.cn → 打开体验卡活动页领取 → 在个人套餐创建 Coding Plan 专用 API Key → 填入支持的工具",
+              "callable": true,
+              "quota": "7 天体验卡，2000 积分（免费领；官方文档还列 5000 积分“优享体验卡”档，可能为付费档），额度一次性发放，7 天到期未用积分失效",
+              "howTo": "登录智谱大模型开放平台领取体验卡，在 Claude Code / Codex / ZCode 等支持的工具中配置 Coding Plan 专用 API Key 即可使用",
               "limits": [
-                "仅限从未订阅过 GLM Coding Plan 的用户，每人限领一次",
-                "积分仅可用于 Coding Plan 支持的工具和模型，不可用于标准 API，不可提现/转赠/兑换",
-                "领取需手机号登录、按平台规则实名",
-                "仅国内版 bigmodel.cn"
+                "需手机号登录/实名",
+                "仅在官方指定工具中使用",
+                "7 天到期后未用积分失效，不可续期"
               ],
               "models": [
-                "GLM-5.4",
                 "GLM-5.3",
-                "GLM-5.3-Flash"
+                "GLM-5.3-Flash",
+                "GLM-5.4"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.3",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "GLM-5.4",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
               ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T13:13:14.180Z"
+            "verifiedAt": "2026-12-30T03:40:49.452Z"
           },
-          "lastCheckedAt": "2026-12-29T13:13:14.180Z",
-          "gradeReason": "尚未确认能正常调用",
+          "lastCheckedAt": "2026-12-30T03:40:49.452Z",
+          "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用",
           "scoreCapped": false
         }
       ],
       "display": "active",
-      "grade": "other",
-      "score": 70,
+      "grade": "featured",
+      "score": 67,
       "scoreBreakdown": {
         "quotaValue": 55,
-        "availability": 80,
-        "modelCapability": 85,
-        "entryBarrier": 60,
+        "availability": 70,
+        "modelCapability": 80,
+        "entryBarrier": 65,
         "stability": 70
       },
       "periodTag": "other",
@@ -36665,37 +37163,60 @@
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM（官方活动页在，GLM Coding Plan 7 天体验卡 2000 积分，仅限从未订阅用户每人一次）",
-          "https://docs.bigmodel.cn/cn/coding-plan/premium-trail-card（官方文档：2000 积分、7 天有效、支持 GLM-5.4/5.3/5.3-Flash）"
+          "https://docs.bigmodel.cn/cn/coding-plan/premium-trail-card",
+          "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM"
         ],
         "facts": {
-          "name": "智谱 GLM Coding Plan",
+          "name": "智谱 GLM Coding Plan 免费领 7 天体验卡",
           "itemId": "ch:bigmodel-cn-product",
-          "homepage": "https://bigmodel.cn",
+          "homepage": "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM",
           "baseUrl": "",
           "registerUrl": "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM",
           "needsAccount": true,
           "anonymous": false,
           "apiCompatible": false,
-          "quota": "7 天体验卡 2000 体验积分，领取后立即生效、至领取日后第 7 天，未用积分到期失效；每日限量发放、活动页未公布总截止",
-          "howTo": "登录 bigmodel.cn → 打开体验卡活动页领取 → 在个人套餐创建 Coding Plan 专用 API Key → 填入支持的工具",
+          "callable": true,
+          "quota": "7 天体验卡，2000 积分（免费领；官方文档还列 5000 积分“优享体验卡”档，可能为付费档），额度一次性发放，7 天到期未用积分失效",
+          "howTo": "登录智谱大模型开放平台领取体验卡，在 Claude Code / Codex / ZCode 等支持的工具中配置 Coding Plan 专用 API Key 即可使用",
           "limits": [
-            "仅限从未订阅过 GLM Coding Plan 的用户，每人限领一次",
-            "积分仅可用于 Coding Plan 支持的工具和模型，不可用于标准 API，不可提现/转赠/兑换",
-            "领取需手机号登录、按平台规则实名",
-            "仅国内版 bigmodel.cn"
+            "需手机号登录/实名",
+            "仅在官方指定工具中使用",
+            "7 天到期后未用积分失效，不可续期"
           ],
           "models": [
-            "GLM-5.4",
             "GLM-5.3",
-            "GLM-5.3-Flash"
+            "GLM-5.3-Flash",
+            "GLM-5.4"
+          ],
+          "modelDetails": [
+            {
+              "id": "GLM-5.3",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "GLM-5.3-Flash",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "GLM-5.4",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            }
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T13:13:14.180Z"
+        "verifiedAt": "2026-12-30T03:40:49.452Z"
       },
-      "lastCheckedAt": "2026-12-29T13:13:14.180Z",
-      "gradeReason": "尚未确认能正常调用",
+      "lastCheckedAt": "2026-12-30T03:40:49.452Z",
+      "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用",
       "scoreCapped": false
     },
     {
@@ -40771,6 +41292,6 @@
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-30T02:50:57.569Z",
-  "syncedAt": "2026-12-30T02:51:21.406Z"
+  "verdictsUpdatedAt": "2026-12-30T03:53:24.900Z",
+  "syncedAt": "2026-12-30T03:53:48.605Z"
 }
