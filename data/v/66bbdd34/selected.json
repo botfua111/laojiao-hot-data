@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 51,
+  "count": 53,
   "items": [
+    {
+      "id": "r2vadlnl8bgo4ce77rdptmmb0",
+      "title": "微软公开致谢 360，并修复图龙锋发现的 48 个 Windows 漏洞",
+      "originalTitle": "中国版“Mythos”发现多个Windows高危漏洞，微软公开致谢360",
+      "summary": "微软在 Windows 安全公告中公开致谢 360，并修复了中国版“Mythos”图龙锋发现并提交的 48 个 Windows 漏洞，其中 22 个达到高危级别，影响个人终端、政企办公系统及关键基础设施环境。",
+      "source": {
+        "name": "雷峰网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/r2vadlnl8bgo4ce77rdptmmb0",
+        "original": "https://www.leiphone.com/category/industrynews/1DmnbrRlqhAWnhvI.html"
+      },
+      "publishedAt": "2026-12-30T07:50:00.000Z",
+      "discoveredAt": "2026-12-30T09:56:01.443Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "360 的安全智能体一次提交 48 个 Windows 漏洞、22 个为高危，可观察 AI 漏洞挖掘在真实产线上的产出形态。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/r2vadlnl8bgo4ce77rdptmmb0"
+      }
+    },
+    {
+      "id": "k1qccocsjw0wydq5hucz9pt8s",
+      "title": "零神经网络 ImageNet 分类器：237 行 Python 反超 AlexNet 近 10 个百分点",
+      "originalTitle": null,
+      "summary": "博客园文章整理了 Jiayi Weng 的实验复盘：用 6.3 Astra 生成的 237 行 Python 启发式程序在 ImageNet-1K 上取得 66.0% Top-1，高于 AlexNet 的 56.5%，全程未使用神经网络或梯度下降。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/k1qccocsjw0wydq5hucz9pt8s",
+        "original": "https://www.cnblogs.com/tiaforge/p/24121896"
+      },
+      "publishedAt": "2026-12-30T08:16:00.000Z",
+      "discoveredAt": "2026-12-30T08:38:01.802Z",
+      "category": "paper",
+      "score": 78,
+      "selected": true,
+      "reason": "文章复盘了用 237 行 Python 代码在 ImageNet 上达到 66.0% Top-1 的实验，并列出 Atari、MuJoCo、围棋和 CIFAR 的对比结果。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/k1qccocsjw0wydq5hucz9pt8s"
+      }
+    },
     {
       "id": "k1i81t2kw9aj992lm7767bwrt",
       "title": "字节跳动 UI-TARS-desktop 相关 npm 包存在 CVSS 10.0 远程命令执行漏洞",
@@ -27,26 +73,26 @@
       }
     },
     {
-      "id": "ldckqy11vwkvqkm135ya4y5tx",
-      "title": "阿里发布Qwen-Image-3.5，单图编辑登顶Arena国产模型第一",
+      "id": "i3zfr276zgfgnizld0ljny72t",
+      "title": "阿里发布图像模型Qwen-Image-3.5，Arena单图编辑榜国产第一",
       "originalTitle": "单图编辑国模第一！Qwen-Image-3.5来了",
-      "summary": "阿里发布新一代图像模型Qwen-Image-3.5，在Arena单图编辑榜单以1481分获国产模型第一、全球第二，并在多图编辑和文生图榜单同样位列国模第一。新模型支持最多10张参考图同时输入，连续编辑上百轮后未编辑区域仍保持像素级一致，API已上架千问AI平台，单张图片生成价格低至0.08元。",
+      "summary": "阿里发布新一代图像模型 Qwen-Image-3.5，在 Arena 单图编辑榜单以 1481 分位列国产模型第一、全球第二，并在多图编辑和文生图榜单同为国模第一。",
       "source": {
-        "name": "阿里云"
+        "name": "千问AI平台"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/ldckqy11vwkvqkm135ya4y5tx",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA4NjI4MzM4MQ==&mid=2660264475&idx=1&sn=df3b5d3510208a34c0d834f0590886c2&chksm=85234a67f2783375daa91c06cf3f629123321d2a7055cacaf441d370cbdde02c1a7cc57199d1&xtrack=1"
+        "laojiao-hot": "http://localhost:3000/items/i3zfr276zgfgnizld0ljny72t",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563075&idx=1&sn=03e55829b747b8a360a78b99ff8b2043&chksm=e88790a265cd5a91cb420d020037c831b5b1eb002cb279cf9a51feccefd28459756af5a8e3d5&xtrack=1"
       },
-      "publishedAt": "2026-12-30T07:54:54.000Z",
-      "discoveredAt": "2026-12-30T08:00:46.000Z",
+      "publishedAt": "2026-12-30T08:22:05.000Z",
+      "discoveredAt": "2026-12-30T08:26:12.000Z",
       "category": "ai-models",
-      "score": 78,
+      "score": 74,
       "selected": true,
-      "reason": "原文给出新模型在Arena三大图像榜单的排名、多轮编辑能力与API价格，读者可据此判断其与海外模型的性价比差距。",
+      "reason": "阿里公布了多轮连续编辑、最多10张参考图与单张0.08元的具体参数，可供横向比较国内外图像模型的能力与成本。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/ldckqy11vwkvqkm135ya4y5tx"
+        "url": "http://localhost:3000/items/i3zfr276zgfgnizld0ljny72t"
       }
     },
     {
@@ -1177,5 +1223,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-30T08:15:34.843Z"
+  "syncedAt": "2026-12-30T10:00:28.082Z"
 }
