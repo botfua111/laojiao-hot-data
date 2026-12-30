@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 49,
+  "count": 48,
   "items": [
+    {
+      "id": "lryhw44v3dvp6i6vxwxct4hvg",
+      "title": "ru-skydive v1.1.0 发布：原生 Rust Windows AI 智能体，WAA 84.5% 并支持 MCP 服务器",
+      "originalTitle": "Show HN: Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server",
+      "summary": "ru-skydive v1.1.0 发布，这是一个基于 Rust + Tauri v2 的 Windows 10/11 原生 AI 智能体，在 Microsoft Windows Agent Arena 154 个真实任务上取得 84.5% 官方平均分（129/154 Pass@1），超过 Microsoft Research HCU 的 80.86% 和人类基线 74.5%。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/lryhw44v3dvp6i6vxwxct4hvg",
+        "original": "https://github.com/uniteonline/ru-open-skydive"
+      },
+      "publishedAt": "2026-12-30T02:05:40.000Z",
+      "discoveredAt": "2026-12-30T02:25:02.510Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "原文给出84.5% WAA成绩、成本对比和MCP集成方式，读者可据此判断其与OpenAI Skydive等方案的差异。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/lryhw44v3dvp6i6vxwxct4hvg"
+      }
+    },
     {
       "id": "jn562pskitko32d6ceoq40qww",
       "title": "一文讲透 Agent 成本优化：输出砍掉 44%，账单为何几乎没动？",
@@ -1039,52 +1062,6 @@
       }
     },
     {
-      "id": "wqh421rvjzss1lfx81a83720u",
-      "title": "诺奖得主 David Baker 用 AI 自查 200 多篇论文，又发现 3 篇结果存疑",
-      "originalTitle": "诺奖得主用AI自查200多篇论文，又揪出3篇存疑！",
-      "summary": "2024 年诺贝尔化学奖得主 David Baker 在一篇《Nature》论文被 AI 查出数据异常并公开致歉后，用 AI 智能体复查实验室 200 多篇论文，又发现 3 篇论文的研究结果可能存在问题。",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/wqh421rvjzss1lfx81a83720u",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752453&idx=2&sn=6f21791b5e778d632d9af45e7f31f374&chksm=f084453c7a9e4d7eda9530ea8ed16c3ee4a7ac6928914f7fa6ec932f78b93bddc928a5d084d8&xtrack=1"
-      },
-      "publishedAt": "2026-12-27T01:08:51.000Z",
-      "discoveredAt": "2026-12-27T01:20:05.000Z",
-      "category": "industry",
-      "score": 81,
-      "selected": true,
-      "reason": "David Baker 的论文被 AI 查出数据异常后，他以类似方式自查 200 多篇论文，又发现 3 篇结果存疑，这让人看到 AI 核查科研数据的具体做法。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/wqh421rvjzss1lfx81a83720u"
-      }
-    },
-    {
-      "id": "ogfz059bmpcc53i3334rdau1l",
-      "title": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
-      "originalTitle": null,
-      "summary": "据财新报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口结算账户遭黑客借助 AI 工具入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。攻击者利用漏洞进入企业侧 ERP、OA 系统，修改系统代码并向银行下发划款指令；一位人士透露，一家企业被盗金额达“大几百万元”。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ogfz059bmpcc53i3334rdau1l",
-        "original": "https://www.ithome.com/1/048/031.htm"
-      },
-      "publishedAt": "2026-12-27T02:28:07.000Z",
-      "discoveredAt": "2026-12-27T02:42:00.913Z",
-      "category": "industry",
-      "score": 78,
-      "selected": true,
-      "reason": "报道披露攻击者借 ERP、OA 系统漏洞下发划款指令，读者可了解银企直连结算账户面临的具体风险路径。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ogfz059bmpcc53i3334rdau1l"
-      }
-    },
-    {
       "id": "fpl09ace5xr9fpomsqv4l8z73",
       "title": "Fermion Research 开源 Neutrino-2：26.4B 循环推理模型压缩至 4.8GB，九项评测保留原版 98.8% 得分",
       "originalTitle": "Neutrino-2 开源： 26.4B 压缩至 4.8 GB，九项评测保留原版 98.8% 得分",
@@ -1131,5 +1108,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-30T01:00:25.866Z"
+  "syncedAt": "2026-12-30T02:45:33.437Z"
 }
