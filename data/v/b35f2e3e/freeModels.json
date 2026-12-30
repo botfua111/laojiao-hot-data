@@ -12,7 +12,7 @@
       "perk": 54
     },
     "merged": 20,
-    "integrated": 0,
+    "integrated": 3,
     "offline": 26,
     "featured": 20,
     "excellent": 1,
@@ -7003,7 +7003,7 @@
             "entryBarrier": 100,
             "stability": 50
           },
-          "routerStatus": "none",
+          "routerStatus": "integrated",
           "routerChannelKey": "builtin:blockrun-ai",
           "verification": {
             "method": "agent",
@@ -7062,7 +7062,7 @@
         "entryBarrier": 100,
         "stability": 50
       },
-      "routerStatus": "none",
+      "routerStatus": "integrated",
       "routerChannelKey": "builtin:blockrun-ai",
       "verification": {
         "method": "agent",
@@ -8844,7 +8844,7 @@
             "entryBarrier": 100,
             "stability": 40
           },
-          "routerStatus": "none",
+          "routerStatus": "integrated",
           "routerChannelKey": "builtin:apisfreellm-com",
           "verification": {
             "method": "agent",
@@ -8894,7 +8894,7 @@
         "entryBarrier": 100,
         "stability": 40
       },
-      "routerStatus": "none",
+      "routerStatus": "integrated",
       "routerChannelKey": "builtin:apisfreellm-com",
       "verification": {
         "method": "agent",
@@ -35455,7 +35455,7 @@
             "stability": 80
           },
           "periodTag": "other",
-          "routerStatus": "none",
+          "routerStatus": "integrated",
           "routerChannelKey": "builtin:340c3ae118",
           "verification": {
             "method": "agent",
@@ -35513,7 +35513,7 @@
         "stability": 80
       },
       "periodTag": "other",
-      "routerStatus": "none",
+      "routerStatus": "integrated",
       "routerChannelKey": "builtin:340c3ae118",
       "verification": {
         "method": "agent",
@@ -42937,6 +42937,6 @@
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-30T08:51:32.167Z",
-  "syncedAt": "2026-12-30T08:51:54.258Z"
+  "verdictsUpdatedAt": "2026-12-30T10:59:47.281Z",
+  "syncedAt": "2026-12-30T11:02:04.694Z"
 }
