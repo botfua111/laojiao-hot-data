@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "fd15c866",
-  "updatedAt": "2026-12-30T12:21:08.376Z",
+  "version": "99595bf5",
+  "updatedAt": "2026-12-30T12:30:35.505Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T12:15:51.242Z",
-      "hash": "8f2c14dd",
-      "file": "data/v/8f2c14dd/hot.json",
+      "syncedAt": "2026-12-30T12:30:35.505Z",
+      "hash": "5ba714f3",
+      "file": "data/v/5ba714f3/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -44,15 +44,15 @@
           },
           {
             "rank": 2,
-            "id": "l3itg4vwbtyfy5atg3z601ru0",
+            "id": "cl9iekiec83o76ojak5e78ekl",
             "storyPublicId": "626738cb-3618-4bef-b34a-10b3da7f8798",
             "title": "面壁智能发布 MiniCPM-o 5.5 全模态智能体并开源",
             "source": {
-              "name": "APPSO"
+              "name": "爱范儿"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/l3itg4vwbtyfy5atg3z601ru0",
-              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124257&idx=1&sn=f3502df11dc0ea90b65be9799aac87db&chksm=bca21b7f285f656b0726622b1db16ddc61ca7c1f0b18e2335a6ff99e7630da303436c1068f58&xtrack=1",
+              "laojiao-hot": "http://localhost:3000/items/cl9iekiec83o76ojak5e78ekl",
+              "original": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
               "story": "http://localhost:3000/story/626738cb-3618-4bef-b34a-10b3da7f8798"
             },
             "sourceCount": 6,
@@ -124,7 +124,7 @@
             "rank": 5,
             "id": "tn6us848nju1mz8972grpe26k",
             "storyPublicId": "e6b53d9d-e07d-428b-8cf3-612ffab86acd",
-            "title": "Anthropic关停Claude反欺诈测试并删除数据",
+            "title": "Anthropic终止Claude桌面端反欺诈测试并删除数据",
             "source": {
               "name": "APPSO"
             },
@@ -265,7 +265,7 @@
             "latestAt": "2026-12-30T04:00:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T12:15:51.242Z"
+        "syncedAt": "2026-12-30T12:30:35.505Z"
       }
     },
     "selected": {
@@ -344,16 +344,16 @@
     }
   },
   "retained": [
-    "data/v/8f2c14dd/hot.json",
+    "data/v/5ba714f3/hot.json",
     "data/v/18a67377/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/5729db4a/freeModels.json",
+    "data/v/8f2c14dd/hot.json",
     "data/v/2f4bf148/freeModels.json",
     "data/v/4a5f15fb/freeModels.json",
     "data/v/99596323/hot.json",
     "data/v/d276b769/selected.json",
     "data/v/c17a8b00/selected.json",
-    "data/v/a77cd72d/hot.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/0ffc9426/catalog.json"
   ]
