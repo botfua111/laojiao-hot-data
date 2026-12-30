@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "c8f626b2",
-  "updatedAt": "2026-12-29T23:52:01.069Z",
+  "version": "5bb822d7",
+  "updatedAt": "2026-12-30T00:00:31.201Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-29T23:45:30.675Z",
-      "hash": "fadce72f",
-      "file": "data/v/fadce72f/hot.json",
+      "syncedAt": "2026-12-30T00:00:31.201Z",
+      "hash": "8c8bdbff",
+      "file": "data/v/8c8bdbff/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -31,15 +31,15 @@
             "signalCount": 0,
             "participantCount": 7,
             "sourceNames": [
+              "IT之家·人工智能",
               "机器之心",
               "新智元",
               "Hacker News AI",
               "CNET",
               "The Decoder",
-              "CNBC Technology",
-              "IT之家·人工智能"
+              "CNBC Technology"
             ],
-            "latestAt": "2026-12-29T23:21:57.000Z"
+            "latestAt": "2026-12-29T23:34:02.000Z"
           },
           {
             "rank": 2,
@@ -122,6 +122,29 @@
           },
           {
             "rank": 5,
+            "id": "fpg1mdhp49v1kz31dmqgv9lvk",
+            "storyPublicId": "9cd58d11-836f-4315-be62-eec792664ebf",
+            "title": "五大AI公司CEO将于2月9日赴美国会作证",
+            "source": {
+              "name": "CNBC Technology"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/fpg1mdhp49v1kz31dmqgv9lvk",
+              "original": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+              "story": "http://localhost:3000/story/9cd58d11-836f-4315-be62-eec792664ebf"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "Hacker News AI",
+              "CNBC Technology"
+            ],
+            "latestAt": "2026-12-29T23:31:46.000Z"
+          },
+          {
+            "rank": 6,
             "id": "tn6us848nju1mz8972grpe26k",
             "storyPublicId": "e6b53d9d-e07d-428b-8cf3-612ffab86acd",
             "title": "Anthropic关停Claude反欺诈测试并删除数据",
@@ -144,7 +167,7 @@
             "latestAt": "2026-12-29T23:13:23.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "gssurktl0ddbsojvzwwcmsw01",
             "storyPublicId": "25ba5d4c-ede6-42b9-8171-37bd6298e7bc",
             "title": "月之暗面发布首款Flash模型Kimi K3.2 Flash并上线API",
@@ -168,7 +191,7 @@
             "latestAt": "2026-12-29T07:30:00.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "ikgewbp5czqhu7ji9zc626ze0",
             "storyPublicId": "b03d2e2d-6233-4b9d-8a9d-f844eafe77f6",
             "title": "何小鹏：人形机器人定价超30万，利润三四年内超汽车",
@@ -190,7 +213,7 @@
             "latestAt": "2026-12-29T23:22:37.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "fxi9sybrc3wphjgyybfqss0rc",
             "storyPublicId": "188a2df4-cabc-4714-a8f3-9d27bf24e605",
             "title": "三呆科技开源 MAGI-2 视频生成模型",
@@ -213,7 +236,7 @@
             "latestAt": "2026-12-29T09:00:00.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "zsgekhl2a91nv67fkr2qj1hpa",
             "storyPublicId": "1a9bceee-4681-4452-9428-d7891b7e25c4",
             "title": "Mistral AI 遭网络攻击，Vibe 沙盒数据可能泄露",
@@ -234,31 +257,9 @@
               "Hacker News AI"
             ],
             "latestAt": "2026-12-29T10:57:22.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "fpg1mdhp49v1kz31dmqgv9lvk",
-            "storyPublicId": "9cd58d11-836f-4315-be62-eec792664ebf",
-            "title": "五大AI公司CEO将于2月9日赴美国会作证",
-            "source": {
-              "name": "CNBC Technology"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/fpg1mdhp49v1kz31dmqgv9lvk",
-              "original": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-              "story": "http://localhost:3000/story/9cd58d11-836f-4315-be62-eec792664ebf"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "Hacker News AI",
-              "CNBC Technology"
-            ],
-            "latestAt": "2026-12-29T19:56:54.000Z"
           }
         ],
-        "syncedAt": "2026-12-29T23:45:30.675Z"
+        "syncedAt": "2026-12-30T00:00:31.201Z"
       }
     },
     "selected": {
@@ -331,14 +332,14 @@
     }
   },
   "retained": [
-    "data/v/fadce72f/hot.json",
+    "data/v/8c8bdbff/hot.json",
     "data/v/4ecaac83/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/1fd4f0c3/freeModels.json",
+    "data/v/fadce72f/hot.json",
     "data/v/8ccca388/freeModels.json",
     "data/v/346e8132/hot.json",
     "data/v/7c49de5d/freeModels.json",
-    "data/v/db3ceab6/hot.json",
     "data/v/7f5e20a8/selected.json",
     "data/v/9ea3e18e/selected.json",
     "data/v/0ffc9426/catalog.json",
