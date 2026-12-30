@@ -14,12 +14,12 @@
     "merged": 20,
     "integrated": 3,
     "offline": 26,
-    "featured": 20,
+    "featured": 19,
     "excellent": 1,
-    "good": 2,
-    "normal": 7,
+    "good": 3,
+    "normal": 9,
     "poor": 1,
-    "other": 130,
+    "other": 128,
     "none": 0
   },
   "groups": [
@@ -5824,8 +5824,8 @@
           "modelsCount": 1,
           "tags": [],
           "display": "active",
-          "grade": "other",
-          "score": 79,
+          "grade": "normal",
+          "score": 60,
           "scoreBreakdown": {
             "quotaValue": 85,
             "availability": 85,
@@ -5876,7 +5876,33 @@
             "verifiedAt": "2026-12-29T15:40:53.355Z"
           },
           "lastCheckedAt": "2026-12-29T15:40:53.355Z",
-          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+          "gradeReason": "主流厂商模型上下文 512K ≥ 500K 且可正常调用；一模路通实测 6/19 次成功（32%），运行态成功率不足按上限降至「一般」",
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-30T12:16:59.529Z",
+            "attempts": 19,
+            "successes": 6,
+            "failures": 13,
+            "successRate": 0.3158,
+            "kinds": {
+              "timeout": 13
+            },
+            "modelsOk": [
+              "dots3-note-prev"
+            ],
+            "firstAt": "2026-12-30T10:02:02.623Z",
+            "lastAt": "2026-12-30T12:11:08.306Z",
+            "sources": {
+              "providerIds": [
+                "dots-ai"
+              ],
+              "channelIds": []
+            },
+            "baseScore": 79,
+            "usageScore": 32,
+            "weight": 0.4
+          },
+          "ratedAt": "2026-12-30T12:16:59.529Z"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -5926,8 +5952,8 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "other",
-          "score": 79,
+          "grade": "normal",
+          "score": 60,
           "scoreBreakdown": {
             "quotaValue": 85,
             "availability": 85,
@@ -5977,12 +6003,38 @@
             "verifiedAt": "2026-12-29T15:40:53.355Z"
           },
           "lastCheckedAt": "2026-12-29T15:40:53.355Z",
-          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+          "gradeReason": "主流厂商模型上下文 512K ≥ 500K 且可正常调用；一模路通实测 6/19 次成功（32%），运行态成功率不足按上限降至「一般」",
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-30T12:16:59.529Z",
+            "attempts": 19,
+            "successes": 6,
+            "failures": 13,
+            "successRate": 0.3158,
+            "kinds": {
+              "timeout": 13
+            },
+            "modelsOk": [
+              "dots3-note-prev"
+            ],
+            "firstAt": "2026-12-30T10:02:02.623Z",
+            "lastAt": "2026-12-30T12:11:08.306Z",
+            "sources": {
+              "providerIds": [
+                "dots-ai"
+              ],
+              "channelIds": []
+            },
+            "baseScore": 79,
+            "usageScore": 32,
+            "weight": 0.4
+          },
+          "ratedAt": "2026-12-30T12:16:59.529Z"
         }
       ],
       "display": "active",
-      "grade": "other",
-      "score": 79,
+      "grade": "normal",
+      "score": 60,
       "scoreBreakdown": {
         "quotaValue": 85,
         "availability": 85,
@@ -6032,7 +6084,33 @@
         "verifiedAt": "2026-12-29T15:40:53.355Z"
       },
       "lastCheckedAt": "2026-12-29T15:40:53.355Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+      "gradeReason": "主流厂商模型上下文 512K ≥ 500K 且可正常调用；一模路通实测 6/19 次成功（32%），运行态成功率不足按上限降至「一般」",
+      "runtimeUsage": {
+        "source": "omr",
+        "evaluatedAt": "2026-12-30T12:16:59.529Z",
+        "attempts": 19,
+        "successes": 6,
+        "failures": 13,
+        "successRate": 0.3158,
+        "kinds": {
+          "timeout": 13
+        },
+        "modelsOk": [
+          "dots3-note-prev"
+        ],
+        "firstAt": "2026-12-30T10:02:02.623Z",
+        "lastAt": "2026-12-30T12:11:08.306Z",
+        "sources": {
+          "providerIds": [
+            "dots-ai"
+          ],
+          "channelIds": []
+        },
+        "baseScore": 79,
+        "usageScore": 32,
+        "weight": 0.4
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
     },
     {
       "id": "ch:fikraapi-co-ke",
@@ -6740,8 +6818,8 @@
           "modelsCount": 3,
           "tags": [],
           "display": "active",
-          "grade": "other",
-          "score": 74,
+          "grade": "good",
+          "score": 67,
           "scoreBreakdown": {
             "quotaValue": 70,
             "availability": 80,
@@ -6800,13 +6878,39 @@
             "verifiedAt": "2026-12-30T03:09:54.704Z"
           },
           "lastCheckedAt": "2026-12-30T03:09:54.704Z",
-          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
-          "scoreCapped": false
+          "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用；一模路通实测 2/4 次成功（50%），运行态成功率不足按上限降至「良好」",
+          "scoreCapped": false,
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-30T12:16:59.529Z",
+            "attempts": 4,
+            "successes": 2,
+            "failures": 2,
+            "successRate": 0.5,
+            "kinds": {
+              "rate_limit": 2
+            },
+            "modelsOk": [
+              "glm-5.3-flash-free"
+            ],
+            "firstAt": "2026-12-30T11:00:48.368Z",
+            "lastAt": "2026-12-30T12:11:48.486Z",
+            "sources": {
+              "providerIds": [
+                "beatapi"
+              ],
+              "channelIds": []
+            },
+            "baseScore": 74,
+            "usageScore": 50,
+            "weight": 0.3
+          },
+          "ratedAt": "2026-12-30T12:16:59.529Z"
         }
       ],
       "display": "active",
-      "grade": "other",
-      "score": 74,
+      "grade": "good",
+      "score": 67,
       "scoreBreakdown": {
         "quotaValue": 70,
         "availability": 80,
@@ -6865,8 +6969,34 @@
         "verifiedAt": "2026-12-30T03:09:54.704Z"
       },
       "lastCheckedAt": "2026-12-30T03:09:54.704Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
-      "scoreCapped": false
+      "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用；一模路通实测 2/4 次成功（50%），运行态成功率不足按上限降至「良好」",
+      "scoreCapped": false,
+      "runtimeUsage": {
+        "source": "omr",
+        "evaluatedAt": "2026-12-30T12:16:59.529Z",
+        "attempts": 4,
+        "successes": 2,
+        "failures": 2,
+        "successRate": 0.5,
+        "kinds": {
+          "rate_limit": 2
+        },
+        "modelsOk": [
+          "glm-5.3-flash-free"
+        ],
+        "firstAt": "2026-12-30T11:00:48.368Z",
+        "lastAt": "2026-12-30T12:11:48.486Z",
+        "sources": {
+          "providerIds": [
+            "beatapi"
+          ],
+          "channelIds": []
+        },
+        "baseScore": 74,
+        "usageScore": 50,
+        "weight": 0.3
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
     },
     {
       "id": "ch:blockrun-ai",
@@ -15620,7 +15750,7 @@
           "tags": [],
           "display": "active",
           "grade": "other",
-          "score": 80,
+          "score": 48,
           "scoreBreakdown": {
             "quotaValue": 85,
             "availability": 80,
@@ -15672,13 +15802,37 @@
             "verifiedAt": "2026-12-30T05:10:12.388Z"
           },
           "lastCheckedAt": "2026-12-30T05:10:12.388Z",
-          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
-          "scoreCapped": false
+          "gradeReason": "一模路通实测 11 次均失败（transport），暂无法确认可用",
+          "scoreCapped": false,
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-30T12:16:59.529Z",
+            "attempts": 11,
+            "successes": 0,
+            "failures": 11,
+            "successRate": 0,
+            "kinds": {
+              "transport": 11
+            },
+            "modelsOk": [],
+            "firstAt": "2026-12-30T10:59:43.783Z",
+            "lastAt": "2026-12-30T12:09:46.423Z",
+            "sources": {
+              "providerIds": [
+                "agnes-com"
+              ],
+              "channelIds": []
+            },
+            "baseScore": 80,
+            "usageScore": 0,
+            "weight": 0.4
+          },
+          "ratedAt": "2026-12-30T12:16:59.529Z"
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 80,
+      "score": 48,
       "scoreBreakdown": {
         "quotaValue": 85,
         "availability": 80,
@@ -15730,8 +15884,32 @@
         "verifiedAt": "2026-12-30T05:10:12.388Z"
       },
       "lastCheckedAt": "2026-12-30T05:10:12.388Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
-      "scoreCapped": false
+      "gradeReason": "一模路通实测 11 次均失败（transport），暂无法确认可用",
+      "scoreCapped": false,
+      "runtimeUsage": {
+        "source": "omr",
+        "evaluatedAt": "2026-12-30T12:16:59.529Z",
+        "attempts": 11,
+        "successes": 0,
+        "failures": 11,
+        "successRate": 0,
+        "kinds": {
+          "transport": 11
+        },
+        "modelsOk": [],
+        "firstAt": "2026-12-30T10:59:43.783Z",
+        "lastAt": "2026-12-30T12:09:46.423Z",
+        "sources": {
+          "providerIds": [
+            "agnes-com"
+          ],
+          "channelIds": []
+        },
+        "baseScore": 80,
+        "usageScore": 0,
+        "weight": 0.4
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
     },
     {
       "id": "ch:codiv-ai",
@@ -17316,8 +17494,8 @@
           "modelsCount": 86,
           "tags": [],
           "display": "active",
-          "grade": "other",
-          "score": 78,
+          "grade": "normal",
+          "score": 59,
           "scoreBreakdown": {
             "quotaValue": 75,
             "availability": 90,
@@ -17374,12 +17552,41 @@
             "verifiedAt": "2026-12-29T17:39:20.486Z"
           },
           "lastCheckedAt": "2026-12-29T17:39:20.486Z",
-          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+          "gradeReason": "主流厂商模型上下文 1.11M ≥ 1M 且可正常调用；一模路通实测 14/47 次成功（30%），运行态成功率不足按上限降至「一般」",
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-30T12:16:59.529Z",
+            "attempts": 47,
+            "successes": 14,
+            "failures": 33,
+            "successRate": 0.2979,
+            "kinds": {
+              "timeout": 22,
+              "failed": 9,
+              "request": 1,
+              "rate_limit": 1
+            },
+            "modelsOk": [
+              "z-ai/glm-5.3-flash"
+            ],
+            "firstAt": "2026-12-30T10:32:19.751Z",
+            "lastAt": "2026-12-30T12:16:58.836Z",
+            "sources": {
+              "providerIds": [
+                "nvidia"
+              ],
+              "channelIds": []
+            },
+            "baseScore": 78,
+            "usageScore": 30,
+            "weight": 0.4
+          },
+          "ratedAt": "2026-12-30T12:16:59.529Z"
         }
       ],
       "display": "active",
-      "grade": "other",
-      "score": 78,
+      "grade": "normal",
+      "score": 59,
       "scoreBreakdown": {
         "quotaValue": 75,
         "availability": 90,
@@ -17436,7 +17643,36 @@
         "verifiedAt": "2026-12-29T17:39:20.486Z"
       },
       "lastCheckedAt": "2026-12-29T17:39:20.486Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+      "gradeReason": "主流厂商模型上下文 1.11M ≥ 1M 且可正常调用；一模路通实测 14/47 次成功（30%），运行态成功率不足按上限降至「一般」",
+      "runtimeUsage": {
+        "source": "omr",
+        "evaluatedAt": "2026-12-30T12:16:59.529Z",
+        "attempts": 47,
+        "successes": 14,
+        "failures": 33,
+        "successRate": 0.2979,
+        "kinds": {
+          "timeout": 22,
+          "failed": 9,
+          "request": 1,
+          "rate_limit": 1
+        },
+        "modelsOk": [
+          "z-ai/glm-5.3-flash"
+        ],
+        "firstAt": "2026-12-30T10:32:19.751Z",
+        "lastAt": "2026-12-30T12:16:58.836Z",
+        "sources": {
+          "providerIds": [
+            "nvidia"
+          ],
+          "channelIds": []
+        },
+        "baseScore": 78,
+        "usageScore": 30,
+        "weight": 0.4
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
     },
     {
       "id": "ch:bigmodel-cn",
@@ -17572,7 +17808,7 @@
           "tags": [],
           "display": "active",
           "grade": "other",
-          "score": 64,
+          "score": 38,
           "scoreBreakdown": {
             "quotaValue": 60,
             "availability": 75,
@@ -17639,13 +17875,37 @@
             "verifiedAt": "2026-12-30T04:06:41.771Z"
           },
           "lastCheckedAt": "2026-12-30T04:06:41.771Z",
-          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
-          "scoreCapped": false
+          "gradeReason": "一模路通实测 7 次均失败（quota），暂无法确认可用",
+          "scoreCapped": false,
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-30T12:16:59.529Z",
+            "attempts": 7,
+            "successes": 0,
+            "failures": 7,
+            "successRate": 0,
+            "kinds": {
+              "quota": 7
+            },
+            "modelsOk": [],
+            "firstAt": "2026-12-30T10:28:02.250Z",
+            "lastAt": "2026-12-30T10:28:04.579Z",
+            "sources": {
+              "providerIds": [
+                "zhipu-bigmodel"
+              ],
+              "channelIds": []
+            },
+            "baseScore": 64,
+            "usageScore": 0,
+            "weight": 0.4
+          },
+          "ratedAt": "2026-12-30T12:16:59.529Z"
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 64,
+      "score": 38,
       "scoreBreakdown": {
         "quotaValue": 60,
         "availability": 75,
@@ -17712,8 +17972,32 @@
         "verifiedAt": "2026-12-30T04:06:41.771Z"
       },
       "lastCheckedAt": "2026-12-30T04:06:41.771Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
-      "scoreCapped": false
+      "gradeReason": "一模路通实测 7 次均失败（quota），暂无法确认可用",
+      "scoreCapped": false,
+      "runtimeUsage": {
+        "source": "omr",
+        "evaluatedAt": "2026-12-30T12:16:59.529Z",
+        "attempts": 7,
+        "successes": 0,
+        "failures": 7,
+        "successRate": 0,
+        "kinds": {
+          "quota": 7
+        },
+        "modelsOk": [],
+        "firstAt": "2026-12-30T10:28:02.250Z",
+        "lastAt": "2026-12-30T10:28:04.579Z",
+        "sources": {
+          "providerIds": [
+            "zhipu-bigmodel"
+          ],
+          "channelIds": []
+        },
+        "baseScore": 64,
+        "usageScore": 0,
+        "weight": 0.4
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
     },
     {
       "id": "ch:ai21-com",
@@ -18086,7 +18370,7 @@
           "tags": [],
           "display": "active",
           "grade": "other",
-          "score": 79,
+          "score": 47,
           "scoreBreakdown": {
             "quotaValue": 85,
             "availability": 80,
@@ -18180,13 +18464,39 @@
             "verifiedAt": "2026-12-30T02:38:34.243Z"
           },
           "lastCheckedAt": "2026-12-30T02:38:34.243Z",
-          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
-          "scoreCapped": false
+          "gradeReason": "一模路通实测 42 次均失败（quota），暂无法确认可用",
+          "scoreCapped": false,
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-30T12:16:59.529Z",
+            "attempts": 42,
+            "successes": 0,
+            "failures": 42,
+            "successRate": 0,
+            "kinds": {
+              "quota": 36,
+              "failed": 2,
+              "rate_limit": 4
+            },
+            "modelsOk": [],
+            "firstAt": "2026-12-30T10:32:19.751Z",
+            "lastAt": "2026-12-30T12:16:58.836Z",
+            "sources": {
+              "providerIds": [
+                "amd"
+              ],
+              "channelIds": []
+            },
+            "baseScore": 79,
+            "usageScore": 0,
+            "weight": 0.4
+          },
+          "ratedAt": "2026-12-30T12:16:59.529Z"
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 79,
+      "score": 47,
       "scoreBreakdown": {
         "quotaValue": 85,
         "availability": 80,
@@ -18280,8 +18590,34 @@
         "verifiedAt": "2026-12-30T02:38:34.243Z"
       },
       "lastCheckedAt": "2026-12-30T02:38:34.243Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
-      "scoreCapped": false
+      "gradeReason": "一模路通实测 42 次均失败（quota），暂无法确认可用",
+      "scoreCapped": false,
+      "runtimeUsage": {
+        "source": "omr",
+        "evaluatedAt": "2026-12-30T12:16:59.529Z",
+        "attempts": 42,
+        "successes": 0,
+        "failures": 42,
+        "successRate": 0,
+        "kinds": {
+          "quota": 36,
+          "failed": 2,
+          "rate_limit": 4
+        },
+        "modelsOk": [],
+        "firstAt": "2026-12-30T10:32:19.751Z",
+        "lastAt": "2026-12-30T12:16:58.836Z",
+        "sources": {
+          "providerIds": [
+            "amd"
+          ],
+          "channelIds": []
+        },
+        "baseScore": 79,
+        "usageScore": 0,
+        "weight": 0.4
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
     },
     {
       "id": "ch:cerebras-ai",
@@ -21241,7 +21577,7 @@
           "tags": [],
           "display": "active",
           "grade": "other",
-          "score": 77,
+          "score": 46,
           "scoreBreakdown": {
             "quotaValue": 75,
             "availability": 90,
@@ -21308,12 +21644,36 @@
             "verifiedAt": "2026-12-29T19:37:56.981Z"
           },
           "lastCheckedAt": "2026-12-29T19:37:56.981Z",
-          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+          "gradeReason": "一模路通实测 20 次均失败（quota），暂无法确认可用",
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-30T12:16:59.529Z",
+            "attempts": 20,
+            "successes": 0,
+            "failures": 20,
+            "successRate": 0,
+            "kinds": {
+              "quota": 20
+            },
+            "modelsOk": [],
+            "firstAt": "2026-12-30T10:15:10.012Z",
+            "lastAt": "2026-12-30T12:16:27.836Z",
+            "sources": {
+              "providerIds": [
+                "modelscope"
+              ],
+              "channelIds": []
+            },
+            "baseScore": 77,
+            "usageScore": 0,
+            "weight": 0.4
+          },
+          "ratedAt": "2026-12-30T12:16:59.529Z"
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 77,
+      "score": 46,
       "scoreBreakdown": {
         "quotaValue": 75,
         "availability": 90,
@@ -21380,7 +21740,31 @@
         "verifiedAt": "2026-12-29T19:37:56.981Z"
       },
       "lastCheckedAt": "2026-12-29T19:37:56.981Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+      "gradeReason": "一模路通实测 20 次均失败（quota），暂无法确认可用",
+      "runtimeUsage": {
+        "source": "omr",
+        "evaluatedAt": "2026-12-30T12:16:59.529Z",
+        "attempts": 20,
+        "successes": 0,
+        "failures": 20,
+        "successRate": 0,
+        "kinds": {
+          "quota": 20
+        },
+        "modelsOk": [],
+        "firstAt": "2026-12-30T10:15:10.012Z",
+        "lastAt": "2026-12-30T12:16:27.836Z",
+        "sources": {
+          "providerIds": [
+            "modelscope"
+          ],
+          "channelIds": []
+        },
+        "baseScore": 77,
+        "usageScore": 0,
+        "weight": 0.4
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
     },
     {
       "id": "ch:nebius-com",
@@ -22508,7 +22892,7 @@
           "tags": [],
           "display": "active",
           "grade": "other",
-          "score": 86,
+          "score": 52,
           "scoreBreakdown": {
             "quotaValue": 85,
             "availability": 90,
@@ -22575,12 +22959,37 @@
             "verifiedAt": "2026-12-29T20:12:53.482Z"
           },
           "lastCheckedAt": "2026-12-29T20:12:53.482Z",
-          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+          "gradeReason": "一模路通实测 31 次均失败（rate_limit），暂无法确认可用",
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-30T12:16:59.529Z",
+            "attempts": 31,
+            "successes": 0,
+            "failures": 31,
+            "successRate": 0,
+            "kinds": {
+              "rate_limit": 28,
+              "failed": 3
+            },
+            "modelsOk": [],
+            "firstAt": "2026-12-30T10:58:14.878Z",
+            "lastAt": "2026-12-30T12:11:28.688Z",
+            "sources": {
+              "providerIds": [
+                "openrouter"
+              ],
+              "channelIds": []
+            },
+            "baseScore": 86,
+            "usageScore": 0,
+            "weight": 0.4
+          },
+          "ratedAt": "2026-12-30T12:16:59.529Z"
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 86,
+      "score": 52,
       "scoreBreakdown": {
         "quotaValue": 85,
         "availability": 90,
@@ -22647,7 +23056,32 @@
         "verifiedAt": "2026-12-29T20:12:53.482Z"
       },
       "lastCheckedAt": "2026-12-29T20:12:53.482Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+      "gradeReason": "一模路通实测 31 次均失败（rate_limit），暂无法确认可用",
+      "runtimeUsage": {
+        "source": "omr",
+        "evaluatedAt": "2026-12-30T12:16:59.529Z",
+        "attempts": 31,
+        "successes": 0,
+        "failures": 31,
+        "successRate": 0,
+        "kinds": {
+          "rate_limit": 28,
+          "failed": 3
+        },
+        "modelsOk": [],
+        "firstAt": "2026-12-30T10:58:14.878Z",
+        "lastAt": "2026-12-30T12:11:28.688Z",
+        "sources": {
+          "providerIds": [
+            "openrouter"
+          ],
+          "channelIds": []
+        },
+        "baseScore": 86,
+        "usageScore": 0,
+        "weight": 0.4
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
     },
     {
       "id": "ch:oai-endpoints-kepler-ai-cloud-ovh-net",
@@ -32386,8 +32820,8 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "featured",
-          "score": 71,
+          "grade": "other",
+          "score": 43,
           "scoreBreakdown": {
             "quotaValue": 60,
             "availability": 85,
@@ -32470,7 +32904,31 @@
             "verifiedAt": "2026-12-29T17:09:01.096Z"
           },
           "lastCheckedAt": "2026-12-29T17:09:01.096Z",
-          "gradeReason": "主流厂商模型上下文 1.11M ≥ 1M 且可正常调用"
+          "gradeReason": "一模路通实测 18 次均失败（auth），暂无法确认可用",
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-30T12:16:59.529Z",
+            "attempts": 18,
+            "successes": 0,
+            "failures": 18,
+            "successRate": 0,
+            "kinds": {
+              "auth": 18
+            },
+            "modelsOk": [],
+            "firstAt": "2026-12-30T10:27:43.850Z",
+            "lastAt": "2026-12-30T12:16:27.836Z",
+            "sources": {
+              "providerIds": [],
+              "channelIds": [
+                "codearts"
+              ]
+            },
+            "baseScore": 71,
+            "usageScore": 0,
+            "weight": 0.4
+          },
+          "ratedAt": "2026-12-30T12:16:59.529Z"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -32522,8 +32980,8 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "featured",
-          "score": 63,
+          "grade": "other",
+          "score": 38,
           "scoreBreakdown": {
             "quotaValue": 45,
             "availability": 80,
@@ -32605,12 +33063,36 @@
             "verifiedAt": "2026-12-29T17:09:01.096Z"
           },
           "lastCheckedAt": "2026-12-29T17:09:01.096Z",
-          "gradeReason": "主流厂商模型上下文 1.11M ≥ 1M 且可正常调用"
+          "gradeReason": "一模路通实测 18 次均失败（auth），暂无法确认可用",
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-30T12:16:59.529Z",
+            "attempts": 18,
+            "successes": 0,
+            "failures": 18,
+            "successRate": 0,
+            "kinds": {
+              "auth": 18
+            },
+            "modelsOk": [],
+            "firstAt": "2026-12-30T10:27:43.850Z",
+            "lastAt": "2026-12-30T12:16:27.836Z",
+            "sources": {
+              "providerIds": [],
+              "channelIds": [
+                "codearts"
+              ]
+            },
+            "baseScore": 63,
+            "usageScore": 0,
+            "weight": 0.4
+          },
+          "ratedAt": "2026-12-30T12:16:59.529Z"
         }
       ],
       "display": "active",
-      "grade": "featured",
-      "score": 71,
+      "grade": "other",
+      "score": 43,
       "scoreBreakdown": {
         "quotaValue": 60,
         "availability": 85,
@@ -32693,7 +33175,31 @@
         "verifiedAt": "2026-12-29T17:09:01.096Z"
       },
       "lastCheckedAt": "2026-12-29T17:09:01.096Z",
-      "gradeReason": "主流厂商模型上下文 1.11M ≥ 1M 且可正常调用"
+      "gradeReason": "一模路通实测 18 次均失败（auth），暂无法确认可用",
+      "runtimeUsage": {
+        "source": "omr",
+        "evaluatedAt": "2026-12-30T12:16:59.529Z",
+        "attempts": 18,
+        "successes": 0,
+        "failures": 18,
+        "successRate": 0,
+        "kinds": {
+          "auth": 18
+        },
+        "modelsOk": [],
+        "firstAt": "2026-12-30T10:27:43.850Z",
+        "lastAt": "2026-12-30T12:16:27.836Z",
+        "sources": {
+          "providerIds": [],
+          "channelIds": [
+            "codearts"
+          ]
+        },
+        "baseScore": 71,
+        "usageScore": 0,
+        "weight": 0.4
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
     },
     {
       "id": "ch:c0a70555e2",
@@ -37509,7 +38015,7 @@
           "updatedAt": "",
           "display": "active",
           "grade": "other",
-          "score": 68,
+          "score": 41,
           "scoreBreakdown": {
             "quotaValue": 60,
             "availability": 90,
@@ -37565,7 +38071,31 @@
             "verifiedAt": "2026-12-30T00:40:23.699Z"
           },
           "lastCheckedAt": "2026-12-30T00:40:23.699Z",
-          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+          "gradeReason": "一模路通实测 33 次均失败（auth），暂无法确认可用",
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-30T12:16:59.529Z",
+            "attempts": 33,
+            "successes": 0,
+            "failures": 33,
+            "successRate": 0,
+            "kinds": {
+              "auth": 33
+            },
+            "modelsOk": [],
+            "firstAt": "2026-12-30T10:21:02.006Z",
+            "lastAt": "2026-12-30T12:16:27.836Z",
+            "sources": {
+              "providerIds": [],
+              "channelIds": [
+                "raccoon"
+              ]
+            },
+            "baseScore": 68,
+            "usageScore": 0,
+            "weight": 0.4
+          },
+          "ratedAt": "2026-12-30T12:16:59.529Z"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -37620,7 +38150,7 @@
           "updatedAt": "",
           "display": "active",
           "grade": "other",
-          "score": 64,
+          "score": 38,
           "scoreBreakdown": {
             "quotaValue": 55,
             "availability": 85,
@@ -37675,12 +38205,36 @@
             "verifiedAt": "2026-12-30T00:40:23.699Z"
           },
           "lastCheckedAt": "2026-12-30T00:40:23.699Z",
-          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+          "gradeReason": "一模路通实测 33 次均失败（auth），暂无法确认可用",
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-30T12:16:59.529Z",
+            "attempts": 33,
+            "successes": 0,
+            "failures": 33,
+            "successRate": 0,
+            "kinds": {
+              "auth": 33
+            },
+            "modelsOk": [],
+            "firstAt": "2026-12-30T10:21:02.006Z",
+            "lastAt": "2026-12-30T12:16:27.836Z",
+            "sources": {
+              "providerIds": [],
+              "channelIds": [
+                "raccoon"
+              ]
+            },
+            "baseScore": 64,
+            "usageScore": 0,
+            "weight": 0.4
+          },
+          "ratedAt": "2026-12-30T12:16:59.529Z"
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 68,
+      "score": 41,
       "scoreBreakdown": {
         "quotaValue": 60,
         "availability": 90,
@@ -37736,7 +38290,31 @@
         "verifiedAt": "2026-12-30T00:40:23.699Z"
       },
       "lastCheckedAt": "2026-12-30T00:40:23.699Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+      "gradeReason": "一模路通实测 33 次均失败（auth），暂无法确认可用",
+      "runtimeUsage": {
+        "source": "omr",
+        "evaluatedAt": "2026-12-30T12:16:59.529Z",
+        "attempts": 33,
+        "successes": 0,
+        "failures": 33,
+        "successRate": 0,
+        "kinds": {
+          "auth": 33
+        },
+        "modelsOk": [],
+        "firstAt": "2026-12-30T10:21:02.006Z",
+        "lastAt": "2026-12-30T12:16:27.836Z",
+        "sources": {
+          "providerIds": [],
+          "channelIds": [
+            "raccoon"
+          ]
+        },
+        "baseScore": 68,
+        "usageScore": 0,
+        "weight": 0.4
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
     },
     {
       "id": "ch:tencent-com-product",
@@ -38334,7 +38912,7 @@
           "updatedAt": "",
           "display": "active",
           "grade": "other",
-          "score": 64,
+          "score": 38,
           "scoreBreakdown": {
             "quotaValue": 40,
             "availability": 85,
@@ -38383,13 +38961,37 @@
             "verifiedAt": "2026-12-30T02:15:46.992Z"
           },
           "lastCheckedAt": "2026-12-30T02:15:46.992Z",
-          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
-          "scoreCapped": true
+          "gradeReason": "一模路通实测 18 次均失败（quota），暂无法确认可用",
+          "scoreCapped": true,
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-30T12:16:59.529Z",
+            "attempts": 18,
+            "successes": 0,
+            "failures": 18,
+            "successRate": 0,
+            "kinds": {
+              "quota": 18
+            },
+            "modelsOk": [],
+            "firstAt": "2026-12-30T10:15:10.012Z",
+            "lastAt": "2026-12-30T12:16:27.836Z",
+            "sources": {
+              "providerIds": [],
+              "channelIds": [
+                "loomy"
+              ]
+            },
+            "baseScore": 64,
+            "usageScore": 0,
+            "weight": 0.4
+          },
+          "ratedAt": "2026-12-30T12:16:59.529Z"
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 64,
+      "score": 38,
       "scoreBreakdown": {
         "quotaValue": 40,
         "availability": 85,
@@ -38438,8 +39040,32 @@
         "verifiedAt": "2026-12-30T02:15:46.992Z"
       },
       "lastCheckedAt": "2026-12-30T02:15:46.992Z",
-      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
-      "scoreCapped": true
+      "gradeReason": "一模路通实测 18 次均失败（quota），暂无法确认可用",
+      "scoreCapped": true,
+      "runtimeUsage": {
+        "source": "omr",
+        "evaluatedAt": "2026-12-30T12:16:59.529Z",
+        "attempts": 18,
+        "successes": 0,
+        "failures": 18,
+        "successRate": 0,
+        "kinds": {
+          "quota": 18
+        },
+        "modelsOk": [],
+        "firstAt": "2026-12-30T10:15:10.012Z",
+        "lastAt": "2026-12-30T12:16:27.836Z",
+        "sources": {
+          "providerIds": [],
+          "channelIds": [
+            "loomy"
+          ]
+        },
+        "baseScore": 64,
+        "usageScore": 0,
+        "weight": 0.4
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
     },
     {
       "id": "ch:unisound-com",
@@ -43185,6 +43811,6 @@
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-30T11:55:17.222Z",
-  "syncedAt": "2026-12-30T11:55:47.216Z"
+  "verdictsUpdatedAt": "2026-12-30T12:53:47.282Z",
+  "syncedAt": "2026-12-30T12:54:26.738Z"
 }
