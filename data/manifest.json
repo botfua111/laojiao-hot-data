@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "0965027a",
-  "updatedAt": "2026-12-30T09:15:33.811Z",
+  "version": "6bbc747e",
+  "updatedAt": "2026-12-30T09:45:19.670Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T09:15:33.811Z",
-      "hash": "1788faa2",
-      "file": "data/v/1788faa2/hot.json",
+      "syncedAt": "2026-12-30T09:45:19.670Z",
+      "hash": "54591bdb",
+      "file": "data/v/54591bdb/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -44,6 +44,31 @@
           },
           {
             "rank": 2,
+            "id": "h4yzl2bnlzq6zcznxdejn848i",
+            "storyPublicId": "626738cb-3618-4bef-b34a-10b3da7f8798",
+            "title": "面壁智能发布 MiniCPM-o 5.5 全模态智能体并开源",
+            "source": {
+              "name": "Datawhale"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/h4yzl2bnlzq6zcznxdejn848i",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732077&idx=1&sn=a344eef18e28b7db26b82b1a8c767e3d&chksm=e9e01d9a93640ead79efdd6e5939b33a51c07d87a8f425864f8c26702a0e0a80b31257fa9fbc&xtrack=1",
+              "story": "http://localhost:3000/story/626738cb-3618-4bef-b34a-10b3da7f8798"
+            },
+            "sourceCount": 5,
+            "signalCount": 0,
+            "participantCount": 5,
+            "sourceNames": [
+              "APPSO",
+              "IT之家·人工智能",
+              "魔搭ModelScope社区",
+              "vLLM Blog",
+              "Datawhale"
+            ],
+            "latestAt": "2026-12-30T09:34:15.000Z"
+          },
+          {
+            "rank": 3,
             "id": "ct88da4u8i9ne4nwvmw15hqzl",
             "storyPublicId": "a4aa83df-7918-42d5-bd1d-a43a120dc973",
             "title": "OpenAI 为 Codex Cloud 增加 iPhone/iPad 应用实时预览",
@@ -71,7 +96,7 @@
             "latestAt": "2026-12-29T09:35:14.000Z"
           },
           {
-            "rank": 3,
+            "rank": 4,
             "id": "i3zfr276zgfgnizld0ljny72t",
             "storyPublicId": "be98442a-e731-40ab-9c11-884fb2633fc3",
             "title": "阿里发布Qwen-Image-3.5图像模型，Arena单图编辑榜国产第一",
@@ -94,7 +119,7 @@
             "latestAt": "2026-12-30T08:22:05.000Z"
           },
           {
-            "rank": 4,
+            "rank": 5,
             "id": "rcbbgmb5l4ncl3112z02nu4oz",
             "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
             "title": "Claude桌面版Umber Finch争议及后续指纹机制",
@@ -117,30 +142,6 @@
               "The Decoder"
             ],
             "latestAt": "2026-12-30T07:33:55.000Z"
-          },
-          {
-            "rank": 5,
-            "id": "h4yzl2bnlzq6zcznxdejn848i",
-            "storyPublicId": "626738cb-3618-4bef-b34a-10b3da7f8798",
-            "title": "面壁智能发布 MiniCPM-o 5.5 全模态智能体并开源",
-            "source": {
-              "name": "Datawhale"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/h4yzl2bnlzq6zcznxdejn848i",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732077&idx=1&sn=a344eef18e28b7db26b82b1a8c767e3d&chksm=e9e01d9a93640ead79efdd6e5939b33a51c07d87a8f425864f8c26702a0e0a80b31257fa9fbc&xtrack=1",
-              "story": "http://localhost:3000/story/626738cb-3618-4bef-b34a-10b3da7f8798"
-            },
-            "sourceCount": 4,
-            "signalCount": 0,
-            "participantCount": 4,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "魔搭ModelScope社区",
-              "vLLM Blog",
-              "Datawhale"
-            ],
-            "latestAt": "2026-12-30T08:19:22.000Z"
           },
           {
             "rank": 6,
@@ -260,7 +261,7 @@
             "latestAt": "2026-12-29T23:13:23.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T09:15:33.811Z"
+        "syncedAt": "2026-12-30T09:45:19.670Z"
       }
     },
     "selected": {
@@ -333,13 +334,13 @@
     }
   },
   "retained": [
-    "data/v/1788faa2/hot.json",
+    "data/v/54591bdb/hot.json",
     "data/v/fbd8e155/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/9d3406a1/freeModels.json",
+    "data/v/1788faa2/hot.json",
     "data/v/24d0f961/hot.json",
     "data/v/7563a68d/freeModels.json",
-    "data/v/e748dd26/hot.json",
     "data/v/d8097d19/selected.json",
     "data/v/41e5f8ae/selected.json",
     "data/v/99810135/freeModels.json",
