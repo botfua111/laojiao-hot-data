@@ -12,7 +12,7 @@
       "perk": 55
     },
     "merged": 20,
-    "integrated": 4,
+    "integrated": 5,
     "offline": 26,
     "featured": 20,
     "excellent": 1,
@@ -37,15 +37,11 @@
     }
   ],
   "today": {
-    "date": "2026-12-30",
-    "comparedDate": "2026-12-29",
+    "date": "2026-12-31",
+    "comparedDate": "2026-12-30",
     "hasYesterday": true,
-    "count": 3,
-    "newIds": [
-      "ch:prod-adaptionlabs-ai",
-      "ch:tencent-com-product",
-      "ch:vllm-sr-ai"
-    ]
+    "count": 0,
+    "newIds": []
   },
   "items": [
     {
@@ -178,7 +174,8 @@
             "entryBarrier": 100,
             "stability": 62
           },
-          "routerStatus": "none",
+          "routerStatus": "integrated",
+          "routerChannelKey": "builtin:vllm-sr-ai",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -227,7 +224,7 @@
                   "vendor": "vLLM Semantic Router",
                   "mainstream": false,
                   "contextWindow": 65536,
-                  "callable": false
+                  "callable": true
                 },
                 {
                   "id": "vllm-sr/mobius-1",
@@ -255,7 +252,8 @@
         "entryBarrier": 100,
         "stability": 62
       },
-      "routerStatus": "none",
+      "routerStatus": "integrated",
+      "routerChannelKey": "builtin:vllm-sr-ai",
       "verification": {
         "method": "agent",
         "evidence": [
@@ -304,7 +302,7 @@
               "vendor": "vLLM Semantic Router",
               "mainstream": false,
               "contextWindow": 65536,
-              "callable": false
+              "callable": true
             },
             {
               "id": "vllm-sr/mobius-1",
@@ -44163,6 +44161,6 @@
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-30T22:04:04.041Z",
-  "syncedAt": "2026-12-30T22:05:12.886Z"
+  "verdictsUpdatedAt": "2026-12-30T23:25:49.726Z",
+  "syncedAt": "2026-12-30T23:26:52.131Z"
 }
