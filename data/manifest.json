@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "8022818c",
-  "updatedAt": "2026-12-30T01:57:16.680Z",
+  "version": "2cdc2d81",
+  "updatedAt": "2026-12-30T02:15:46.519Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T01:15:28.749Z",
-      "hash": "e3b6bf3e",
-      "file": "data/v/e3b6bf3e/hot.json",
+      "syncedAt": "2026-12-30T02:15:46.519Z",
+      "hash": "7c8fc609",
+      "file": "data/v/7c8fc609/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -237,29 +237,28 @@
           },
           {
             "rank": 10,
-            "id": "fxi9sybrc3wphjgyybfqss0rc",
-            "storyPublicId": "188a2df4-cabc-4714-a8f3-9d27bf24e605",
-            "title": "三呆科技开源 MAGI-2 视频生成模型",
+            "id": "j83wcttlhp4g38nlzne00rhse",
+            "storyPublicId": "7eb3e409-a36e-424f-b5bf-ce51e7e5e7c6",
+            "title": "阿维塔宣布 T09 技术发布会定档 12 月 29 日",
             "source": {
-              "name": "量子位"
+              "name": "IT之家·人工智能"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/fxi9sybrc3wphjgyybfqss0rc",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=1&sn=ce6a6cc814c2c989744e39899d6bcab0&chksm=e9848a8eaf4982efa6f2449e047f56cd71a41a72a35421071ab991221e3d182a8eec635e840b&xtrack=1",
-              "story": "http://localhost:3000/story/188a2df4-cabc-4714-a8f3-9d27bf24e605"
+              "laojiao-hot": "http://localhost:3000/items/j83wcttlhp4g38nlzne00rhse",
+              "original": "https://www.ithome.com/1/049/423.htm",
+              "story": "http://localhost:3000/story/7eb3e409-a36e-424f-b5bf-ce51e7e5e7c6"
             },
-            "sourceCount": 3,
+            "sourceCount": 2,
             "signalCount": 0,
-            "participantCount": 3,
+            "participantCount": 2,
             "sourceNames": [
-              "魔搭ModelScope社区",
-              "量子位",
+              "爱范儿",
               "IT之家·人工智能"
             ],
-            "latestAt": "2026-12-29T09:00:00.000Z"
+            "latestAt": "2026-12-30T01:20:13.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T01:15:28.749Z"
+        "syncedAt": "2026-12-30T02:15:46.519Z"
       }
     },
     "selected": {
@@ -332,15 +331,15 @@
     }
   },
   "retained": [
-    "data/v/e3b6bf3e/hot.json",
+    "data/v/7c8fc609/hot.json",
     "data/v/e6e45ddb/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/f0e593a5/freeModels.json",
+    "data/v/e3b6bf3e/hot.json",
     "data/v/f88aee9f/freeModels.json",
     "data/v/9f0365b3/freeModels.json",
     "data/v/ee098389/selected.json",
     "data/v/2583f47b/hot.json",
-    "data/v/8e0e0ef0/hot.json",
     "data/v/bf2d3f74/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/0ffc9426/catalog.json"
