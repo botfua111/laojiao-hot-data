@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "14c1a13a",
-  "updatedAt": "2026-12-30T00:15:24.857Z",
+  "version": "5ce8357f",
+  "updatedAt": "2026-12-30T00:15:36.883Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T00:00:31.201Z",
-      "hash": "8c8bdbff",
-      "file": "data/v/8c8bdbff/hot.json",
+      "syncedAt": "2026-12-30T00:15:36.883Z",
+      "hash": "f971a530",
+      "file": "data/v/f971a530/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,10 +27,11 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083984&idx=1&sn=44e596ba942f1cbaab18b52092018dff&chksm=8556f5d89c6c3fe83e6d5a4bc52c0991ba0bc21fc28abf8663280d1d54175edba9af1c70b3ab&xtrack=1",
               "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
             },
-            "sourceCount": 7,
+            "sourceCount": 8,
             "signalCount": 0,
-            "participantCount": 7,
+            "participantCount": 8,
             "sourceNames": [
+              "APPSO",
               "IT之家·人工智能",
               "机器之心",
               "新智元",
@@ -39,7 +40,7 @@
               "The Decoder",
               "CNBC Technology"
             ],
-            "latestAt": "2026-12-29T23:34:02.000Z"
+            "latestAt": "2026-12-30T00:05:44.000Z"
           },
           {
             "rank": 2,
@@ -259,7 +260,7 @@
             "latestAt": "2026-12-29T10:57:22.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T00:00:31.201Z"
+        "syncedAt": "2026-12-30T00:15:36.883Z"
       }
     },
     "selected": {
@@ -332,16 +333,16 @@
     }
   },
   "retained": [
-    "data/v/8c8bdbff/hot.json",
+    "data/v/f971a530/hot.json",
     "data/v/5d58e2c4/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/7bacebc4/freeModels.json",
+    "data/v/8c8bdbff/hot.json",
     "data/v/4ecaac83/selected.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/1fd4f0c3/freeModels.json",
     "data/v/fadce72f/hot.json",
     "data/v/8ccca388/freeModels.json",
-    "data/v/346e8132/hot.json",
     "data/v/7f5e20a8/selected.json",
     "data/v/0ffc9426/catalog.json"
   ]
