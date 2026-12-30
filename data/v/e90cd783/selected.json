@@ -395,26 +395,26 @@
       }
     },
     {
-      "id": "ry9i5ydswqpdkl5xupqb25cvm",
-      "title": "谷歌就Gemini 4代码被盗向SEC提交最高级别安全报告",
-      "originalTitle": "突发！Gemini 4代码圣诞被盗，谷歌拉响最高警报",
-      "summary": "谷歌母公司Alphabet就12月24日至25日发生的安全事件向美国证监会提交8-K第1.05项重大网络安全事件报告，这是公司史上首次触发最高级别强制披露。外部黑客利用涉及员工凭据的漏洞进入Gemini独立云测试环境，拷走了Gemini 4 Hydrogen与Gemini 4 Carbon两款模型相关版本的代码副本。",
+      "id": "s3ixaere5976aii1hy82rki7x",
+      "title": "Google 称两款 Gemini 4 模型代码被窃构成重大事件，但未说明原因",
+      "originalTitle": "Google says the Gemini hack was material. It hasn’t said why",
+      "summary": "Alphabet 周二向 SEC 提交 8-K，按 Item 1.05 披露一名黑客利用员工凭证漏洞进入隔离的云测试环境，窃取 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个模型的代码，并认定该事件对投资者具有重大性。",
       "source": {
-        "name": "新智元"
+        "name": "CNBC Technology"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/ry9i5ydswqpdkl5xupqb25cvm",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753257&idx=2&sn=fcb3cf4ece3faa53bc30dfd2250398e4&chksm=f00460e3ea075e701ad010402340adfc62986998534508598541fa81e6bfdb46089bbad9e349&xtrack=1"
+        "laojiao-hot": "http://localhost:3000/items/s3ixaere5976aii1hy82rki7x",
+        "original": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
       },
-      "publishedAt": "2026-12-29T22:33:17.000Z",
-      "discoveredAt": "2026-12-29T22:43:08.000Z",
+      "publishedAt": "2026-12-30T17:20:35.000Z",
+      "discoveredAt": "2026-12-30T18:17:01.294Z",
       "category": "industry",
-      "score": 76,
+      "score": 79,
       "selected": true,
-      "reason": "谷歌因Gemini 4代码被盗触发最高级别安全披露，事件暴露了AI模型代码保护与员工凭证管理的薄弱环节。",
+      "reason": "Alphabet 罕见以 8-K 披露 Gemini 代码失窃却未解释影响，文中对照微软与 F5 的先例说明此类披露的模糊之处。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/ry9i5ydswqpdkl5xupqb25cvm"
+        "url": "http://localhost:3000/items/s3ixaere5976aii1hy82rki7x"
       }
     },
     {
@@ -1292,5 +1292,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-30T16:00:18.304Z"
+  "syncedAt": "2026-12-30T21:45:33.181Z"
 }
