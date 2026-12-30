@@ -15,20 +15,20 @@
         "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083984&idx=1&sn=44e596ba942f1cbaab18b52092018dff&chksm=8556f5d89c6c3fe83e6d5a4bc52c0991ba0bc21fc28abf8663280d1d54175edba9af1c70b3ab&xtrack=1",
         "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
       },
-      "sourceCount": 12,
+      "sourceCount": 13,
       "signalCount": 0,
-      "participantCount": 12,
+      "participantCount": 13,
       "sourceNames": [
+        "The Verge · AI",
+        "Hacker News AI",
         "The Decoder",
         "雷峰网",
         "蓝点网",
         "爱范儿",
         "APPSO",
-        "量子位",
-        "IT之家·人工智能",
-        "机器之心"
+        "量子位"
       ],
-      "latestAt": "2026-12-30T10:08:23.000Z"
+      "latestAt": "2026-12-30T14:28:47.000Z"
     },
     {
       "rank": 2,
@@ -43,16 +43,15 @@
         "original": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
         "story": "http://localhost:3000/story/626738cb-3618-4bef-b34a-10b3da7f8798"
       },
-      "sourceCount": 6,
+      "sourceCount": 5,
       "signalCount": 0,
-      "participantCount": 6,
+      "participantCount": 5,
       "sourceNames": [
         "爱范儿",
         "APPSO",
         "IT之家·人工智能",
         "魔搭ModelScope社区",
-        "vLLM Blog",
-        "Datawhale"
+        "vLLM Blog"
       ],
       "latestAt": "2026-12-30T09:41:53.000Z"
     },
@@ -159,31 +158,6 @@
     },
     {
       "rank": 7,
-      "id": "yrj5nciexln5brhqx832zt4rz",
-      "storyPublicId": "25ba5d4c-ede6-42b9-8171-37bd6298e7bc",
-      "title": "月之暗面发布首款Flash模型Kimi K3.2 Flash并上线API",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/yrj5nciexln5brhqx832zt4rz",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753159&idx=1&sn=2ea693fa9d753d711e88cdb32e71172c&chksm=f08cdb4c57d3f8a3ef0b0fccff43189bee58f8e7c3cc70379955e345facecbd4eb82551261e9&xtrack=1",
-        "story": "http://localhost:3000/story/25ba5d4c-ede6-42b9-8171-37bd6298e7bc"
-      },
-      "sourceCount": 5,
-      "signalCount": 0,
-      "participantCount": 5,
-      "sourceNames": [
-        "雷峰网",
-        "蓝点网",
-        "新智元",
-        "机器之心",
-        "IT之家·人工智能"
-      ],
-      "latestAt": "2026-12-30T09:00:00.000Z"
-    },
-    {
-      "rank": 8,
       "id": "f5s1dcs1ldjhm7q19oxh2k2yi",
       "storyPublicId": "90e52621-1bd6-4ff9-a773-860ba7201069",
       "title": "Meta AI 负责人为贬低人类言论道歉",
@@ -206,7 +180,7 @@
       "latestAt": "2026-12-30T09:41:34.000Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "euqhhls856q31xc70h48t2j1o",
       "storyPublicId": "9aee66bd-522b-47e9-a46e-6f5332894eb7",
       "title": "Meta 首席 AI 官汪滔闭门言论曝光，道歉称遭断章取义",
@@ -227,6 +201,30 @@
         "IT之家·人工智能"
       ],
       "latestAt": "2026-12-30T07:15:17.320Z"
+    },
+    {
+      "rank": 9,
+      "id": "yrj5nciexln5brhqx832zt4rz",
+      "storyPublicId": "25ba5d4c-ede6-42b9-8171-37bd6298e7bc",
+      "title": "月之暗面发布首款Flash模型Kimi K3.2 Flash并上线API",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/yrj5nciexln5brhqx832zt4rz",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753159&idx=1&sn=2ea693fa9d753d711e88cdb32e71172c&chksm=f08cdb4c57d3f8a3ef0b0fccff43189bee58f8e7c3cc70379955e345facecbd4eb82551261e9&xtrack=1",
+        "story": "http://localhost:3000/story/25ba5d4c-ede6-42b9-8171-37bd6298e7bc"
+      },
+      "sourceCount": 4,
+      "signalCount": 0,
+      "participantCount": 4,
+      "sourceNames": [
+        "雷峰网",
+        "蓝点网",
+        "新智元",
+        "机器之心"
+      ],
+      "latestAt": "2026-12-30T09:00:00.000Z"
     },
     {
       "rank": 10,
@@ -253,5 +251,5 @@
       "latestAt": "2026-12-30T04:00:00.000Z"
     }
   ],
-  "syncedAt": "2026-12-30T12:30:35.505Z"
+  "syncedAt": "2026-12-30T15:30:29.212Z"
 }
