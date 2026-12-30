@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "report": {
+    "date": "2026-12-30",
+    "generatedAt": "2026-12-30T00:00:01.169Z",
+    "windowStart": "2026-12-29T00:00:00.000Z",
+    "windowEnd": "2026-12-30T00:00:00.000Z",
+    "links": {
+      "laojiao-hot": "http://localhost:3000/daily/2026-12-30"
+    },
+    "attribution": {
+      "name": "老角Hot",
+      "url": "http://localhost:3000/daily/2026-12-30"
+    },
+    "lead": {
+      "title": "谷歌确认Gemini 4 Carbon与Hydrogen代码遭黑客窃取，权重去向成谜",
+      "leadParagraph": "谷歌在官方博客确认，12月24日至25日攻击者利用员工凭证漏洞侵入托管Gemini模型的云端测试环境，窃取了Gemini 4 Carbon和Gemini 4 Hydrogen部分版本的代码副本。谷歌已阻断访问并报告FBI，向SEC提交重大网络安全事件文件，但未明确说明模型权重是否被盗，引发外界对代码与权重区别的广泛猜测。"
+    },
+    "sections": [
+      {
+        "label": "模型发布/更新",
+        "items": [
+          {
+            "id": "ptkh5bmdg1cz2qgb3jrzobuon",
+            "title": "sand.ai 开源 MAGI-2：480B 参数视频生成模型，单次生成 30 秒 1080p 有声视频",
+            "summary": "sand.ai 开源新一代视频生成模型 MAGI-2，总参数量 480B、激活参数量 28B，单次可生成最长 30 秒的 1080p 视频并同步生成原生音频。模型支持混合输入图片、视频和音频作为参考，单次最多 20 份素材，并支持对生成后的视频做局部编辑；官方还观察到模型可自主安排镜头、补充情节，以及根据数独题图逐步填入数字并给出符合规则的答案。",
+            "source": {
+              "id": "wxrss-ModelScope",
+              "name": "魔搭ModelScope社区"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ptkh5bmdg1cz2qgb3jrzobuon",
+              "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517406&idx=1&sn=bf54cf7d8609b64a9f8d342a90e8144c&chksm=c5ba792fae54dd4de6b11811abd6e5f2576eb1aff7e2d103ce02df3d1ce2236366ee631e130b&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/ptkh5bmdg1cz2qgb3jrzobuon"
+            }
+          }
+        ]
+      },
+      {
+        "label": "产品发布/更新",
+        "items": [
+          {
+            "id": "ewioqal96rq42jkxd1fp2qbxu",
+            "title": "Rupert 发布开源个人 AI 智能体群框架",
+            "summary": "Rupert 是一个开源框架，用于构建个人 AI 智能体群，可监控连接、识别变化并主动提醒。它包含 Life、PM、Home、Otto 和 Exchange 等智能体，支持 Anthropic、OpenAI、Google 或 xAI 模型，并可通过演示在本地运行。作者称其个人实例在 30 天内花费约 $27 的模型调用费用。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ewioqal96rq42jkxd1fp2qbxu",
+              "original": "https://github.com/inspectorSlap/Rupert"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/ewioqal96rq42jkxd1fp2qbxu"
+            }
+          },
+          {
+            "id": "npdu1tfknkb5hag7p7wc11qqz",
+            "title": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店",
+            "summary": "腾讯元宝团队打造的个人 AI 助手“小元”于 12 月 25 日上架苹果 App Store，安卓版于 12 月 29 日上架小米、华为、vivo 等应用商店，目前仍需邀请码才能进入。",
+            "source": {
+              "id": "rss-ithome",
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/npdu1tfknkb5hag7p7wc11qqz",
+              "original": "https://www.ithome.com/1/049/362.htm"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/npdu1tfknkb5hag7p7wc11qqz"
+            }
+          }
+        ]
+      },
+      {
+        "label": "行业动态",
+        "items": [
+          {
+            "id": "hp97clk8f4eqotjryk745lqt6",
+            "title": "谷歌确认Gemini 4 Carbon与Hydrogen代码遭黑客窃取，权重去向成谜",
+            "summary": "谷歌在官方博客确认，12月24日至25日攻击者利用员工凭证漏洞侵入托管Gemini模型的云端测试环境，窃取了Gemini 4 Carbon和Gemini 4 Hydrogen部分版本的代码副本。谷歌已阻断访问并报告FBI，向SEC提交重大网络安全事件文件，但未明确说明模型权重是否被盗，引发外界对代码与权重区别的广泛猜测。",
+            "source": {
+              "id": "wxrss-almosthuman2014",
+              "name": "机器之心"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/hp97clk8f4eqotjryk745lqt6",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083984&idx=1&sn=44e596ba942f1cbaab18b52092018dff&chksm=8556f5d89c6c3fe83e6d5a4bc52c0991ba0bc21fc28abf8663280d1d54175edba9af1c70b3ab&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/hp97clk8f4eqotjryk745lqt6"
+            }
+          },
+          {
+            "id": "rcbbgmb5l4ncl3112z02nu4oz",
+            "title": "Claude 桌面客户端被曝内置隐藏扫描模块，Anthropic 称用于识别账号贩子",
+            "summary": "X 用户 @WildVariable 在 Windows 版 Claude Desktop 20.3155.1 中发现名为 Umber Finch 的加密 WebAssembly 模块，离线测试中执行 153 次系统查询并生成含 136 个字段的报告。",
+            "source": {
+              "id": "wxrss-QbitAI",
+              "name": "量子位"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/rcbbgmb5l4ncl3112z02nu4oz",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973868&idx=1&sn=e3d38c9aade4f6e2126bfefdb30fb2dc&chksm=e98097f80c0f9b3bdab1d13e0b73827207c5ae6918ea474feb603a6f957ca9969adb18dcb062&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/rcbbgmb5l4ncl3112z02nu4oz"
+            }
+          },
+          {
+            "id": "csl2cm1pk19z0lgaaahm9xl5q",
+            "title": "Anthropic 就 Claude Desktop 设备检查模块致歉，承认超范围收集 136 项设备信息",
+            "summary": "Anthropic 发布说明确认 Claude Desktop 中加密设备检查模块为 12 月 15 日至 27 日的反欺诈测试，覆盖不到 10% 的免费和付费用户，收集了高达 136 项设备与环境信息。桌面版已删除该模块，iOS 和安卓版将后续移除，服务器端已收集数据也将清除；Anthropic 承认实际运行代码比测试所需收集范围更宽，承诺未来以透明方式告知用户。",
+            "source": {
+              "id": "rss-landian",
+              "name": "蓝点网"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/csl2cm1pk19z0lgaaahm9xl5q",
+              "original": "https://www.landian.news/archives/156730.html"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/csl2cm1pk19z0lgaaahm9xl5q"
+            }
+          },
+          {
+            "id": "tn6us848nju1mz8972grpe26k",
+            "title": "Claude 桌面与移动端均含设备检测代码，Anthropic 公布测试范围与收集数据",
+            "summary": "Anthropic 公布 Claude 设备检测测试的详细回应：桌面端测试从 12 月 15 日持续至 27 日，覆盖不到 10% 的 Free、Pro、Max 和 Ultra 账号，收集七类设备与系统信息；iOS 和 Android 版 Claude 也包含类似检测代码，相关检测已关闭并着手删除数据，但移动端代码仍需后续版本更新移除。",
+            "source": {
+              "id": "wxrss-MjM5MjAyNDUyMA==",
+              "name": "APPSO"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/tn6us848nju1mz8972grpe26k",
+              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123955&idx=1&sn=6f69f39774c1c690c13ac14fb897f444&chksm=bcc743a991b5a1310d851e098a49e2e91d861ab9cb2b0e66e9a7aeb2010ae21305f13cd971d9&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/tn6us848nju1mz8972grpe26k"
+            }
+          }
+        ]
+      },
+      {
+        "label": "论文研究",
+        "items": [
+          {
+            "id": "ads0v7hiawfaa150puzqplraf",
+            "title": "匿名作者用AI证明Langlands纲领部分内容，MIT数学家正独立验证",
+            "summary": "一位匿名作者在GitHub发布了用AI辅助证明Langlands纲领部分内容的提案，仓库包含1800万行代码和近100GB数据。MIT数学家Andrew Sutherland正用AI独立检查该证明，目前未发现错误，审查仍在进行；社交媒体上有猜测认为Anthropic数学家Levent Alpöge是作者，但尚无定论。",
+            "source": {
+              "id": "rss-the-decoder",
+              "name": "The Decoder"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ads0v7hiawfaa150puzqplraf",
+              "original": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/ads0v7hiawfaa150puzqplraf"
+            }
+          },
+          {
+            "id": "fi3uyoc02ivhdaqwi4kn3ewte",
+            "title": "GenDB-V：AI生成且经形式化验证的数据库系统",
+            "summary": "GenDB-V 是一个用 AI 智能体合成、并用 Verus 形式化验证的数据库引擎项目，作者为 Jiale Lao 和 Immanuel Trummer，论文见 arXiv:2611.02779。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/fi3uyoc02ivhdaqwi4kn3ewte",
+              "original": "https://github.com/GenLang-V/GenDB-V"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/fi3uyoc02ivhdaqwi4kn3ewte"
+            }
+          }
+        ]
+      },
+      {
+        "label": "技巧与观点",
+        "items": [
+          {
+            "id": "fdo1jgr1w5a77j8att9u0w9xr",
+            "title": "Azure Arc SQL Server扩展存在权限提升漏洞CVE-2026-62895，Claude辅助发现三漏洞利用链",
+            "summary": "安全研究员Johann Rehberger披露Azure Arc SQL Server扩展存在权限提升漏洞CVE-2026-62895，CVSS 3.1评分8.8（高危），微软已于2026年9月8日发布补丁。",
+            "source": {
+              "id": "rss-embracethered",
+              "name": "Johann Rehberger / Embrace The Red"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/fdo1jgr1w5a77j8att9u0w9xr",
+              "original": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/fdo1jgr1w5a77j8att9u0w9xr"
+            }
+          },
+          {
+            "id": "k2w8m5blfbcaiw1v1o5pcr59k",
+            "title": "田渊栋知乎四连发：被裁后联合创办Recursive，不到4个月训出约400亿参数Flint",
+            "summary": "田渊栋在知乎发布《2026年，所思即所得》四篇年终长文，回顾去年从Meta被裁后联合创办Recursive Superintelligence的经历。该公司5月获6.72亿美元A轮融资、投后估值46.7亿美元，团队靠自动化AI研究系统Eureka Machine在不到4个月内从零训出并开源约400亿参数的本地编程模型Flint。",
+            "source": {
+              "id": "wxrss-acc_4fa4f45dfcb5",
+              "name": "新智元"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/k2w8m5blfbcaiw1v1o5pcr59k",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753159&idx=3&sn=aac8f2c36bf8c9e9795a60c1e62e8d18&chksm=f0aaf469bb835d47041382e139712bf3bff1226617413ef94db00e9046f17945a3fe15836291&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/k2w8m5blfbcaiw1v1o5pcr59k"
+            }
+          },
+          {
+            "id": "qjhbbnxzl1acvszgbguwjer1u",
+            "title": "morluto/rea 架构拆解：170 项本地逆向 MCP 工具桥与三栏证据防幻觉机制",
+            "summary": "开源项目 morluto/rea（Reverse Engineer Anything）通过纯本地 MCP Server 与 CLI，将 Ghidra、IDA Pro、JADX、Binwalk、pwntools 等 170 项工具统一编排为结构化 MCP 工具，覆盖 36 类分析目标，并支持对接 Claude Code、Cursor、Codex 和 Gemini CLI。",
+            "source": {
+              "id": "web-cnblogs-ai",
+              "name": "博客园·AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/qjhbbnxzl1acvszgbguwjer1u",
+              "original": "https://www.cnblogs.com/Sereneoned/p/24113704/morluto-rea-mcp-bridge-audit"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/qjhbbnxzl1acvszgbguwjer1u"
+            }
+          }
+        ]
+      }
+    ],
+    "flashes": [
+      {
+        "id": "h5wzxsgp145dh4told7b4o2hp",
+        "title": "Agent Breakers 研究：通过对话接管 Amazon Health AI 智能体",
+        "source": {
+          "id": "rss-hn-ai",
+          "name": "Hacker News AI"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/h5wzxsgp145dh4told7b4o2hp",
+          "original": "https://reinsec.io/blog/amazon-health-ai-agent-research/"
+        },
+        "publishedAt": "2026-12-29T09:11:34.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/h5wzxsgp145dh4told7b4o2hp"
+        }
+      },
+      {
+        "id": "i903p0l88zanqjr6zm61ctyin",
+        "title": "医学论文AI审计浪潮：已公开质疑13750篇论文，医学领域占5194篇",
+        "source": {
+          "id": "rss-hn-ai",
+          "name": "Hacker News AI"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/i903p0l88zanqjr6zm61ctyin",
+          "original": "https://thedigger.co/p/inside-the-great-ai-audit-of-medicine"
+        },
+        "publishedAt": "2026-12-29T18:59:06.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/i903p0l88zanqjr6zm61ctyin"
+        }
+      },
+      {
+        "id": "tfdminzutuxptodb3a7wx3tez",
+        "title": "谷歌 AI 芯片明年产量或追平英伟达，Meta 已同意大笔 TPU 算力订单",
+        "source": {
+          "id": "rss-ithome",
+          "name": "IT之家·人工智能"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/tfdminzutuxptodb3a7wx3tez",
+          "original": "https://www.ithome.com/1/049/442.htm"
+        },
+        "publishedAt": "2026-12-29T23:03:39.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/tfdminzutuxptodb3a7wx3tez"
+        }
+      },
+      {
+        "id": "vwsvy0m5pvekwe3a9ejpzu9id",
+        "title": "摩尔线程发布新一代GPU，MTT S6000专攻AI训练与推理",
+        "source": {
+          "id": "wxrss-MjM5MjAyNDUyMA==",
+          "name": "APPSO"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/vwsvy0m5pvekwe3a9ejpzu9id",
+          "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124067&idx=2&sn=a91d80aa3b0bb575edaba020ba41c309&chksm=bc04333c40bc48a64d8a0d917df3a26f930db579be474ca1ca2ec1859fc527e02fe608797395&xtrack=1"
+        },
+        "publishedAt": "2026-12-29T09:14:14.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/vwsvy0m5pvekwe3a9ejpzu9id"
+        }
+      },
+      {
+        "id": "yhrmcnu5cbu6innbj29k04q4x",
+        "title": "花叔用嘉立创EDA CLI和Skill实现Vibe Coding硬件化",
+        "source": {
+          "id": "wxrss-WatsonBM",
+          "name": "花叔"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/yhrmcnu5cbu6innbj29k04q4x",
+          "original": "https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA==&mid=2247493284&idx=1&sn=400c7d1451dbc9cbd86ec270c5c3a9fa&chksm=cfa99380ba6c8cb82a2a8ebab7c8cbd0be3e5de76482d47cd186a5b99ad52b2e3226a0156751&xtrack=1"
+        },
+        "publishedAt": "2026-12-29T10:00:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/yhrmcnu5cbu6innbj29k04q4x"
+        }
+      },
+      {
+        "id": "jj8w9q3r5d6b4nk54hojisisd",
+        "title": "7 名 AI 研究员宣誓作证：指控 OpenAI、Anthropic 为推进发布放宽安全审查",
+        "source": {
+          "id": "rss-ithome",
+          "name": "IT之家·人工智能"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/jj8w9q3r5d6b4nk54hojisisd",
+          "original": "https://www.ithome.com/1/049/045.htm"
+        },
+        "publishedAt": "2026-12-29T06:14:01.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/jj8w9q3r5d6b4nk54hojisisd"
+        }
+      },
+      {
+        "id": "p1kv1cldlb5pt9yjzeygh6vys",
+        "title": "黑客AI一夜盗划50多家支付机构企业资金，360用智能体诱捕溯源",
+        "source": {
+          "id": "wxrss-acc_4fa4f45dfcb5",
+          "name": "新智元"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/p1kv1cldlb5pt9yjzeygh6vys",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753207&idx=1&sn=b87e3e1139146777d2549a590df6ce71&chksm=f01593ea5dad9eac8f0c5ca13e20fd3c8af811db26fd243223d6cf4227de5cfac9c49a68b00a&xtrack=1"
+        },
+        "publishedAt": "2026-12-29T11:45:17.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/p1kv1cldlb5pt9yjzeygh6vys"
+        }
+      },
+      {
+        "id": "agpag0pv0ln9gh0t2ycheiwjg",
+        "title": "TRAE Agent Team 支持本地运行，可直接读写本地代码",
+        "source": {
+          "id": "wxrss-acc_72f87e211211",
+          "name": "TRAE.ai"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/agpag0pv0ln9gh0t2ycheiwjg",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzkxMTY4NTAyNQ==&mid=2247525137&idx=1&sn=97b4e5ca13cf58fc3c85ffd917cb7eb6&chksm=c11a47dff66dcec9371355d3d177a3e4abc91f991dc6e381b8ce18f61cecd751febf443f3f5f&is_red_dot=1&req_id=1798531124420188"
+        },
+        "publishedAt": "2026-12-29T07:45:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/agpag0pv0ln9gh0t2ycheiwjg"
+        }
+      },
+      {
+        "id": "k76a2w7a4po36jr22pf8l8w9j",
+        "title": "Qoder 工程实践：视频 AI 如何借鉴 Coding Agent 的路径",
+        "source": {
+          "id": "wxrss-MzE5ODI2NzI5Nw==",
+          "name": "Qoder"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/k76a2w7a4po36jr22pf8l8w9j",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzE5ODI2NzI5Nw==&mid=2247496002&idx=1&sn=08a16b239e58698a5e51a9f295fd62a7&chksm=97716ee8a7751a9f2271e20ba28331745d0478887eba599ed32bfa489af557f6e30c9a9b275a&xtrack=1"
+        },
+        "publishedAt": "2026-12-29T10:05:08.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/k76a2w7a4po36jr22pf8l8w9j"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "id": "rcbbgmb5l4ncl3112z02nu4oz",
+        "title": "Claude 桌面客户端被曝内置隐藏扫描模块，Anthropic 称用于识别账号贩子",
+        "summary": "X 用户 @WildVariable 在 Windows 版 Claude Desktop 20.3155.1 中发现名为 Umber Finch 的加密 WebAssembly 模块，离线测试中执行 153 次系统查询并生成含 136 个字段的报告。",
+        "source": {
+          "id": "wxrss-QbitAI",
+          "name": "量子位"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/rcbbgmb5l4ncl3112z02nu4oz",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973868&idx=1&sn=e3d38c9aade4f6e2126bfefdb30fb2dc&chksm=e98097f80c0f9b3bdab1d13e0b73827207c5ae6918ea474feb603a6f957ca9969adb18dcb062&xtrack=1"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/rcbbgmb5l4ncl3112z02nu4oz"
+        }
+      },
+      {
+        "id": "ptkh5bmdg1cz2qgb3jrzobuon",
+        "title": "sand.ai 开源 MAGI-2：480B 参数视频生成模型，单次生成 30 秒 1080p 有声视频",
+        "summary": "sand.ai 开源新一代视频生成模型 MAGI-2，总参数量 480B、激活参数量 28B，单次可生成最长 30 秒的 1080p 视频并同步生成原生音频。模型支持混合输入图片、视频和音频作为参考，单次最多 20 份素材，并支持对生成后的视频做局部编辑；官方还观察到模型可自主安排镜头、补充情节，以及根据数独题图逐步填入数字并给出符合规则的答案。",
+        "source": {
+          "id": "wxrss-ModelScope",
+          "name": "魔搭ModelScope社区"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/ptkh5bmdg1cz2qgb3jrzobuon",
+          "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517406&idx=1&sn=bf54cf7d8609b64a9f8d342a90e8144c&chksm=c5ba792fae54dd4de6b11811abd6e5f2576eb1aff7e2d103ce02df3d1ce2236366ee631e130b&xtrack=1"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/ptkh5bmdg1cz2qgb3jrzobuon"
+        }
+      },
+      {
+        "id": "csl2cm1pk19z0lgaaahm9xl5q",
+        "title": "Anthropic 就 Claude Desktop 设备检查模块致歉，承认超范围收集 136 项设备信息",
+        "summary": "Anthropic 发布说明确认 Claude Desktop 中加密设备检查模块为 12 月 15 日至 27 日的反欺诈测试，覆盖不到 10% 的免费和付费用户，收集了高达 136 项设备与环境信息。桌面版已删除该模块，iOS 和安卓版将后续移除，服务器端已收集数据也将清除；Anthropic 承认实际运行代码比测试所需收集范围更宽，承诺未来以透明方式告知用户。",
+        "source": {
+          "id": "rss-landian",
+          "name": "蓝点网"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/csl2cm1pk19z0lgaaahm9xl5q",
+          "original": "https://www.landian.news/archives/156730.html"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/csl2cm1pk19z0lgaaahm9xl5q"
+        }
+      }
+    ]
+  },
+  "syncedAt": "2026-12-30T00:10:25.133Z"
+}

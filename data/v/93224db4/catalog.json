@@ -6,6 +6,34 @@
     "count": 7,
     "items": [
       {
+        "date": "2026-12-30",
+        "generatedAt": "2026-12-30T00:00:01.169Z",
+        "leadTitle": "谷歌确认Gemini 4 Carbon与Hydrogen代码遭黑客窃取，权重去向成谜",
+        "leadParagraph": "谷歌在官方博客确认，12月24日至25日攻击者利用员工凭证漏洞侵入托管Gemini模型的云端测试环境，窃取了Gemini 4 Carbon和Gemini 4 Hydrogen部分版本的代码副本。谷歌已阻断访问并报告FBI，向SEC提交重大网络安全事件文件，但未明确说明模型权重是否被盗，引发外界对代码与权重区别的广泛猜测。",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/daily/2026-12-30"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/daily/2026-12-30"
+        },
+        "file": "data/reports/daily/2026-12-30.json"
+      },
+      {
+        "date": "2026-12-29",
+        "generatedAt": "2026-12-29T00:00:00.875Z",
+        "leadTitle": "OpenAI发布8篇数学论文，宣称完整证明BSD猜想",
+        "leadParagraph": "OpenAI在GitHub发布8篇数学论文，宣称完整证明BSD猜想，共2478页论文和近430万行Lean形式化证明代码。此次成果补齐了12月19日弱BSD证明中尚未解决的首项系数公式，并将范围推广到更高维阿贝尔簇和更一般的数域。MIT教授Andrew Sutherland用Claude Code开展新一轮验证，截至北京时间12月28日凌晨0点08分，88项检查中已有45项通过。",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/daily/2026-12-29"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/daily/2026-12-29"
+        },
+        "file": "data/reports/daily/2026-12-29.json"
+      },
+      {
         "date": "2026-12-28",
         "generatedAt": "2026-12-28T00:00:00.544Z",
         "leadTitle": "OpenAI 提交完整强BSD猜想数学手稿，此前弱版已获Lean形式化验证",
@@ -74,43 +102,30 @@
           "url": "http://localhost:3000/daily/2026-12-24"
         },
         "file": "data/reports/daily/2026-12-24.json"
-      },
-      {
-        "date": "2026-12-23",
-        "generatedAt": "2026-12-23T00:00:00.315Z",
-        "leadTitle": "Kimi K3.2 Flash：月之暗面首个 Flash 模型发布",
-        "leadParagraph": "Kimi K3.2 Flash 发布，主打更快、更便宜的日常高频使用，支持 100 万 tokens 上下文及图片视频输入，在国产芯片上优化推理。该模型通过 Kimi API 开放，定价为输入 2 元/百万 token，输出 8 元/百万 token，缓存命中输入 0.04 元/百万 token。",
-        "links": {
-          "laojiao-hot": "http://localhost:3000/daily/2026-12-23"
-        },
-        "attribution": {
-          "name": "老角Hot",
-          "url": "http://localhost:3000/daily/2026-12-23"
-        },
-        "file": "data/reports/daily/2026-12-23.json"
-      },
-      {
-        "date": "2026-12-22",
-        "generatedAt": "2026-12-22T00:00:00.220Z",
-        "leadTitle": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，并推出 Claude 3D Builds 作品形式",
-        "leadParagraph": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，两款模型在编程、分析和设计上大幅升级，API 定价维持不变，并推出 Claude 3D Builds 作品形式。",
-        "links": {
-          "laojiao-hot": "http://localhost:3000/daily/2026-12-22"
-        },
-        "attribution": {
-          "name": "老角Hot",
-          "url": "http://localhost:3000/daily/2026-12-22"
-        },
-        "file": "data/reports/daily/2026-12-22.json"
       }
     ],
-    "syncedAt": "2026-12-28T00:10:24.739Z"
+    "syncedAt": "2026-12-30T00:10:25.132Z"
   },
   "weekly": {
     "schemaVersion": 1,
     "kind": "weekly",
-    "count": 3,
+    "count": 4,
     "items": [
+      {
+        "week": "2026-W52",
+        "periodStart": "2026-12-21",
+        "periodEnd": "2026-12-27",
+        "generatedAt": "2026-12-28T02:01:13.265Z",
+        "headline": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，并推出 Claude 3D Builds 作品形式",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/weekly/2026-W52"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/weekly/2026-W52"
+        },
+        "file": "data/reports/weekly/2026-W52.json"
+      },
       {
         "week": "2026-W51",
         "periodStart": "2026-12-14",
@@ -157,7 +172,7 @@
         "file": "data/reports/weekly/2026-W49.json"
       }
     ],
-    "syncedAt": "2026-12-21T02:20:06.487Z"
+    "syncedAt": "2026-12-28T02:20:26.620Z"
   },
   "monthly": {
     "schemaVersion": 1,
@@ -166,5 +181,5 @@
     "items": [],
     "syncedAt": "2026-12-19T06:44:52.599Z"
   },
-  "syncedAt": "2026-12-28T00:10:24.762Z"
+  "syncedAt": "2026-12-30T00:10:25.157Z"
 }
