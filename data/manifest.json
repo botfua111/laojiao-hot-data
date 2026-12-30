@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "b30b9fff",
-  "updatedAt": "2026-12-30T10:15:11.858Z",
+  "version": "7cf1bee3",
+  "updatedAt": "2026-12-30T10:30:28.920Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T10:00:13.077Z",
-      "hash": "4f2755cf",
-      "file": "data/v/4f2755cf/hot.json",
+      "syncedAt": "2026-12-30T10:30:28.920Z",
+      "hash": "f106dd17",
+      "file": "data/v/f106dd17/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -44,28 +44,29 @@
           },
           {
             "rank": 2,
-            "id": "h4yzl2bnlzq6zcznxdejn848i",
+            "id": "l3itg4vwbtyfy5atg3z601ru0",
             "storyPublicId": "626738cb-3618-4bef-b34a-10b3da7f8798",
             "title": "面壁智能发布 MiniCPM-o 5.5 全模态智能体并开源",
             "source": {
-              "name": "Datawhale"
+              "name": "APPSO"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/h4yzl2bnlzq6zcznxdejn848i",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732077&idx=1&sn=a344eef18e28b7db26b82b1a8c767e3d&chksm=e9e01d9a93640ead79efdd6e5939b33a51c07d87a8f425864f8c26702a0e0a80b31257fa9fbc&xtrack=1",
+              "laojiao-hot": "http://localhost:3000/items/l3itg4vwbtyfy5atg3z601ru0",
+              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124257&idx=1&sn=f3502df11dc0ea90b65be9799aac87db&chksm=bca21b7f285f656b0726622b1db16ddc61ca7c1f0b18e2335a6ff99e7630da303436c1068f58&xtrack=1",
               "story": "http://localhost:3000/story/626738cb-3618-4bef-b34a-10b3da7f8798"
             },
-            "sourceCount": 5,
+            "sourceCount": 6,
             "signalCount": 0,
-            "participantCount": 5,
+            "participantCount": 6,
             "sourceNames": [
+              "爱范儿",
               "APPSO",
               "IT之家·人工智能",
               "魔搭ModelScope社区",
               "vLLM Blog",
               "Datawhale"
             ],
-            "latestAt": "2026-12-30T09:34:15.000Z"
+            "latestAt": "2026-12-30T09:41:53.000Z"
           },
           {
             "rank": 3,
@@ -261,7 +262,7 @@
             "latestAt": "2026-12-29T23:31:46.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T10:00:13.077Z"
+        "syncedAt": "2026-12-30T10:30:28.920Z"
       }
     },
     "selected": {
@@ -334,15 +335,15 @@
     }
   },
   "retained": [
-    "data/v/4f2755cf/hot.json",
+    "data/v/f106dd17/hot.json",
     "data/v/b09abd90/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/f76c0b89/freeModels.json",
+    "data/v/4f2755cf/hot.json",
     "data/v/66bbdd34/selected.json",
     "data/v/fbd8e155/selected.json",
     "data/v/54591bdb/hot.json",
     "data/v/9d3406a1/freeModels.json",
-    "data/v/1788faa2/hot.json",
     "data/v/7563a68d/freeModels.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/0ffc9426/catalog.json"
