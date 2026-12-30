@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 3,
-  "updatedAt": "2026-12-30T10:52:59.877Z",
+  "version": 4,
+  "updatedAt": "2026-12-30T11:40:28.028Z",
   "channels": [
     {
       "key": "builtin:340c3ae118",
@@ -17,7 +17,8 @@
       "registerUrl": "https://index-translate.bilibili.com/site/home.html",
       "needAccount": false,
       "sourceItemId": "ch:340c3ae118",
-      "note": ""
+      "note": "",
+      "group": "product"
     },
     {
       "key": "builtin:apisfreellm-com",
@@ -31,7 +32,8 @@
       "registerUrl": "https://apisfreellm.com/",
       "needAccount": false,
       "sourceItemId": "ch:apisfreellm-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:blockrun-ai",
@@ -48,7 +50,8 @@
       "registerUrl": "https://blockrun.ai",
       "needAccount": false,
       "sourceItemId": "ch:blockrun-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:100milionseek-top",
@@ -62,7 +65,8 @@
       "registerUrl": "https://100milionseek.top/",
       "needAccount": true,
       "sourceItemId": "ch:100milionseek-top",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:ai21-com",
@@ -77,7 +81,8 @@
       "registerUrl": "https://studio.ai21.com/account/api-key",
       "needAccount": true,
       "sourceItemId": "ch:ai21-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:aiplatform-googleapis-com",
@@ -94,7 +99,8 @@
       "registerUrl": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview",
       "needAccount": true,
       "sourceItemId": "ch:aiplatform-googleapis-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:aliyuncs-com",
@@ -111,7 +117,8 @@
       "registerUrl": "https://bailian.console.alibabacloud.com/",
       "needAccount": true,
       "sourceItemId": "ch:aliyuncs-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:amd-com-cn",
@@ -131,7 +138,8 @@
       "registerUrl": "https://developer.amd.com.cn/radeon/tokenfactory",
       "needAccount": true,
       "sourceItemId": "ch:amd-com-cn",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:ant-ling-com",
@@ -148,7 +156,8 @@
       "registerUrl": "https://developer.ant-ling.com/zh-CN/docs/getting-started/prerequisites/",
       "needAccount": true,
       "sourceItemId": "ch:ant-ling-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:antdigital-com",
@@ -167,7 +176,8 @@
       "registerUrl": "https://maas.antdigital.com/invite/S9XYHZJE",
       "needAccount": true,
       "sourceItemId": "ch:antdigital-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:anyapi-ai",
@@ -195,7 +205,8 @@
       "registerUrl": "https://anyapi.ai/",
       "needAccount": true,
       "sourceItemId": "ch:anyapi-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:agnes-ai-1ca322",
@@ -210,7 +221,8 @@
       "registerUrl": "https://platform.agnes-ai.com/",
       "needAccount": true,
       "sourceItemId": "ch:agnes-ai-1ca322",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:apinex-945d71",
@@ -248,7 +260,8 @@
       "registerUrl": "https://apinex.bond/register",
       "needAccount": true,
       "sourceItemId": "ch:apinex-945d71",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:ark-cn-beijing-volces-com",
@@ -262,7 +275,8 @@
       "registerUrl": "https://www.volcengine.com/product/ark",
       "needAccount": true,
       "sourceItemId": "ch:ark-cn-beijing-volces-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:beatapi-io",
@@ -278,7 +292,8 @@
       "registerUrl": "https://beatapi.io",
       "needAccount": true,
       "sourceItemId": "ch:beatapi-io",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:bigmodel-cn",
@@ -295,7 +310,8 @@
       "registerUrl": "https://bigmodel.cn",
       "needAccount": true,
       "sourceItemId": "ch:bigmodel-cn",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:braintrust-dev",
@@ -312,7 +328,8 @@
       "registerUrl": "https://www.braintrust.dev/",
       "needAccount": true,
       "sourceItemId": "ch:braintrust-dev",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:cantrustai-14cdb9",
@@ -333,7 +350,8 @@
       "registerUrl": "https://cantrustai.xyz/",
       "needAccount": true,
       "sourceItemId": "ch:cantrustai-14cdb9",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:ccode-si",
@@ -352,7 +370,8 @@
       "registerUrl": "https://ccode.si",
       "needAccount": true,
       "sourceItemId": "ch:ccode-si",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:cerebras",
@@ -368,7 +387,8 @@
       "registerUrl": "https://cloud.cerebras.ai/",
       "needAccount": true,
       "sourceItemId": "ch:cerebras",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:cloudflare-workers-ai",
@@ -393,7 +413,8 @@
       "registerUrl": "https://dash.cloudflare.com/sign-up",
       "needAccount": true,
       "sourceItemId": "ch:cloudflare-workers-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:codiv-ae5219",
@@ -408,7 +429,8 @@
       "registerUrl": "https://codiv.ai/signup",
       "needAccount": true,
       "sourceItemId": "ch:codiv-ae5219",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:cohere",
@@ -428,7 +450,8 @@
       "registerUrl": "https://dashboard.cohere.com/api-keys",
       "needAccount": true,
       "sourceItemId": "ch:cohere",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:deepseek-com",
@@ -443,7 +466,8 @@
       "registerUrl": "https://platform.deepseek.com/api_keys",
       "needAccount": true,
       "sourceItemId": "ch:deepseek-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:dots-ai",
@@ -457,7 +481,8 @@
       "registerUrl": "https://dots.ai/platform",
       "needAccount": true,
       "sourceItemId": "ch:dots-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:exaone-ai",
@@ -471,7 +496,8 @@
       "registerUrl": "https://docs.exaone.ai/",
       "needAccount": true,
       "sourceItemId": "ch:exaone-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:fikraapi-co-ke",
@@ -485,7 +511,8 @@
       "registerUrl": "https://fikraapi.co.ke/",
       "needAccount": true,
       "sourceItemId": "ch:fikraapi-co-ke",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:freeai-com",
@@ -502,7 +529,8 @@
       "registerUrl": "https://www.freeai.com/",
       "needAccount": true,
       "sourceItemId": "ch:freeai-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:freeaiapikey-com",
@@ -518,7 +546,8 @@
       "registerUrl": "https://freeaiapikey.com",
       "needAccount": true,
       "sourceItemId": "ch:freeaiapikey-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:generativelanguage-googleapis-com",
@@ -534,7 +563,8 @@
       "registerUrl": "https://aistudio.google.com/app/apikey",
       "needAccount": true,
       "sourceItemId": "ch:generativelanguage-googleapis-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:getheli-ru",
@@ -551,7 +581,8 @@
       "registerUrl": "https://getheli.ru/register",
       "needAccount": true,
       "sourceItemId": "ch:getheli-ru",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:grexlabs-in",
@@ -572,7 +603,8 @@
       "registerUrl": "https://www.grexlabs.in/",
       "needAccount": false,
       "sourceItemId": "ch:grexlabs-in",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:groq-com",
@@ -592,7 +624,8 @@
       "registerUrl": "https://console.groq.com/keys",
       "needAccount": true,
       "sourceItemId": "ch:groq-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:hollow-kz-ci",
@@ -609,7 +642,8 @@
       "registerUrl": "https://hollowapi.cv/sign-up",
       "needAccount": true,
       "sourceItemId": "ch:hollow-kz-ci",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:hub-sybil-com",
@@ -628,7 +662,8 @@
       "registerUrl": "https://sybil.com/sign-up",
       "needAccount": true,
       "sourceItemId": "ch:hub-sybil-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:ifm-ai",
@@ -643,7 +678,8 @@
       "registerUrl": "https://platform.ifm.ai/api-keys",
       "needAccount": true,
       "sourceItemId": "ch:ifm-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:inferaft-com",
@@ -657,7 +693,8 @@
       "registerUrl": "https://inferaft.com/login",
       "needAccount": true,
       "sourceItemId": "ch:inferaft-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:inferbase-ai",
@@ -673,7 +710,8 @@
       "registerUrl": "https://inferbase.ai/register",
       "needAccount": true,
       "sourceItemId": "ch:inferbase-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:inferway-ai",
@@ -688,7 +726,8 @@
       "registerUrl": "https://inferway.ai/sign-up",
       "needAccount": true,
       "sourceItemId": "ch:inferway-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:integrate-api-nvidia-com",
@@ -704,7 +743,8 @@
       "registerUrl": "https://build.nvidia.com/settings/api-keys",
       "needAccount": true,
       "sourceItemId": "ch:integrate-api-nvidia-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:kado-so",
@@ -719,7 +759,8 @@
       "registerUrl": "https://kado.so/sign-up",
       "needAccount": true,
       "sourceItemId": "ch:kado-so",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:kilo-ai",
@@ -734,7 +775,8 @@
       "registerUrl": "https://app.kilo.ai",
       "needAccount": true,
       "sourceItemId": "ch:kilo-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:llm7-io",
@@ -749,7 +791,8 @@
       "registerUrl": "https://llm7.io",
       "needAccount": false,
       "sourceItemId": "ch:llm7-io",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:logits-com",
@@ -766,7 +809,8 @@
       "registerUrl": "https://app.logits.com/sign-up",
       "needAccount": true,
       "sourceItemId": "ch:logits-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:maas-api-unisound-com",
@@ -780,7 +824,8 @@
       "registerUrl": "https://maas.unisound.com/token-plan",
       "needAccount": true,
       "sourceItemId": "ch:maas-api-unisound-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:malibu-tech",
@@ -795,7 +840,8 @@
       "registerUrl": "https://malibu.tech/console/keys/",
       "needAccount": true,
       "sourceItemId": "ch:malibu-tech",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:mimo-mi-com",
@@ -811,7 +857,8 @@
       "registerUrl": "https://mimo.mi.com/platform/console/api-keys",
       "needAccount": true,
       "sourceItemId": "ch:mimo-mi-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:modelbest-cn",
@@ -826,7 +873,8 @@
       "registerUrl": "https://platform.modelbest.cn/console/docs/models",
       "needAccount": true,
       "sourceItemId": "ch:modelbest-cn",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:models-mixlayer-ai",
@@ -840,7 +888,8 @@
       "registerUrl": "https://console.mixlayer.com/app/api-keys",
       "needAccount": true,
       "sourceItemId": "ch:models-mixlayer-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:modelscope-cn-product",
@@ -856,7 +905,8 @@
       "registerUrl": "https://modelscope.cn/magicube/usage",
       "needAccount": true,
       "sourceItemId": "ch:modelscope-cn-product",
-      "note": ""
+      "note": "",
+      "group": "product"
     },
     {
       "key": "builtin:modelscope-cn",
@@ -873,7 +923,8 @@
       "registerUrl": "https://modelscope.cn",
       "needAccount": true,
       "sourceItemId": "ch:modelscope-cn",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:munito-ai",
@@ -888,7 +939,8 @@
       "registerUrl": "https://console.munito.ai/registration",
       "needAccount": true,
       "sourceItemId": "ch:munito-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:oai-endpoints-kepler-ai-cloud-ovh-net",
@@ -903,7 +955,8 @@
       "registerUrl": "https://console.eu.ovhcloud.com/",
       "needAccount": false,
       "sourceItemId": "ch:oai-endpoints-kepler-ai-cloud-ovh-net",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:opencode-ai",
@@ -920,7 +973,8 @@
       "registerUrl": "https://opencode.ai/auth",
       "needAccount": true,
       "sourceItemId": "ch:opencode-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:openminds-one",
@@ -934,7 +988,8 @@
       "registerUrl": "https://openminds.one/",
       "needAccount": true,
       "sourceItemId": "ch:openminds-one",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:openrouter-ai",
@@ -951,7 +1006,8 @@
       "registerUrl": "https://openrouter.ai",
       "needAccount": true,
       "sourceItemId": "ch:openrouter-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:optracloud-com",
@@ -965,7 +1021,8 @@
       "registerUrl": "https://optracloud.com/portal/join",
       "needAccount": true,
       "sourceItemId": "ch:optracloud-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:pirouter-ai",
@@ -980,7 +1037,8 @@
       "registerUrl": "https://pirouter.ai/",
       "needAccount": true,
       "sourceItemId": "ch:pirouter-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:prod-adaptionlabs-ai",
@@ -994,7 +1052,8 @@
       "registerUrl": "https://adaptionlabs.ai/app/auth/referral?ref=1cf743364078f46510bbac13",
       "needAccount": true,
       "sourceItemId": "ch:prod-adaptionlabs-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:publicai-co",
@@ -1011,7 +1070,8 @@
       "registerUrl": "https://platform.publicai.co",
       "needAccount": true,
       "sourceItemId": "ch:publicai-co",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:qianfan-baidubce-com",
@@ -1041,7 +1101,8 @@
       "registerUrl": "https://console.bce.baidu.com/qianfan/overview",
       "needAccount": true,
       "sourceItemId": "ch:qianfan-baidubce-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:qnaigc-com",
@@ -1055,7 +1116,8 @@
       "registerUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
       "needAccount": true,
       "sourceItemId": "ch:qnaigc-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:quotum-org",
@@ -1069,7 +1131,8 @@
       "registerUrl": "https://app.quotum.org/keys",
       "needAccount": true,
       "sourceItemId": "ch:quotum-org",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:requesty-ai",
@@ -1086,7 +1149,8 @@
       "registerUrl": "https://app.requesty.ai/api-keys",
       "needAccount": true,
       "sourceItemId": "ch:requesty-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:respan-ai",
@@ -1102,7 +1166,8 @@
       "registerUrl": "https://www.respan.ai/auth/platform",
       "needAccount": true,
       "sourceItemId": "ch:respan-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:river-ai",
@@ -1119,7 +1184,8 @@
       "registerUrl": "https://console.river.ai/keys",
       "needAccount": true,
       "sourceItemId": "ch:river-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:sambanova-ai",
@@ -1134,7 +1200,8 @@
       "registerUrl": "https://cloud.sambanova.ai/apis",
       "needAccount": true,
       "sourceItemId": "ch:sambanova-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:scaledown-ai",
@@ -1152,7 +1219,8 @@
       "registerUrl": "https://scaledown.ai/auth",
       "needAccount": true,
       "sourceItemId": "ch:scaledown-ai",
-      "note": ""
+      "note": "",
+      "group": "product"
     },
     {
       "key": "builtin:siliconflow-cn",
@@ -1168,7 +1236,8 @@
       "registerUrl": "https://account.siliconflow.cn/zh/login",
       "needAccount": true,
       "sourceItemId": "ch:siliconflow-cn",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:silvrai-net",
@@ -1185,7 +1254,8 @@
       "registerUrl": "https://dashboard.silvrai.net",
       "needAccount": true,
       "sourceItemId": "ch:silvrai-net",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:somark-cn",
@@ -1199,7 +1269,8 @@
       "registerUrl": "https://somark.cn/oxr",
       "needAccount": false,
       "sourceItemId": "ch:somark-cn",
-      "note": ""
+      "note": "",
+      "group": "product"
     },
     {
       "key": "builtin:subq-ai",
@@ -1213,7 +1284,8 @@
       "registerUrl": "https://console.subq.ai",
       "needAccount": true,
       "sourceItemId": "ch:subq-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:telnyx-com",
@@ -1232,7 +1304,8 @@
       "registerUrl": "https://telnyx.com/sign-up",
       "needAccount": true,
       "sourceItemId": "ch:telnyx-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:tencent-com",
@@ -1247,7 +1320,8 @@
       "registerUrl": "https://cloud.tencent.com/document/product/1823/130053",
       "needAccount": true,
       "sourceItemId": "ch:tencent-com",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:tokenharbor-ai",
@@ -1266,7 +1340,8 @@
       "registerUrl": "https://tokenharbor.ai",
       "needAccount": true,
       "sourceItemId": "ch:tokenharbor-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:tokenjuice-ai",
@@ -1280,7 +1355,8 @@
       "registerUrl": "https://tokenjuice.ai/",
       "needAccount": true,
       "sourceItemId": "ch:tokenjuice-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:tokenpapa-ai",
@@ -1298,7 +1374,8 @@
       "registerUrl": "https://tokenpapa.ai/keys",
       "needAccount": true,
       "sourceItemId": "ch:tokenpapa-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:unisound-com",
@@ -1318,7 +1395,8 @@
       "registerUrl": "https://maas.unisound.com/token-plan",
       "needAccount": true,
       "sourceItemId": "ch:unisound-com",
-      "note": ""
+      "note": "",
+      "group": "product"
     },
     {
       "key": "builtin:upstage-ai",
@@ -1335,7 +1413,8 @@
       "registerUrl": "https://console.upstage.ai",
       "needAccount": true,
       "sourceItemId": "ch:upstage-ai",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:vercel-sh",
@@ -1354,7 +1433,8 @@
       "registerUrl": "https://vercel.com/signup",
       "needAccount": true,
       "sourceItemId": "ch:vercel-sh",
-      "note": ""
+      "note": "",
+      "group": "api"
     },
     {
       "key": "builtin:vikasit-ai",
@@ -1368,7 +1448,8 @@
       "registerUrl": "https://vikasit.ai/auth",
       "needAccount": true,
       "sourceItemId": "ch:vikasit-ai",
-      "note": "核实当时 https://api.vikasit.ai/v1/models 与 /v1/chat/completions 均返回 502（nginx Bad Gateway），域名存活但 API 服务当时异常，本次未实测调用成功"
+      "note": "核实当时 https://api.vikasit.ai/v1/models 与 /v1/chat/completions 均返回 502（nginx Bad Gateway），域名存活但 API 服务当时异常，本次未实测调用成功",
+      "group": "api"
     },
     {
       "key": "builtin:wiki-agnes-ai-cn",
@@ -1384,7 +1465,8 @@
       "registerUrl": "https://platform.agnes-ai.cn",
       "needAccount": true,
       "sourceItemId": "ch:wiki-agnes-ai-cn",
-      "note": ""
+      "note": "",
+      "group": "product"
     },
     {
       "key": "builtin:xfyun-cn",
@@ -1399,8 +1481,9 @@
       "registerUrl": "https://maas.xfyun.cn/modelSquare/base/2628905721051136",
       "needAccount": true,
       "sourceItemId": "ch:xfyun-cn",
-      "note": ""
+      "note": "",
+      "group": "api"
     }
   ],
-  "syncedAt": "2026-12-30T10:53:05.266Z"
+  "syncedAt": "2026-12-30T11:40:34.425Z"
 }
