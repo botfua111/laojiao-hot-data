@@ -1,29 +1,75 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 49,
+  "count": 51,
   "items": [
     {
-      "id": "iyo56vm9rym8nwtdzqfbxsdy6",
-      "title": "小米发布通用机器人基座模型 Xiaomi-Robotics-2，连续自主作业 20 小时",
-      "originalTitle": "小米发布 Xiaomi-Robotics-2 通用机器人基座模型：连续自主作业 20 小时，折叠 3294 个料箱",
-      "summary": "小米发布新一代通用机器人基座模型 Xiaomi-Robotics-2，宣称在开放场景开箱即用、复杂新任务低成本适配和长时间自主作业三方面实现突破。该模型凭自然语言指令可完成 200 多个开放任务，48 项开放任务平均进度 78.1%、成功率 54.2%；用 20% 微调数据即达到 Xiaomi-Robotics-1 和 π0.5 全量数据时的表现。",
+      "id": "k1i81t2kw9aj992lm7767bwrt",
+      "title": "字节跳动 UI-TARS-desktop 相关 npm 包存在 CVSS 10.0 远程命令执行漏洞",
+      "originalTitle": "字节跳动 UI-TARS 被曝 CVSS 10.0 满分漏洞，攻击者可远程执行命令",
+      "summary": "字节跳动开源项目 UI-TARS-desktop 的 MCP 服务器存在编号为 CVE-2026-81735 的严重漏洞，CVSS 评分 10.0，攻击者可在未认证情况下远程执行系统命令，该漏洞已被发现遭到野外利用。",
       "source": {
         "name": "IT之家·人工智能"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/iyo56vm9rym8nwtdzqfbxsdy6",
-        "original": "https://www.ithome.com/1/049/685.htm"
+        "laojiao-hot": "http://localhost:3000/items/k1i81t2kw9aj992lm7767bwrt",
+        "original": "https://www.ithome.com/1/049/807.htm"
       },
-      "publishedAt": "2026-12-30T06:18:54.000Z",
-      "discoveredAt": "2026-12-30T06:29:00.677Z",
+      "publishedAt": "2026-12-30T07:50:04.000Z",
+      "discoveredAt": "2026-12-30T08:03:02.071Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "原文披露了字节跳动 UI-TARS-desktop 相关 npm 包存在 CVSS 10.0 漏洞且已被野外利用，读者可据此评估自身部署风险。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/k1i81t2kw9aj992lm7767bwrt"
+      }
+    },
+    {
+      "id": "ldckqy11vwkvqkm135ya4y5tx",
+      "title": "阿里发布Qwen-Image-3.5，单图编辑登顶Arena国产模型第一",
+      "originalTitle": "单图编辑国模第一！Qwen-Image-3.5来了",
+      "summary": "阿里发布新一代图像模型Qwen-Image-3.5，在Arena单图编辑榜单以1481分获国产模型第一、全球第二，并在多图编辑和文生图榜单同样位列国模第一。新模型支持最多10张参考图同时输入，连续编辑上百轮后未编辑区域仍保持像素级一致，API已上架千问AI平台，单张图片生成价格低至0.08元。",
+      "source": {
+        "name": "阿里云"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ldckqy11vwkvqkm135ya4y5tx",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA4NjI4MzM4MQ==&mid=2660264475&idx=1&sn=df3b5d3510208a34c0d834f0590886c2&chksm=85234a67f2783375daa91c06cf3f629123321d2a7055cacaf441d370cbdde02c1a7cc57199d1&xtrack=1"
+      },
+      "publishedAt": "2026-12-30T07:54:54.000Z",
+      "discoveredAt": "2026-12-30T08:00:46.000Z",
       "category": "ai-models",
       "score": 78,
       "selected": true,
-      "reason": "原文给出新模型的开放任务成功率、微调数据效率与真机连续作业时长，可据此判断其相对上一代和 π0.5 的能力提升。",
+      "reason": "原文给出新模型在Arena三大图像榜单的排名、多轮编辑能力与API价格，读者可据此判断其与海外模型的性价比差距。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/iyo56vm9rym8nwtdzqfbxsdy6"
+        "url": "http://localhost:3000/items/ldckqy11vwkvqkm135ya4y5tx"
+      }
+    },
+    {
+      "id": "g97s0a5hu1p5j2d57l5m0nnid",
+      "title": "AI 学术打假时代来了，连诺奖得主都被公开处刑",
+      "originalTitle": null,
+      "summary": "一名数学系学生借助 GPT 6.3 Astra 检查 MIT 校长 Sally Kornbluth 参与的卵巢癌论文，发现图 5e 中数据点数量与 20 名患者样本不一致。",
+      "source": {
+        "name": "APPSO"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/g97s0a5hu1p5j2d57l5m0nnid",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124184&idx=1&sn=8886ee11ac2348b865978b6fa8a30031&chksm=bcdbabc975e380ebc81d14f962bfdab73986581cbd1238440e13a9bdcb6729e4332ede61aab5&xtrack=1"
+      },
+      "publishedAt": "2026-12-30T07:13:35.000Z",
+      "discoveredAt": "2026-12-30T07:20:43.000Z",
+      "category": "opinion",
+      "score": 78,
+      "selected": true,
+      "reason": "文章汇总了多起 AI 辅助学术数据核查案例，并讨论了透明度、误判风险与学术评价体系对科研诚信的影响。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/g97s0a5hu1p5j2d57l5m0nnid"
       }
     },
     {
@@ -1131,5 +1177,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-30T06:30:14.178Z"
+  "syncedAt": "2026-12-30T08:15:34.843Z"
 }
