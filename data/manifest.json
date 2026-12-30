@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "510cc8a3",
-  "updatedAt": "2026-12-30T18:30:24.709Z",
+  "version": "20fcc849",
+  "updatedAt": "2026-12-30T18:30:39.319Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T18:15:29.458Z",
-      "hash": "98b5ce0b",
-      "file": "data/v/98b5ce0b/hot.json",
+      "syncedAt": "2026-12-30T18:30:39.319Z",
+      "hash": "295f0d42",
+      "file": "data/v/295f0d42/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -31,16 +31,16 @@
             "signalCount": 0,
             "participantCount": 14,
             "sourceNames": [
+              "CNBC Technology",
               "The Verge · AI",
               "The New Stack",
               "Hacker News AI",
               "The Decoder",
               "雷峰网",
               "蓝点网",
-              "爱范儿",
-              "APPSO"
+              "爱范儿"
             ],
-            "latestAt": "2026-12-30T14:28:47.000Z"
+            "latestAt": "2026-12-30T17:20:35.000Z"
           },
           {
             "rank": 2,
@@ -260,7 +260,7 @@
             "latestAt": "2026-12-30T09:00:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T18:15:29.458Z"
+        "syncedAt": "2026-12-30T18:30:39.319Z"
       }
     },
     "selected": {
@@ -339,14 +339,14 @@
     }
   },
   "retained": [
-    "data/v/98b5ce0b/hot.json",
+    "data/v/295f0d42/hot.json",
     "data/v/dc4fd580/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/e68f78da/freeModels.json",
+    "data/v/98b5ce0b/hot.json",
     "data/v/fa226c0d/selected.json",
     "data/v/f127f1f2/freeModels.json",
     "data/v/8b8dad23/hot.json",
-    "data/v/0509ae1e/hot.json",
     "data/v/64b38d06/freeModels.json",
     "data/v/e9c93f34/selected.json",
     "data/v/9b8739aa/catalog.json",
