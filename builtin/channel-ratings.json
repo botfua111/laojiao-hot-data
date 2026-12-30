@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 2,
-  "updatedAt": "2026-12-30T15:25:13.680Z",
+  "version": 3,
+  "updatedAt": "2026-12-30T16:13:54.725Z",
   "items": [
     {
       "itemId": "ch:100milionseek-top",
@@ -1605,7 +1605,9 @@
       "routerStatus": "none",
       "baseUrl": "https://app.vllm-sr.ai/v1",
       "homepage": "https://app.vllm-sr.ai/",
-      "omrProviderIds": [],
+      "omrProviderIds": [
+        "builtin:vllm-sr-ai"
+      ],
       "omrChannelIds": []
     },
     {
@@ -2644,5 +2646,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-30T15:25:19.214Z"
+  "syncedAt": "2026-12-30T16:14:00.803Z"
 }
