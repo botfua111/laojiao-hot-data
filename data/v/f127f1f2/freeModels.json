@@ -12,7 +12,7 @@
       "perk": 55
     },
     "merged": 20,
-    "integrated": 3,
+    "integrated": 4,
     "offline": 26,
     "featured": 20,
     "excellent": 1,
@@ -21306,7 +21306,8 @@
             "entryBarrier": 100,
             "stability": 50
           },
-          "routerStatus": "none",
+          "routerStatus": "integrated",
+          "routerChannelKey": "builtin:llm7-io",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -21362,7 +21363,8 @@
         "entryBarrier": 100,
         "stability": 50
       },
-      "routerStatus": "none",
+      "routerStatus": "integrated",
+      "routerChannelKey": "builtin:llm7-io",
       "verification": {
         "method": "agent",
         "evidence": [
@@ -44085,6 +44087,6 @@
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-30T16:28:28.343Z",
-  "syncedAt": "2026-12-30T16:29:33.401Z"
+  "verdictsUpdatedAt": "2026-12-30T17:52:09.488Z",
+  "syncedAt": "2026-12-30T17:52:25.121Z"
 }
