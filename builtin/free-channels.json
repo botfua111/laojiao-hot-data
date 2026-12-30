@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 6,
-  "updatedAt": "2026-12-30T11:47:17.516Z",
+  "version": 7,
+  "updatedAt": "2026-12-30T12:16:59.985Z",
   "channels": [
     {
       "key": "builtin:340c3ae118",
@@ -18,7 +18,9 @@
       "needAccount": false,
       "sourceItemId": "ch:340c3ae118",
       "note": "",
-      "group": "product"
+      "group": "product",
+      "grade": "other",
+      "score": 82
     },
     {
       "key": "builtin:apisfreellm-com",
@@ -33,7 +35,9 @@
       "needAccount": false,
       "sourceItemId": "ch:apisfreellm-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 79
     },
     {
       "key": "builtin:100milionseek-top",
@@ -48,7 +52,9 @@
       "needAccount": true,
       "sourceItemId": "ch:100milionseek-top",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 78
     },
     {
       "key": "builtin:ai21-com",
@@ -64,7 +70,9 @@
       "needAccount": true,
       "sourceItemId": "ch:ai21-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 65
     },
     {
       "key": "builtin:aiplatform-googleapis-com",
@@ -82,7 +90,9 @@
       "needAccount": true,
       "sourceItemId": "ch:aiplatform-googleapis-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 77
     },
     {
       "key": "builtin:aliyuncs-com",
@@ -100,7 +110,9 @@
       "needAccount": true,
       "sourceItemId": "ch:aliyuncs-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 74
     },
     {
       "key": "builtin:ant-ling-com",
@@ -118,7 +130,9 @@
       "needAccount": true,
       "sourceItemId": "ch:ant-ling-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 68
     },
     {
       "key": "builtin:antdigital-com",
@@ -138,7 +152,9 @@
       "needAccount": true,
       "sourceItemId": "ch:antdigital-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 74
     },
     {
       "key": "builtin:apinex-945d71",
@@ -177,7 +193,9 @@
       "needAccount": true,
       "sourceItemId": "ch:apinex-945d71",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 75
     },
     {
       "key": "builtin:ark-cn-beijing-volces-com",
@@ -192,7 +210,9 @@
       "needAccount": true,
       "sourceItemId": "ch:ark-cn-beijing-volces-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 71
     },
     {
       "key": "builtin:braintrust-dev",
@@ -210,7 +230,9 @@
       "needAccount": true,
       "sourceItemId": "ch:braintrust-dev",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 64
     },
     {
       "key": "builtin:cantrustai-14cdb9",
@@ -232,7 +254,9 @@
       "needAccount": true,
       "sourceItemId": "ch:cantrustai-14cdb9",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 72
     },
     {
       "key": "builtin:ccode-si",
@@ -252,7 +276,9 @@
       "needAccount": true,
       "sourceItemId": "ch:ccode-si",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 72
     },
     {
       "key": "builtin:cerebras",
@@ -269,7 +295,9 @@
       "needAccount": true,
       "sourceItemId": "ch:cerebras",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 53
     },
     {
       "key": "builtin:cloudflare-workers-ai",
@@ -295,7 +323,9 @@
       "needAccount": true,
       "sourceItemId": "ch:cloudflare-workers-ai",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 79
     },
     {
       "key": "builtin:codiv-ae5219",
@@ -311,7 +341,9 @@
       "needAccount": true,
       "sourceItemId": "ch:codiv-ae5219",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 75
     },
     {
       "key": "builtin:cohere",
@@ -332,7 +364,9 @@
       "needAccount": true,
       "sourceItemId": "ch:cohere",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 77
     },
     {
       "key": "builtin:deepseek-com",
@@ -348,7 +382,9 @@
       "needAccount": true,
       "sourceItemId": "ch:deepseek-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 71
     },
     {
       "key": "builtin:dots-ai",
@@ -363,7 +399,9 @@
       "needAccount": true,
       "sourceItemId": "ch:dots-ai",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "normal",
+      "score": 60
     },
     {
       "key": "builtin:exaone-ai",
@@ -378,7 +416,9 @@
       "needAccount": true,
       "sourceItemId": "ch:exaone-ai",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 80
     },
     {
       "key": "builtin:fikraapi-co-ke",
@@ -393,7 +433,9 @@
       "needAccount": true,
       "sourceItemId": "ch:fikraapi-co-ke",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 79
     },
     {
       "key": "builtin:freeai-com",
@@ -411,7 +453,9 @@
       "needAccount": true,
       "sourceItemId": "ch:freeai-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 75
     },
     {
       "key": "builtin:freeaiapikey-com",
@@ -428,7 +472,9 @@
       "needAccount": true,
       "sourceItemId": "ch:freeaiapikey-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 64
     },
     {
       "key": "builtin:getheli-ru",
@@ -446,7 +492,9 @@
       "needAccount": true,
       "sourceItemId": "ch:getheli-ru",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 68
     },
     {
       "key": "builtin:grexlabs-in",
@@ -468,7 +516,9 @@
       "needAccount": false,
       "sourceItemId": "ch:grexlabs-in",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 75
     },
     {
       "key": "builtin:hollow-kz-ci",
@@ -486,7 +536,9 @@
       "needAccount": true,
       "sourceItemId": "ch:hollow-kz-ci",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 65
     },
     {
       "key": "builtin:hub-sybil-com",
@@ -506,7 +558,9 @@
       "needAccount": true,
       "sourceItemId": "ch:hub-sybil-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 79
     },
     {
       "key": "builtin:ifm-ai",
@@ -522,7 +576,9 @@
       "needAccount": true,
       "sourceItemId": "ch:ifm-ai",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 82
     },
     {
       "key": "builtin:inferaft-com",
@@ -537,7 +593,9 @@
       "needAccount": true,
       "sourceItemId": "ch:inferaft-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 79
     },
     {
       "key": "builtin:inferway-ai",
@@ -553,7 +611,9 @@
       "needAccount": true,
       "sourceItemId": "ch:inferway-ai",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "featured",
+      "score": 79
     },
     {
       "key": "builtin:kilo-ai",
@@ -569,7 +629,9 @@
       "needAccount": true,
       "sourceItemId": "ch:kilo-ai",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 67
     },
     {
       "key": "builtin:llm7-io",
@@ -585,7 +647,9 @@
       "needAccount": false,
       "sourceItemId": "ch:llm7-io",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "normal",
+      "score": 69
     },
     {
       "key": "builtin:logits-com",
@@ -603,7 +667,9 @@
       "needAccount": true,
       "sourceItemId": "ch:logits-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 79
     },
     {
       "key": "builtin:maas-api-unisound-com",
@@ -618,7 +684,9 @@
       "needAccount": true,
       "sourceItemId": "ch:maas-api-unisound-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 70
     },
     {
       "key": "builtin:malibu-tech",
@@ -634,7 +702,9 @@
       "needAccount": true,
       "sourceItemId": "ch:malibu-tech",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 76
     },
     {
       "key": "builtin:mimo-mi-com",
@@ -651,7 +721,9 @@
       "needAccount": true,
       "sourceItemId": "ch:mimo-mi-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 53
     },
     {
       "key": "builtin:modelbest-cn",
@@ -667,7 +739,9 @@
       "needAccount": true,
       "sourceItemId": "ch:modelbest-cn",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 64
     },
     {
       "key": "builtin:opencode-ai",
@@ -685,7 +759,9 @@
       "needAccount": true,
       "sourceItemId": "ch:opencode-ai",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 81
     },
     {
       "key": "builtin:openminds-one",
@@ -700,7 +776,9 @@
       "needAccount": true,
       "sourceItemId": "ch:openminds-one",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 71
     },
     {
       "key": "builtin:optracloud-com",
@@ -715,7 +793,9 @@
       "needAccount": true,
       "sourceItemId": "ch:optracloud-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 65
     },
     {
       "key": "builtin:pirouter-ai",
@@ -731,7 +811,9 @@
       "needAccount": true,
       "sourceItemId": "ch:pirouter-ai",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 76
     },
     {
       "key": "builtin:prod-adaptionlabs-ai",
@@ -746,7 +828,9 @@
       "needAccount": true,
       "sourceItemId": "ch:prod-adaptionlabs-ai",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 70
     },
     {
       "key": "builtin:publicai-co",
@@ -764,7 +848,9 @@
       "needAccount": true,
       "sourceItemId": "ch:publicai-co",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 64
     },
     {
       "key": "builtin:qianfan-baidubce-com",
@@ -795,7 +881,9 @@
       "needAccount": true,
       "sourceItemId": "ch:qianfan-baidubce-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 76
     },
     {
       "key": "builtin:qnaigc-com",
@@ -810,7 +898,9 @@
       "needAccount": true,
       "sourceItemId": "ch:qnaigc-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 71
     },
     {
       "key": "builtin:quotum-org",
@@ -825,7 +915,9 @@
       "needAccount": true,
       "sourceItemId": "ch:quotum-org",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 66
     },
     {
       "key": "builtin:respan-ai",
@@ -842,7 +934,9 @@
       "needAccount": true,
       "sourceItemId": "ch:respan-ai",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 67
     },
     {
       "key": "builtin:river-ai",
@@ -860,7 +954,9 @@
       "needAccount": true,
       "sourceItemId": "ch:river-ai",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 67
     },
     {
       "key": "builtin:sambanova-ai",
@@ -876,7 +972,9 @@
       "needAccount": true,
       "sourceItemId": "ch:sambanova-ai",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 71
     },
     {
       "key": "builtin:scaledown-ai",
@@ -895,7 +993,9 @@
       "needAccount": true,
       "sourceItemId": "ch:scaledown-ai",
       "note": "",
-      "group": "product"
+      "group": "product",
+      "grade": "normal",
+      "score": 68
     },
     {
       "key": "builtin:silvrai-net",
@@ -913,7 +1013,9 @@
       "needAccount": true,
       "sourceItemId": "ch:silvrai-net",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 84
     },
     {
       "key": "builtin:somark-cn",
@@ -928,7 +1030,9 @@
       "needAccount": false,
       "sourceItemId": "ch:somark-cn",
       "note": "",
-      "group": "product"
+      "group": "product",
+      "grade": "other",
+      "score": 70
     },
     {
       "key": "builtin:subq-ai",
@@ -943,7 +1047,9 @@
       "needAccount": true,
       "sourceItemId": "ch:subq-ai",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 69
     },
     {
       "key": "builtin:telnyx-com",
@@ -963,7 +1069,9 @@
       "needAccount": true,
       "sourceItemId": "ch:telnyx-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 73
     },
     {
       "key": "builtin:tencent-com",
@@ -979,7 +1087,9 @@
       "needAccount": true,
       "sourceItemId": "ch:tencent-com",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 74
     },
     {
       "key": "builtin:tokenjuice-ai",
@@ -994,7 +1104,9 @@
       "needAccount": true,
       "sourceItemId": "ch:tokenjuice-ai",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 81
     },
     {
       "key": "builtin:tokenpapa-ai",
@@ -1013,7 +1125,9 @@
       "needAccount": true,
       "sourceItemId": "ch:tokenpapa-ai",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 78
     },
     {
       "key": "builtin:upstage-ai",
@@ -1031,7 +1145,9 @@
       "needAccount": true,
       "sourceItemId": "ch:upstage-ai",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 61
     },
     {
       "key": "builtin:vikasit-ai",
@@ -1046,7 +1162,9 @@
       "needAccount": true,
       "sourceItemId": "ch:vikasit-ai",
       "note": "核实当时 https://api.vikasit.ai/v1/models 与 /v1/chat/completions 均返回 502（nginx Bad Gateway），域名存活但 API 服务当时异常，本次未实测调用成功",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 71
     },
     {
       "key": "builtin:xfyun-cn",
@@ -1062,8 +1180,10 @@
       "needAccount": true,
       "sourceItemId": "ch:xfyun-cn",
       "note": "",
-      "group": "api"
+      "group": "api",
+      "grade": "other",
+      "score": 71
     }
   ],
-  "syncedAt": "2026-12-30T11:47:25.342Z"
+  "syncedAt": "2026-12-30T12:17:06.725Z"
 }

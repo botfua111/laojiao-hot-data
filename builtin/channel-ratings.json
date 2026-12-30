@@ -1,0 +1,2634 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "updatedAt": "2026-12-30T12:16:59.985Z",
+  "items": [
+    {
+      "itemId": "ch:100milionseek-top",
+      "name": "100milionseek",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://100milionseek.top/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [
+        "builtin:100milionseek-top"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:ai21-com",
+      "name": "AI21 Labs",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 65,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.ai21.com/studio/v1",
+      "homepage": "https://studio.ai21.com/account/api-key",
+      "omrProviderIds": [
+        "builtin:ai21-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:aiplatform-googleapis-com",
+      "name": "Google Cloud Express Mode",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 77,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://aiplatform.googleapis.com/v1",
+      "homepage": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview",
+      "omrProviderIds": [
+        "builtin:aiplatform-googleapis-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:alifenqi-com",
+      "name": "海狸云筑",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://api.alifenqi.com:8188",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:aliyuncs-com",
+      "name": "阿里 Model Studio",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 74,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+      "homepage": "https://bailian.console.alibabacloud.com/",
+      "omrProviderIds": [
+        "builtin:aliyuncs-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:amd-com-cn",
+      "name": "AMD Radeon 云",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 47,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://developer.amd.com.cn/radeon/api/v1",
+      "homepage": "https://developer.amd.com.cn/radeon/tokenfactory",
+      "omrProviderIds": [
+        "amd"
+      ],
+      "omrChannelIds": [],
+      "usage": {
+        "attempts": 42,
+        "successes": 0,
+        "failures": 42,
+        "successRate": 0,
+        "kinds": {
+          "quota": 36,
+          "failed": 2,
+          "rate_limit": 4
+        },
+        "evaluatedAt": "2026-12-30T12:16:59.529Z"
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
+    },
+    {
+      "itemId": "ch:ant-ling-com",
+      "name": "蚂蚁百灵",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 68,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.ant-ling.com/v1",
+      "homepage": "https://developer.ant-ling.com/",
+      "omrProviderIds": [
+        "builtin:ant-ling-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:antdigital-com",
+      "name": "支付宝大模型",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 74,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://maas.antdigital.com/v1",
+      "homepage": "https://maas.antdigital.com/",
+      "omrProviderIds": [
+        "builtin:antdigital-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:anyapi-ai",
+      "name": "AnyAPI.ai",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 80,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.anyapi.ai/v1",
+      "homepage": "https://anyapi.ai/",
+      "omrProviderIds": [
+        "anyapi"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:apihub-agnes-ai-com",
+      "name": "Agnes AI",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 48,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://apihub.agnes-ai.com/v1",
+      "homepage": "https://agnes-ai.com",
+      "omrProviderIds": [
+        "agnes-com"
+      ],
+      "omrChannelIds": [],
+      "usage": {
+        "attempts": 11,
+        "successes": 0,
+        "failures": 11,
+        "successRate": 0,
+        "kinds": {
+          "transport": 11
+        },
+        "evaluatedAt": "2026-12-30T12:16:59.529Z"
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
+    },
+    {
+      "itemId": "ch:apinex-bond",
+      "name": "APInex",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 75,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.apinex.bond/v1",
+      "homepage": "https://apinex.bond/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:apisfreellm-com",
+      "name": "APIsFreeLLM",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 79,
+      "display": "active",
+      "routerStatus": "integrated",
+      "baseUrl": "https://api.apisfreellm.com/v1",
+      "homepage": "https://apisfreellm.com/",
+      "omrProviderIds": [
+        "builtin:apisfreellm-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:ark-cn-beijing-volces-com",
+      "name": "火山方舟（火山引擎）",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 71,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://ark.cn-beijing.volces.com/api/v3",
+      "homepage": "https://www.volcengine.com/product/ark",
+      "omrProviderIds": [
+        "builtin:ark-cn-beijing-volces-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:beatapi-io",
+      "name": "BeatAPI",
+      "group": "api",
+      "grade": "good",
+      "gradeLabel": "良好",
+      "score": 67,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.beatapi.io/v1",
+      "homepage": "https://beatapi.io",
+      "omrProviderIds": [
+        "beatapi"
+      ],
+      "omrChannelIds": [],
+      "usage": {
+        "attempts": 4,
+        "successes": 2,
+        "failures": 2,
+        "successRate": 0.5,
+        "kinds": {
+          "rate_limit": 2
+        },
+        "evaluatedAt": "2026-12-30T12:16:59.529Z"
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
+    },
+    {
+      "itemId": "ch:bigmodel-cn",
+      "name": "智谱 Z.ai",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 38,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+      "homepage": "https://bigmodel.cn",
+      "omrProviderIds": [
+        "zhipu-bigmodel"
+      ],
+      "omrChannelIds": [],
+      "usage": {
+        "attempts": 7,
+        "successes": 0,
+        "failures": 7,
+        "successRate": 0,
+        "kinds": {
+          "quota": 7
+        },
+        "evaluatedAt": "2026-12-30T12:16:59.529Z"
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
+    },
+    {
+      "itemId": "ch:blockrun-ai",
+      "name": "BlockRun",
+      "group": "api",
+      "grade": "normal",
+      "gradeLabel": "一般",
+      "score": 68,
+      "display": "active",
+      "routerStatus": "integrated",
+      "baseUrl": "https://blockrun.ai/api/v1",
+      "homepage": "https://blockrun.ai",
+      "omrProviderIds": [
+        "blockrun"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:braintrust-dev",
+      "name": "Braintrust",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 64,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.braintrust.dev/v1/proxy",
+      "homepage": "https://www.braintrust.dev/",
+      "omrProviderIds": [
+        "builtin:braintrust-dev"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:cantrustai-xyz",
+      "name": "CanTrustAI",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 72,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.cantrustai.xyz/v1",
+      "homepage": "https://cantrustai.xyz/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:ccode-si",
+      "name": "CCode",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 72,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.ccode.si/v1",
+      "homepage": "https://ccode.si",
+      "omrProviderIds": [
+        "builtin:ccode-si"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:cent-ai-dev",
+      "name": "Cent AI",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://api.cent-ai.dev/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:cerebras-ai",
+      "name": "Cerebras",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 53,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.cerebras.ai/v1",
+      "homepage": "https://cerebras.ai/inference",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:cheapllm-shop",
+      "name": "cheapllm.shop",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://cheapllm.shop/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [
+        "cheapllm"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:cloudflare-com",
+      "name": "Cloudflare Workers AI",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 79,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1",
+      "homepage": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:codiv-ai",
+      "name": "Codiv",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 75,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.codiv.ai/v1",
+      "homepage": "https://codiv.ai",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:cohere-com",
+      "name": "Cohere",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 77,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.cohere.com/compatibility/v1",
+      "homepage": "https://cohere.com",
+      "omrProviderIds": [
+        "cohere"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:deepseek-com",
+      "name": "DeepSeek 深度求索",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 71,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.deepseek.com/v1",
+      "homepage": "https://platform.deepseek.com/api_keys",
+      "omrProviderIds": [
+        "builtin:deepseek-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:discovery-api-intern-ai-org-cn",
+      "name": "书生·端砚（上海人工智能实验室）",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://discovery-api.intern-ai.org.cn/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [
+        "intern-ai"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:dots-ai",
+      "name": "Dots（小红书）",
+      "group": "api",
+      "grade": "normal",
+      "gradeLabel": "一般",
+      "score": 60,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://note3-prev-api.askdiandian.com",
+      "homepage": "https://dots.ai/platform/docs",
+      "omrProviderIds": [
+        "dots-ai",
+        "builtin:dots-ai"
+      ],
+      "omrChannelIds": [],
+      "usage": {
+        "attempts": 19,
+        "successes": 6,
+        "failures": 13,
+        "successRate": 0.3158,
+        "kinds": {
+          "timeout": 13
+        },
+        "evaluatedAt": "2026-12-30T12:16:59.529Z"
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
+    },
+    {
+      "itemId": "ch:eurouter-ai",
+      "name": "EUrouter",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://api.eurouter.ai/api/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:exaone-ai",
+      "name": "EXAONE API Platform",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 80,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.exaone.ai",
+      "homepage": "https://docs.exaone.ai/",
+      "omrProviderIds": [
+        "builtin:exaone-ai"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:fikraapi-co-ke",
+      "name": "Fikra",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 79,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.fikraapi.co.ke/v1",
+      "homepage": "https://fikraapi.co.ke/",
+      "omrProviderIds": [
+        "builtin:fikraapi-co-ke"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:fortytwo-network",
+      "name": "Fortytwo",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://api.fortytwo.network/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [
+        "fortytwo"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:freeai-com",
+      "name": "FreeAI.com",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 75,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://www.freeai.com/api/v1",
+      "homepage": "https://www.freeai.com/",
+      "omrProviderIds": [
+        "builtin:freeai-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:freeaiapikey-com",
+      "name": "FreeAIapikey",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 64,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.freeaiapikey.com/v1",
+      "homepage": "https://freeaiapikey.com",
+      "omrProviderIds": [
+        "builtin:freeaiapikey-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:generativelanguage-googleapis-com",
+      "name": "谷歌 AI Studio",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 80,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "homepage": "https://aistudio.google.com/",
+      "omrProviderIds": [
+        "google-ai-studio"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:getheli-ru",
+      "name": "Heli",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 68,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://getheli.ru/v1",
+      "homepage": "https://getheli.ru/",
+      "omrProviderIds": [
+        "builtin:getheli-ru"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:grexlabs-in",
+      "name": "GrexLabs",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 75,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://www.grexlabs.in/api/v1",
+      "homepage": "https://www.grexlabs.in/",
+      "omrProviderIds": [
+        "builtin:grexlabs-in"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:groq-com",
+      "name": "Groq",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 77,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.groq.com/openai/v1",
+      "homepage": "https://groq.com/",
+      "omrProviderIds": [
+        "groq"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:hetzner-com",
+      "name": "Hetzner Inference API（Hetzner 实验推理平台）",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://inference.hetzner.com/api/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:hollow-kz-ci",
+      "name": "Hollow API",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 65,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://hollow.kz.ci/v1",
+      "homepage": "https://hollowapi.cv/",
+      "omrProviderIds": [
+        "builtin:hollow-kz-ci"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:hub-sybil-com",
+      "name": "Sybil",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 79,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.hub.sybil.com/v1",
+      "homepage": "https://sybil.com/",
+      "omrProviderIds": [
+        "builtin:hub-sybil-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:huggingface-co",
+      "name": "Hugging Face",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://router.huggingface.co/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:ifm-ai",
+      "name": "IFM K2 Horizon",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 82,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.ifm.ai/v1",
+      "homepage": "https://platform.ifm.ai/",
+      "omrProviderIds": [
+        "builtin:ifm-ai"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:indicstack-ai",
+      "name": "IndicStack",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://api.indicstack.ai/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:inferaft-com",
+      "name": "Inferaft",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 79,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://inferaft.com/v1",
+      "homepage": "https://inferaft.com/",
+      "omrProviderIds": [
+        "builtin:inferaft-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:inferbase-ai",
+      "name": "Inferbase",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 76,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.inferbase.ai/v1",
+      "homepage": "https://inferbase.ai/",
+      "omrProviderIds": [
+        "inferbase"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:inferway-ai",
+      "name": "Inferway",
+      "group": "api",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 79,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.inferway.ai/v1",
+      "homepage": "https://inferway.ai/",
+      "omrProviderIds": [
+        "builtin:inferway-ai"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:integrate-api-nvidia-com",
+      "name": "英伟达 NIM",
+      "group": "api",
+      "grade": "normal",
+      "gradeLabel": "一般",
+      "score": 59,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "homepage": "https://build.nvidia.com/",
+      "omrProviderIds": [
+        "nvidia"
+      ],
+      "omrChannelIds": [],
+      "usage": {
+        "attempts": 47,
+        "successes": 14,
+        "failures": 33,
+        "successRate": 0.2979,
+        "kinds": {
+          "timeout": 22,
+          "failed": 9,
+          "request": 1,
+          "rate_limit": 1
+        },
+        "evaluatedAt": "2026-12-30T12:16:59.529Z"
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
+    },
+    {
+      "itemId": "ch:iteracompute-com",
+      "name": "IteraCompute",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://api.iteracompute.com/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:kado-so",
+      "name": "Kado",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.kado.so/v1",
+      "homepage": "https://kado.so",
+      "omrProviderIds": [
+        "kado"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:kilo-ai",
+      "name": "Kilo Code",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 67,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.kilo.ai/api/gateway",
+      "homepage": "https://kilocode.ai",
+      "omrProviderIds": [
+        "builtin:kilo-ai"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:llm7-io",
+      "name": "LLM7",
+      "group": "api",
+      "grade": "normal",
+      "gradeLabel": "一般",
+      "score": 69,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.llm7.io/v1",
+      "homepage": "https://llm7.io",
+      "omrProviderIds": [
+        "builtin:llm7-io"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:llmtr-com",
+      "name": "LLMTR",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://llmtr.com/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [
+        "llmtr"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:logits-com",
+      "name": "Logits",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 79,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.logits.com/v1",
+      "homepage": "https://logits.com/",
+      "omrProviderIds": [
+        "builtin:logits-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:maas-api-unisound-com",
+      "name": "云知声 Token Hub",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 70,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://maas-api.unisound.com/v1",
+      "homepage": "https://maas.unisound.com",
+      "omrProviderIds": [
+        "builtin:maas-api-unisound-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:malibu-tech",
+      "name": "Malibu",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 76,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.malibu.tech/v1",
+      "homepage": "https://malibu.tech",
+      "omrProviderIds": [
+        "builtin:malibu-tech"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:megaseek-dev",
+      "name": "MegaSeek",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://api.megaseek.dev/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [
+        "megaseek"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:mimo-mi-com",
+      "name": "小米 MiMo",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 53,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.xiaomimimo.com/v1",
+      "homepage": "https://mimo.mi.com/",
+      "omrProviderIds": [
+        "builtin:mimo-mi-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:mistral-ai",
+      "name": "Mistral",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://api.mistral.ai/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:modelbest-cn",
+      "name": "面壁智能 MiniCPM",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 64,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.modelbest.cn/v1",
+      "homepage": "https://platform.modelbest.cn/",
+      "omrProviderIds": [
+        "builtin:modelbest-cn"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:models-mixlayer-ai",
+      "name": "Mixlayer",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 76,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://models.mixlayer.ai/v1",
+      "homepage": "https://www.mixlayer.com/",
+      "omrProviderIds": [
+        "mixlayer"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:modelscope-cn",
+      "name": "ModelScope 魔搭",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 46,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api-inference.modelscope.cn/v1",
+      "homepage": "https://modelscope.cn",
+      "omrProviderIds": [
+        "modelscope"
+      ],
+      "omrChannelIds": [],
+      "usage": {
+        "attempts": 20,
+        "successes": 0,
+        "failures": 20,
+        "successRate": 0,
+        "kinds": {
+          "quota": 20
+        },
+        "evaluatedAt": "2026-12-30T12:16:59.529Z"
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
+    },
+    {
+      "itemId": "ch:mosi-cn",
+      "name": "MOSS API",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://api.mosi.cn/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:munito-ai",
+      "name": "Munito AI",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 71,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.munito.ai/inference/v1",
+      "homepage": "https://munito.ai/",
+      "omrProviderIds": [
+        "munito"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:nebius-com",
+      "name": "Nebius",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://api.studio.nebius.com/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:nscale-com",
+      "name": "Nscale",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://inference.api.nscale.com/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:oai-endpoints-kepler-ai-cloud-ovh-net",
+      "name": "OVHcloud AI",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 70,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "homepage": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+      "omrProviderIds": [
+        "ovh-ai-endpoints"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:ollama-com",
+      "name": "Ollama 云",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://api.ollama.com/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:oneaiapikey-com",
+      "name": "One AI API Key",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://api.oneaiapikey.com/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:opencode-ai",
+      "name": "OpenCode Zen",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 81,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://opencode.ai/zen/v1",
+      "homepage": "https://opencode.ai",
+      "omrProviderIds": [
+        "builtin:opencode-ai"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:openminds-one",
+      "name": "OpenMinds",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 71,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://openminds.one/v1",
+      "homepage": "https://openminds.one",
+      "omrProviderIds": [
+        "builtin:openminds-one"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:openrouter-ai",
+      "name": "OpenRouter",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 52,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "homepage": "https://openrouter.ai",
+      "omrProviderIds": [
+        "openrouter"
+      ],
+      "omrChannelIds": [],
+      "usage": {
+        "attempts": 31,
+        "successes": 0,
+        "failures": 31,
+        "successRate": 0,
+        "kinds": {
+          "rate_limit": 28,
+          "failed": 3
+        },
+        "evaluatedAt": "2026-12-30T12:16:59.529Z"
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
+    },
+    {
+      "itemId": "ch:optracloud-com",
+      "name": "OptraCloud",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 65,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://<用户名>.optracloud.com/v1（注册后分配子域名，未直接探测）",
+      "homepage": "https://optracloud.com",
+      "omrProviderIds": [
+        "builtin:optracloud-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:packet-ai",
+      "name": "Packet AI",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://api.packet.ai/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:pirouter-ai",
+      "name": "PiRouter",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 76,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.pirouter.ai/v1",
+      "homepage": "https://pirouter.ai/",
+      "omrProviderIds": [
+        "builtin:pirouter-ai"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:prod-adaptionlabs-ai",
+      "name": "Adaption Labs",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 70,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.prod.adaptionlabs.ai/api/v1",
+      "homepage": "https://adaptionlabs.ai",
+      "omrProviderIds": [
+        "builtin:prod-adaptionlabs-ai"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:publicai-co",
+      "name": "Public AI（Public AI Inference Utility）",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 64,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.publicai.co/v1",
+      "homepage": "https://publicai.co",
+      "omrProviderIds": [
+        "builtin:publicai-co"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:qianfan-baidubce-com",
+      "name": "百度千帆",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 76,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://qianfan.baidubce.com/v2",
+      "homepage": "https://qianfan.cloud.baidu.com/",
+      "omrProviderIds": [
+        "builtin:qianfan-baidubce-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:qnaigc-com",
+      "name": "七牛云 Conatus",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 71,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.qnaigc.com/v1",
+      "homepage": "https://www.qiniu.com/ai/free-models/conatus-2026",
+      "omrProviderIds": [
+        "builtin:qnaigc-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:quotum-org",
+      "name": "Quotum",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 66,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.quotum.org/v1",
+      "homepage": "https://quotum.org/",
+      "omrProviderIds": [
+        "builtin:quotum-org"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:requesty-ai",
+      "name": "Requesty",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 75,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://router.requesty.ai/v1",
+      "homepage": "https://app.requesty.ai/api-keys",
+      "omrProviderIds": [
+        "requesty"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:respan-ai",
+      "name": "RespanAI",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 67,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://gateway.respan.ai/v1",
+      "homepage": "https://www.respan.ai/",
+      "omrProviderIds": [
+        "builtin:respan-ai"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:river-ai",
+      "name": "River AI",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 67,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.river.ai/v1",
+      "homepage": "https://river.ai/",
+      "omrProviderIds": [
+        "builtin:river-ai"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:sambanova-ai",
+      "name": "SambaNova",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 71,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.sambanova.ai/v1",
+      "homepage": "https://cloud.sambanova.ai",
+      "omrProviderIds": [
+        "builtin:sambanova-ai"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:siliconflow-cn",
+      "name": "SiliconFlow",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 64,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.siliconflow.cn/v1",
+      "homepage": "https://cloud.siliconflow.cn/i/yzsyS3xL",
+      "omrProviderIds": [
+        "siliconflow"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:silvrai-net",
+      "name": "SilvR AI",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 84,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.silvrai.net/v1",
+      "homepage": "https://silvrai.net/",
+      "omrProviderIds": [
+        "builtin:silvrai-net"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:subq-ai",
+      "name": "SubQ Savant",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 69,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.subq.ai/v1",
+      "homepage": "https://subq.ai/",
+      "omrProviderIds": [
+        "builtin:subq-ai"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:teleai-com-cn",
+      "name": "中国电信天翼AI",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://api-maas.teleai.com.cn/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:telnyx-com",
+      "name": "Telnyx",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 73,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.telnyx.com/v2/ai/openai",
+      "homepage": "https://telnyx.com",
+      "omrProviderIds": [
+        "builtin:telnyx-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:tencent-com",
+      "name": "腾讯云 TokenHub",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 74,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://tokenhub.tencentmaas.com/v1",
+      "homepage": "https://cloud.tencent.com/document/product/1823/130053",
+      "omrProviderIds": [
+        "builtin:tencent-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:tokenharbor-ai",
+      "name": "TokenHarbor",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 63,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://tokenharbor.ai/v1",
+      "homepage": "https://tokenharbor.ai",
+      "omrProviderIds": [
+        "token-harbor"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:tokenjuice-ai",
+      "name": "TokenJuice",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 81,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.tokenjuice.ai/v1",
+      "homepage": "https://tokenjuice.ai/",
+      "omrProviderIds": [
+        "builtin:tokenjuice-ai"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:tokenpapa-ai",
+      "name": "TokenPAPA",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://tokenpapa.ai/v1",
+      "homepage": "https://tokenpapa.ai",
+      "omrProviderIds": [
+        "builtin:tokenpapa-ai"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:upstage-ai",
+      "name": "Upstage（Solar API）",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 61,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.upstage.ai/v1",
+      "homepage": "https://console.upstage.ai",
+      "omrProviderIds": [
+        "builtin:upstage-ai"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:vercel-sh",
+      "name": "Vercel AI 网关",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 77,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://ai-gateway.vercel.sh/v1",
+      "homepage": "https://vercel.com/ai-gateway",
+      "omrProviderIds": [
+        "vercel-ai-gateway"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:vikasit-ai",
+      "name": "Vikasit AI",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 71,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.vikasit.ai/v1",
+      "homepage": "https://vikasit.ai/",
+      "omrProviderIds": [
+        "builtin:vikasit-ai"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:xfyun-cn",
+      "name": "讯飞星辰（科大讯飞）",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 71,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://maas.xfyun.cn/v2",
+      "homepage": "https://maas.xfyun.cn",
+      "omrProviderIds": [
+        "builtin:xfyun-cn"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:zrouter-dev",
+      "name": "zrouter.dev",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://api.zrouter.dev/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:340c3ae118",
+      "name": "哔哩哔哩",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 82,
+      "display": "active",
+      "routerStatus": "integrated",
+      "baseUrl": "https://index-translate.bilibili.com/v1",
+      "homepage": "https://index-translate.bilibili.com/site/home.html",
+      "omrProviderIds": [
+        "builtin:340c3ae118"
+      ],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:acemusic-ai",
+      "name": "ACE Music",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 68,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://acemusic.ai/zh/pricing/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "daily"
+    },
+    {
+      "itemId": "ch:agent-xfyun-cn",
+      "name": "讯飞 AStudio",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 38,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://agent.xfyun.cn/studio-guide/pricing",
+      "omrProviderIds": [],
+      "omrChannelIds": [
+        "loomy"
+      ],
+      "periodTag": "daily",
+      "usage": {
+        "attempts": 18,
+        "successes": 0,
+        "failures": 18,
+        "successRate": 0,
+        "kinds": {
+          "quota": 18
+        },
+        "evaluatedAt": "2026-12-30T12:16:59.529Z"
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
+    },
+    {
+      "itemId": "ch:agenta-ai",
+      "name": "Agenta",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 72,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://www.agenta.ai/pricing",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:aider-chat",
+      "name": "Aider",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://100milionseek.top/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:aliyun-com",
+      "name": "阿里云百炼",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 71,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:antigravity-google",
+      "name": "Google Antigravity",
+      "group": "product",
+      "grade": "excellent",
+      "gradeLabel": "优秀",
+      "score": 72,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://antigravity.google/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "weekly"
+    },
+    {
+      "itemId": "ch:argoai-top",
+      "name": "Argo",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 80,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://argoai.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:autoclaw-z-ai",
+      "name": "AutoClaw",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://100milionseek.top/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:bigmodel-cn-product",
+      "name": "智谱",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 67,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:bolt-new",
+      "name": "Bolt.new",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 84,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://bolt.new/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "monthly"
+    },
+    {
+      "itemId": "ch:c0a70555e2",
+      "name": "AI Studio 体验",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 75,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://aistudio.google.com",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:c1727a6de8",
+      "name": "Solace",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://100milionseek.top/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:ccode-si-product",
+      "name": "CCode",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 71,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://ccode.si",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "monthly"
+    },
+    {
+      "itemId": "ch:claude-ai",
+      "name": "Claude",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 63,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://claude.ai/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:cline-bot",
+      "name": "Cline",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://100milionseek.top/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": [
+        "cline"
+      ],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:clixad-io",
+      "name": "Clixad",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 78,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://clixad.io/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "daily"
+    },
+    {
+      "itemId": "ch:cloudbase-net",
+      "name": "腾讯云开发",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 73,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:cloudflare-com-product",
+      "name": "Cloudflare",
+      "group": "product",
+      "grade": "normal",
+      "gradeLabel": "一般",
+      "score": 59,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "daily"
+    },
+    {
+      "itemId": "ch:code-phanthy-com",
+      "name": "范式 PhanthyWork",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 73,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://code.phanthy.com/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "monthly"
+    },
+    {
+      "itemId": "ch:continue-dev",
+      "name": "Continue",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "https://100milionseek.top/v1",
+      "homepage": "https://100milionseek.top/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:creao-ai",
+      "name": "CREAO",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 72,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://creao.ai/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "daily"
+    },
+    {
+      "itemId": "ch:dashpup-ai",
+      "name": "Dash",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 71,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://dashpup.ai/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:deepai-org",
+      "name": "DeepAI Code",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 79,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://deepai.org/chat/ai-code",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "daily"
+    },
+    {
+      "itemId": "ch:directionallylocal-com",
+      "name": "Directionally Local",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://directionallylocal.com/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "weekly"
+    },
+    {
+      "itemId": "ch:elevenlabs-io",
+      "name": "ElevenLabs",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 68,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://elevenlabs.io",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "monthly"
+    },
+    {
+      "itemId": "ch:gush-cc",
+      "name": "Gush Studio",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 70,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://gush.cc/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:haimian-com",
+      "name": "海绵音乐",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 62,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://www.haimian.com/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "daily"
+    },
+    {
+      "itemId": "ch:hive-codes",
+      "name": "Hive",
+      "group": "product",
+      "grade": "good",
+      "gradeLabel": "良好",
+      "score": 64,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://hive.codes/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:huaweicloud-com",
+      "name": "华为云码道 CodeArts（码力续航计划）",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 43,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://codearts.huaweicloud.com",
+      "omrProviderIds": [],
+      "omrChannelIds": [
+        "codearts"
+      ],
+      "periodTag": "daily",
+      "usage": {
+        "attempts": 18,
+        "successes": 0,
+        "failures": 18,
+        "successRate": 0,
+        "kinds": {
+          "auth": 18
+        },
+        "evaluatedAt": "2026-12-30T12:16:59.529Z"
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
+    },
+    {
+      "itemId": "ch:huggingface-co-product",
+      "name": "Hugging Face Spaces",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 77,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://huggingface.co/spaces",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:landing-ai",
+      "name": "LandingAI",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 65,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://landing.ai/pricing-agentic-apis",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:livekit-com",
+      "name": "LiveKit",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 77,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://livekit.com/pricing",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "monthly"
+    },
+    {
+      "itemId": "ch:meoo-com",
+      "name": "秒悟 Meoo",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 74,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://docs.meoo.com/pricing",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "daily"
+    },
+    {
+      "itemId": "ch:mimo-mi-com-product",
+      "name": "小米 MiMo Claw",
+      "group": "product",
+      "grade": "normal",
+      "gradeLabel": "一般",
+      "score": 78,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://mimo.mi.com/",
+      "omrProviderIds": [],
+      "omrChannelIds": [
+        "mimo"
+      ],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:modelscope-cn-product",
+      "name": "魔搭社区",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 77,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api-inference.modelscope.cn/v1",
+      "homepage": "https://www.modelscope.cn/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "daily"
+    },
+    {
+      "itemId": "ch:nace-ai",
+      "name": "Nace AI",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 71,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://console.nace.ai/docs/drex/reference/pricing",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "monthly"
+    },
+    {
+      "itemId": "ch:opencode-ai-product",
+      "name": "OpenCode",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 80,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://opencode.ai",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:party-build",
+      "name": "Party",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 76,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://party.build",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:perchai-app",
+      "name": "Perch AI",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 82,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://www.perchai.app/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "monthly"
+    },
+    {
+      "itemId": "ch:perfloop-ai",
+      "name": "Perfloop",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 66,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://perfloop.ai/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:qiniu-com",
+      "name": "七牛云",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 73,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://www.qiniu.com/ai/models",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:qoder-cn",
+      "name": "阿里云 Qoder",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 68,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://docs.qoder.cn/product-overview/billing-description",
+      "omrProviderIds": [],
+      "omrChannelIds": [
+        "qoder",
+        "qodercn"
+      ],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:qwenwork-cn",
+      "name": "阿里 千问办公",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 68,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://docs.qwenwork.cn/activity/desktop-activation-benefit",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:rime-ai",
+      "name": "Rime",
+      "group": "product",
+      "grade": "normal",
+      "gradeLabel": "一般",
+      "score": 79,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://www.rime.ai/pricing",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "monthly"
+    },
+    {
+      "itemId": "ch:rusherai-com",
+      "name": "RusherAI",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 75,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://rusherai.com/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "weekly"
+    },
+    {
+      "itemId": "ch:scaledown-ai",
+      "name": "ScaleDown",
+      "group": "product",
+      "grade": "normal",
+      "gradeLabel": "一般",
+      "score": 68,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.scaledown.ai",
+      "homepage": "https://docs.scaledown.ai/introduction",
+      "omrProviderIds": [
+        "builtin:scaledown-ai"
+      ],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:scnet-cn",
+      "name": "国家超算互联网 (SCNet)",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 59,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://www.scnet.cn/home/subject/double11/index.html",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:scoutcode-dev",
+      "name": "ScoutCode",
+      "group": "product",
+      "grade": "good",
+      "gradeLabel": "良好",
+      "score": 84,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://www.scoutcode.dev/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "daily"
+    },
+    {
+      "itemId": "ch:siliconflow-cn-product",
+      "name": "硅基流动",
+      "group": "product",
+      "grade": "poor",
+      "gradeLabel": "较差",
+      "score": 55,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:somark-cn",
+      "name": "SoMark",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 70,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://free-oxr.somark.cn/api/v1",
+      "homepage": "https://somark.cn/oxr",
+      "omrProviderIds": [
+        "builtin:somark-cn"
+      ],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:superapp-chat",
+      "name": "SuperApp",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 77,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://superapp.chat/",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "monthly"
+    },
+    {
+      "itemId": "ch:tencent-com-product",
+      "name": "腾讯云 TokenHub",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 65,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://cloud.tencent.com",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:trae-cn",
+      "name": "字节 TRAE",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 83,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://docs.trae.cn/ide_plans-and-billing",
+      "omrProviderIds": [],
+      "omrChannelIds": [
+        "trae"
+      ],
+      "periodTag": "monthly"
+    },
+    {
+      "itemId": "ch:ucloud-cn",
+      "name": "UCloud 星图",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 68,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://www.ucloud.cn/site/active/astraflow-credit",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:unisound-com",
+      "name": "云知声",
+      "group": "product",
+      "grade": "normal",
+      "gradeLabel": "一般",
+      "score": 76,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://maas-api.unisound.com/v1",
+      "homepage": "https://maas.unisound.com",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "weekly"
+    },
+    {
+      "itemId": "ch:vlm-run",
+      "name": "VLM Run",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 73,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://vlm.run",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:vmodel-ai",
+      "name": "VModel",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 73,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://vmodel.ai",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:wiki-agnes-ai-cn",
+      "name": "Agnes AI",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 73,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.agnes-ai.cn/v1",
+      "homepage": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:workbuddy-ai",
+      "name": "WorkBuddy 国际版",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 78,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://www.workbuddy.ai/",
+      "omrProviderIds": [],
+      "omrChannelIds": [
+        "workbuddy-ai",
+        "workbuddy-cn"
+      ],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:xiaohuanxiong-com",
+      "name": "商汤 小浣熊",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 41,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://xiaohuanxiong.com/",
+      "omrProviderIds": [],
+      "omrChannelIds": [
+        "raccoon"
+      ],
+      "periodTag": "daily",
+      "usage": {
+        "attempts": 33,
+        "successes": 0,
+        "failures": 33,
+        "successRate": 0,
+        "kinds": {
+          "auth": 33
+        },
+        "evaluatedAt": "2026-12-30T12:16:59.529Z"
+      },
+      "ratedAt": "2026-12-30T12:16:59.529Z"
+    },
+    {
+      "itemId": "ch:zcode-z-ai",
+      "name": "ZCode 圣诞礼包",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 83,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://zcode.z.ai",
+      "omrProviderIds": [],
+      "omrChannelIds": [
+        "zcode",
+        "zcode-global"
+      ],
+      "periodTag": "other"
+    },
+    {
+      "itemId": "ch:zed-dev",
+      "name": "Zed",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 76,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://zed.dev",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    }
+  ],
+  "syncedAt": "2026-12-30T12:17:06.729Z"
+}
