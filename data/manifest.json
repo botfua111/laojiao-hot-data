@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "85fba600",
-  "updatedAt": "2026-12-30T18:00:30.065Z",
+  "version": "78b71b5c",
+  "updatedAt": "2026-12-30T18:15:29.458Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T18:00:30.065Z",
-      "hash": "8b8dad23",
-      "file": "data/v/8b8dad23/hot.json",
+      "syncedAt": "2026-12-30T18:15:29.458Z",
+      "hash": "98b5ce0b",
+      "file": "data/v/98b5ce0b/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -171,7 +171,7 @@
             "rank": 7,
             "id": "kwsa7dw1zttnsscxf7jgbkka0",
             "storyPublicId": "817c30d8-5ac1-478c-81f1-fa3a0cec91a1",
-            "title": "Anthropic 切断 SpaceX 员工访问权限",
+            "title": "Anthropic 因 SpaceX 滥用模型训练 Grok 而切断员工权限",
             "source": {
               "name": "The Decoder"
             },
@@ -260,7 +260,7 @@
             "latestAt": "2026-12-30T09:00:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T18:00:30.065Z"
+        "syncedAt": "2026-12-30T18:15:29.458Z"
       }
     },
     "selected": {
@@ -339,14 +339,14 @@
     }
   },
   "retained": [
-    "data/v/8b8dad23/hot.json",
+    "data/v/98b5ce0b/hot.json",
     "data/v/fa226c0d/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/f127f1f2/freeModels.json",
+    "data/v/8b8dad23/hot.json",
     "data/v/0509ae1e/hot.json",
     "data/v/64b38d06/freeModels.json",
     "data/v/14bbe4bd/freeModels.json",
-    "data/v/d3e3c73b/hot.json",
     "data/v/e9c93f34/selected.json",
     "data/v/f65d305a/selected.json",
     "data/v/9b8739aa/catalog.json",

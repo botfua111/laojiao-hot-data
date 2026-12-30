@@ -15,18 +15,18 @@
         "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083984&idx=1&sn=44e596ba942f1cbaab18b52092018dff&chksm=8556f5d89c6c3fe83e6d5a4bc52c0991ba0bc21fc28abf8663280d1d54175edba9af1c70b3ab&xtrack=1",
         "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
       },
-      "sourceCount": 13,
+      "sourceCount": 14,
       "signalCount": 0,
-      "participantCount": 13,
+      "participantCount": 14,
       "sourceNames": [
         "The Verge · AI",
+        "The New Stack",
         "Hacker News AI",
         "The Decoder",
         "雷峰网",
         "蓝点网",
         "爱范儿",
-        "APPSO",
-        "量子位"
+        "APPSO"
       ],
       "latestAt": "2026-12-30T14:28:47.000Z"
     },
@@ -157,6 +157,28 @@
     },
     {
       "rank": 7,
+      "id": "kwsa7dw1zttnsscxf7jgbkka0",
+      "storyPublicId": "817c30d8-5ac1-478c-81f1-fa3a0cec91a1",
+      "title": "Anthropic 因 SpaceX 滥用模型训练 Grok 而切断员工权限",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/kwsa7dw1zttnsscxf7jgbkka0",
+        "original": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+        "story": "http://localhost:3000/story/817c30d8-5ac1-478c-81f1-fa3a0cec91a1"
+      },
+      "sourceCount": 2,
+      "signalCount": 0,
+      "participantCount": 2,
+      "sourceNames": [
+        "The Decoder",
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-30T17:35:15.000Z"
+    },
+    {
+      "rank": 8,
       "id": "dmsjnplr8ziut9lg1uth3x2jx",
       "storyPublicId": "a708e8fe-91c4-404e-9350-dce848b198b8",
       "title": "腾讯WorkBuddy企业版启动2026年度评选，IDC提供评审支持",
@@ -179,7 +201,7 @@
       "latestAt": "2026-12-30T10:34:00.000Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "euqhhls856q31xc70h48t2j1o",
       "storyPublicId": "9aee66bd-522b-47e9-a46e-6f5332894eb7",
       "title": "Meta 首席 AI 官汪滔闭门言论曝光，道歉称遭断章取义",
@@ -202,7 +224,7 @@
       "latestAt": "2026-12-30T07:15:17.320Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "yrj5nciexln5brhqx832zt4rz",
       "storyPublicId": "25ba5d4c-ede6-42b9-8171-37bd6298e7bc",
       "title": "月之暗面发布首款Flash模型Kimi K3.2 Flash并上线API",
@@ -224,31 +246,7 @@
         "机器之心"
       ],
       "latestAt": "2026-12-30T09:00:00.000Z"
-    },
-    {
-      "rank": 10,
-      "id": "rcbbgmb5l4ncl3112z02nu4oz",
-      "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
-      "title": "Claude桌面版Umber Finch争议及后续指纹机制",
-      "source": {
-        "name": "量子位"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/rcbbgmb5l4ncl3112z02nu4oz",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973868&idx=1&sn=e3d38c9aade4f6e2126bfefdb30fb2dc&chksm=e98097f80c0f9b3bdab1d13e0b73827207c5ae6918ea474feb603a6f957ca9969adb18dcb062&xtrack=1",
-        "story": "http://localhost:3000/story/8687a1fe-7d62-4c40-8b93-5a0a88e5f132"
-      },
-      "sourceCount": 4,
-      "signalCount": 0,
-      "participantCount": 4,
-      "sourceNames": [
-        "IT之家·人工智能",
-        "The Verge · AI",
-        "t3n",
-        "量子位"
-      ],
-      "latestAt": "2026-12-30T07:33:55.000Z"
     }
   ],
-  "syncedAt": "2026-12-30T16:00:30.582Z"
+  "syncedAt": "2026-12-30T18:15:29.458Z"
 }
