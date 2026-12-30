@@ -13,14 +13,14 @@
     },
     "merged": 20,
     "integrated": 3,
-    "offline": 25,
+    "offline": 26,
     "featured": 9,
     "excellent": 0,
     "good": 2,
     "normal": 5,
     "poor": 1,
-    "other": 137,
-    "none": 5
+    "other": 138,
+    "none": 4
   },
   "groups": [
     {
@@ -27631,7 +27631,54 @@
           "createdAt": "2026-12-19T08:13:14.760Z",
           "updatedAt": "2026-12-19T08:13:14.760Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai/"
+            ],
+            "facts": {
+              "name": "ZCode 圣诞礼包",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://zcode.z.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "每人可领 1 亿 GLM-5.4 tokens，分两批投放",
+              "howTo": "客户端内领取",
+              "limits": [
+                "仅限 ZCode 客户端内使用，无公开 API"
+              ],
+              "models": [
+                "GLM-5.4",
+                "GLM-5.3-Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.4",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2026-12-21T09:00:00+08:00"
+            },
+            "verifiedAt": "2026-12-30T01:08:27.999Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:08:27.999Z",
+          "reason": "活动已过期：12月21日09:00使用期已截止，当前日期为12月30日"
         },
         {
           "sourceId": "aitasker-channels",
@@ -27689,7 +27736,54 @@
           "createdAt": "2026-12-13T01:31:47.757Z",
           "updatedAt": "2026-12-13T01:31:47.757Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai/"
+            ],
+            "facts": {
+              "name": "ZCode 圣诞礼包",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://zcode.z.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "每人 1 亿 GLM-5.4 Token，免费账号可领",
+              "howTo": "客户端内领取",
+              "limits": [
+                "仅限 ZCode 客户端内使用，不可导出为 API Key"
+              ],
+              "models": [
+                "GLM-5.4",
+                "GLM-5.3-Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.4",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2026-12-13T00:00:00+08:00"
+            },
+            "verifiedAt": "2026-12-30T01:08:27.999Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:08:27.999Z",
+          "reason": "活动已过期：12月13日00:00开领，名额已满/已结束，当前日期为12月30日"
         },
         {
           "sourceId": "aitasker-channels",
@@ -27747,7 +27841,54 @@
           "createdAt": "2026-11-28T03:19:08.581Z",
           "updatedAt": "2026-11-28T03:19:08.581Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai/"
+            ],
+            "facts": {
+              "name": "ZCode 圣诞礼包",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://zcode.z.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "每人 3 亿 GLM-5.3-Flash Token",
+              "howTo": "客户端内领取",
+              "limits": [
+                "仅限 ZCode 客户端内使用，不可导出 API"
+              ],
+              "models": [
+                "GLM-5.4",
+                "GLM-5.3-Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.4",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2026-11-30T09:00:00+08:00"
+            },
+            "verifiedAt": "2026-12-30T01:08:27.999Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:08:27.999Z",
+          "reason": "活动已过期：11月30日09:00已到期清零，当前日期为12月30日"
         },
         {
           "sourceId": "aitasker-channels",
@@ -27803,7 +27944,54 @@
           "createdAt": "2026-11-21T02:05:57.114Z",
           "updatedAt": "2026-11-21T02:05:57.114Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai/"
+            ],
+            "facts": {
+              "name": "ZCode 圣诞礼包",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://zcode.z.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "周末包第十轮，每人 5 亿 GLM-5.3-Flash Token",
+              "howTo": "客户端内领取",
+              "limits": [
+                "仅限 ZCode 客户端内使用，无公开 API"
+              ],
+              "models": [
+                "GLM-5.4",
+                "GLM-5.3-Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.4",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2026-11-23T09:00:00+08:00"
+            },
+            "verifiedAt": "2026-12-30T01:08:27.999Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:08:27.999Z",
+          "reason": "活动已过期：11月23日09:00已到期清零，当前日期为12月30日"
         },
         {
           "sourceId": "aitasker-channels",
@@ -27855,7 +28043,53 @@
           "createdAt": "2026-11-14T04:03:21.568Z",
           "updatedAt": "2026-11-14T04:03:21.568Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai/"
+            ],
+            "facts": {
+              "name": "ZCode 圣诞礼包",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai/",
+              "baseUrl": "",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "每人 5 亿 GLM-5.3-Flash Token",
+              "howTo": "客户端内领取",
+              "limits": [
+                "仅限 ZCode 客户端内使用，无公开 API"
+              ],
+              "models": [
+                "GLM-5.4",
+                "GLM-5.3-Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.4",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2026-11-16T09:00:00+08:00"
+            },
+            "verifiedAt": "2026-12-30T01:08:27.999Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:08:27.999Z",
+          "reason": "活动已过期：11月16日09:00已到期清零，当前日期为12月30日"
         },
         {
           "sourceId": "aitasker-channels",
@@ -28019,8 +28253,36 @@
           "updatedAt": ""
         }
       ],
-      "display": "active",
-      "routerStatus": "none"
+      "display": "offline",
+      "grade": "other",
+      "score": 74,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 80,
+        "modelCapability": 55,
+        "entryBarrier": 75,
+        "stability": 60
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://100milionseek.top/",
+          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+        ],
+        "facts": {
+          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
+          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "models": [
+            "deepseek-v4.1-flash-free"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:25.977Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "scoreCapped": false
     },
     {
       "id": "ch:superapp-chat",
@@ -38519,6 +38781,6 @@
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-30T00:40:23.699Z",
-  "syncedAt": "2026-12-30T00:40:35.651Z"
+  "verdictsUpdatedAt": "2026-12-30T01:38:22.535Z",
+  "syncedAt": "2026-12-30T01:38:52.372Z"
 }
