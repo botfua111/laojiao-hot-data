@@ -14,12 +14,12 @@
     "merged": 20,
     "integrated": 4,
     "offline": 26,
-    "featured": 20,
+    "featured": 21,
     "excellent": 1,
     "good": 3,
     "normal": 9,
     "poor": 1,
-    "other": 128,
+    "other": 127,
     "none": 0
   },
   "groups": [
@@ -21349,7 +21349,7 @@
             },
             "verifiedAt": "2026-12-29T18:19:02.891Z"
           },
-          "lastCheckedAt": "2026-12-29T18:19:02.891Z",
+          "lastCheckedAt": "2026-12-30T19:20:18.719Z",
           "gradeReason": "可调用免费模型上下文 128K ≥ 100K"
         }
       ],
@@ -21406,7 +21406,7 @@
         },
         "verifiedAt": "2026-12-29T18:19:02.891Z"
       },
-      "lastCheckedAt": "2026-12-29T18:19:02.891Z",
+      "lastCheckedAt": "2026-12-30T19:20:18.719Z",
       "gradeReason": "可调用免费模型上下文 128K ≥ 100K"
     },
     {
@@ -33096,13 +33096,13 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "other",
-          "score": 43,
+          "grade": "featured",
+          "score": 73,
           "scoreBreakdown": {
-            "quotaValue": 60,
+            "quotaValue": 70,
             "availability": 85,
-            "modelCapability": 75,
-            "entryBarrier": 65,
+            "modelCapability": 85,
+            "entryBarrier": 45,
             "stability": 65
           },
           "periodTag": "daily",
@@ -33110,11 +33110,10 @@
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-              "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0028.html"
+              "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html"
             ],
             "facts": {
-              "name": "华为云码道 CodeArts（码力续航计划）",
+              "name": "华为云 CodeArts 码道计划",
               "itemId": "ch:huaweicloud-com",
               "homepage": "https://codearts.huaweicloud.com",
               "baseUrl": "",
@@ -33123,13 +33122,16 @@
               "anonymous": false,
               "apiCompatible": false,
               "callable": true,
-              "quota": "积分计费个人版套餐每日签到领积分：个人体验版/轻享版 50 积分/天、畅享版/优享版 100 积分/天、尊享版 150 积分/天；当日领取当日有效",
-              "howTo": "登录码道 IDE/插件/控制台/桌面端/网页端/小程序 → 限时福利/活动福利 → 每日领取",
+              "quota": "每日签到领取积分：个人体验版/轻享版 50 积分/天、畅享版/优享版 100 积分/天、尊享版 150 积分/天，当日有效",
+              "howTo": "登录码道IDE/插件/控制台/桌面端/网页端/小程序，在活动福利处每日领取",
               "limits": [
                 "活动时间 2026-10-27 20:00 至 2026-12-31 23:59:59（UTC+8）",
-                "仅限积分计费模式个人版套餐用户",
                 "当日领取当日有效，逾期自动失效",
-                "个人体验版积分用尽后不可购买积分包"
+                "活动仅面向升级到积分计费模式的个人版套餐用户",
+                "领取的积分仅限本人使用，不可转赠",
+                "活动期内套餐不成功升级到积分计费模式则不参与",
+                "可免费领取至活动结束",
+                "需实名认证"
               ],
               "models": [
                 "GLM-5.3-Flash",
@@ -33177,10 +33179,10 @@
               ],
               "expiresAt": "2026-12-31"
             },
-            "verifiedAt": "2026-12-29T17:09:01.096Z"
+            "verifiedAt": "2026-12-30T19:23:34.899Z"
           },
-          "lastCheckedAt": "2026-12-29T17:09:01.096Z",
-          "gradeReason": "一模路通实测 18 次均失败（auth），暂无法确认可用",
+          "lastCheckedAt": "2026-12-30T19:23:34.899Z",
+          "gradeReason": "主流厂商模型上下文 1.11M ≥ 1M 且可正常调用",
           "runtimeUsage": {
             "source": "omr",
             "evaluatedAt": "2026-12-30T12:16:59.529Z",
@@ -33367,13 +33369,13 @@
         }
       ],
       "display": "active",
-      "grade": "other",
-      "score": 43,
+      "grade": "featured",
+      "score": 73,
       "scoreBreakdown": {
-        "quotaValue": 60,
+        "quotaValue": 70,
         "availability": 85,
-        "modelCapability": 75,
-        "entryBarrier": 65,
+        "modelCapability": 85,
+        "entryBarrier": 45,
         "stability": 65
       },
       "periodTag": "daily",
@@ -33381,11 +33383,10 @@
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-          "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0028.html"
+          "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html"
         ],
         "facts": {
-          "name": "华为云码道 CodeArts（码力续航计划）",
+          "name": "华为云 CodeArts 码道计划",
           "itemId": "ch:huaweicloud-com",
           "homepage": "https://codearts.huaweicloud.com",
           "baseUrl": "",
@@ -33394,13 +33395,16 @@
           "anonymous": false,
           "apiCompatible": false,
           "callable": true,
-          "quota": "积分计费个人版套餐每日签到领积分：个人体验版/轻享版 50 积分/天、畅享版/优享版 100 积分/天、尊享版 150 积分/天；当日领取当日有效",
-          "howTo": "登录码道 IDE/插件/控制台/桌面端/网页端/小程序 → 限时福利/活动福利 → 每日领取",
+          "quota": "每日签到领取积分：个人体验版/轻享版 50 积分/天、畅享版/优享版 100 积分/天、尊享版 150 积分/天，当日有效",
+          "howTo": "登录码道IDE/插件/控制台/桌面端/网页端/小程序，在活动福利处每日领取",
           "limits": [
             "活动时间 2026-10-27 20:00 至 2026-12-31 23:59:59（UTC+8）",
-            "仅限积分计费模式个人版套餐用户",
             "当日领取当日有效，逾期自动失效",
-            "个人体验版积分用尽后不可购买积分包"
+            "活动仅面向升级到积分计费模式的个人版套餐用户",
+            "领取的积分仅限本人使用，不可转赠",
+            "活动期内套餐不成功升级到积分计费模式则不参与",
+            "可免费领取至活动结束",
+            "需实名认证"
           ],
           "models": [
             "GLM-5.3-Flash",
@@ -33448,10 +33452,10 @@
           ],
           "expiresAt": "2026-12-31"
         },
-        "verifiedAt": "2026-12-29T17:09:01.096Z"
+        "verifiedAt": "2026-12-30T19:23:34.899Z"
       },
-      "lastCheckedAt": "2026-12-29T17:09:01.096Z",
-      "gradeReason": "一模路通实测 18 次均失败（auth），暂无法确认可用",
+      "lastCheckedAt": "2026-12-30T19:23:34.899Z",
+      "gradeReason": "主流厂商模型上下文 1.11M ≥ 1M 且可正常调用",
       "runtimeUsage": {
         "source": "omr",
         "evaluatedAt": "2026-12-30T12:16:59.529Z",
@@ -37140,13 +37144,13 @@
           "updatedAt": "",
           "display": "active",
           "grade": "other",
-          "score": 62,
+          "score": 70,
           "scoreBreakdown": {
-            "quotaValue": 45,
+            "quotaValue": 60,
             "availability": 85,
-            "modelCapability": 40,
-            "entryBarrier": 70,
-            "stability": 85
+            "modelCapability": 50,
+            "entryBarrier": 75,
+            "stability": 90
           },
           "periodTag": "daily",
           "routerStatus": "none",
@@ -37165,8 +37169,8 @@
               "anonymous": false,
               "apiCompatible": false,
               "callable": true,
-              "quota": "每天登录领 100 积分（每日重置，暂不折价）",
-              "howTo": "官网登录后每日签到领取 100 积分",
+              "quota": "每日登录送 100 积分，每日可领，数据不累计",
+              "howTo": "登录海绵音乐，每日签到领取 100 积分",
               "limits": [],
               "models": [
                 "SeedMusic 1.0"
@@ -37174,7 +37178,7 @@
               "modelDetails": [
                 {
                   "id": "SeedMusic 1.0",
-                  "vendor": "字节 豆包",
+                  "vendor": "字节跳动",
                   "mainstream": true,
                   "contextWindow": null,
                   "callable": true
@@ -37182,21 +37186,21 @@
               ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T16:47:45.158Z"
+            "verifiedAt": "2026-12-30T19:23:34.899Z"
           },
-          "lastCheckedAt": "2026-12-29T16:47:45.158Z",
+          "lastCheckedAt": "2026-12-30T19:23:34.899Z",
           "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 62,
+      "score": 70,
       "scoreBreakdown": {
-        "quotaValue": 45,
+        "quotaValue": 60,
         "availability": 85,
-        "modelCapability": 40,
-        "entryBarrier": 70,
-        "stability": 85
+        "modelCapability": 50,
+        "entryBarrier": 75,
+        "stability": 90
       },
       "periodTag": "daily",
       "routerStatus": "none",
@@ -37215,8 +37219,8 @@
           "anonymous": false,
           "apiCompatible": false,
           "callable": true,
-          "quota": "每天登录领 100 积分（每日重置，暂不折价）",
-          "howTo": "官网登录后每日签到领取 100 积分",
+          "quota": "每日登录送 100 积分，每日可领，数据不累计",
+          "howTo": "登录海绵音乐，每日签到领取 100 积分",
           "limits": [],
           "models": [
             "SeedMusic 1.0"
@@ -37224,7 +37228,7 @@
           "modelDetails": [
             {
               "id": "SeedMusic 1.0",
-              "vendor": "字节 豆包",
+              "vendor": "字节跳动",
               "mainstream": true,
               "contextWindow": null,
               "callable": true
@@ -37232,9 +37236,9 @@
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T16:47:45.158Z"
+        "verifiedAt": "2026-12-30T19:23:34.899Z"
       },
-      "lastCheckedAt": "2026-12-29T16:47:45.158Z",
+      "lastCheckedAt": "2026-12-30T19:23:34.899Z",
       "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
     },
     {
@@ -37341,13 +37345,13 @@
           "updatedAt": "",
           "display": "active",
           "grade": "featured",
-          "score": 74,
+          "score": 78,
           "scoreBreakdown": {
-            "quotaValue": 55,
+            "quotaValue": 70,
             "availability": 85,
-            "modelCapability": 75,
-            "entryBarrier": 85,
-            "stability": 85
+            "modelCapability": 85,
+            "entryBarrier": 65,
+            "stability": 90
           },
           "periodTag": "daily",
           "routerStatus": "none",
@@ -37366,7 +37370,7 @@
               "anonymous": false,
               "apiCompatible": false,
               "callable": true,
-              "quota": "每天登录领 500 积分（个人免费版每日首次登录赠送 500 积分），暂无积分单独售价，暂不折价",
+              "quota": "每日登录赠送 500 积分（免费版），注册首登再送 500 积分，积分有有效期，数据不累计",
               "howTo": "每日首次登录系统自动赠送",
               "limits": [],
               "models": [
@@ -37388,6 +37392,13 @@
                   "callable": true
                 },
                 {
+                  "id": "Qwen3.8-Max",
+                  "vendor": "阿里 Qwen",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
                   "id": "DeepSeek V4.1 Flash",
                   "vendor": "DeepSeek",
                   "mainstream": true,
@@ -37402,6 +37413,27 @@
                   "callable": true
                 },
                 {
+                  "id": "Kimi K3.1 Pro",
+                  "vendor": "月之暗面 Kimi",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "MiniMax M3.1 Flash",
+                  "vendor": "MiniMax",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "GLM-5.4",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
                   "id": "GLM-5.3-Flash",
                   "vendor": "智谱 GLM",
                   "mainstream": true,
@@ -37411,9 +37443,9 @@
               ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T18:42:26.987Z"
+            "verifiedAt": "2026-12-30T19:23:34.899Z"
           },
-          "lastCheckedAt": "2026-12-29T18:42:26.987Z",
+          "lastCheckedAt": "2026-12-30T19:23:34.899Z",
           "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用"
         },
         {
@@ -37545,13 +37577,13 @@
       ],
       "display": "active",
       "grade": "featured",
-      "score": 74,
+      "score": 78,
       "scoreBreakdown": {
-        "quotaValue": 55,
+        "quotaValue": 70,
         "availability": 85,
-        "modelCapability": 75,
-        "entryBarrier": 85,
-        "stability": 85
+        "modelCapability": 85,
+        "entryBarrier": 65,
+        "stability": 90
       },
       "periodTag": "daily",
       "routerStatus": "none",
@@ -37570,7 +37602,7 @@
           "anonymous": false,
           "apiCompatible": false,
           "callable": true,
-          "quota": "每天登录领 500 积分（个人免费版每日首次登录赠送 500 积分），暂无积分单独售价，暂不折价",
+          "quota": "每日登录赠送 500 积分（免费版），注册首登再送 500 积分，积分有有效期，数据不累计",
           "howTo": "每日首次登录系统自动赠送",
           "limits": [],
           "models": [
@@ -37592,6 +37624,13 @@
               "callable": true
             },
             {
+              "id": "Qwen3.8-Max",
+              "vendor": "阿里 Qwen",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
               "id": "DeepSeek V4.1 Flash",
               "vendor": "DeepSeek",
               "mainstream": true,
@@ -37606,6 +37645,27 @@
               "callable": true
             },
             {
+              "id": "Kimi K3.1 Pro",
+              "vendor": "月之暗面 Kimi",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "MiniMax M3.1 Flash",
+              "vendor": "MiniMax",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "GLM-5.4",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
               "id": "GLM-5.3-Flash",
               "vendor": "智谱 GLM",
               "mainstream": true,
@@ -37615,9 +37675,9 @@
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T18:42:26.987Z"
+        "verifiedAt": "2026-12-30T19:23:34.899Z"
       },
-      "lastCheckedAt": "2026-12-29T18:42:26.987Z",
+      "lastCheckedAt": "2026-12-30T19:23:34.899Z",
       "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用"
     },
     {
@@ -37728,24 +37788,24 @@
           "updatedAt": "",
           "display": "active",
           "grade": "featured",
-          "score": 77,
+          "score": 73,
           "scoreBreakdown": {
-            "quotaValue": 80,
+            "quotaValue": 70,
             "availability": 85,
             "modelCapability": 80,
             "entryBarrier": 45,
-            "stability": 85
+            "stability": 80
           },
           "periodTag": "daily",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://www.modelscope.cn/docs/magicube/intro",
-              "https://www.modelscope.cn/docs/model-service/API-Inference/limits.md"
+              "https://www.modelscope.cn/docs/model-service/API-Inference/limits",
+              "https://modelscope.cn/magicube/usage"
             ],
             "facts": {
-              "name": "魔搭社区",
+              "name": "魔积（ModelScope）",
               "itemId": "ch:modelscope-cn-product",
               "homepage": "https://www.modelscope.cn/",
               "baseUrl": "https://api-inference.modelscope.cn/v1",
@@ -37754,12 +37814,12 @@
               "anonymous": false,
               "apiCompatible": true,
               "callable": true,
-              "quota": "每日登录送 200 魔粒，绑定阿里云账号再送 50，合计每天约 250 魔粒（短期魔粒 24 小时有效，当天用完即失效）；API-Inference 按次扣费：轻量模型 0.5 / 主流模型 1 / 旗舰模型 2 魔粒每次，不按 Token 计费",
-              "howTo": "魔搭社区登录，完成邮箱验证，绑定已实名的阿里云账号，获取访问令牌后调用 API-Inference；OpenAI 兼容协议",
+              "quota": "每日登录送 200 魔积；新用户注册送 50，合计每日约 250 魔积；魔积 24 小时有效，过期作废；API-Inference 调用按模型档位扣魔积：轻量 0.5/次、主流 1/次、旗舰 2 魔粒/次",
+              "howTo": "魔积签到领取、完成认证、绑定阿里云账号，通过 API-Inference 调用（OpenAI 兼容）",
               "limits": [
-                "需完善个人信息并验证邮箱",
-                "API-Inference 还需绑定阿里云账号并完成实名认证",
-                "免费服务无 SLA，单并发、动态限流，不适合高并发线上任务"
+                "API-Inference 要求绑定阿里云账号且通过实名认证",
+                "API-Inference 无 SLA 保障，非商业化用途",
+                "魔积过期作废，新模型上架后旧模型可能下架"
               ],
               "models": [
                 "Qwen/Qwen4-35B-A3B",
@@ -37771,7 +37831,7 @@
                   "id": "Qwen/Qwen4-35B-A3B",
                   "vendor": "阿里 Qwen",
                   "mainstream": true,
-                  "contextWindow": null,
+                  "contextWindow": 1048576,
                   "callable": true
                 },
                 {
@@ -37791,32 +37851,32 @@
               ],
               "expiresAt": ""
             },
-            "verifiedAt": "2026-12-29T19:09:42.377Z"
+            "verifiedAt": "2026-12-30T19:23:34.899Z"
           },
-          "lastCheckedAt": "2026-12-29T19:09:42.377Z",
+          "lastCheckedAt": "2026-12-30T19:23:34.899Z",
           "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用"
         }
       ],
       "display": "active",
       "grade": "featured",
-      "score": 77,
+      "score": 73,
       "scoreBreakdown": {
-        "quotaValue": 80,
+        "quotaValue": 70,
         "availability": 85,
         "modelCapability": 80,
         "entryBarrier": 45,
-        "stability": 85
+        "stability": 80
       },
       "periodTag": "daily",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://www.modelscope.cn/docs/magicube/intro",
-          "https://www.modelscope.cn/docs/model-service/API-Inference/limits.md"
+          "https://www.modelscope.cn/docs/model-service/API-Inference/limits",
+          "https://modelscope.cn/magicube/usage"
         ],
         "facts": {
-          "name": "魔搭社区",
+          "name": "魔积（ModelScope）",
           "itemId": "ch:modelscope-cn-product",
           "homepage": "https://www.modelscope.cn/",
           "baseUrl": "https://api-inference.modelscope.cn/v1",
@@ -37825,12 +37885,12 @@
           "anonymous": false,
           "apiCompatible": true,
           "callable": true,
-          "quota": "每日登录送 200 魔粒，绑定阿里云账号再送 50，合计每天约 250 魔粒（短期魔粒 24 小时有效，当天用完即失效）；API-Inference 按次扣费：轻量模型 0.5 / 主流模型 1 / 旗舰模型 2 魔粒每次，不按 Token 计费",
-          "howTo": "魔搭社区登录，完成邮箱验证，绑定已实名的阿里云账号，获取访问令牌后调用 API-Inference；OpenAI 兼容协议",
+          "quota": "每日登录送 200 魔积；新用户注册送 50，合计每日约 250 魔积；魔积 24 小时有效，过期作废；API-Inference 调用按模型档位扣魔积：轻量 0.5/次、主流 1/次、旗舰 2 魔粒/次",
+          "howTo": "魔积签到领取、完成认证、绑定阿里云账号，通过 API-Inference 调用（OpenAI 兼容）",
           "limits": [
-            "需完善个人信息并验证邮箱",
-            "API-Inference 还需绑定阿里云账号并完成实名认证",
-            "免费服务无 SLA，单并发、动态限流，不适合高并发线上任务"
+            "API-Inference 要求绑定阿里云账号且通过实名认证",
+            "API-Inference 无 SLA 保障，非商业化用途",
+            "魔积过期作废，新模型上架后旧模型可能下架"
           ],
           "models": [
             "Qwen/Qwen4-35B-A3B",
@@ -37842,7 +37902,7 @@
               "id": "Qwen/Qwen4-35B-A3B",
               "vendor": "阿里 Qwen",
               "mainstream": true,
-              "contextWindow": null,
+              "contextWindow": 1048576,
               "callable": true
             },
             {
@@ -37862,9 +37922,9 @@
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T19:09:42.377Z"
+        "verifiedAt": "2026-12-30T19:23:34.899Z"
       },
-      "lastCheckedAt": "2026-12-29T19:09:42.377Z",
+      "lastCheckedAt": "2026-12-30T19:23:34.899Z",
       "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用"
     },
     {
@@ -44087,6 +44147,6 @@
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-30T17:52:09.488Z",
-  "syncedAt": "2026-12-30T17:52:25.121Z"
+  "verdictsUpdatedAt": "2026-12-30T19:23:34.899Z",
+  "syncedAt": "2026-12-30T19:23:48.353Z"
 }

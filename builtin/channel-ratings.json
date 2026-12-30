@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 4,
-  "updatedAt": "2026-12-30T17:25:27.073Z",
+  "version": 5,
+  "updatedAt": "2026-12-30T19:23:43.409Z",
   "items": [
     {
       "itemId": "ch:100milionseek-top",
@@ -2068,7 +2068,7 @@
       "group": "product",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 62,
+      "score": 70,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "",
@@ -2096,9 +2096,9 @@
       "itemId": "ch:huaweicloud-com",
       "name": "华为云码道 CodeArts（码力续航计划）",
       "group": "product",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 43,
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 73,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "",
@@ -2171,7 +2171,7 @@
       "group": "product",
       "grade": "featured",
       "gradeLabel": "精选",
-      "score": 74,
+      "score": 78,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "",
@@ -2203,7 +2203,7 @@
       "group": "product",
       "grade": "featured",
       "gradeLabel": "精选",
-      "score": 77,
+      "score": 73,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api-inference.modelscope.cn/v1",
@@ -2646,5 +2646,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-30T17:25:32.219Z"
+  "syncedAt": "2026-12-30T19:23:48.410Z"
 }
