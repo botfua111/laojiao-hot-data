@@ -4,6 +4,52 @@
   "count": 53,
   "items": [
     {
+      "id": "yg50jw7drn3h5w2lcroo84bmq",
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，空间推理与 Agent 执行能力提升",
+      "originalTitle": "一边 DeClaude，一边真香：Claude 5.6 到底强在哪？",
+      "summary": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，Sonnet 5.6 成为免费用户默认模型，两款模型 API 价格不变。",
+      "source": {
+        "name": "雷峰网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/yg50jw7drn3h5w2lcroo84bmq",
+        "original": "https://www.leiphone.com/category/ai/DuE6IoAvW2Bra9MJ.html"
+      },
+      "publishedAt": "2026-12-30T08:58:00.000Z",
+      "discoveredAt": "2026-12-30T11:26:04.840Z",
+      "category": "ai-models",
+      "score": 79,
+      "selected": true,
+      "reason": "文章从空间接地、自适应思考与推理状态继承三个环节拆解 Claude 5.6 的 Agent 能力变化，并给出评测分数与成本对比。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/yg50jw7drn3h5w2lcroo84bmq"
+      }
+    },
+    {
+      "id": "o3b0749paiyuitpzznqahfq7v",
+      "title": "OpenAI 公布 8 篇数学论文，宣称证明任意数域上阿贝尔簇的完整 BSD 猜想",
+      "originalTitle": "OpenAI 又交卷？挑战数学界「百万美元悬案」，近 8 成篇幅都在创造新理论",
+      "summary": "OpenAI 于 12 月 27 日公开 8 篇数学论文，宣称证明了任意数域上阿贝尔簇的完整 BSD 猜想，此前 12 月 19 日已宣布其内部模型证明了有理数域上椭圆曲线的 BSD 秩猜想。",
+      "source": {
+        "name": "雷峰网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/o3b0749paiyuitpzznqahfq7v",
+        "original": "https://www.leiphone.com/category/ai/4MU5YeP9cju1EKa6.html"
+      },
+      "publishedAt": "2026-12-30T09:08:00.000Z",
+      "discoveredAt": "2026-12-30T11:26:04.812Z",
+      "category": "paper",
+      "score": 80,
+      "selected": true,
+      "reason": "文章梳理了 OpenAI 为 BSD 猜想构建 SAC 理论的证明路线，并指出其解析延拓仅覆盖中心点附近，便于理解这套新工具的作用与边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/o3b0749paiyuitpzznqahfq7v"
+      }
+    },
+    {
       "id": "r2vadlnl8bgo4ce77rdptmmb0",
       "title": "微软公开致谢 360，并修复图龙锋发现的 48 个 Windows 漏洞",
       "originalTitle": "中国版“Mythos”发现多个Windows高危漏洞，微软公开致谢360",
@@ -1154,29 +1200,6 @@
       }
     },
     {
-      "id": "jzt2agfm89xsqbdwz2bw3zg7a",
-      "title": "OpenAI 称其 AI 已证明千禧年难题的更强形式",
-      "originalTitle": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-      "summary": "OpenAI 称其 AI 已证明 Birch and Swinnerton-Dyer 猜想的更强形式，这是数学七大千禧年难题之一，最新结果已发布在 GitHub 上，距 12 月 19 日提出弱形式证明仅数日，两份证明仍需独立审查与验证。",
-      "source": {
-        "name": "The Decoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/jzt2agfm89xsqbdwz2bw3zg7a",
-        "original": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
-      },
-      "publishedAt": "2026-12-27T10:45:24.000Z",
-      "discoveredAt": "2026-12-27T11:41:01.109Z",
-      "category": "ai-models",
-      "score": 88,
-      "selected": true,
-      "reason": "原文记录了 OpenAI 在六天内从弱形式推进到强形式证明的过程，以及外部学者对递归自我改进迹象的判断。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/jzt2agfm89xsqbdwz2bw3zg7a"
-      }
-    },
-    {
       "id": "fpl09ace5xr9fpomsqv4l8z73",
       "title": "Fermion Research 开源 Neutrino-2：26.4B 循环推理模型压缩至 4.8GB，九项评测保留原版 98.8% 得分",
       "originalTitle": "Neutrino-2 开源： 26.4B 压缩至 4.8 GB，九项评测保留原版 98.8% 得分",
@@ -1198,30 +1221,7 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/fpl09ace5xr9fpomsqv4l8z73"
       }
-    },
-    {
-      "id": "h4yzl2bnlzq6zcznxdejn848i",
-      "title": "面壁智能发布 MiniCPM-o 5.5，350 亿参数全模态模型在 iPad 本地运行",
-      "originalTitle": "从面壁智能的三代模型，看懂 Skydive 背后的技术演进！",
-      "summary": "面壁智能在 TECHDAY 2026 发布 MiniCPM-o 5.5，将 350 亿参数的实时全模态模型部署在 iPad 上本地运行。该模型在 MiniCPM-o 4.5 的全双工交互基础上，通过 OmniAgent-Flow 将视听说信息流、思考和工具调用统一到同一条时间线，支持在持续交互中原生调用工具和委派后台任务。",
-      "source": {
-        "name": "Datawhale"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/h4yzl2bnlzq6zcznxdejn848i",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732077&idx=1&sn=a344eef18e28b7db26b82b1a8c767e3d&chksm=e9e01d9a93640ead79efdd6e5939b33a51c07d87a8f425864f8c26702a0e0a80b31257fa9fbc&xtrack=1"
-      },
-      "publishedAt": "2026-12-28T14:00:00.000Z",
-      "discoveredAt": "2026-12-28T14:04:58.000Z",
-      "category": "tip",
-      "score": 78,
-      "selected": true,
-      "reason": "原文梳理了面壁智能三代端侧全模态模型的演进，并实测 MiniCPM-o 5.5 的实时交互能力，读者可据此判断端侧实时交互的技术路径与成熟度。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/h4yzl2bnlzq6zcznxdejn848i"
-      }
     }
   ],
-  "syncedAt": "2026-12-30T10:00:28.082Z"
+  "syncedAt": "2026-12-30T11:46:12.047Z"
 }
