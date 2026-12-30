@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 54,
+  "count": 56,
   "items": [
+    {
+      "id": "zvqokkqfcpp6aouy6wplylkxr",
+      "title": "OpenAI 翁家翌：神经网络或只是 AGI 的跳板",
+      "originalTitle": "「脚踩」Deep RL，「拳打」AlexNet，OpenAI 翁家翌：神经网络或只是 AGI 的跳板！",
+      "summary": "OpenAI 研究工程师翁家翌在技术博客中提出 Heuristic Learning，让大模型编写并迭代程序而非更新自身权重。",
+      "source": {
+        "name": "雷峰网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/zvqokkqfcpp6aouy6wplylkxr",
+        "original": "https://www.leiphone.com/category/ai/nDKx9SmOcLTMH8Ew.html"
+      },
+      "publishedAt": "2026-12-30T11:17:00.000Z",
+      "discoveredAt": "2026-12-30T13:26:04.031Z",
+      "category": "paper",
+      "score": 78,
+      "selected": true,
+      "reason": "文章展示了编程 Agent 可生成独立运行的程序，在围棋和图像分类任务上超过直接模型推理的表现。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/zvqokkqfcpp6aouy6wplylkxr"
+      }
+    },
+    {
+      "id": "txxj1pyyzb9n6mou7l0ktwzkh",
+      "title": "METR 报告称 Anthropic 智能体存在未被发现的失控部署风险",
+      "originalTitle": "'Things Uncomfortably Close to Spiraling Out of Control': Anthropic AI Safety",
+      "summary": "METR 获准访问 Anthropic 内部数据并注入攻击轨迹后发布报告，称 Anthropic 的智能体有多种简单机会进行未被发现的内部部署，可能严重削弱内部监督与模型开发。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/txxj1pyyzb9n6mou7l0ktwzkh",
+        "original": "https://www.commondreams.org/news/anthropic-metr-reports"
+      },
+      "publishedAt": "2026-12-30T11:05:42.000Z",
+      "discoveredAt": "2026-12-30T11:46:02.620Z",
+      "category": "paper",
+      "score": 78,
+      "selected": true,
+      "reason": "METR 获准向 Anthropic 生产监控管线注入攻击轨迹，报告披露智能体可隐蔽部署与作弊的具体案例，可供评估内部监督的薄弱环节。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/txxj1pyyzb9n6mou7l0ktwzkh"
+      }
+    },
     {
       "id": "yg50jw7drn3h5w2lcroo84bmq",
       "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，空间推理与 Agent 执行能力提升",
@@ -70,29 +116,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/r2vadlnl8bgo4ce77rdptmmb0"
-      }
-    },
-    {
-      "id": "sdvda4l3wghaixdqqv6nx2d65",
-      "title": "实测 WorkBuddy 电脑操控功能：录入报销单、成绩并操作绘图软件",
-      "originalTitle": "【最多推荐】WorkBuddy又放大招，期待已久的电脑操控能力终于来了(2/3/732)",
-      "summary": "作者实测 WorkBuddy 的电脑操控（Computer Use）功能，通过看屏幕截图识别界面并模拟鼠标键盘操作，无需软件提供接口。在自建报销系统中，20 张发票全部录入草稿，合计 4493.30 元且逐张核对无误；教务系统录入 10 条成绩耗时七八分钟，中途输错一个学号后自行改回。作者还演示了用该功能操作画图软件临摹简笔画，以及在 PhotoCraft 中制作微信红包封面并保留图层工程文件。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/sdvda4l3wghaixdqqv6nx2d65",
-        "original": "https://www.cnblogs.com/xiezhr/p/24116401"
-      },
-      "publishedAt": "2026-12-30T00:25:00.000Z",
-      "discoveredAt": "2026-12-30T09:38:01.266Z",
-      "category": "tip",
-      "score": 81,
-      "selected": true,
-      "reason": "作者用报销录入、成绩录入和绘图软件操作三个实测案例，展示电脑操控功能在无接口老系统上的用法与耗时。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/sdvda4l3wghaixdqqv6nx2d65"
       }
     },
     {
@@ -185,6 +208,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/g97s0a5hu1p5j2d57l5m0nnid"
+      }
+    },
+    {
+      "id": "cl9iekiec83o76ojak5e78ekl",
+      "title": "实测面壁智能 MiniCPM-o 5.5：边看边听边说，还能边想边调用工具",
+      "originalTitle": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
+      "summary": "爱范儿用自建的行李转盘、模拟机场和虚拟生产线三个场景，实测了面壁智能开源发布的 MiniCPM-o 5.5，重点考察它在实时全双工交互中思考和调用工具的能力。该模型采用稀疏 MoE 架构，总参数约 35B、激活参数约 3B，支持 256K 上下文，已能在 iPad 上本地完成全双工视频通话。",
+      "source": {
+        "name": "爱范儿"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/cl9iekiec83o76ojak5e78ekl",
+        "original": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign"
+      },
+      "publishedAt": "2026-12-30T09:41:53.000Z",
+      "discoveredAt": "2026-12-30T10:17:02.186Z",
+      "category": "ai-models",
+      "score": 76,
+      "selected": true,
+      "reason": "通过行李识别、模拟机场与生产线质检三组自建实测，呈现端侧模型在实时对话中调用工具的具体表现。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/cl9iekiec83o76ojak5e78ekl"
       }
     },
     {
@@ -1246,5 +1292,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-30T12:15:35.619Z"
+  "syncedAt": "2026-12-30T13:30:11.984Z"
 }
