@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "020cf8c0",
-  "updatedAt": "2026-12-30T00:45:25.724Z",
+  "version": "0f476270",
+  "updatedAt": "2026-12-30T00:45:37.600Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T00:15:36.883Z",
-      "hash": "f971a530",
-      "file": "data/v/f971a530/hot.json",
+      "syncedAt": "2026-12-30T00:45:37.600Z",
+      "hash": "8e0e0ef0",
+      "file": "data/v/8e0e0ef0/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,20 +27,20 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083984&idx=1&sn=44e596ba942f1cbaab18b52092018dff&chksm=8556f5d89c6c3fe83e6d5a4bc52c0991ba0bc21fc28abf8663280d1d54175edba9af1c70b3ab&xtrack=1",
               "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
             },
-            "sourceCount": 8,
+            "sourceCount": 9,
             "signalCount": 0,
-            "participantCount": 8,
+            "participantCount": 9,
             "sourceNames": [
+              "量子位",
               "APPSO",
               "IT之家·人工智能",
               "机器之心",
               "新智元",
               "Hacker News AI",
               "CNET",
-              "The Decoder",
-              "CNBC Technology"
+              "The Decoder"
             ],
-            "latestAt": "2026-12-30T00:05:44.000Z"
+            "latestAt": "2026-12-30T00:33:36.000Z"
           },
           {
             "rank": 2,
@@ -260,7 +260,7 @@
             "latestAt": "2026-12-29T10:57:22.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T00:15:36.883Z"
+        "syncedAt": "2026-12-30T00:45:37.600Z"
       }
     },
     "selected": {
@@ -333,17 +333,17 @@
     }
   },
   "retained": [
-    "data/v/f971a530/hot.json",
+    "data/v/8e0e0ef0/hot.json",
     "data/v/bf2d3f74/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/aa8f8ca1/freeModels.json",
+    "data/v/f971a530/hot.json",
     "data/v/5d58e2c4/selected.json",
     "data/v/ccdc5b91/freeModels.json",
     "data/v/7bacebc4/freeModels.json",
     "data/v/8c8bdbff/hot.json",
     "data/v/4ecaac83/selected.json",
     "data/v/9b8739aa/catalog.json",
-    "data/v/fadce72f/hot.json",
     "data/v/0ffc9426/catalog.json"
   ]
 }
