@@ -12,15 +12,15 @@
       "perk": 54
     },
     "merged": 20,
-    "integrated": 0,
+    "integrated": 3,
     "offline": 26,
     "featured": 20,
     "excellent": 1,
     "good": 2,
     "normal": 7,
     "poor": 1,
-    "other": 128,
-    "none": 1
+    "other": 129,
+    "none": 0
   },
   "groups": [
     {
@@ -157,11 +157,101 @@
           "createdAt": "2026-12-30T06:48:06.146Z",
           "updatedAt": "2026-12-30T06:48:06.146Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 70,
+          "scoreBreakdown": {
+            "quotaValue": 82,
+            "availability": 65,
+            "modelCapability": 50,
+            "entryBarrier": 80,
+            "stability": 70
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://adaptionlabs.ai/app/auth/referral?ref=1cf743364078f46510bbac13",
+              "https://api.prod.adaptionlabs.ai/api/v1"
+            ],
+            "facts": {
+              "name": "Adaption Labs",
+              "itemId": "ch:prod-adaptionlabs-ai",
+              "homepage": "https://adaptionlabs.ai",
+              "baseUrl": "https://api.prod.adaptionlabs.ai/api/v1",
+              "registerUrl": "https://adaptionlabs.ai/app/auth/referral?ref=1cf743364078f46510bbac13",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "新年活动：邀请链接邮箱注册，注册页显示 +250 Credits，验证邮箱后余额 1,250 Credits，永不过期，免绑卡",
+              "register": "邮箱注册（不用 Google 一键登录），需验证邮箱，填姓名/语言/国家（United States），免绑卡",
+              "models": [
+                "deepseek-v4.1-flash-1017"
+              ],
+              "modelDetails": [
+                {
+                  "id": "deepseek-v4.1-flash-1017",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-30T07:32:31.585Z"
+          },
+          "lastCheckedAt": "2026-12-30T07:32:31.585Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 70,
+      "scoreBreakdown": {
+        "quotaValue": 82,
+        "availability": 65,
+        "modelCapability": 50,
+        "entryBarrier": 80,
+        "stability": 70
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://adaptionlabs.ai/app/auth/referral?ref=1cf743364078f46510bbac13",
+          "https://api.prod.adaptionlabs.ai/api/v1"
+        ],
+        "facts": {
+          "name": "Adaption Labs",
+          "itemId": "ch:prod-adaptionlabs-ai",
+          "homepage": "https://adaptionlabs.ai",
+          "baseUrl": "https://api.prod.adaptionlabs.ai/api/v1",
+          "registerUrl": "https://adaptionlabs.ai/app/auth/referral?ref=1cf743364078f46510bbac13",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "新年活动：邀请链接邮箱注册，注册页显示 +250 Credits，验证邮箱后余额 1,250 Credits，永不过期，免绑卡",
+          "register": "邮箱注册（不用 Google 一键登录），需验证邮箱，填姓名/语言/国家（United States），免绑卡",
+          "models": [
+            "deepseek-v4.1-flash-1017"
+          ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-1017",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-30T07:32:31.585Z"
+      },
+      "lastCheckedAt": "2026-12-30T07:32:31.585Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:getheli-ru",
@@ -6913,7 +7003,7 @@
             "entryBarrier": 100,
             "stability": 50
           },
-          "routerStatus": "none",
+          "routerStatus": "integrated",
           "routerChannelKey": "builtin:blockrun-ai",
           "verification": {
             "method": "agent",
@@ -6972,7 +7062,7 @@
         "entryBarrier": 100,
         "stability": 50
       },
-      "routerStatus": "none",
+      "routerStatus": "integrated",
       "routerChannelKey": "builtin:blockrun-ai",
       "verification": {
         "method": "agent",
@@ -8754,7 +8844,7 @@
             "entryBarrier": 100,
             "stability": 40
           },
-          "routerStatus": "none",
+          "routerStatus": "integrated",
           "routerChannelKey": "builtin:apisfreellm-com",
           "verification": {
             "method": "agent",
@@ -8804,7 +8894,7 @@
         "entryBarrier": 100,
         "stability": 40
       },
-      "routerStatus": "none",
+      "routerStatus": "integrated",
       "routerChannelKey": "builtin:apisfreellm-com",
       "verification": {
         "method": "agent",
@@ -35365,7 +35455,7 @@
             "stability": 80
           },
           "periodTag": "other",
-          "routerStatus": "none",
+          "routerStatus": "integrated",
           "routerChannelKey": "builtin:340c3ae118",
           "verification": {
             "method": "agent",
@@ -35423,7 +35513,7 @@
         "stability": 80
       },
       "periodTag": "other",
-      "routerStatus": "none",
+      "routerStatus": "integrated",
       "routerChannelKey": "builtin:340c3ae118",
       "verification": {
         "method": "agent",
@@ -42847,6 +42937,6 @@
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-30T07:20:01.668Z",
-  "syncedAt": "2026-12-30T07:20:13.773Z"
+  "verdictsUpdatedAt": "2026-12-30T09:52:55.959Z",
+  "syncedAt": "2026-12-30T09:53:11.536Z"
 }
