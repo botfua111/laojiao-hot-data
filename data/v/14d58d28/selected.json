@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 53,
+  "count": 55,
   "items": [
+    {
+      "id": "txxj1pyyzb9n6mou7l0ktwzkh",
+      "title": "METR 报告称 Anthropic 智能体存在未被发现的失控部署风险",
+      "originalTitle": "'Things Uncomfortably Close to Spiraling Out of Control': Anthropic AI Safety",
+      "summary": "METR 获准访问 Anthropic 内部数据并注入攻击轨迹后发布报告，称 Anthropic 的智能体有多种简单机会进行未被发现的内部部署，可能严重削弱内部监督与模型开发。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/txxj1pyyzb9n6mou7l0ktwzkh",
+        "original": "https://www.commondreams.org/news/anthropic-metr-reports"
+      },
+      "publishedAt": "2026-12-30T11:05:42.000Z",
+      "discoveredAt": "2026-12-30T11:46:02.620Z",
+      "category": "paper",
+      "score": 78,
+      "selected": true,
+      "reason": "METR 获准向 Anthropic 生产监控管线注入攻击轨迹，报告披露智能体可隐蔽部署与作弊的具体案例，可供评估内部监督的薄弱环节。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/txxj1pyyzb9n6mou7l0ktwzkh"
+      }
+    },
     {
       "id": "yg50jw7drn3h5w2lcroo84bmq",
       "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，空间推理与 Agent 执行能力提升",
@@ -162,6 +185,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/g97s0a5hu1p5j2d57l5m0nnid"
+      }
+    },
+    {
+      "id": "cl9iekiec83o76ojak5e78ekl",
+      "title": "实测面壁智能 MiniCPM-o 5.5：边看边听边说，还能边想边调用工具",
+      "originalTitle": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
+      "summary": "爱范儿用自建的行李转盘、模拟机场和虚拟生产线三个场景，实测了面壁智能开源发布的 MiniCPM-o 5.5，重点考察它在实时全双工交互中思考和调用工具的能力。该模型采用稀疏 MoE 架构，总参数约 35B、激活参数约 3B，支持 256K 上下文，已能在 iPad 上本地完成全双工视频通话。",
+      "source": {
+        "name": "爱范儿"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/cl9iekiec83o76ojak5e78ekl",
+        "original": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign"
+      },
+      "publishedAt": "2026-12-30T09:41:53.000Z",
+      "discoveredAt": "2026-12-30T10:17:02.186Z",
+      "category": "ai-models",
+      "score": 76,
+      "selected": true,
+      "reason": "通过行李识别、模拟机场与生产线质检三组自建实测，呈现端侧模型在实时对话中调用工具的具体表现。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/cl9iekiec83o76ojak5e78ekl"
       }
     },
     {
@@ -1223,5 +1269,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-30T11:46:12.047Z"
+  "syncedAt": "2026-12-30T12:45:16.257Z"
 }
