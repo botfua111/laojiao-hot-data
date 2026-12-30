@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "c35d59e3",
-  "updatedAt": "2026-12-30T02:51:21.406Z",
+  "version": "8adf52ef",
+  "updatedAt": "2026-12-30T03:00:39.257Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T02:30:44.691Z",
-      "hash": "61e71596",
-      "file": "data/v/61e71596/hot.json",
+      "syncedAt": "2026-12-30T03:00:39.257Z",
+      "hash": "76a9e861",
+      "file": "data/v/76a9e861/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -83,17 +83,16 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973868&idx=1&sn=e3d38c9aade4f6e2126bfefdb30fb2dc&chksm=e98097f80c0f9b3bdab1d13e0b73827207c5ae6918ea474feb603a6f957ca9969adb18dcb062&xtrack=1",
               "story": "http://localhost:3000/story/8687a1fe-7d62-4c40-8b93-5a0a88e5f132"
             },
-            "sourceCount": 7,
+            "sourceCount": 6,
             "signalCount": 0,
-            "participantCount": 7,
+            "participantCount": 6,
             "sourceNames": [
               "The Verge · AI",
               "t3n",
               "量子位",
               "The Decoder",
               "新智元",
-              "IT之家·人工智能",
-              "蓝点网"
+              "IT之家·人工智能"
             ],
             "latestAt": "2026-12-29T11:11:29.000Z"
           },
@@ -258,7 +257,7 @@
             "latestAt": "2026-12-30T01:20:13.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T02:30:44.691Z"
+        "syncedAt": "2026-12-30T03:00:39.257Z"
       }
     },
     "selected": {
@@ -331,16 +330,16 @@
     }
   },
   "retained": [
-    "data/v/61e71596/hot.json",
+    "data/v/76a9e861/hot.json",
     "data/v/005e5e26/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/0a750d16/freeModels.json",
+    "data/v/61e71596/hot.json",
     "data/v/553b06b3/freeModels.json",
     "data/v/1f4bfabb/selected.json",
     "data/v/912f93ee/freeModels.json",
     "data/v/7c8fc609/hot.json",
     "data/v/e6e45ddb/selected.json",
-    "data/v/e3b6bf3e/hot.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/0ffc9426/catalog.json"
   ]
