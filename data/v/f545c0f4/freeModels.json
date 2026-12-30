@@ -13,14 +13,14 @@
     },
     "merged": 20,
     "integrated": 3,
-    "offline": 24,
+    "offline": 26,
     "featured": 9,
     "excellent": 0,
     "good": 2,
     "normal": 5,
     "poor": 1,
-    "other": 133,
-    "none": 9
+    "other": 138,
+    "none": 4
   },
   "groups": [
     {
@@ -13284,11 +13284,157 @@
           "createdAt": "2026-10-13T03:54:00.041Z",
           "updatedAt": "2026-10-13T03:54:00.041Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 61,
+          "scoreBreakdown": {
+            "quotaValue": 45,
+            "availability": 70,
+            "modelCapability": 70,
+            "entryBarrier": 75,
+            "stability": 50
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://console.upstage.ai/docs/resources/changelog.md",
+              "https://console.upstage.ai/docs/getting-started.md",
+              "https://api.upstage.ai/v1/models",
+              "https://console.upstage.ai/docs/resources/faq"
+            ],
+            "facts": {
+              "name": "Upstage（Solar API）",
+              "itemId": "ch:upstage-ai",
+              "homepage": "https://console.upstage.ai",
+              "baseUrl": "https://api.upstage.ai/v1",
+              "registerUrl": "https://console.upstage.ai",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "注册自动发放的 $10 welcome credit 已被官方下线（Changelog 2026-11-12：New accounts no longer receive the $10 welcome credit；Credits already granted and the $10 welcome survey credit stay the same）。仍可领取的是 $10 问卷 credit（填公司名称/职位并同意营销信息后发放，第三方 2026-11-26 实测自提交起 90 天有效）；Playground 聊天与 Solar Open 2 演示免登录免费。API 本身无免费模型档，额度用尽后按量付费。",
+              "register": "邮箱或 Google 账号注册 Console，免绑卡；$10 额度需在 Billing › Credit 页提交问卷领取（含营销信息同意）",
+              "limits": [
+                "候选条目原记的「注册即得 $10 free credit」已失效：官方 Getting Started 页面（2026-12-30 实测）已不再出现 $10 字样，只写 Sign up → Get an API key → Continue with paid usage",
+                "$10 问卷 credit 有效期据第三方实测为 90 天，官方公开页未明示；credit 只能抵扣有效期内的用量，不能累积到下个账期",
+                "额度用尽后转按量付费（后付费需登记支付方式），新账号余额为 $0 时调用返回 403 insufficient credit",
+                "候选条目列的 solar-pro-3 与 solar-mini 已于 2026-10-30（KST）停止支持，现用别名 solar-pro4 / solar-mini-4-5",
+                "solar-pro4 免费试用窗口已于 2026-08-10（UTC）结束、solar-embedding2 免费期已于 2026-08-23（UTC）结束，此后均为付费；促销折扣还在收窄（solar-pro4 由 70% off 降为 50% off，solar-mini-4-5 由 90% off 降为 70% off）",
+                "2026-11-28 起限速按 Organization 维度合并计算，多 Key 分摊同一额度",
+                "官方条款：数据默认不存储、不用于训练（contributor mode 除外）"
+              ],
+              "models": [
+                "solar-pro4",
+                "solar-pro-4",
+                "solar-mini-4-5",
+                "solar-mini-4"
+              ],
+              "modelDetails": [
+                {
+                  "id": "solar-pro4",
+                  "vendor": "Upstage",
+                  "mainstream": false,
+                  "contextWindow": 512000,
+                  "callable": false
+                },
+                {
+                  "id": "solar-mini-4-5",
+                  "vendor": "Upstage",
+                  "mainstream": false,
+                  "contextWindow": 512000,
+                  "callable": false
+                },
+                {
+                  "id": "solar-decide-flash",
+                  "vendor": "Upstage",
+                  "mainstream": false,
+                  "contextWindow": 512000,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-30T00:40:23.237Z"
+          },
+          "lastCheckedAt": "2026-12-30T00:40:23.237Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 61,
+      "scoreBreakdown": {
+        "quotaValue": 45,
+        "availability": 70,
+        "modelCapability": 70,
+        "entryBarrier": 75,
+        "stability": 50
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://console.upstage.ai/docs/resources/changelog.md",
+          "https://console.upstage.ai/docs/getting-started.md",
+          "https://api.upstage.ai/v1/models",
+          "https://console.upstage.ai/docs/resources/faq"
+        ],
+        "facts": {
+          "name": "Upstage（Solar API）",
+          "itemId": "ch:upstage-ai",
+          "homepage": "https://console.upstage.ai",
+          "baseUrl": "https://api.upstage.ai/v1",
+          "registerUrl": "https://console.upstage.ai",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "注册自动发放的 $10 welcome credit 已被官方下线（Changelog 2026-11-12：New accounts no longer receive the $10 welcome credit；Credits already granted and the $10 welcome survey credit stay the same）。仍可领取的是 $10 问卷 credit（填公司名称/职位并同意营销信息后发放，第三方 2026-11-26 实测自提交起 90 天有效）；Playground 聊天与 Solar Open 2 演示免登录免费。API 本身无免费模型档，额度用尽后按量付费。",
+          "register": "邮箱或 Google 账号注册 Console，免绑卡；$10 额度需在 Billing › Credit 页提交问卷领取（含营销信息同意）",
+          "limits": [
+            "候选条目原记的「注册即得 $10 free credit」已失效：官方 Getting Started 页面（2026-12-30 实测）已不再出现 $10 字样，只写 Sign up → Get an API key → Continue with paid usage",
+            "$10 问卷 credit 有效期据第三方实测为 90 天，官方公开页未明示；credit 只能抵扣有效期内的用量，不能累积到下个账期",
+            "额度用尽后转按量付费（后付费需登记支付方式），新账号余额为 $0 时调用返回 403 insufficient credit",
+            "候选条目列的 solar-pro-3 与 solar-mini 已于 2026-10-30（KST）停止支持，现用别名 solar-pro4 / solar-mini-4-5",
+            "solar-pro4 免费试用窗口已于 2026-08-10（UTC）结束、solar-embedding2 免费期已于 2026-08-23（UTC）结束，此后均为付费；促销折扣还在收窄（solar-pro4 由 70% off 降为 50% off，solar-mini-4-5 由 90% off 降为 70% off）",
+            "2026-11-28 起限速按 Organization 维度合并计算，多 Key 分摊同一额度",
+            "官方条款：数据默认不存储、不用于训练（contributor mode 除外）"
+          ],
+          "models": [
+            "solar-pro4",
+            "solar-pro-4",
+            "solar-mini-4-5",
+            "solar-mini-4"
+          ],
+          "modelDetails": [
+            {
+              "id": "solar-pro4",
+              "vendor": "Upstage",
+              "mainstream": false,
+              "contextWindow": 512000,
+              "callable": false
+            },
+            {
+              "id": "solar-mini-4-5",
+              "vendor": "Upstage",
+              "mainstream": false,
+              "contextWindow": 512000,
+              "callable": false
+            },
+            {
+              "id": "solar-decide-flash",
+              "vendor": "Upstage",
+              "mainstream": false,
+              "contextWindow": 512000,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-30T00:40:23.237Z"
+      },
+      "lastCheckedAt": "2026-12-30T00:40:23.237Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:publicai-co",
@@ -27485,7 +27631,54 @@
           "createdAt": "2026-12-19T08:13:14.760Z",
           "updatedAt": "2026-12-19T08:13:14.760Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai/"
+            ],
+            "facts": {
+              "name": "ZCode 圣诞礼包",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://zcode.z.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "每人可领 1 亿 GLM-5.4 tokens，分两批投放",
+              "howTo": "客户端内领取",
+              "limits": [
+                "仅限 ZCode 客户端内使用，无公开 API"
+              ],
+              "models": [
+                "GLM-5.4",
+                "GLM-5.3-Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.4",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2026-12-21T09:00:00+08:00"
+            },
+            "verifiedAt": "2026-12-30T01:08:27.999Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:08:27.999Z",
+          "reason": "活动已过期：12月21日09:00使用期已截止，当前日期为12月30日"
         },
         {
           "sourceId": "aitasker-channels",
@@ -27543,7 +27736,54 @@
           "createdAt": "2026-12-13T01:31:47.757Z",
           "updatedAt": "2026-12-13T01:31:47.757Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai/"
+            ],
+            "facts": {
+              "name": "ZCode 圣诞礼包",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://zcode.z.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "每人 1 亿 GLM-5.4 Token，免费账号可领",
+              "howTo": "客户端内领取",
+              "limits": [
+                "仅限 ZCode 客户端内使用，不可导出为 API Key"
+              ],
+              "models": [
+                "GLM-5.4",
+                "GLM-5.3-Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.4",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2026-12-13T00:00:00+08:00"
+            },
+            "verifiedAt": "2026-12-30T01:08:27.999Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:08:27.999Z",
+          "reason": "活动已过期：12月13日00:00开领，名额已满/已结束，当前日期为12月30日"
         },
         {
           "sourceId": "aitasker-channels",
@@ -27601,7 +27841,54 @@
           "createdAt": "2026-11-28T03:19:08.581Z",
           "updatedAt": "2026-11-28T03:19:08.581Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai/"
+            ],
+            "facts": {
+              "name": "ZCode 圣诞礼包",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://zcode.z.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "每人 3 亿 GLM-5.3-Flash Token",
+              "howTo": "客户端内领取",
+              "limits": [
+                "仅限 ZCode 客户端内使用，不可导出 API"
+              ],
+              "models": [
+                "GLM-5.4",
+                "GLM-5.3-Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.4",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2026-11-30T09:00:00+08:00"
+            },
+            "verifiedAt": "2026-12-30T01:08:27.999Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:08:27.999Z",
+          "reason": "活动已过期：11月30日09:00已到期清零，当前日期为12月30日"
         },
         {
           "sourceId": "aitasker-channels",
@@ -27657,7 +27944,54 @@
           "createdAt": "2026-11-21T02:05:57.114Z",
           "updatedAt": "2026-11-21T02:05:57.114Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai/"
+            ],
+            "facts": {
+              "name": "ZCode 圣诞礼包",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://zcode.z.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "周末包第十轮，每人 5 亿 GLM-5.3-Flash Token",
+              "howTo": "客户端内领取",
+              "limits": [
+                "仅限 ZCode 客户端内使用，无公开 API"
+              ],
+              "models": [
+                "GLM-5.4",
+                "GLM-5.3-Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.4",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2026-11-23T09:00:00+08:00"
+            },
+            "verifiedAt": "2026-12-30T01:08:27.999Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:08:27.999Z",
+          "reason": "活动已过期：11月23日09:00已到期清零，当前日期为12月30日"
         },
         {
           "sourceId": "aitasker-channels",
@@ -27709,7 +28043,53 @@
           "createdAt": "2026-11-14T04:03:21.568Z",
           "updatedAt": "2026-11-14T04:03:21.568Z",
           "modelsCount": 1,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://zcode.z.ai/"
+            ],
+            "facts": {
+              "name": "ZCode 圣诞礼包",
+              "itemId": "ch:zcode-z-ai",
+              "homepage": "https://zcode.z.ai/",
+              "baseUrl": "",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "每人 5 亿 GLM-5.3-Flash Token",
+              "howTo": "客户端内领取",
+              "limits": [
+                "仅限 ZCode 客户端内使用，无公开 API"
+              ],
+              "models": [
+                "GLM-5.4",
+                "GLM-5.3-Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.4",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2026-11-16T09:00:00+08:00"
+            },
+            "verifiedAt": "2026-12-30T01:08:27.999Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:08:27.999Z",
+          "reason": "活动已过期：11月16日09:00已到期清零，当前日期为12月30日"
         },
         {
           "sourceId": "aitasker-channels",
@@ -27873,8 +28253,36 @@
           "updatedAt": ""
         }
       ],
-      "display": "active",
-      "routerStatus": "none"
+      "display": "offline",
+      "grade": "other",
+      "score": 74,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 80,
+        "modelCapability": 55,
+        "entryBarrier": 75,
+        "stability": 60
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://100milionseek.top/",
+          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+        ],
+        "facts": {
+          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
+          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "models": [
+            "deepseek-v4.1-flash-free"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:25.977Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "scoreCapped": false
     },
     {
       "id": "ch:superapp-chat",
@@ -28323,11 +28731,78 @@
           "createdAt": "2026-10-15T02:11:24.769Z",
           "updatedAt": "2026-10-15T02:11:24.769Z",
           "modelsCount": 2,
-          "tags": []
+          "tags": [],
+          "display": "offline",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.workbuddy.ai/",
+              "https://models.hummingg.com/c/workbuddy-ai",
+              "https://mp.weixin.qq.com/s/O2Sg_kDe1jaOxuDaA0L5SQ"
+            ],
+            "facts": {
+              "name": "WorkBuddy 国际版",
+              "itemId": "ch:workbuddy-ai",
+              "homepage": "https://www.workbuddy.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://www.workbuddy.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "已过期：Hy3 全天免费与 Hy4 preview 夜间免费均至 2026-10-31；现行为 Hy4 flash 限免（国内版公告延至 2026-12-31），国际版另有 Free 计划 100 Credits/月、Pro 10 美元/月 2000 Credits",
+              "models": [
+                "Hy4 flash",
+                "Hy3",
+                "Hy4 preview"
+              ],
+              "modelDetails": [
+                {
+                  "id": "Hy3",
+                  "vendor": "腾讯 混元",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2026-10-31"
+            },
+            "verifiedAt": "2026-12-30T00:40:23.699Z"
+          },
+          "lastCheckedAt": "2026-12-30T00:40:23.699Z",
+          "reason": "该免费窗口已过期：条目自述 Hy3 全天免费、Hy4 preview 每日 23:00–次日 8:00 免费均「至 2026-10-31」，今天是 2026-12-30，已过去近两个月；2026-11-17 国际版客户端实测的 20 款模型列表里已无混元 Hy3 与 Hy4 preview（Hy3 仅在国内版曾延至 2026-11-15），当前限免对象改成了新上架的 Hy4 flash（国内版公告延期至 2026-12-31）。原条目记录的是已结束的活动与已下线的模型，故下线。"
         }
       ],
-      "display": "active",
-      "routerStatus": "none"
+      "display": "offline",
+      "grade": "other",
+      "score": 74,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 80,
+        "modelCapability": 55,
+        "entryBarrier": 75,
+        "stability": 60
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://100milionseek.top/",
+          "https://100milionseek.top/v1/models（HTTP 401，可达）"
+        ],
+        "facts": {
+          "quota": "每个账号注册时一次性赠 100,000,000 tokens（官网 FAQ 明确：once, at sign-up，不每日重置，候选区『每天 100M/重置』描述与官网不符，已按官网更正）；当前圣诞活动：在 X 发帖每 1000 浏览加 100M/天（最高 10B，至 2026-12-31）；开源维护者可申请每天 300M",
+          "register": "邮箱注册 + Cloudflare Turnstile 人机验证，免绑卡；拒一次性邮箱域名；免费注册按小时分批开放",
+          "models": [
+            "deepseek-v4.1-flash-free"
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T12:13:25.977Z"
+      },
+      "lastCheckedAt": "2026-12-29T12:13:25.977Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "scoreCapped": false
     },
     {
       "id": "ch:huaweicloud-com",
@@ -33278,7 +33753,66 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "other",
+          "score": 68,
+          "scoreBreakdown": {
+            "quotaValue": 60,
+            "availability": 90,
+            "modelCapability": 50,
+            "entryBarrier": 60,
+            "stability": 85
+          },
+          "periodTag": "daily",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://doc.xiaohuanxiong.com/zh-hans/saas-user/user_manual/office_app/points_rules.html",
+              "https://xiaohuanxiong.com/events/tasks"
+            ],
+            "facts": {
+              "name": "商汤 小浣熊",
+              "itemId": "ch:xiaohuanxiong-com",
+              "homepage": "https://xiaohuanxiong.com/",
+              "baseUrl": "",
+              "registerUrl": "https://xiaohuanxiong.com/register?lang=zh",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "官方《积分规则说明》明确：个人免费版每日赠送 300 积分/日（个人升级版为 500 积分/日）。每笔每日赠送积分领取后可用 7 天（含领取当天，至第 6 天 24:00），逾期未领资格失效、不补发。",
+              "howTo": "登录后在每日积分弹窗点「领取积分」并按提示完成验证；关闭弹窗后当天可在「设置 › 资源用量 › 积分明细」右侧点「领取每日积分」重新领取",
+              "register": "注册并登录小浣熊账号（网页端/桌面端/移动端/小程序均可）",
+              "limits": [
+                "必须当天 24:00 前主动领取，逾期不补发、也不产生发放记录",
+                "每笔每日积分只有 7 天有效期，多笔按各自到期时间分别清零",
+                "同一账号各端同步领取状态，同一天同一笔只到账一次",
+                "旧版客户端不支持领取，需更新至支持版本",
+                "个人免费版不支持购买加油包（1500 积分 ¥9.90 / 3500 积分 ¥19.90 仅限个人升级版）",
+                "积分按任务实际消耗扣除，长文/长文件/多轮上下文/复杂任务消耗明显更高；积分不足时任务直接不启动",
+                "免费版无每月赠送积分（每月 10000 积分仅个人升级版）",
+                "异常调用或非官方客户端访问会被临时限制账号，数小时内自动解除"
+              ],
+              "models": [
+                "日日新"
+              ],
+              "modelDetails": [
+                {
+                  "id": "日日新",
+                  "vendor": "商汤",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-30T00:40:23.699Z"
+          },
+          "lastCheckedAt": "2026-12-30T00:40:23.699Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -33330,11 +33864,126 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "other",
+          "score": 64,
+          "scoreBreakdown": {
+            "quotaValue": 55,
+            "availability": 85,
+            "modelCapability": 50,
+            "entryBarrier": 60,
+            "stability": 70
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://xiaohuanxiong.com/events/tasks",
+              "https://doc.xiaohuanxiong.com/zh-hans/saas-user/user_manual/office_app/points_rules.html"
+            ],
+            "facts": {
+              "name": "商汤 小浣熊",
+              "itemId": "ch:xiaohuanxiong-com",
+              "homepage": "https://xiaohuanxiong.com/",
+              "baseUrl": "",
+              "registerUrl": "https://xiaohuanxiong.com/register?lang=zh",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "活动页「新人任务」标明最高 6000 积分：新人注册礼包 3000 积分（首次注册即得）+ 桌面端登录奖励 3000 积分（首次登录桌面端即得）；经好友邀请注册的新用户另有「受邀专属任务」3000 积分（7 日内累计活跃 3 天得 1000 积分、30 日内首次有效付费得 2000 积分）——即候选条目所称「最高 9000 积分」中的 2000 分要真实付费才能拿到，纯免费领取上限为 6000 积分（受邀且不付费为 7000）。奖励积分自到账之日起 1 年内有效。",
+              "howTo": "注册小浣熊账号自动得 3000 积分 → 用指定版本及以上的桌面端登录再得 3000 积分；经好友邀请链接注册再完成任务可叠加",
+              "register": "注册小浣熊账号（网页/客户端/小程序）；受邀任务需通过好友邀请链接注册",
+              "limits": [
+                "候选条目原记「最高 9,000 积分」口径需更正：9000 中含 2000 分「首次付费奖励」，属付费条件福利，不算免费领取",
+                "老用户回馈 3000 与新人注册礼包 3000 二选一，同一账号只能得一份；每账号上线礼包上限 6000 积分",
+                "桌面端登录奖励要求指定版本及以上，旧版客户端不触发，需升级后重新登录",
+                "新人任务限时活动有效期 2026-12-25 至 2027-03-25；同页面的「21 天打卡挑战 / AI 真任务挑战赛」限时窗口为 2026-12-14 至 2027-01-10",
+                "奖励积分自到账起 1 年内有效，逾期清零；积分不足时任务不会启动",
+                "检测到异常调用或非官方客户端访问会临时限制账号，受限期间已有会话也无法使用",
+                "积分无单独售价，暂不折价（官方加油包参考价 1500 积分 ¥9.90 / 3500 积分 ¥19.90，但加油包仅限个人升级版购买）"
+              ],
+              "models": [
+                "日日新"
+              ],
+              "modelDetails": [
+                {
+                  "id": "日日新",
+                  "vendor": "商汤",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2027-03-25"
+            },
+            "verifiedAt": "2026-12-30T00:40:23.699Z"
+          },
+          "lastCheckedAt": "2026-12-30T00:40:23.699Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 68,
+      "scoreBreakdown": {
+        "quotaValue": 60,
+        "availability": 90,
+        "modelCapability": 50,
+        "entryBarrier": 60,
+        "stability": 85
+      },
+      "periodTag": "daily",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://doc.xiaohuanxiong.com/zh-hans/saas-user/user_manual/office_app/points_rules.html",
+          "https://xiaohuanxiong.com/events/tasks"
+        ],
+        "facts": {
+          "name": "商汤 小浣熊",
+          "itemId": "ch:xiaohuanxiong-com",
+          "homepage": "https://xiaohuanxiong.com/",
+          "baseUrl": "",
+          "registerUrl": "https://xiaohuanxiong.com/register?lang=zh",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": false,
+          "quota": "官方《积分规则说明》明确：个人免费版每日赠送 300 积分/日（个人升级版为 500 积分/日）。每笔每日赠送积分领取后可用 7 天（含领取当天，至第 6 天 24:00），逾期未领资格失效、不补发。",
+          "howTo": "登录后在每日积分弹窗点「领取积分」并按提示完成验证；关闭弹窗后当天可在「设置 › 资源用量 › 积分明细」右侧点「领取每日积分」重新领取",
+          "register": "注册并登录小浣熊账号（网页端/桌面端/移动端/小程序均可）",
+          "limits": [
+            "必须当天 24:00 前主动领取，逾期不补发、也不产生发放记录",
+            "每笔每日积分只有 7 天有效期，多笔按各自到期时间分别清零",
+            "同一账号各端同步领取状态，同一天同一笔只到账一次",
+            "旧版客户端不支持领取，需更新至支持版本",
+            "个人免费版不支持购买加油包（1500 积分 ¥9.90 / 3500 积分 ¥19.90 仅限个人升级版）",
+            "积分按任务实际消耗扣除，长文/长文件/多轮上下文/复杂任务消耗明显更高；积分不足时任务直接不启动",
+            "免费版无每月赠送积分（每月 10000 积分仅个人升级版）",
+            "异常调用或非官方客户端访问会被临时限制账号，数小时内自动解除"
+          ],
+          "models": [
+            "日日新"
+          ],
+          "modelDetails": [
+            {
+              "id": "日日新",
+              "vendor": "商汤",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-30T00:40:23.699Z"
+      },
+      "lastCheckedAt": "2026-12-30T00:40:23.699Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:cloudbase-net",
@@ -35241,11 +35890,161 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "other",
+          "score": 73,
+          "scoreBreakdown": {
+            "quotaValue": 70,
+            "availability": 85,
+            "modelCapability": 60,
+            "entryBarrier": 85,
+            "stability": 55
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+              "https://wiki.agnes-ai.cn/zh-Hans/docs/agnes-30-flash.md",
+              "https://wiki.agnes-ai.cn/zh-Hans/docs/faqs.md",
+              "https://api.agnes-ai.cn/v1/models"
+            ],
+            "facts": {
+              "name": "Agnes AI",
+              "itemId": "ch:wiki-agnes-ai-cn",
+              "homepage": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+              "baseUrl": "https://api.agnes-ai.cn/v1",
+              "registerUrl": "https://platform.agnes-ai.cn",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": true,
+              "callable": false,
+              "quota": "指定 Flash 型号「天使用户体验价 ¥0」：agnes-3.0-flash 的输入 Token、输入缓存命中、输出 Token 三项现价均为 ¥0/百万（刊例价 ¥0.35 / ¥0.035 / ¥1.00）；agnes-image-2.0-flash、agnes-image-2.1-flash、agnes-image-2.5-flash 的 1K/2K/3K/4K 输出图片与第 4 张起的输入参考图现价全部 ¥0；agnes-video-2.5-flash 720P 输出视频现价 ¥0/秒；Agnes Harness 工具调用 ¥0.07/次当前限免。官方 FAQ 另称核心 AI 模型可无限期免费使用，只受 RPM 限制。",
+              "howTo": "注册 Agnes AI 中国站平台账号 → 开发者控制台 API Key 页创建密钥 → 用 Base URL https://api.agnes-ai.cn/v1 走 OpenAI 兼容 /chat/completions、/responses 或 Anthropic 兼容 /messages 调用；图片走 /images/generations、视频走 /videos",
+              "register": "平台注册账号并创建 API Key（免绑卡）",
+              "limits": [
+                "「天使用户体验价」与「限时免费」只适用于默认用户（default）的试用模型；Agent Plan 用户按刊例价折算 Credits，不参与限免",
+                "Token Plan 仅可调用 Flash 模型",
+                "限免结束时间官方未给书面日期，以平台公告与账户账单为准（agnes-3.0-pro 的闲时七折优惠明确写到 2026-12-31 23:59:59 结束，但那是折扣不是免费）",
+                "免费用户受 RPM 限制；创建多个同类 Key 不会叠加 RPM 或配额",
+                "工具调用限免不代表沙箱与模型调用免费：Agnes Harness 云端沙箱 ¥0.70/小时，用完需手动关闭沙箱",
+                "带图/带视频输入会合计计费时长，实际用量以账单为准",
+                "中国站与国际站为两套入口，本条为中国站（api.agnes-ai.cn）"
+              ],
+              "models": [
+                "agnes-3.0-flash",
+                "agnes-image-2.5-flash",
+                "agnes-video-2.5-flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "agnes-3.0-flash",
+                  "vendor": "Agnes AI",
+                  "mainstream": false,
+                  "contextWindow": 512000,
+                  "callable": false
+                },
+                {
+                  "id": "agnes-image-2.5-flash",
+                  "vendor": "Agnes AI",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "agnes-video-2.5-flash",
+                  "vendor": "Agnes AI",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-30T00:40:23.699Z"
+          },
+          "lastCheckedAt": "2026-12-30T00:40:23.699Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
-      "routerStatus": "none"
+      "grade": "other",
+      "score": 73,
+      "scoreBreakdown": {
+        "quotaValue": 70,
+        "availability": 85,
+        "modelCapability": 60,
+        "entryBarrier": 85,
+        "stability": 55
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+          "https://wiki.agnes-ai.cn/zh-Hans/docs/agnes-30-flash.md",
+          "https://wiki.agnes-ai.cn/zh-Hans/docs/faqs.md",
+          "https://api.agnes-ai.cn/v1/models"
+        ],
+        "facts": {
+          "name": "Agnes AI",
+          "itemId": "ch:wiki-agnes-ai-cn",
+          "homepage": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+          "baseUrl": "https://api.agnes-ai.cn/v1",
+          "registerUrl": "https://platform.agnes-ai.cn",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": true,
+          "callable": false,
+          "quota": "指定 Flash 型号「天使用户体验价 ¥0」：agnes-3.0-flash 的输入 Token、输入缓存命中、输出 Token 三项现价均为 ¥0/百万（刊例价 ¥0.35 / ¥0.035 / ¥1.00）；agnes-image-2.0-flash、agnes-image-2.1-flash、agnes-image-2.5-flash 的 1K/2K/3K/4K 输出图片与第 4 张起的输入参考图现价全部 ¥0；agnes-video-2.5-flash 720P 输出视频现价 ¥0/秒；Agnes Harness 工具调用 ¥0.07/次当前限免。官方 FAQ 另称核心 AI 模型可无限期免费使用，只受 RPM 限制。",
+          "howTo": "注册 Agnes AI 中国站平台账号 → 开发者控制台 API Key 页创建密钥 → 用 Base URL https://api.agnes-ai.cn/v1 走 OpenAI 兼容 /chat/completions、/responses 或 Anthropic 兼容 /messages 调用；图片走 /images/generations、视频走 /videos",
+          "register": "平台注册账号并创建 API Key（免绑卡）",
+          "limits": [
+            "「天使用户体验价」与「限时免费」只适用于默认用户（default）的试用模型；Agent Plan 用户按刊例价折算 Credits，不参与限免",
+            "Token Plan 仅可调用 Flash 模型",
+            "限免结束时间官方未给书面日期，以平台公告与账户账单为准（agnes-3.0-pro 的闲时七折优惠明确写到 2026-12-31 23:59:59 结束，但那是折扣不是免费）",
+            "免费用户受 RPM 限制；创建多个同类 Key 不会叠加 RPM 或配额",
+            "工具调用限免不代表沙箱与模型调用免费：Agnes Harness 云端沙箱 ¥0.70/小时，用完需手动关闭沙箱",
+            "带图/带视频输入会合计计费时长，实际用量以账单为准",
+            "中国站与国际站为两套入口，本条为中国站（api.agnes-ai.cn）"
+          ],
+          "models": [
+            "agnes-3.0-flash",
+            "agnes-image-2.5-flash",
+            "agnes-video-2.5-flash"
+          ],
+          "modelDetails": [
+            {
+              "id": "agnes-3.0-flash",
+              "vendor": "Agnes AI",
+              "mainstream": false,
+              "contextWindow": 512000,
+              "callable": false
+            },
+            {
+              "id": "agnes-image-2.5-flash",
+              "vendor": "Agnes AI",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "agnes-video-2.5-flash",
+              "vendor": "Agnes AI",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": false
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-30T00:40:23.699Z"
+      },
+      "lastCheckedAt": "2026-12-30T00:40:23.699Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
     },
     {
       "id": "ch:cloudflare-com-product",
@@ -37982,6 +38781,6 @@
     }
   ],
   "contractVersion": 4,
-  "verdictsUpdatedAt": "2026-12-30T00:20:02.394Z",
-  "syncedAt": "2026-12-30T00:20:37.971Z"
+  "verdictsUpdatedAt": "2026-12-30T01:28:04.065Z",
+  "syncedAt": "2026-12-30T01:28:36.497Z"
 }
