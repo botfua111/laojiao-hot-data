@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "c207977c",
-  "updatedAt": "2026-12-30T01:08:37.117Z",
+  "version": "061c32a2",
+  "updatedAt": "2026-12-30T01:15:28.749Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T01:00:38.044Z",
-      "hash": "2583f47b",
-      "file": "data/v/2583f47b/hot.json",
+      "syncedAt": "2026-12-30T01:15:28.749Z",
+      "hash": "e3b6bf3e",
+      "file": "data/v/e3b6bf3e/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,20 +27,20 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083984&idx=1&sn=44e596ba942f1cbaab18b52092018dff&chksm=8556f5d89c6c3fe83e6d5a4bc52c0991ba0bc21fc28abf8663280d1d54175edba9af1c70b3ab&xtrack=1",
               "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
             },
-            "sourceCount": 9,
+            "sourceCount": 10,
             "signalCount": 0,
-            "participantCount": 9,
+            "participantCount": 10,
             "sourceNames": [
-              "量子位",
+              "爱范儿",
               "APPSO",
+              "量子位",
               "IT之家·人工智能",
               "机器之心",
               "新智元",
               "Hacker News AI",
-              "CNET",
-              "The Decoder"
+              "CNET"
             ],
-            "latestAt": "2026-12-30T00:51:49.000Z"
+            "latestAt": "2026-12-30T01:04:43.000Z"
           },
           {
             "rank": 2,
@@ -195,7 +195,7 @@
             "rank": 8,
             "id": "euqhhls856q31xc70h48t2j1o",
             "storyPublicId": "9aee66bd-522b-47e9-a46e-6f5332894eb7",
-            "title": "Meta 首席 AI 官汪滔回应闭门言论被指断章取义",
+            "title": "Meta 首席 AI 官汪滔闭门言论引争议，称遭断章取义",
             "source": {
               "name": "IT之家·人工智能"
             },
@@ -259,7 +259,7 @@
             "latestAt": "2026-12-29T09:00:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T01:00:38.044Z"
+        "syncedAt": "2026-12-30T01:15:28.749Z"
       }
     },
     "selected": {
@@ -332,14 +332,14 @@
     }
   },
   "retained": [
-    "data/v/2583f47b/hot.json",
+    "data/v/e3b6bf3e/hot.json",
     "data/v/ee098389/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/81a0576e/freeModels.json",
+    "data/v/2583f47b/hot.json",
     "data/v/aa8f8ca1/freeModels.json",
     "data/v/8e0e0ef0/hot.json",
     "data/v/bf2d3f74/selected.json",
-    "data/v/f971a530/hot.json",
     "data/v/5d58e2c4/selected.json",
     "data/v/ccdc5b91/freeModels.json",
     "data/v/9b8739aa/catalog.json",
