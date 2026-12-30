@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "4ae74f9b",
-  "updatedAt": "2026-12-30T08:45:33.559Z",
+  "version": "86d8ea71",
+  "updatedAt": "2026-12-30T08:45:49.837Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T08:31:07.875Z",
-      "hash": "e748dd26",
-      "file": "data/v/e748dd26/hot.json",
+      "syncedAt": "2026-12-30T08:45:49.837Z",
+      "hash": "24d0f961",
+      "file": "data/v/24d0f961/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -100,7 +100,7 @@
             "rank": 4,
             "id": "i3zfr276zgfgnizld0ljny72t",
             "storyPublicId": "be98442a-e731-40ab-9c11-884fb2633fc3",
-            "title": "阿里发布新一代图像模型Qwen-Image-3.5",
+            "title": "阿里发布Qwen-Image-3.5图像模型，Arena单图编辑榜国产第一",
             "source": {
               "name": "千问AI平台"
             },
@@ -121,6 +121,30 @@
           },
           {
             "rank": 5,
+            "id": "h4yzl2bnlzq6zcznxdejn848i",
+            "storyPublicId": "626738cb-3618-4bef-b34a-10b3da7f8798",
+            "title": "面壁智能发布 MiniCPM-o 5.5 全模态智能体并开源",
+            "source": {
+              "name": "Datawhale"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/h4yzl2bnlzq6zcznxdejn848i",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732077&idx=1&sn=a344eef18e28b7db26b82b1a8c767e3d&chksm=e9e01d9a93640ead79efdd6e5939b33a51c07d87a8f425864f8c26702a0e0a80b31257fa9fbc&xtrack=1",
+              "story": "http://localhost:3000/story/626738cb-3618-4bef-b34a-10b3da7f8798"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "魔搭ModelScope社区",
+              "vLLM Blog",
+              "Datawhale"
+            ],
+            "latestAt": "2026-12-30T08:19:22.000Z"
+          },
+          {
+            "rank": 6,
             "id": "euqhhls856q31xc70h48t2j1o",
             "storyPublicId": "9aee66bd-522b-47e9-a46e-6f5332894eb7",
             "title": "Meta 首席 AI 官汪滔闭门言论曝光，道歉称遭断章取义",
@@ -143,7 +167,7 @@
             "latestAt": "2026-12-30T07:15:17.320Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "fxi9sybrc3wphjgyybfqss0rc",
             "storyPublicId": "188a2df4-cabc-4714-a8f3-9d27bf24e605",
             "title": "三呆科技开源 MAGI-2 视频生成模型",
@@ -167,7 +191,7 @@
             "latestAt": "2026-12-30T04:00:00.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "csl2cm1pk19z0lgaaahm9xl5q",
             "storyPublicId": "3139581e-b85d-41a0-8319-30c43460d53b",
             "title": "Anthropic 承认 Claude 多端超范围收集用户数据",
@@ -191,7 +215,7 @@
             "latestAt": "2026-12-29T22:15:22.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "fpg1mdhp49v1kz31dmqgv9lvk",
             "storyPublicId": "9cd58d11-836f-4315-be62-eec792664ebf",
             "title": "五大AI公司CEO将于2月9日赴美国会作证",
@@ -214,7 +238,7 @@
             "latestAt": "2026-12-29T23:31:46.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "tn6us848nju1mz8972grpe26k",
             "storyPublicId": "e6b53d9d-e07d-428b-8cf3-612ffab86acd",
             "title": "Anthropic关停Claude反欺诈测试并删除数据",
@@ -235,31 +259,9 @@
               "APPSO"
             ],
             "latestAt": "2026-12-29T23:13:23.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "ixog78frz17eyrlxlqwt74dwj",
-            "storyPublicId": "ec14b39d-b78b-46ff-ae16-6236e4b9ee2d",
-            "title": "阿里发布 Qwen-Audio-4 系列语音模型",
-            "source": {
-              "name": "雷峰网"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/ixog78frz17eyrlxlqwt74dwj",
-              "original": "https://www.leiphone.com/category/industrynews/kG0ksZLC5dfaEqBr.html",
-              "story": "http://localhost:3000/story/ec14b39d-b78b-46ff-ae16-6236e4b9ee2d"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "雷峰网"
-            ],
-            "latestAt": "2026-12-30T04:20:19.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T08:31:07.875Z"
+        "syncedAt": "2026-12-30T08:45:49.837Z"
       }
     },
     "selected": {
@@ -332,14 +334,14 @@
     }
   },
   "retained": [
-    "data/v/e748dd26/hot.json",
+    "data/v/24d0f961/hot.json",
     "data/v/fbd8e155/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/7563a68d/freeModels.json",
+    "data/v/e748dd26/hot.json",
     "data/v/d8097d19/selected.json",
     "data/v/a36f2f93/hot.json",
     "data/v/41e5f8ae/selected.json",
-    "data/v/26197c5b/hot.json",
     "data/v/99810135/freeModels.json",
     "data/v/2181992c/freeModels.json",
     "data/v/9b8739aa/catalog.json",
