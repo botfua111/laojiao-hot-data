@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 51,
+  "count": 52,
   "items": [
+    {
+      "id": "r2vadlnl8bgo4ce77rdptmmb0",
+      "title": "微软公开致谢 360，并修复图龙锋发现的 48 个 Windows 漏洞",
+      "originalTitle": "中国版“Mythos”发现多个Windows高危漏洞，微软公开致谢360",
+      "summary": "微软在 Windows 安全公告中公开致谢 360，并修复了中国版“Mythos”图龙锋发现并提交的 48 个 Windows 漏洞，其中 22 个达到高危级别，影响个人终端、政企办公系统及关键基础设施环境。",
+      "source": {
+        "name": "雷峰网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/r2vadlnl8bgo4ce77rdptmmb0",
+        "original": "https://www.leiphone.com/category/industrynews/1DmnbrRlqhAWnhvI.html"
+      },
+      "publishedAt": "2026-12-30T07:50:00.000Z",
+      "discoveredAt": "2026-12-30T09:56:01.443Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "360 的安全智能体一次提交 48 个 Windows 漏洞、22 个为高危，可观察 AI 漏洞挖掘在真实产线上的产出形态。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/r2vadlnl8bgo4ce77rdptmmb0"
+      }
+    },
+    {
+      "id": "k1qccocsjw0wydq5hucz9pt8s",
+      "title": "零神经网络 ImageNet 分类器：237 行 Python 反超 AlexNet 近 10 个百分点",
+      "originalTitle": null,
+      "summary": "博客园文章整理了 Jiayi Weng 的实验复盘：用 6.3 Astra 生成的 237 行 Python 启发式程序在 ImageNet-1K 上取得 66.0% Top-1，高于 AlexNet 的 56.5%，全程未使用神经网络或梯度下降。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/k1qccocsjw0wydq5hucz9pt8s",
+        "original": "https://www.cnblogs.com/tiaforge/p/24121896"
+      },
+      "publishedAt": "2026-12-30T08:16:00.000Z",
+      "discoveredAt": "2026-12-30T08:38:01.802Z",
+      "category": "paper",
+      "score": 78,
+      "selected": true,
+      "reason": "文章复盘了用 237 行 Python 代码在 ImageNet 上达到 66.0% Top-1 的实验，并列出 Atari、MuJoCo、围棋和 CIFAR 的对比结果。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/k1qccocsjw0wydq5hucz9pt8s"
+      }
+    },
     {
       "id": "k1i81t2kw9aj992lm7767bwrt",
       "title": "字节跳动 UI-TARS-desktop 相关 npm 包存在 CVSS 10.0 远程命令执行漏洞",
@@ -1152,30 +1198,7 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/fpl09ace5xr9fpomsqv4l8z73"
       }
-    },
-    {
-      "id": "h4yzl2bnlzq6zcznxdejn848i",
-      "title": "面壁智能发布 MiniCPM-o 5.5，350 亿参数全模态模型在 iPad 本地运行",
-      "originalTitle": "从面壁智能的三代模型，看懂 Skydive 背后的技术演进！",
-      "summary": "面壁智能在 TECHDAY 2026 发布 MiniCPM-o 5.5，将 350 亿参数的实时全模态模型部署在 iPad 上本地运行。该模型在 MiniCPM-o 4.5 的全双工交互基础上，通过 OmniAgent-Flow 将视听说信息流、思考和工具调用统一到同一条时间线，支持在持续交互中原生调用工具和委派后台任务。",
-      "source": {
-        "name": "Datawhale"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/h4yzl2bnlzq6zcznxdejn848i",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732077&idx=1&sn=a344eef18e28b7db26b82b1a8c767e3d&chksm=e9e01d9a93640ead79efdd6e5939b33a51c07d87a8f425864f8c26702a0e0a80b31257fa9fbc&xtrack=1"
-      },
-      "publishedAt": "2026-12-28T14:00:00.000Z",
-      "discoveredAt": "2026-12-28T14:04:58.000Z",
-      "category": "tip",
-      "score": 78,
-      "selected": true,
-      "reason": "原文梳理了面壁智能三代端侧全模态模型的演进，并实测 MiniCPM-o 5.5 的实时交互能力，读者可据此判断端侧实时交互的技术路径与成熟度。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/h4yzl2bnlzq6zcznxdejn848i"
-      }
     }
   ],
-  "syncedAt": "2026-12-30T08:30:42.059Z"
+  "syncedAt": "2026-12-30T10:15:11.858Z"
 }
