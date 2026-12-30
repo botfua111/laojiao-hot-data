@@ -15,20 +15,20 @@
         "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083984&idx=1&sn=44e596ba942f1cbaab18b52092018dff&chksm=8556f5d89c6c3fe83e6d5a4bc52c0991ba0bc21fc28abf8663280d1d54175edba9af1c70b3ab&xtrack=1",
         "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
       },
-      "sourceCount": 14,
+      "sourceCount": 15,
       "signalCount": 0,
-      "participantCount": 14,
+      "participantCount": 15,
       "sourceNames": [
+        "t3n",
         "CNBC Technology",
         "The Verge · AI",
         "The New Stack",
         "Hacker News AI",
         "The Decoder",
         "雷峰网",
-        "蓝点网",
-        "爱范儿"
+        "蓝点网"
       ],
-      "latestAt": "2026-12-30T17:20:35.000Z"
+      "latestAt": "2026-12-30T20:14:34.000Z"
     },
     {
       "rank": 2,
@@ -58,6 +58,30 @@
     },
     {
       "rank": 3,
+      "id": "f5s1dcs1ldjhm7q19oxh2k2yi",
+      "storyPublicId": "90e52621-1bd6-4ff9-a773-860ba7201069",
+      "title": "Meta AI负责人道歉并称贬低人类言论是思想实验",
+      "source": {
+        "name": "CNN Business Tech"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/f5s1dcs1ldjhm7q19oxh2k2yi",
+        "original": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
+        "story": "http://localhost:3000/story/90e52621-1bd6-4ff9-a773-860ba7201069"
+      },
+      "sourceCount": 4,
+      "signalCount": 0,
+      "participantCount": 4,
+      "sourceNames": [
+        "Hacker News AI",
+        "The Decoder",
+        "CNN Business Tech",
+        "The Verge · AI"
+      ],
+      "latestAt": "2026-12-30T22:32:15.000Z"
+    },
+    {
+      "rank": 4,
       "id": "i3zfr276zgfgnizld0ljny72t",
       "storyPublicId": "be98442a-e731-40ab-9c11-884fb2633fc3",
       "title": "阿里发布Qwen-Image-3.5图像模型，榜单名次说法不一",
@@ -79,30 +103,6 @@
         "阿里云"
       ],
       "latestAt": "2026-12-30T10:43:15.000Z"
-    },
-    {
-      "rank": 4,
-      "id": "f5s1dcs1ldjhm7q19oxh2k2yi",
-      "storyPublicId": "90e52621-1bd6-4ff9-a773-860ba7201069",
-      "title": "Meta AI负责人道歉并称贬低人类言论是思想实验",
-      "source": {
-        "name": "CNN Business Tech"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/f5s1dcs1ldjhm7q19oxh2k2yi",
-        "original": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
-        "story": "http://localhost:3000/story/90e52621-1bd6-4ff9-a773-860ba7201069"
-      },
-      "sourceCount": 4,
-      "signalCount": 0,
-      "participantCount": 4,
-      "sourceNames": [
-        "Hacker News AI",
-        "The Decoder",
-        "CNN Business Tech",
-        "The Verge · AI"
-      ],
-      "latestAt": "2026-12-30T17:19:20.000Z"
     },
     {
       "rank": 5,
@@ -140,17 +140,16 @@
         "original": "https://www.ithome.com/1/048/819.htm",
         "story": "http://localhost:3000/story/a4aa83df-7918-42d5-bd1d-a43a120dc973"
       },
-      "sourceCount": 7,
+      "sourceCount": 6,
       "signalCount": 0,
-      "participantCount": 7,
+      "participantCount": 6,
       "sourceNames": [
         "The Decoder",
         "爱范儿",
         "APPSO",
         "蓝点网",
         "机器之心",
-        "新智元",
-        "IT之家·人工智能"
+        "新智元"
       ],
       "latestAt": "2026-12-29T09:35:14.000Z"
     },
@@ -249,5 +248,5 @@
       "latestAt": "2026-12-30T09:00:00.000Z"
     }
   ],
-  "syncedAt": "2026-12-30T19:00:25.552Z"
+  "syncedAt": "2026-12-30T23:15:17.288Z"
 }

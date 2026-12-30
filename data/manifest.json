@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "75ef0cd5",
-  "updatedAt": "2026-12-30T23:15:05.849Z",
+  "version": "48fa5cd5",
+  "updatedAt": "2026-12-30T23:15:17.288Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T23:00:21.086Z",
-      "hash": "5c18ebeb",
-      "file": "data/v/5c18ebeb/hot.json",
+      "syncedAt": "2026-12-30T23:15:17.288Z",
+      "hash": "f02ea8e3",
+      "file": "data/v/f02ea8e3/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -152,17 +152,16 @@
               "original": "https://www.ithome.com/1/048/819.htm",
               "story": "http://localhost:3000/story/a4aa83df-7918-42d5-bd1d-a43a120dc973"
             },
-            "sourceCount": 7,
+            "sourceCount": 6,
             "signalCount": 0,
-            "participantCount": 7,
+            "participantCount": 6,
             "sourceNames": [
               "The Decoder",
               "爱范儿",
               "APPSO",
               "蓝点网",
               "机器之心",
-              "新智元",
-              "IT之家·人工智能"
+              "新智元"
             ],
             "latestAt": "2026-12-29T09:35:14.000Z"
           },
@@ -261,7 +260,7 @@
             "latestAt": "2026-12-30T09:00:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T23:00:21.086Z"
+        "syncedAt": "2026-12-30T23:15:17.288Z"
       }
     },
     "selected": {
@@ -340,16 +339,16 @@
     }
   },
   "retained": [
-    "data/v/5c18ebeb/hot.json",
+    "data/v/f02ea8e3/hot.json",
     "data/v/e1855aa8/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/3a81c863/freeModels.json",
+    "data/v/5c18ebeb/hot.json",
     "data/v/4d4606d4/selected.json",
     "data/v/7ad3da6f/hot.json",
     "data/v/e90cd783/selected.json",
     "data/v/4cd46a6b/freeModels.json",
     "data/v/312eb014/freeModels.json",
-    "data/v/ede897c4/hot.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/0ffc9426/catalog.json"
   ]
