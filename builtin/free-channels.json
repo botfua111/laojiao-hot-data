@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 4,
-  "updatedAt": "2026-12-30T11:40:28.028Z",
+  "version": 5,
+  "updatedAt": "2026-12-30T11:44:10.328Z",
   "channels": [
     {
       "key": "builtin:340c3ae118",
@@ -892,23 +892,6 @@
       "group": "api"
     },
     {
-      "key": "builtin:modelscope-cn-product",
-      "name": "魔搭社区",
-      "baseUrl": "https://api-inference.modelscope.cn/v1",
-      "protocol": "openai",
-      "models": [
-        "Qwen/Qwen4-35B-A3B",
-        "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "Qwen/Qwen3.8-Flash-Next"
-      ],
-      "homepage": "https://www.modelscope.cn/",
-      "registerUrl": "https://modelscope.cn/magicube/usage",
-      "needAccount": true,
-      "sourceItemId": "ch:modelscope-cn-product",
-      "note": "",
-      "group": "product"
-    },
-    {
       "key": "builtin:modelscope-cn",
       "name": "ModelScope 魔搭",
       "baseUrl": "https://api-inference.modelscope.cn/v1",
@@ -1378,27 +1361,6 @@
       "group": "api"
     },
     {
-      "key": "builtin:unisound-com",
-      "name": "云知声 Unisound Token Hub",
-      "baseUrl": "https://maas-api.unisound.com/v1",
-      "protocol": "openai",
-      "models": [
-        "u2-flash",
-        "u2-med",
-        "u2-radimed",
-        "u2-asr",
-        "u2-tts",
-        "u2-ocr",
-        "u2-ocr-med"
-      ],
-      "homepage": "https://maas.unisound.com",
-      "registerUrl": "https://maas.unisound.com/token-plan",
-      "needAccount": true,
-      "sourceItemId": "ch:unisound-com",
-      "note": "",
-      "group": "product"
-    },
-    {
       "key": "builtin:upstage-ai",
       "name": "Upstage（Solar API）",
       "baseUrl": "https://api.upstage.ai/v1",
@@ -1485,5 +1447,5 @@
       "group": "api"
     }
   ],
-  "syncedAt": "2026-12-30T11:40:34.425Z"
+  "syncedAt": "2026-12-30T11:44:16.699Z"
 }
