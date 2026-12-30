@@ -4,6 +4,29 @@
   "count": 56,
   "items": [
     {
+      "id": "pdxyc5nfz6slwsgvm9n0v53op",
+      "title": "作者把 Qwen4-35B 做成 7 个开箱即用镜像，覆盖 12G 到 5090 显卡",
+      "originalTitle": "从 12G 小卡到 5090 跑满 512K：我把 Qwen4-35B 做成了 7 个开箱即用镜像",
+      "summary": "作者在优云智算（Compshare）社区发布 7 个镜像，覆盖 Qwen4-35B-A3B 与 Muse Glimmer 1.5 30B，适配 3080 Ti 12G 到 RTX 5090 32G 等卡型。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/pdxyc5nfz6slwsgvm9n0v53op",
+        "original": "https://www.cnblogs.com/diganjike/p/24124518"
+      },
+      "publishedAt": "2026-12-30T13:24:00.000Z",
+      "discoveredAt": "2026-12-30T15:09:01.477Z",
+      "category": "tip",
+      "score": 77,
+      "selected": true,
+      "reason": "作者把 12G 到 5090 七档显卡的部署参数与实测速度整理成对照，可据此估算本地跑 35B 模型的显存与成本。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/pdxyc5nfz6slwsgvm9n0v53op"
+      }
+    },
+    {
       "id": "zvqokkqfcpp6aouy6wplylkxr",
       "title": "OpenAI 翁家翌：神经网络或只是 AGI 的跳板",
       "originalTitle": "「脚踩」Deep RL，「拳打」AlexNet，OpenAI 翁家翌：神经网络或只是 AGI 的跳板！",
@@ -372,26 +395,26 @@
       }
     },
     {
-      "id": "ry9i5ydswqpdkl5xupqb25cvm",
-      "title": "谷歌就Gemini 4代码被盗向SEC提交最高级别安全报告",
-      "originalTitle": "突发！Gemini 4代码圣诞被盗，谷歌拉响最高警报",
-      "summary": "谷歌母公司Alphabet就12月24日至25日发生的安全事件向美国证监会提交8-K第1.05项重大网络安全事件报告，这是公司史上首次触发最高级别强制披露。外部黑客利用涉及员工凭据的漏洞进入Gemini独立云测试环境，拷走了Gemini 4 Hydrogen与Gemini 4 Carbon两款模型相关版本的代码副本。",
+      "id": "s3ixaere5976aii1hy82rki7x",
+      "title": "Google 称两款 Gemini 4 模型代码被窃构成重大事件，但未说明原因",
+      "originalTitle": "Google says the Gemini hack was material. It hasn’t said why",
+      "summary": "Alphabet 周二向 SEC 提交 8-K，按 Item 1.05 披露一名黑客利用员工凭证漏洞进入隔离的云测试环境，窃取 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个模型的代码，并认定该事件对投资者具有重大性。",
       "source": {
-        "name": "新智元"
+        "name": "CNBC Technology"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/ry9i5ydswqpdkl5xupqb25cvm",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753257&idx=2&sn=fcb3cf4ece3faa53bc30dfd2250398e4&chksm=f00460e3ea075e701ad010402340adfc62986998534508598541fa81e6bfdb46089bbad9e349&xtrack=1"
+        "laojiao-hot": "http://localhost:3000/items/s3ixaere5976aii1hy82rki7x",
+        "original": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
       },
-      "publishedAt": "2026-12-29T22:33:17.000Z",
-      "discoveredAt": "2026-12-29T22:43:08.000Z",
+      "publishedAt": "2026-12-30T17:20:35.000Z",
+      "discoveredAt": "2026-12-30T18:17:01.294Z",
       "category": "industry",
-      "score": 76,
+      "score": 79,
       "selected": true,
-      "reason": "谷歌因Gemini 4代码被盗触发最高级别安全披露，事件暴露了AI模型代码保护与员工凭证管理的薄弱环节。",
+      "reason": "Alphabet 罕见以 8-K 披露 Gemini 代码失窃却未解释影响，文中对照微软与 F5 的先例说明此类披露的模糊之处。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/ry9i5ydswqpdkl5xupqb25cvm"
+        "url": "http://localhost:3000/items/s3ixaere5976aii1hy82rki7x"
       }
     },
     {
@@ -1246,29 +1269,6 @@
       }
     },
     {
-      "id": "rnwe1fqhsda6pk0i2hziay13r",
-      "title": "比亚迪发布 BAS 6.0 模型，天神之眼 C 城市领航 OTA 覆盖 300 万车主并承诺终身免费",
-      "originalTitle": "比亚迪给300万车主“换新车”！天神之眼C终身免费，预测2028年落地L3",
-      "summary": "比亚迪发布自研 BAS 6.0 模型，核心为采用 MoE 架构的天神之眼 B6 基座模型，并基于该模型推出天神之眼 C 城市领航（视觉版），将 OTA 覆盖 300 万天神之眼 C 用户且承诺终身免费；杨冬生表示面向消费者的 L3 有望在 2028 年公告上牌。",
-      "source": {
-        "name": "车东西"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/rnwe1fqhsda6pk0i2hziay13r",
-        "original": "https://chedongxi.com/p/382196.html"
-      },
-      "publishedAt": "2026-12-27T12:38:54.000Z",
-      "discoveredAt": "2026-12-27T13:53:01.279Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "文章介绍了比亚迪自研BAS 6.0模型、MoE架构与300万车主OTA计划，读者可了解其智驾技术路线与落地节奏。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/rnwe1fqhsda6pk0i2hziay13r"
-      }
-    },
-    {
       "id": "fpl09ace5xr9fpomsqv4l8z73",
       "title": "Fermion Research 开源 Neutrino-2：26.4B 循环推理模型压缩至 4.8GB，九项评测保留原版 98.8% 得分",
       "originalTitle": "Neutrino-2 开源： 26.4B 压缩至 4.8 GB，九项评测保留原版 98.8% 得分",
@@ -1292,5 +1292,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-30T13:30:11.984Z"
+  "syncedAt": "2026-12-30T18:30:24.709Z"
 }
