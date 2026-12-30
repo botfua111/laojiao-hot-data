@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 48,
+  "count": 49,
   "items": [
+    {
+      "id": "iyo56vm9rym8nwtdzqfbxsdy6",
+      "title": "小米发布通用机器人基座模型 Xiaomi-Robotics-2，连续自主作业 20 小时",
+      "originalTitle": "小米发布 Xiaomi-Robotics-2 通用机器人基座模型：连续自主作业 20 小时，折叠 3294 个料箱",
+      "summary": "小米发布新一代通用机器人基座模型 Xiaomi-Robotics-2，宣称在开放场景开箱即用、复杂新任务低成本适配和长时间自主作业三方面实现突破。该模型凭自然语言指令可完成 200 多个开放任务，48 项开放任务平均进度 78.1%、成功率 54.2%；用 20% 微调数据即达到 Xiaomi-Robotics-1 和 π0.5 全量数据时的表现。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/iyo56vm9rym8nwtdzqfbxsdy6",
+        "original": "https://www.ithome.com/1/049/685.htm"
+      },
+      "publishedAt": "2026-12-30T06:18:54.000Z",
+      "discoveredAt": "2026-12-30T06:29:00.677Z",
+      "category": "ai-models",
+      "score": 78,
+      "selected": true,
+      "reason": "原文给出新模型的开放任务成功率、微调数据效率与真机连续作业时长，可据此判断其相对上一代和 π0.5 的能力提升。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/iyo56vm9rym8nwtdzqfbxsdy6"
+      }
+    },
+    {
+      "id": "lryhw44v3dvp6i6vxwxct4hvg",
+      "title": "ru-skydive v1.1.0 发布：原生 Rust Windows AI 智能体，WAA 84.5% 并支持 MCP 服务器",
+      "originalTitle": "Show HN: Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server",
+      "summary": "ru-skydive v1.1.0 发布，这是一个基于 Rust + Tauri v2 的 Windows 10/11 原生 AI 智能体，在 Microsoft Windows Agent Arena 154 个真实任务上取得 84.5% 官方平均分（129/154 Pass@1），超过 Microsoft Research HCU 的 80.86% 和人类基线 74.5%。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/lryhw44v3dvp6i6vxwxct4hvg",
+        "original": "https://github.com/uniteonline/ru-open-skydive"
+      },
+      "publishedAt": "2026-12-30T02:05:40.000Z",
+      "discoveredAt": "2026-12-30T02:25:02.510Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "原文给出84.5% WAA成绩、成本对比和MCP集成方式，读者可据此判断其与OpenAI Skydive等方案的差异。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/lryhw44v3dvp6i6vxwxct4hvg"
+      }
+    },
     {
       "id": "jn562pskitko32d6ceoq40qww",
       "title": "一文讲透 Agent 成本优化：输出砍掉 44%，账单为何几乎没动？",
@@ -1039,29 +1085,6 @@
       }
     },
     {
-      "id": "ogfz059bmpcc53i3334rdau1l",
-      "title": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
-      "originalTitle": null,
-      "summary": "据财新报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口结算账户遭黑客借助 AI 工具入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。攻击者利用漏洞进入企业侧 ERP、OA 系统，修改系统代码并向银行下发划款指令；一位人士透露，一家企业被盗金额达“大几百万元”。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ogfz059bmpcc53i3334rdau1l",
-        "original": "https://www.ithome.com/1/048/031.htm"
-      },
-      "publishedAt": "2026-12-27T02:28:07.000Z",
-      "discoveredAt": "2026-12-27T02:42:00.913Z",
-      "category": "industry",
-      "score": 78,
-      "selected": true,
-      "reason": "报道披露攻击者借 ERP、OA 系统漏洞下发划款指令，读者可了解银企直连结算账户面临的具体风险路径。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ogfz059bmpcc53i3334rdau1l"
-      }
-    },
-    {
       "id": "fpl09ace5xr9fpomsqv4l8z73",
       "title": "Fermion Research 开源 Neutrino-2：26.4B 循环推理模型压缩至 4.8GB，九项评测保留原版 98.8% 得分",
       "originalTitle": "Neutrino-2 开源： 26.4B 压缩至 4.8 GB，九项评测保留原版 98.8% 得分",
@@ -1108,5 +1131,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-30T01:30:33.442Z"
+  "syncedAt": "2026-12-30T06:30:14.178Z"
 }
