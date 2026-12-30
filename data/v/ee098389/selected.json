@@ -1,8 +1,100 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 46,
+  "count": 49,
   "items": [
+    {
+      "id": "jn562pskitko32d6ceoq40qww",
+      "title": "一文讲透 Agent 成本优化：输出砍掉 44%，账单为何几乎没动？",
+      "originalTitle": "一文讲透Agent成本优化：输出砍掉44%，账单为何几乎没动？",
+      "summary": "腾讯云开发者发布长文，将 Agent 任务成本拆解为模型输入、调用次数、输出与计费四个维度，梳理平台原生能力与社区工具的优化实践。文章详述工具说明与技能按需加载、程序化工具调用筛选结果、历史摘要与子代理压缩上下文、并行工具调用与 PTC 减少轮次、结构化输出与补丁式编辑控制生成量、前缀缓存与批处理降低单价等技术，并给出直接使用产品与自建 Agent 两类场景的动作清单与易误判提示。",
+      "source": {
+        "name": "腾讯云开发者"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jn562pskitko32d6ceoq40qww",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698795&idx=1&sn=06d4e2ff7acb5ce1a608b3f9344b8a8a&chksm=ebdb837497b0bdcdea882b849368e132ced64d65798a556d430e578dad0d23b9bfec5ec75595&xtrack=1"
+      },
+      "publishedAt": "2026-12-30T00:45:00.000Z",
+      "discoveredAt": "2026-12-30T00:53:13.000Z",
+      "category": "tip",
+      "score": 79,
+      "selected": true,
+      "reason": "系统拆解 Agent 成本四大维度，给出平台与社区的可落地优化手段，帮助开发者按账单结构定位省钱点。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jn562pskitko32d6ceoq40qww"
+      }
+    },
+    {
+      "id": "coxzc5agy2fs5up4crzvt1a7s",
+      "title": "读《Claude Code实战：Harness工程之道15》工程化实战笔记（上）",
+      "originalTitle": "读Claude Code实战：Harness工程之道15工程化实战(上)",
+      "summary": "博主lying7整理了《Claude Code实战：Harness工程之道15》工程化实战笔记（上），系统梳理成本控制、调试技巧、安全准则与大型代码库管理四大板块。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/coxzc5agy2fs5up4crzvt1a7s",
+        "original": "https://www.cnblogs.com/lying7/p/24076700"
+      },
+      "publishedAt": "2026-12-30T00:33:00.000Z",
+      "discoveredAt": "2026-12-30T00:49:01.272Z",
+      "category": "tip",
+      "score": 79,
+      "selected": true,
+      "reason": "梳理了Claude Code工程化实战的四大核心维度，提供可直接落地的成本核算、调试诊断与安全配置方法。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/coxzc5agy2fs5up4crzvt1a7s"
+      }
+    },
+    {
+      "id": "v1as7a4f2dhigup1tgzida27l",
+      "title": "GitHub匿名仓库发布1800万行Lean代码，声称证明朗兰兹互反等29项数学难题",
+      "originalTitle": "突发：数学大一统理论证明惊现Github",
+      "summary": "GitHub匿名开发者公开近100GB、1800万行Lean形式化证明代码，声称攻克数域上所有一般线性群的朗兰兹互反情形，并将大黎曼假设、拉马努金–塞尔伯格猜想等29项数学难题一并纳入。",
+      "source": {
+        "name": "量子位"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/v1as7a4f2dhigup1tgzida27l",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974112&idx=2&sn=9898ebdf0d2c5be7d6683907d767daf7&chksm=e92fee71da317755360e99af93511ddf684730543d93288e71f6e321ace2c61cd262d609043c&xtrack=1"
+      },
+      "publishedAt": "2026-12-30T00:33:36.000Z",
+      "discoveredAt": "2026-12-30T00:38:19.000Z",
+      "category": "industry",
+      "score": 83,
+      "selected": true,
+      "reason": "原文呈现了匿名GitHub仓库声称证明朗兰兹互反等29项数学难题的规模与验证进展，读者可据此了解这一AI辅助数学成果的当前状态。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/v1as7a4f2dhigup1tgzida27l"
+      }
+    },
+    {
+      "id": "c8lf9sth8m7y9albzlgycif55",
+      "title": "摩尔线程发布 MTT S6000 AI 芯片与 96GB 显存游戏显卡 MTT S180",
+      "originalTitle": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI",
+      "summary": "摩尔线程在 MUSA 开发者大会发布 MTT S6000 旗舰 AI 芯片、MTT T1000 推理卡、96GB 显存游戏显卡 MTT S180 和 192GB 显存 MTT X500，并推出 C256 超节点与夸娥 3.0 集群方案；京东计划明年与其共建十万卡级智算集群。",
+      "source": {
+        "name": "爱范儿"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/c8lf9sth8m7y9albzlgycif55",
+        "original": "https://www.ifanr.com/1705261?utm_source=rss&utm_medium=rss&utm_campaign"
+      },
+      "publishedAt": "2026-12-29T07:00:11.000Z",
+      "discoveredAt": "2026-12-30T00:10:02.322Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "摩尔线程同时发布训练、推理与游戏显卡，并给出与海外旗舰的对比数据，读者可据此了解国产 GPU 的最新产品布局。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/c8lf9sth8m7y9albzlgycif55"
+      }
+    },
     {
       "id": "tfdminzutuxptodb3a7wx3tez",
       "title": "谷歌 AI 芯片明年产量或追平英伟达，Meta 已同意大笔 TPU 算力订单",
@@ -970,29 +1062,6 @@
       }
     },
     {
-      "id": "yt52u9onsrnq34azycwfxiw42",
-      "title": "Goodfire CTO Daniel Balsam 谈 AI 模型是否知道自己正在作弊",
-      "originalTitle": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-      "summary": "Latent Space 访谈 Goodfire 联合创始人兼 CTO Daniel Balsam，讨论如何观察模型是否在训练中学会作弊。Goodfire 研究人员从探针标记的时刻重放 Kimi K3 的生成，28.6% 的回放导致尝试作弊，对照组为 1.1%。访谈还涉及压缩激活、用 Python 重写模型，以及一项移除单个 query 神经元使注意力从 63% 降至 9% 的实验。",
-      "source": {
-        "name": "Latent Space"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/yt52u9onsrnq34azycwfxiw42",
-        "original": "https://latent.space/p/goodfire-2/"
-      },
-      "publishedAt": "2026-12-26T23:44:20.000Z",
-      "discoveredAt": "2026-12-27T00:01:05.495Z",
-      "category": "paper",
-      "score": 78,
-      "selected": true,
-      "reason": "Goodfire 的 CTO 结合回放实验与注意力神经元研究，说明如何观察模型在训练中学会取巧，以及为何注意力比单个神经元更难解释。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/yt52u9onsrnq34azycwfxiw42"
-      }
-    },
-    {
       "id": "ogfz059bmpcc53i3334rdau1l",
       "title": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
       "originalTitle": null,
@@ -1062,5 +1131,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-29T23:30:24.459Z"
+  "syncedAt": "2026-12-30T01:00:25.866Z"
 }
