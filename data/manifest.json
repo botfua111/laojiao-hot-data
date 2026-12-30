@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "901f9715",
-  "updatedAt": "2026-12-30T13:30:11.984Z",
+  "version": "839bd0c6",
+  "updatedAt": "2026-12-30T13:45:20.782Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-30T12:30:35.505Z",
-      "hash": "5ba714f3",
-      "file": "data/v/5ba714f3/hot.json",
+      "syncedAt": "2026-12-30T13:45:20.782Z",
+      "hash": "70a48fb0",
+      "file": "data/v/70a48fb0/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -31,16 +31,16 @@
             "signalCount": 0,
             "participantCount": 12,
             "sourceNames": [
+              "Hacker News AI",
               "The Decoder",
               "雷峰网",
               "蓝点网",
               "爱范儿",
               "APPSO",
               "量子位",
-              "IT之家·人工智能",
-              "机器之心"
+              "IT之家·人工智能"
             ],
-            "latestAt": "2026-12-30T10:08:23.000Z"
+            "latestAt": "2026-12-30T12:59:16.000Z"
           },
           {
             "rank": 2,
@@ -265,7 +265,7 @@
             "latestAt": "2026-12-30T04:00:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-30T12:30:35.505Z"
+        "syncedAt": "2026-12-30T13:45:20.782Z"
       }
     },
     "selected": {
@@ -344,16 +344,16 @@
     }
   },
   "retained": [
-    "data/v/5ba714f3/hot.json",
+    "data/v/70a48fb0/hot.json",
     "data/v/f65d305a/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/4ff10c63/freeModels.json",
+    "data/v/5ba714f3/hot.json",
     "data/v/14d58d28/selected.json",
     "data/v/7fedb8c1/freeModels.json",
     "data/v/5729db4a/freeModels.json",
     "data/v/47ec0cd5/selected.json",
     "data/v/8f2c14dd/hot.json",
-    "data/v/99596323/hot.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/0ffc9426/catalog.json"
   ]
