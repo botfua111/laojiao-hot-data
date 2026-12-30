@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "be4195b5",
-  "updatedAt": "2026-12-30T14:00:26.618Z",
+  "version": "63f0e4e4",
+  "updatedAt": "2026-12-30T15:25:19.214Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
@@ -302,24 +302,24 @@
       }
     },
     "freeModels": {
-      "syncedAt": "2026-12-30T13:22:27.653Z",
-      "hash": "4ff10c63",
-      "file": "data/v/4ff10c63/freeModels.json",
-      "count": 161,
+      "syncedAt": "2026-12-30T15:25:19.038Z",
+      "hash": "a2ed2d1c",
+      "file": "data/v/a2ed2d1c/freeModels.json",
+      "count": 162,
       "stats": {
-        "channels": 161,
-        "offers": 190,
-        "api": 98,
+        "channels": 162,
+        "offers": 191,
+        "api": 99,
         "product": 63,
-        "rawOffers": 190,
+        "rawOffers": 191,
         "bySource": {
-          "channel": 135,
+          "channel": 136,
           "perk": 55
         },
         "merged": 20,
         "integrated": 3,
         "offline": 26,
-        "featured": 19,
+        "featured": 20,
         "excellent": 1,
         "good": 3,
         "normal": 9,
@@ -329,29 +329,29 @@
       }
     },
     "builtinChannels": {
-      "syncedAt": "2026-12-30T12:17:06.725Z",
+      "syncedAt": "2026-12-30T15:25:19.205Z",
       "file": "builtin/free-channels.json",
-      "version": 7,
-      "count": 60
+      "version": 8,
+      "count": 61
     },
     "channelRatings": {
-      "syncedAt": "2026-12-30T12:17:06.729Z",
+      "syncedAt": "2026-12-30T15:25:19.214Z",
       "file": "builtin/channel-ratings.json",
-      "version": 1,
-      "count": 161
+      "version": 2,
+      "count": 162
     }
   },
   "retained": [
     "data/v/417d41a2/hot.json",
     "data/v/e9c93f34/selected.json",
     "data/v/93224db4/catalog.json",
+    "data/v/a2ed2d1c/freeModels.json",
     "data/v/4ff10c63/freeModels.json",
     "data/v/70a48fb0/hot.json",
     "data/v/f65d305a/selected.json",
     "data/v/5ba714f3/hot.json",
     "data/v/14d58d28/selected.json",
     "data/v/7fedb8c1/freeModels.json",
-    "data/v/5729db4a/freeModels.json",
     "data/v/9b8739aa/catalog.json",
     "data/v/0ffc9426/catalog.json"
   ]

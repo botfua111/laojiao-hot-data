@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 7,
-  "updatedAt": "2026-12-30T12:16:59.985Z",
+  "version": 8,
+  "updatedAt": "2026-12-30T15:25:13.680Z",
   "channels": [
     {
       "key": "builtin:340c3ae118",
@@ -1183,7 +1183,27 @@
       "group": "api",
       "grade": "other",
       "score": 71
+    },
+    {
+      "key": "builtin:vllm-sr-ai",
+      "name": "System Duo (vLLM Semantic Router)",
+      "baseUrl": "https://app.vllm-sr.ai/v1",
+      "protocol": "openai",
+      "models": [
+        "vllm-sr/auto",
+        "vllm-sr/mobius-1-flash",
+        "vllm-sr/mobius-1",
+        "qwen/qwen4-35b-a3b"
+      ],
+      "homepage": "https://app.vllm-sr.ai/",
+      "registerUrl": "https://app.vllm-sr.ai/keys",
+      "needAccount": false,
+      "sourceItemId": "ch:vllm-sr-ai",
+      "note": "",
+      "group": "api",
+      "grade": "featured",
+      "score": 82
     }
   ],
-  "syncedAt": "2026-12-30T12:17:06.725Z"
+  "syncedAt": "2026-12-30T15:25:19.205Z"
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 1,
-  "updatedAt": "2026-12-30T12:16:59.985Z",
+  "version": 2,
+  "updatedAt": "2026-12-30T15:25:13.680Z",
   "items": [
     {
       "itemId": "ch:100milionseek-top",
@@ -1595,6 +1595,20 @@
       "omrChannelIds": []
     },
     {
+      "itemId": "ch:vllm-sr-ai",
+      "name": "System Duo (vLLM Semantic Router)",
+      "group": "api",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 82,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://app.vllm-sr.ai/v1",
+      "homepage": "https://app.vllm-sr.ai/",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
       "itemId": "ch:xfyun-cn",
       "name": "讯飞星辰（科大讯飞）",
       "group": "api",
@@ -2630,5 +2644,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-30T12:17:06.729Z"
+  "syncedAt": "2026-12-30T15:25:19.214Z"
 }
