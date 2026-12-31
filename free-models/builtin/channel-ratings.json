@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 32,
-  "updatedAt": "2026-12-31T21:00:28.512Z",
+  "version": 33,
+  "updatedAt": "2026-12-31T21:07:01.711Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -885,11 +885,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 59,
-      "display": "offline",
+      "score": 69,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.modelbest.cn/v1",
-      "homepage": "https://platform.modelbest.cn/",
+      "homepage": "https://platform.modelbest.cn",
       "domain": "api.modelbest.cn",
       "omrProviderIds": [
         "builtin:modelbest-cn"
@@ -902,11 +902,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 76,
-      "display": "offline",
+      "score": 70,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://models.mixlayer.ai/v1",
-      "homepage": "https://www.mixlayer.com/",
+      "homepage": "https://www.mixlayer.com",
       "domain": "models.mixlayer.ai",
       "omrProviderIds": [
         "mixlayer"
@@ -2293,5 +2293,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T21:00:57.621Z"
+  "syncedAt": "2026-12-31T21:07:30.689Z"
 }
