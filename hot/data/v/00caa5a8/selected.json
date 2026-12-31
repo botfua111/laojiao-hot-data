@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 56,
+  "count": 58,
   "items": [
+    {
+      "id": "pw7w3733sch7elauj091zyjsx",
+      "title": "临界点灵巧手进厂造自己：双引擎框架如何自学与自纠",
+      "originalTitle": "灵巧手真进厂造自己了！我们去车间看了看",
+      "summary": "临界点在卧龙希尔工厂迎来第 2 万只灵巧手下线，并让灵巧手 OmniHand 3 并线上岗，担任质检员。在双工站压测中，系统连续运行 12 小时完成 215 只灵巧手检测，全程零失误。为应对部署贵和保质期短两道坎，临界点采用双引擎框架：用仿真与真机强化学习自学 72 个作业步骤，用单步回溯、跨步骤恢复和在线持续强化学习自纠，以扛住时漂等环境变化。",
+      "source": {
+        "name": "机器之心"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/pw7w3733sch7elauj091zyjsx",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084414&idx=1&sn=daa1888edb16602864d6859d6e77d5d3&chksm=85ca0c15ad46831861ae0f76a963397dc4626a761a8a9afe0f27e5147d803d6791eb81825ca2&xtrack=1"
+      },
+      "publishedAt": "2026-12-31T08:10:52.000Z",
+      "discoveredAt": "2026-12-31T08:17:50.000Z",
+      "category": "tip",
+      "score": 78,
+      "selected": true,
+      "reason": "原文以临界点灵巧手产线为例，展示了仿真学习、真机强化学习和在线持续学习如何降低部署成本并延长机器人保质期。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/pw7w3733sch7elauj091zyjsx"
+      }
+    },
+    {
+      "id": "igwkz558xrego85157o86w4k7",
+      "title": "AI学术打假兴起：从诺奖得主论文被质疑到开源证据库出现",
+      "originalTitle": "AI 学术打假时代来了，连诺奖得主都被公开处刑",
+      "summary": "AI正在改变学术打假的方式。数学系学生借助GPT 6.3 Astra复核麻省理工学院校长Sally Kornbluth参与的一篇2017年卵巢癌论文，发现图5e散点图只有16个数据点，按全部20个样本计算p值约为0.0542，按图中数据计算则为0.0190。",
+      "source": {
+        "name": "爱范儿"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/igwkz558xrego85157o86w4k7",
+        "original": "https://www.ifanr.com/1705723?utm_source=rss&utm_medium=rss&utm_campaign"
+      },
+      "publishedAt": "2026-12-30T07:32:19.000Z",
+      "discoveredAt": "2026-12-31T08:17:01.886Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "文章梳理了AI筛查论文数据异常的多起案例，并指出其可能带来的误伤风险，为理解AI学术打假的边界提供了参考。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/igwkz558xrego85157o86w4k7"
+      }
+    },
+    {
+      "id": "o4lyedc7p52bhcrg0linbb65i",
+      "title": "TRAE 与剪映专业版联动升级，「智能剪同款」上线",
+      "originalTitle": "TRAE × 剪映专业版：从素材整理到短剧创作新可能",
+      "summary": "TRAE 与剪映专业版电脑端能力联动升级，「智能剪同款」已在剪映 Hub 正式上线。用户安装剪映插件后，在 TRAE 中输入一句需求即可唤起剪映 Hub 完成素材剪辑或零实拍成片生成，成片可转入剪映多轨道继续精修。该能力支持分屏快切、日系电影、抠像拼贴、无限穿梭四种风格，并覆盖反转带货短剧、高奢产品广告、3D 奇幻漫剧等创作场景。",
+      "source": {
+        "name": "TRAE.ai"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/o4lyedc7p52bhcrg0linbb65i",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzkxMTY4NTAyNQ==&mid=2247525355&idx=2&sn=baf45a0f2e2d650d03c2a83f8a2ce8f0&chksm=c0ea527a13d549d286df817fe6fd9b707aec5f154919f715f9b740e24f5f95d8f38c1c65e9a4&xtrack=1"
+      },
+      "publishedAt": "2026-12-31T08:00:00.000Z",
+      "discoveredAt": "2026-12-31T08:10:24.000Z",
+      "category": "ai-products",
+      "score": 62,
+      "selected": true,
+      "reason": "原文给出了TRAE与剪映专业版联动的接入步骤、核心功能和实操答疑，读者可以据此判断这一能力如何改变视频创作流程。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/o4lyedc7p52bhcrg0linbb65i"
+      }
+    },
     {
       "id": "hn8qsaoezwves5w24bs411kf7",
       "title": "Qoder 发布 Qoder Video 插件与云端多模态视频工作台",
@@ -47,6 +116,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/x2mar5qfx4ciben7jpsgwghbg"
+      }
+    },
+    {
+      "id": "xx8n87hajpjez81pu1jgkj7tn",
+      "title": "匿名上传1800万行代码声称证明朗兰兹互反律，MIT数学家已启动独立验证",
+      "originalTitle": "匿名上传 1800 万行代码，数学界等了 60 年的「大一统」，要来了？",
+      "summary": "匿名用户constantterm在GitHub上传近100GB、约1800万行Lean代码，声称证明了数域上的朗兰兹互反律，并附带大黎曼假设、拉马努金猜想等成果清单。MIT数学家Andrew Sutherland已启动独立验证，8项检查中5项通过、1项运行中、2项因数据量过大暂无结论；社区讨论指向Anthropic数学研究员Levent Alpöge，代码对比发现数千个文件与其此前公开代码重合。",
+      "source": {
+        "name": "爱范儿"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/xx8n87hajpjez81pu1jgkj7tn",
+        "original": "https://www.ifanr.com/1705713?utm_source=rss&utm_medium=rss&utm_campaign"
+      },
+      "publishedAt": "2026-12-31T02:22:32.000Z",
+      "discoveredAt": "2026-12-31T08:17:01.801Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "原文梳理了匿名上传的朗兰兹互反律证明仓库内容、验证进展与AI参与痕迹，读者可据此了解这一数学事件的当前状态。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/xx8n87hajpjez81pu1jgkj7tn"
       }
     },
     {
@@ -1223,29 +1315,6 @@
       }
     },
     {
-      "id": "qju96xkmv29ikuco08zrr8hu3",
-      "title": "OpenAI 总裁布罗克曼：使用 Skydive 就是活在未来",
-      "originalTitle": null,
-      "summary": "OpenAI 联合创始人兼总裁格雷格·布罗克曼在 X 平台发文称，使用 Skydive 就是活在未来，并转发了用户对其改变人生般体验的评价。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/qju96xkmv29ikuco08zrr8hu3",
-        "original": "https://www.ithome.com/1/048/496.htm"
-      },
-      "publishedAt": "2026-12-28T07:49:36.000Z",
-      "discoveredAt": "2026-12-28T08:03:01.008Z",
-      "category": "opinion",
-      "score": 78,
-      "selected": true,
-      "reason": "布罗克曼的评价把 Skydive 定位为实时桌面智能体，读者可据此理解其与传统截屏式操控的差异。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/qju96xkmv29ikuco08zrr8hu3"
-      }
-    },
-    {
       "id": "rcbbgmb5l4ncl3112z02nu4oz",
       "title": "Claude 桌面客户端被曝内置隐藏扫描模块，Anthropic 称用于识别账号贩子",
       "originalTitle": "全网炸锅！Claude客户端内置木马被发现，A社远程激活，全盘扫描",
@@ -1267,30 +1336,7 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/rcbbgmb5l4ncl3112z02nu4oz"
       }
-    },
-    {
-      "id": "fpl09ace5xr9fpomsqv4l8z73",
-      "title": "Fermion Research 开源 Neutrino-2：26.4B 循环推理模型压缩至 4.8GB，九项评测保留原版 98.8% 得分",
-      "originalTitle": "Neutrino-2 开源： 26.4B 压缩至 4.8 GB，九项评测保留原版 98.8% 得分",
-      "summary": "Fermion Research 开源了基于 Inkling-2-Mini 的 26.4B 循环推理模型 Neutrino-2，将 52.14GB 的 16 位权重压缩至约 4.8GB，并在九项基准评测中保留原版 98.8% 的平均得分。",
-      "source": {
-        "name": "魔搭ModelScope社区"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/fpl09ace5xr9fpomsqv4l8z73",
-        "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517287&idx=1&sn=21a04cfd87e5632bd1a1cb4d6cd58d2b&chksm=c5b417ae17e54244dde671b0c8bc40218dc31e4c3e4a6432591a904d6214b31c87f91219f441&xtrack=1"
-      },
-      "publishedAt": "2026-12-28T08:35:52.000Z",
-      "discoveredAt": "2026-12-28T08:42:54.000Z",
-      "category": "ai-models",
-      "score": 78,
-      "selected": true,
-      "reason": "原文给出了压缩后的体积、基准保留率、本地部署速度和上下文内存占用，读者可据此评估端侧可用性。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/fpl09ace5xr9fpomsqv4l8z73"
-      }
     }
   ],
-  "syncedAt": "2026-12-31T07:45:05.099Z"
+  "syncedAt": "2026-12-31T08:45:06.485Z"
 }
