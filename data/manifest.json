@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "a063bafc",
-  "updatedAt": "2026-12-31T02:15:36.162Z",
+  "version": "c9c63d10",
+  "updatedAt": "2026-12-31T02:30:37.388Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-31T02:15:36.162Z",
-      "hash": "8dae0e12",
-      "file": "data/v/8dae0e12/hot.json",
+      "syncedAt": "2026-12-31T02:30:37.388Z",
+      "hash": "5fedcbf5",
+      "file": "data/v/5fedcbf5/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -113,7 +113,7 @@
               "CNN Business Tech",
               "The Verge · AI"
             ],
-            "latestAt": "2026-12-30T22:32:15.000Z"
+            "latestAt": "2026-12-31T01:32:55.000Z"
           },
           {
             "rank": 5,
@@ -141,6 +141,30 @@
           },
           {
             "rank": 6,
+            "id": "rcbbgmb5l4ncl3112z02nu4oz",
+            "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
+            "title": "Claude桌面版Umber Finch争议及后续指纹机制",
+            "source": {
+              "name": "量子位"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/rcbbgmb5l4ncl3112z02nu4oz",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973868&idx=1&sn=e3d38c9aade4f6e2126bfefdb30fb2dc&chksm=e98097f80c0f9b3bdab1d13e0b73827207c5ae6918ea474feb603a6f957ca9969adb18dcb062&xtrack=1",
+              "story": "http://localhost:3000/story/8687a1fe-7d62-4c40-8b93-5a0a88e5f132"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "蓝点网",
+              "IT之家·人工智能",
+              "The Verge · AI",
+              "t3n"
+            ],
+            "latestAt": "2026-12-31T01:45:00.000Z"
+          },
+          {
+            "rank": 7,
             "id": "euqhhls856q31xc70h48t2j1o",
             "storyPublicId": "9aee66bd-522b-47e9-a46e-6f5332894eb7",
             "title": "Meta 首席 AI 官汪滔争议言论与道歉",
@@ -163,7 +187,7 @@
             "latestAt": "2026-12-30T23:46:04.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "tn6us848nju1mz8972grpe26k",
             "storyPublicId": "e6b53d9d-e07d-428b-8cf3-612ffab86acd",
             "title": "Anthropic终止Claude桌面端反欺诈测试并删除数据",
@@ -187,7 +211,7 @@
             "latestAt": "2026-12-30T08:25:00.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "dmsjnplr8ziut9lg1uth3x2jx",
             "storyPublicId": "a708e8fe-91c4-404e-9350-dce848b198b8",
             "title": "腾讯WorkBuddy企业版启动2026年度评选，IDC提供评审支持",
@@ -210,7 +234,7 @@
             "latestAt": "2026-12-30T10:34:00.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "yrj5nciexln5brhqx832zt4rz",
             "storyPublicId": "25ba5d4c-ede6-42b9-8171-37bd6298e7bc",
             "title": "月之暗面发布首款Flash模型Kimi K3.2 Flash并上线API",
@@ -232,34 +256,9 @@
               "机器之心"
             ],
             "latestAt": "2026-12-30T09:00:00.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "ct88da4u8i9ne4nwvmw15hqzl",
-            "storyPublicId": "a4aa83df-7918-42d5-bd1d-a43a120dc973",
-            "title": "OpenAI 为 Codex Cloud 增加 iPhone/iPad 应用实时预览",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/ct88da4u8i9ne4nwvmw15hqzl",
-              "original": "https://www.ithome.com/1/048/819.htm",
-              "story": "http://localhost:3000/story/a4aa83df-7918-42d5-bd1d-a43a120dc973"
-            },
-            "sourceCount": 5,
-            "signalCount": 0,
-            "participantCount": 5,
-            "sourceNames": [
-              "The Decoder",
-              "爱范儿",
-              "APPSO",
-              "蓝点网",
-              "机器之心"
-            ],
-            "latestAt": "2026-12-29T09:35:14.000Z"
           }
         ],
-        "syncedAt": "2026-12-31T02:15:36.162Z"
+        "syncedAt": "2026-12-31T02:30:37.388Z"
       }
     },
     "selected": {
@@ -338,15 +337,15 @@
     }
   },
   "retained": [
-    "data/v/8dae0e12/hot.json",
+    "data/v/5fedcbf5/hot.json",
     "data/v/695a94d6/selected.json",
     "data/v/91dd793f/catalog.json",
     "data/v/a26ba844/freeModels.json",
+    "data/v/8dae0e12/hot.json",
     "data/v/1919bc50/hot.json",
     "data/v/96de1d04/freeModels.json",
     "data/v/26880ba3/freeModels.json",
     "data/v/bc104240/selected.json",
-    "data/v/db0d1b36/hot.json",
     "data/v/2dcdce65/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/9b8739aa/catalog.json"
