@@ -138,3 +138,11 @@ node scripts/hot-data-sync.mjs <selected|hot|daily|weekly|monthly|retry|init>
   - 普通失败按 5/10/20/30/60 分钟退避，最多 8 次，成功一次即清除
   - 报表同步时若当期尚未产出，按 5 分钟间隔推迟重试，最多 12 次；超限后放弃，等待下一次定时同步兜底
   - CDN 刷新被 jsDelivr 限流或失败时，写入 `~/.local/state/laojiao-hot-data/purge-pending.json`，由同一个 retry 定时任务按冷却时间或 5 分钟间隔延后重试（最多 8 次）
+
+## 产品配置（products/）
+
+小程序「产品」页与产品详情页的可配置数据源（手动维护，不参与定时同步）。
+
+- `products/config.json`：产品与分类配置（`schemaVersion: 1`）。通过修改该文件的 `online`、字段文案、`order` 等即可上下线产品；任何修改（含换图）都要同步递增顶层 `version`。
+- `products/images/{id}/{id}-logo.webp`、`{id}-banner.webp`、`{id}-qrcode.png`：产品图片，按产品编号分目录、固定后缀；小程序端按命名规则推导 URL 并追加 `?v={version}` 刷新图片缓存。
+- 小程序端缓存 1 小时，过期后按小时时间桶请求 `products/config.json?slot=<hour>`；本地无缓存时使用包内兜底配置。

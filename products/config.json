@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "version": 202612312359,
+  "updatedAt": "2026-12-31T23:59:00+08:00",
+  "categories": [
+    {
+      "id": "mini-program",
+      "name": "小程序",
+      "order": 1,
+      "enabled": true
+    },
+    {
+      "id": "mini-game",
+      "name": "小游戏",
+      "order": 2,
+      "enabled": true
+    },
+    {
+      "id": "official-account",
+      "name": "公众号",
+      "order": 3,
+      "enabled": true
+    },
+    {
+      "id": "website",
+      "name": "网站",
+      "order": 4,
+      "enabled": true
+    },
+    {
+      "id": "community",
+      "name": "社群",
+      "order": 5,
+      "enabled": true
+    }
+  ],
+  "products": [
+    {
+      "id": "p-mp-laojiao",
+      "name": "老角",
+      "categoryId": "mini-program",
+      "emoji": "🎩",
+      "color": "#EFE9F6",
+      "images": [],
+      "online": true,
+      "badge": {
+        "text": "已上线",
+        "type": "online"
+      },
+      "order": 1,
+      "tags": [
+        "品牌站",
+        "作品集",
+        "入口"
+      ],
+      "desc": "老角的个人品牌站：产品、资源、动态、合作一站看全。",
+      "detail": "就是你现在打开的这个小程序：把做出来的产品、整理的资源、最近的动态和合作方式收在一个页面里。跟着老角，用 AI 做副业。",
+      "highlights": [
+        "产品 / 资源 / 动态一站看全",
+        "合作方式与案例透明",
+        "内容持续更新"
+      ],
+      "action": {
+        "type": "search"
+      }
+    },
+    {
+      "id": "p-mp-omr",
+      "name": "一模路通",
+      "categoryId": "mini-program",
+      "emoji": "🛰",
+      "color": "#E9F0F5",
+      "images": [
+        "logo",
+        "banner"
+      ],
+      "online": true,
+      "badge": {
+        "text": "已上线",
+        "type": "online"
+      },
+      "order": 2,
+      "tags": [
+        "工具",
+        "监控",
+        "AI 网关"
+      ],
+      "desc": "桌面端 AI 网关的移动监控与轻控制台。",
+      "detail": "一模路通是 OneModelRouter 桌面网关的小程序端：在外也能看模型调用、渠道健康和免费额度，支持积分自动领取、渠道启停等轻控制。数据走端到端加密中继，业务数据不落库，凭据永不下发手机。",
+      "highlights": [
+        "端到端加密直连桌面端",
+        "免费额度情报与积分领取",
+        "渠道与模型组轻控制"
+      ],
+      "action": {
+        "type": "search"
+      }
+    },
+    {
+      "id": "p-gm-sudoku",
+      "name": "数独手记",
+      "categoryId": "mini-game",
+      "emoji": "🔢",
+      "color": "#E7F0F6",
+      "images": [
+        "logo"
+      ],
+      "online": true,
+      "badge": {
+        "text": "已上线",
+        "type": "online"
+      },
+      "order": 1,
+      "tags": [
+        "数独",
+        "益智",
+        "笔记"
+      ],
+      "desc": "一边解数独，一边留笔记，卡壳不抓瞎。",
+      "detail": "在经典数独上加了笔记层：候选数随手标，卡住时回看自己的推理痕迹。难度从入门到地狱逐级解锁，题库持续更新。",
+      "highlights": [
+        "候选数笔记随手标",
+        "题库持续更新",
+        "入门到地狱难度分级"
+      ],
+      "action": {
+        "type": "miniprogram",
+        "appId": "wx4094dcf33745b699"
+      }
+    },
+    {
+      "id": "p-gm-dolls",
+      "name": "整理我的装柜",
+      "categoryId": "mini-game",
+      "emoji": "🧸",
+      "color": "#F3E4F7",
+      "images": [
+        "logo",
+        "banner"
+      ],
+      "online": true,
+      "badge": {
+        "text": "已上线",
+        "type": "online"
+      },
+      "order": 2,
+      "tags": [
+        "收集",
+        "搭配",
+        "休闲"
+      ],
+      "desc": "梳妆台收纳整理：归类彩妆首饰，布置粉紫化妆角。",
+      "detail": "把彩妆、香水和首饰分类归位，擦亮镜子、摆好托盘，自由布置粉紫梳妆台，解锁更多收纳摆件。",
+      "highlights": [
+        "彩妆首饰逐件归位",
+        "梳妆台面自由布置",
+        "收集限定收纳摆件"
+      ],
+      "action": {
+        "type": "search"
+      }
+    },
+    {
+      "id": "p-gm-wardrobe",
+      "name": "潮玩娃娃集合",
+      "categoryId": "mini-game",
+      "emoji": "🧸",
+      "color": "#FDEEE0",
+      "images": [
+        "logo"
+      ],
+      "online": true,
+      "badge": {
+        "text": "已上线",
+        "type": "online"
+      },
+      "order": 3,
+      "tags": [
+        "消除",
+        "收纳",
+        "休闲"
+      ],
+      "desc": "壁柜收纳盒里叠放着许多娃娃，逐层取出凑三消，清空棋盘即过关。",
+      "detail": "壁柜收纳盒里叠放娃娃，逐层取出凑三只同色同款即消除，清空棋盘过关；闯关不限时，每日挑战限时同题。",
+      "highlights": [
+        "30 款娃娃，同色同款三连消除",
+        "压盖判定清晰，三件道具辅助",
+        "闯关不限时，每日限时同题"
+      ],
+      "action": {
+        "type": "search"
+      }
+    },
+    {
+      "id": "p-gzh-ai",
+      "name": "老角AI实践",
+      "categoryId": "official-account",
+      "emoji": "✍️",
+      "color": "#EAF0E4",
+      "images": [],
+      "online": true,
+      "badge": {
+        "text": "持续更新",
+        "type": "updating"
+      },
+      "order": 1,
+      "tags": [
+        "公众号",
+        "AI",
+        "实战"
+      ],
+      "desc": "老角的 AI 实战记录：用过才算数。",
+      "detail": "只写自己真实跑过的 AI 实践：工具怎么接、工作流怎么搭、成本怎么算、坑在哪里。每篇都附可复现的步骤，看完能照着做。",
+      "highlights": [
+        "真实项目实测",
+        "附可复现步骤",
+        "每周稳定更新"
+      ],
+      "action": {
+        "type": "search"
+      }
+    },
+    {
+      "id": "p-gzh-naodong",
+      "name": "脑洞益智馆",
+      "categoryId": "official-account",
+      "emoji": "💡",
+      "color": "#FBF0E4",
+      "images": [
+        "logo"
+      ],
+      "online": true,
+      "badge": {
+        "text": "持续更新",
+        "type": "updating"
+      },
+      "order": 2,
+      "tags": [
+        "公众号",
+        "益智",
+        "脑洞"
+      ],
+      "desc": "益智内容与脑洞游戏拆解，越玩越上头。",
+      "detail": "专注益智小游戏与脑洞题：经典谜题的解法拆解、新游戏的通关思路、烧脑谜题的出题逻辑。适合碎片时间动一动脑子。",
+      "highlights": [
+        "益智游戏拆解",
+        "烧脑谜题解析",
+        "碎片时间可读"
+      ],
+      "action": {
+        "type": "search"
+      }
+    },
+    {
+      "id": "p-site-main",
+      "name": "老角",
+      "categoryId": "website",
+      "emoji": "🌐",
+      "color": "#E3EEF7",
+      "images": [],
+      "online": true,
+      "badge": {
+        "text": "在线",
+        "type": "online"
+      },
+      "order": 1,
+      "tags": [
+        "网站",
+        "官网",
+        "作品集"
+      ],
+      "desc": "老角官网：所有产品和资源的统一入口。",
+      "detail": "老角的官网：产品、资源、文章、合作方式都在这里。手机浏览器直接打开，不用安装任何东西。",
+      "highlights": [
+        "统一入口",
+        "移动端适配",
+        "持续更新"
+      ],
+      "action": {
+        "type": "search"
+      }
+    },
+    {
+      "id": "p-site-omr",
+      "name": "一模路通",
+      "categoryId": "website",
+      "emoji": "🖥",
+      "color": "#EDEBF5",
+      "images": [
+        "logo",
+        "banner"
+      ],
+      "online": true,
+      "badge": {
+        "text": "在线",
+        "type": "online"
+      },
+      "order": 2,
+      "tags": [
+        "网关",
+        "路由",
+        "免费模型"
+      ],
+      "desc": "各家免费模型，收成一个 OpenAI 接口。",
+      "detail": "聚合 20 多家免费模型通道为一个 OpenAI 兼容网关，限流、报错自动切换。",
+      "highlights": [
+        "OpenAI 兼容 /v1 统一接口",
+        "内置多渠道，面板勾选启用",
+        "模型组轮询，自动换模型",
+        "多账号池，失败自动换号",
+        "每日积分自动领取",
+        "凭据加密只存本机"
+      ],
+      "action": {
+        "type": "web",
+        "url": "https://one-model-router.traesite.cn/"
+      }
+    },
+    {
+      "id": "p-group-ai",
+      "name": "老角AI副业群",
+      "categoryId": "community",
+      "emoji": "👥",
+      "color": "#E8F3EC",
+      "images": [],
+      "online": true,
+      "badge": {
+        "text": "活跃",
+        "type": "updating"
+      },
+      "order": 1,
+      "tags": [
+        "社群",
+        "AI",
+        "副业"
+      ],
+      "desc": "用 AI 做副业的人在这里交换方法和结果。",
+      "detail": "围绕「用 AI 做副业」的群：选题、做产品、接单、变现的路子都聊，晒结果也晒踩坑。入群先自我介绍，拒绝纯广告。",
+      "highlights": [
+        "AI 副业实战交流",
+        "晒结果也晒踩坑",
+        "拒绝纯广告"
+      ],
+      "action": {
+        "type": "search"
+      }
+    },
+    {
+      "id": "p-group-opc",
+      "name": "OCP交流群",
+      "categoryId": "community",
+      "emoji": "🧭",
+      "color": "#FBF0E4",
+      "images": [],
+      "online": true,
+      "badge": {
+        "text": "活跃",
+        "type": "updating"
+      },
+      "order": 2,
+      "tags": [
+        "社群",
+        "OCP",
+        "一人公司"
+      ],
+      "desc": "一人公司（OCP）实践者的交流群。",
+      "detail": "一个人做公司的群：产品、收入、节奏、心态都在聊。不定期进度接龙，把各自的账摊开说，互相照着镜子走。",
+      "highlights": [
+        "一人公司实践",
+        "定期进度接龙",
+        "账本与决策公开讨论"
+      ],
+      "action": {
+        "type": "search"
+      }
+    },
+    {
+      "id": "p-group-game",
+      "name": "小游戏开发交流群",
+      "categoryId": "community",
+      "emoji": "🎮",
+      "color": "#EDEBF5",
+      "images": [],
+      "online": true,
+      "badge": {
+        "text": "活跃",
+        "type": "updating"
+      },
+      "order": 3,
+      "tags": [
+        "社群",
+        "小游戏",
+        "开发"
+      ],
+      "desc": "做微信小游戏的人，从开发聊到变现。",
+      "detail": "微信小游戏开发者社群：引擎选型、上架审核、买量变现、广告位设计都聊。新人问题有人答，老人踩坑有人听。",
+      "highlights": [
+        "开发与变现并重",
+        "审核踩坑即时同步",
+        "案例复盘分享"
+      ],
+      "action": {
+        "type": "search"
+      }
+    }
+  ]
+}
