@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "addbf41d",
-  "updatedAt": "2026-12-31T20:15:06.761Z",
+  "version": "6ef11869",
+  "updatedAt": "2026-12-31T21:15:13.694Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-31T18:45:37.140Z",
-      "hash": "e0afc219",
-      "file": "hot/data/v/e0afc219/hot.json",
+      "syncedAt": "2026-12-31T21:15:13.694Z",
+      "hash": "b43ec286",
+      "file": "hot/data/v/b43ec286/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -217,6 +217,28 @@
           },
           {
             "rank": 9,
+            "id": "vhndmoc2tlfa8nipkxu7ucu1e",
+            "storyPublicId": "a2ebbbf2-1410-4398-9ddb-56e6088fd92b",
+            "title": "谷歌 Gemini 3.8 Flash、3.6 Flash API 价格翻倍",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/vhndmoc2tlfa8nipkxu7ucu1e",
+              "original": "https://www.ithome.com/1/050/618.htm",
+              "story": "http://localhost:3000/story/a2ebbbf2-1410-4398-9ddb-56e6088fd92b"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "The New Stack",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-31T20:54:19.000Z"
+          },
+          {
+            "rank": 10,
             "id": "i97v123w1xlf8zjzoylug6x3v",
             "storyPublicId": "90e52621-1bd6-4ff9-a773-860ba7201069",
             "title": "Meta AI负责人道歉并称贬低人类言论是思想实验",
@@ -238,31 +260,9 @@
               "The Verge · AI"
             ],
             "latestAt": "2026-12-31T01:32:55.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "ttizf1mnwyfkwbludhdaywi5b",
-            "storyPublicId": "d7882e6d-59d3-4a68-bf57-c19cc2014483",
-            "title": "CMU 提出潜空间编程 LSP，物理基准达 64.9%",
-            "source": {
-              "name": "机器之心"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/ttizf1mnwyfkwbludhdaywi5b",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084415&idx=1&sn=e6b1cc6325c17f0db431c4eaeab33052&chksm=85c2b41b9a57b7603874c7699107e94f04702ffd9b5f4e230bafaca79e161e70ff01b11db778&xtrack=1",
-              "story": "http://localhost:3000/story/d7882e6d-59d3-4a68-bf57-c19cc2014483"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "MarkTechPost",
-              "机器之心"
-            ],
-            "latestAt": "2026-12-31T17:58:14.000Z"
           }
         ],
-        "syncedAt": "2026-12-31T18:45:37.140Z"
+        "syncedAt": "2026-12-31T21:15:13.694Z"
       }
     },
     "selected": {
@@ -302,13 +302,13 @@
     }
   },
   "retained": [
-    "hot/data/v/e0afc219/hot.json",
+    "hot/data/v/b43ec286/hot.json",
     "hot/data/v/f1bf5721/selected.json",
     "hot/data/v/91dd793f/catalog.json",
+    "hot/data/v/e0afc219/hot.json",
     "hot/data/v/86ebc9bf/selected.json",
     "hot/data/v/67eb99a8/selected.json",
     "hot/data/v/22d36644/hot.json",
-    "hot/data/v/778de665/hot.json",
     "data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
     "data/v/f38fcb24/freeModels.json",
