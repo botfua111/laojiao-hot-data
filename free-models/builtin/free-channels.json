@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 16,
-  "updatedAt": "2026-12-31T11:20:38.851Z",
+  "version": 17,
+  "updatedAt": "2026-12-31T11:40:08.959Z",
   "channels": [
     {
       "key": "builtin:340c3ae118",
@@ -1264,7 +1264,27 @@
       "domain": "api.bypassed.sh",
       "grade": "other",
       "score": 80
+    },
+    {
+      "key": "builtin:aliyun-com",
+      "name": "阿里云百炼",
+      "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "protocol": "openai",
+      "models": [
+        "Qwen 3.7 Plus",
+        "Qwen 3.6 Plus",
+        "Qwen 3.5 Plus"
+      ],
+      "homepage": "https://help.aliyun.com",
+      "registerUrl": "https://help.aliyun.com/zh/model-studio/new-free-quota",
+      "needAccount": true,
+      "sourceItemId": "ch:aliyun-com",
+      "note": "",
+      "group": "api",
+      "domain": "dashscope.aliyuncs.com",
+      "grade": "featured",
+      "score": 71
     }
   ],
-  "syncedAt": "2026-12-31T11:21:26.034Z"
+  "syncedAt": "2026-12-31T11:40:38.459Z"
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 17,
-  "updatedAt": "2026-12-31T11:23:35.406Z",
+  "version": 18,
+  "updatedAt": "2026-12-31T11:40:08.959Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -69,6 +69,21 @@
       "omrProviderIds": [
         "builtin:aiplatform-googleapis-com"
       ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:aliyun-com",
+      "name": "阿里云百炼",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 76,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "homepage": "https://help.aliyun.com",
+      "domain": "dashscope.aliyuncs.com",
+      "omrProviderIds": [],
       "omrChannelIds": []
     },
     {
@@ -1209,11 +1224,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 64,
+      "score": 75,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.siliconflow.cn/v1",
-      "homepage": "https://cloud.siliconflow.cn/i/yzsyS3xL",
+      "homepage": "https://www.siliconflow.cn",
       "domain": "api.siliconflow.cn",
       "omrProviderIds": [
         "siliconflow"
@@ -1516,22 +1531,6 @@
       "baseUrl": "",
       "homepage": "https://www.agenta.ai/pricing",
       "domain": "agenta.ai",
-      "omrProviderIds": [],
-      "omrChannelIds": [],
-      "periodTag": "newcomer"
-    },
-    {
-      "itemId": "ch:aliyun-com",
-      "name": "阿里云百炼",
-      "group": "product",
-      "grade": "featured",
-      "gradeLabel": "精选",
-      "score": 69,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "",
-      "homepage": "https://help.aliyun.com/zh/model-studio/new-free-quota",
-      "domain": "help.aliyun.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "newcomer"
@@ -1895,7 +1894,7 @@
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "",
-      "homepage": "https://landing.ai/pricing-agentic-apis",
+      "homepage": "https://landing.ai",
       "domain": "landing.ai",
       "omrProviderIds": [],
       "omrChannelIds": [],
@@ -1911,7 +1910,7 @@
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "",
-      "homepage": "https://livekit.com/pricing",
+      "homepage": "https://livekit.com",
       "domain": "livekit.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
@@ -2025,7 +2024,7 @@
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "",
-      "homepage": "https://www.qiniu.com/ai/models",
+      "homepage": "https://www.qiniu.com",
       "domain": "qiniu.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
@@ -2245,5 +2244,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T11:24:19.942Z"
+  "syncedAt": "2026-12-31T11:40:38.463Z"
 }
