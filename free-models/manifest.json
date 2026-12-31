@@ -1,20 +1,20 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "59dbec04",
-  "updatedAt": "2026-12-31T14:10:07.401Z",
+  "version": "727b13b9",
+  "updatedAt": "2026-12-31T14:39:30.324Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "freeModels": {
-      "syncedAt": "2026-12-31T14:10:07.353Z",
-      "hash": "04d3d326",
-      "file": "free-models/data/v/04d3d326/freeModels.json",
+      "syncedAt": "2026-12-31T14:39:30.266Z",
+      "hash": "f12556ec",
+      "file": "free-models/data/v/f12556ec/freeModels.json",
       "count": 156,
       "stats": {
         "channels": 156,
         "offers": 190,
-        "api": 108,
-        "product": 48,
+        "api": 109,
+        "product": 47,
         "dropped": 0,
         "rawOffers": 190,
         "bySource": {
@@ -24,32 +24,32 @@
         "merged": 23,
         "integrated": 5,
         "offline": 27,
-        "featured": 20,
+        "featured": 19,
         "excellent": 1,
         "good": 5,
         "normal": 6,
         "poor": 0,
-        "other": 98,
-        "none": 26
+        "other": 100,
+        "none": 25
       }
     },
     "builtinChannels": {
-      "syncedAt": "2026-12-31T13:05:51.342Z",
+      "syncedAt": "2026-12-31T14:39:30.319Z",
       "file": "free-models/builtin/free-channels.json",
-      "version": 19,
-      "count": 66
+      "version": 20,
+      "count": 67
     },
     "channelRatings": {
-      "syncedAt": "2026-12-31T14:10:07.401Z",
+      "syncedAt": "2026-12-31T14:39:30.324Z",
       "file": "free-models/builtin/channel-ratings.json",
-      "version": 25,
-      "count": 130
+      "version": 26,
+      "count": 131
     }
   },
   "retained": [
+    "free-models/data/v/f12556ec/freeModels.json",
     "free-models/data/v/04d3d326/freeModels.json",
     "free-models/data/v/9328f054/freeModels.json",
-    "free-models/data/v/3ff4f2fa/freeModels.json",
     "data/v/e48ba0df/hot.json",
     "data/v/0d842f49/selected.json",
     "data/v/91dd793f/catalog.json",

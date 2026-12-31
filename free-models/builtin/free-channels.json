@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 19,
-  "updatedAt": "2026-12-31T13:05:16.949Z",
+  "version": 20,
+  "updatedAt": "2026-12-31T14:38:41.369Z",
   "channels": [
     {
       "key": "builtin:340c3ae118",
@@ -1364,7 +1364,28 @@
       "domain": "coda.api.rime.ai",
       "grade": "normal",
       "score": 79
+    },
+    {
+      "key": "builtin:modelverse-cn",
+      "name": "UCloud 星图",
+      "baseUrl": "https://api.modelverse.cn",
+      "protocol": "openai",
+      "models": [
+        "hy4.1-flash",
+        "deepseek-v4.1-flash-1214",
+        "qwen4-35b-a3b",
+        "kimi-k3.2-flash"
+      ],
+      "homepage": "https://www.ucloud.cn",
+      "registerUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
+      "needAccount": true,
+      "sourceItemId": "ch:modelverse-cn",
+      "note": "",
+      "group": "api",
+      "domain": "api.modelverse.cn",
+      "grade": "other",
+      "score": 68
     }
   ],
-  "syncedAt": "2026-12-31T13:05:51.342Z"
+  "syncedAt": "2026-12-31T14:39:30.319Z"
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 25,
-  "updatedAt": "2026-12-31T14:09:34.346Z",
+  "version": 26,
+  "updatedAt": "2026-12-31T14:38:41.369Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -68,6 +68,23 @@
       "domain": "aiplatform.googleapis.com",
       "omrProviderIds": [
         "builtin:aiplatform-googleapis-com"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:aliyun-com",
+      "name": "阿里云百炼",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 76,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "homepage": "https://help.aliyun.com",
+      "domain": "dashscope.aliyuncs.com",
+      "omrProviderIds": [
+        "builtin:aliyun-com"
       ],
       "omrChannelIds": []
     },
@@ -904,6 +921,21 @@
       "omrChannelIds": []
     },
     {
+      "itemId": "ch:modelverse-cn",
+      "name": "UCloud 星图",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 68,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.modelverse.cn",
+      "homepage": "https://www.ucloud.cn",
+      "domain": "api.modelverse.cn",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
       "itemId": "ch:munito-ai",
       "name": "Munito AI",
       "group": "api",
@@ -1589,24 +1621,6 @@
       "periodTag": "newcomer"
     },
     {
-      "itemId": "ch:aliyun-com",
-      "name": "阿里云百炼",
-      "group": "product",
-      "grade": "featured",
-      "gradeLabel": "精选",
-      "score": 71,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
-      "homepage": "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu",
-      "domain": "help.aliyun.com",
-      "omrProviderIds": [
-        "builtin:aliyun-com"
-      ],
-      "omrChannelIds": [],
-      "periodTag": "other"
-    },
-    {
       "itemId": "ch:antigravity-google",
       "name": "Google Antigravity",
       "group": "product",
@@ -2286,5 +2300,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T14:10:07.401Z"
+  "syncedAt": "2026-12-31T14:39:30.324Z"
 }
