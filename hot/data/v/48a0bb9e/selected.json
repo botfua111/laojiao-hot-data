@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 58,
+  "count": 56,
   "items": [
     {
       "id": "y3bmnelp67ru9k9klvcoc73ad",
@@ -212,9 +212,9 @@
     },
     {
       "id": "f1ga8jvx31thjhz0gr5avcisy",
-      "title": "美国 NSA 与白宫网络办公室等机构警告 AI 进展可能削弱互联网加密",
-      "originalTitle": "AI advances could weaken internet encryption, US agencies warn",
-      "summary": "美国国家安全局、白宫网络办公室等联邦机构周三警告，人工智能进展可能威胁保护互联网用户的加密标准，呼吁各组织加强网络防御，这是联邦机构首次公开指出这类加密弱点。",
+      "title": "美国联邦机构警告 AI 进展威胁加密标准，呼吁尽快迁移椭圆曲线加密",
+      "originalTitle": "function imageLoadError(img) { const fallbackImage = '/media/sites/cnn/cnn-fallback-image.jpg'; img.removeAttribute('onerror'); img.src = fallbackImage; let element = img.previousElementSibling; while (element && element.tagName === 'SOURCE') { element.srcset = fallbackImage; // If we fall back to a JPG, drop any format-specific <source type>. element.removeAttribute('type'); element = element.previousElementSibling; } img.dataset.imgCssVars?.split(',').forEach((property) => { img.style.removeProperty(property); }); } Brooks Kraft/Corbis Historical/Getty Images/File",
+      "summary": "美国国家安全局、白宫网络办公室等联邦机构周三警告，AI 进展可能威胁保护互联网用户的加密标准，这是联邦机构首次公开指出此类漏洞。声明列出四类可能受 AI 威胁的加密算法，其中椭圆曲线加密被要求尽快迁移，官员称 Anthropic、OpenAI 等实验室的演示提高了紧迫性。目前尚无立即或广泛的攻击风险，但政府此前已呼吁加速向抗量子加密迁移。",
       "source": {
         "name": "CNN Business Tech"
       },
@@ -225,9 +225,9 @@
       "publishedAt": "2026-12-31T00:40:47.252Z",
       "discoveredAt": "2026-12-31T01:16:03.176Z",
       "category": "industry",
-      "score": 76,
+      "score": 82,
       "selected": true,
-      "reason": "美国联邦机构公开提示 AI 进展可能削弱椭圆曲线加密，并解释了组织向更安全的后量子加密迁移为何更紧迫。",
+      "reason": "美国联邦机构公开指出 AI 进展可能威胁椭圆曲线加密，并援引 Anthropic、OpenAI 等实验室的演示，说明加密迁移的紧迫性。",
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/f1ga8jvx31thjhz0gr5avcisy"
@@ -1269,52 +1269,6 @@
       }
     },
     {
-      "id": "gfg67md4hrvfm1thkw2cn3yr0",
-      "title": "腾讯混元发布 Hypa，拓展物理世界智能体",
-      "originalTitle": "Hypa 发布： 拓展物理世界智能体",
-      "summary": "腾讯混元发布 Hypa（Hunyuan Physical Agent），通过五个极简工具接口复用 Claude Code、Codex 等 Coding Agent 脚手架连接物理世界，并基于 Hy4 训练得到 Hy4-Hypa。",
-      "source": {
-        "name": "腾讯混元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/gfg67md4hrvfm1thkw2cn3yr0",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499502&idx=1&sn=5dfa8307511b786ef8de93a3451bacbe&chksm=c18de0a394d7b87ad9a9ac43981035b1f30d84cc866936bc5ada376ffe6991774a18bc6702a7&xtrack=1"
-      },
-      "publishedAt": "2026-12-28T14:19:09.000Z",
-      "discoveredAt": "2026-12-28T14:25:11.000Z",
-      "category": "ai-models",
-      "score": 66,
-      "selected": true,
-      "reason": "原文提出用五个极简工具接口复用现有 Coding Agent 脚手架连接物理世界，并给出 100k RUA 轨迹训练后跨任务成功率与 Token 成本的具体变化。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/gfg67md4hrvfm1thkw2cn3yr0"
-      }
-    },
-    {
-      "id": "ofrl5iqrtovlten5p2j70orr7",
-      "title": "AI Council 发布多模型盲评工具，用 Devil's Advocate 对抗 LLM 迎合",
-      "originalTitle": "AI Council: Counter LLM sycophancy with blind peer critique and Devil's Advocate",
-      "summary": "AI Council 发布一个只读的多模型评审工具，把命题、权衡或代码快照交给 Analyst、Critic、Practical 三个专家模型和 Coordinator，通过匿名轮换的同行评审与 Devil's Advocate 环节强制指出弱点。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ofrl5iqrtovlten5p2j70orr7",
-        "original": "https://github.com/arora-raghav/ai-council"
-      },
-      "publishedAt": "2026-12-28T14:03:37.000Z",
-      "discoveredAt": "2026-12-28T14:15:06.010Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "原文给出多模型盲评、强制弱点与 SHA-256 引用校验的具体机制，可用于判断它如何缓解单一 LLM 的迎合倾向。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ofrl5iqrtovlten5p2j70orr7"
-      }
-    },
-    {
       "id": "rcbbgmb5l4ncl3112z02nu4oz",
       "title": "Claude 桌面客户端被曝内置隐藏扫描模块，Anthropic 称用于识别账号贩子",
       "originalTitle": "全网炸锅！Claude客户端内置木马被发现，A社远程激活，全盘扫描",
@@ -1338,5 +1292,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-31T12:15:11.532Z"
+  "syncedAt": "2026-12-31T14:30:19.291Z"
 }
