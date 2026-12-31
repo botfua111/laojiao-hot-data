@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 8,
-  "updatedAt": "2026-12-31T01:33:52.638Z",
+  "version": 9,
+  "updatedAt": "2026-12-31T01:36:26.322Z",
   "items": [
     {
       "itemId": "ch:100milionseek-top",
@@ -507,8 +507,7 @@
       "homepage": "https://dots.ai/platform/docs",
       "domain": "note3-prev-api.askdiandian.com",
       "omrProviderIds": [
-        "dots-ai",
-        "builtin:dots-ai"
+        "dots-ai"
       ],
       "omrChannelIds": [],
       "usage": {
@@ -1819,22 +1818,6 @@
       "periodTag": "newcomer"
     },
     {
-      "itemId": "ch:aider-chat",
-      "name": "Aider",
-      "group": "product",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 78,
-      "display": "offline",
-      "routerStatus": "none",
-      "baseUrl": "https://100milionseek.top/v1",
-      "homepage": "https://100milionseek.top/",
-      "domain": "100milionseek.top",
-      "omrProviderIds": [],
-      "omrChannelIds": [],
-      "periodTag": "newcomer"
-    },
-    {
       "itemId": "ch:aliyun-com",
       "name": "阿里云百炼",
       "group": "product",
@@ -1995,24 +1978,6 @@
       "periodTag": "activity"
     },
     {
-      "itemId": "ch:cline-bot",
-      "name": "Cline",
-      "group": "product",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 78,
-      "display": "offline",
-      "routerStatus": "none",
-      "baseUrl": "https://100milionseek.top/v1",
-      "homepage": "https://100milionseek.top/",
-      "domain": "100milionseek.top",
-      "omrProviderIds": [],
-      "omrChannelIds": [
-        "cline"
-      ],
-      "periodTag": "newcomer"
-    },
-    {
       "itemId": "ch:clixad-io",
       "name": "Clixad",
       "group": "product",
@@ -2075,22 +2040,6 @@
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "monthly"
-    },
-    {
-      "itemId": "ch:continue-dev",
-      "name": "Continue",
-      "group": "product",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 78,
-      "display": "offline",
-      "routerStatus": "none",
-      "baseUrl": "https://100milionseek.top/v1",
-      "homepage": "https://100milionseek.top/",
-      "domain": "100milionseek.top",
-      "omrProviderIds": [],
-      "omrChannelIds": [],
-      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:creao-ai",
@@ -2343,7 +2292,9 @@
       "baseUrl": "https://api-inference.modelscope.cn/v1",
       "homepage": "https://www.modelscope.cn/",
       "domain": "modelscope.cn",
-      "omrProviderIds": [],
+      "omrProviderIds": [
+        "builtin:modelscope-cn-product"
+      ],
       "omrChannelIds": [],
       "periodTag": "daily"
     },
@@ -2672,7 +2623,9 @@
       "baseUrl": "https://maas-api.unisound.com/v1",
       "homepage": "https://maas.unisound.com",
       "domain": "maas.unisound.com",
-      "omrProviderIds": [],
+      "omrProviderIds": [
+        "builtin:unisound-com"
+      ],
       "omrChannelIds": [],
       "periodTag": "weekly"
     },
@@ -2720,7 +2673,9 @@
       "baseUrl": "https://api.agnes-ai.cn/v1",
       "homepage": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
       "domain": "wiki.agnes-ai.cn",
-      "omrProviderIds": [],
+      "omrProviderIds": [
+        "builtin:wiki-agnes-ai-cn"
+      ],
       "omrChannelIds": [],
       "periodTag": "other"
     },
@@ -2808,5 +2763,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T01:33:57.806Z"
+  "syncedAt": "2026-12-31T01:36:31.255Z"
 }
