@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "b5e12aa7",
-  "updatedAt": "2026-12-31T00:30:15.517Z",
+  "version": "108bc2a7",
+  "updatedAt": "2026-12-31T00:45:13.922Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-31T00:00:15.011Z",
-      "hash": "8998e4c5",
-      "file": "data/v/8998e4c5/hot.json",
+      "syncedAt": "2026-12-31T00:45:13.922Z",
+      "hash": "db0d1b36",
+      "file": "data/v/db0d1b36/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -140,6 +140,29 @@
           },
           {
             "rank": 6,
+            "id": "euqhhls856q31xc70h48t2j1o",
+            "storyPublicId": "9aee66bd-522b-47e9-a46e-6f5332894eb7",
+            "title": "Meta 首席 AI 官汪滔闭门言论曝光，道歉称遭断章取义",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/euqhhls856q31xc70h48t2j1o",
+              "original": "https://www.ithome.com/1/049/445.htm",
+              "story": "http://localhost:3000/story/9aee66bd-522b-47e9-a46e-6f5332894eb7"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "CNN Business Tech",
+              "TechCrunch · AI"
+            ],
+            "latestAt": "2026-12-30T23:46:04.000Z"
+          },
+          {
+            "rank": 7,
             "id": "tn6us848nju1mz8972grpe26k",
             "storyPublicId": "e6b53d9d-e07d-428b-8cf3-612ffab86acd",
             "title": "Anthropic终止Claude桌面端反欺诈测试并删除数据",
@@ -163,7 +186,7 @@
             "latestAt": "2026-12-30T08:25:00.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "dmsjnplr8ziut9lg1uth3x2jx",
             "storyPublicId": "a708e8fe-91c4-404e-9350-dce848b198b8",
             "title": "腾讯WorkBuddy企业版启动2026年度评选，IDC提供评审支持",
@@ -184,29 +207,6 @@
               "腾讯WorkBuddy"
             ],
             "latestAt": "2026-12-30T10:34:00.000Z"
-          },
-          {
-            "rank": 8,
-            "id": "euqhhls856q31xc70h48t2j1o",
-            "storyPublicId": "9aee66bd-522b-47e9-a46e-6f5332894eb7",
-            "title": "Meta 首席 AI 官汪滔闭门言论曝光，道歉称遭断章取义",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/euqhhls856q31xc70h48t2j1o",
-              "original": "https://www.ithome.com/1/049/445.htm",
-              "story": "http://localhost:3000/story/9aee66bd-522b-47e9-a46e-6f5332894eb7"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "CNN Business Tech",
-              "TechCrunch · AI",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-30T07:15:17.320Z"
           },
           {
             "rank": 9,
@@ -258,7 +258,7 @@
             "latestAt": "2026-12-29T09:35:14.000Z"
           }
         ],
-        "syncedAt": "2026-12-31T00:00:15.011Z"
+        "syncedAt": "2026-12-31T00:45:13.922Z"
       }
     },
     "selected": {
@@ -337,15 +337,15 @@
     }
   },
   "retained": [
-    "data/v/8998e4c5/hot.json",
+    "data/v/db0d1b36/hot.json",
     "data/v/2dcdce65/selected.json",
     "data/v/91dd793f/catalog.json",
     "data/v/26880ba3/freeModels.json",
+    "data/v/8998e4c5/hot.json",
     "data/v/e1855aa8/selected.json",
     "data/v/93224db4/catalog.json",
     "data/v/f02ea8e3/hot.json",
     "data/v/3a81c863/freeModels.json",
-    "data/v/5c18ebeb/hot.json",
     "data/v/4d4606d4/selected.json",
     "data/v/4cd46a6b/freeModels.json",
     "data/v/9b8739aa/catalog.json"
