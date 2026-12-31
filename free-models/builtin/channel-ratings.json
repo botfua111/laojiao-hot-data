@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 24,
-  "updatedAt": "2026-12-31T13:28:23.875Z",
+  "version": 25,
+  "updatedAt": "2026-12-31T14:09:34.346Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -68,23 +68,6 @@
       "domain": "aiplatform.googleapis.com",
       "omrProviderIds": [
         "builtin:aiplatform-googleapis-com"
-      ],
-      "omrChannelIds": []
-    },
-    {
-      "itemId": "ch:aliyun-com",
-      "name": "阿里云百炼",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 76,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
-      "homepage": "https://help.aliyun.com",
-      "domain": "dashscope.aliyuncs.com",
-      "omrProviderIds": [
-        "builtin:aliyun-com"
       ],
       "omrChannelIds": []
     },
@@ -1606,6 +1589,24 @@
       "periodTag": "newcomer"
     },
     {
+      "itemId": "ch:aliyun-com",
+      "name": "阿里云百炼",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 71,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "homepage": "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu",
+      "domain": "help.aliyun.com",
+      "omrProviderIds": [
+        "builtin:aliyun-com"
+      ],
+      "omrChannelIds": [],
+      "periodTag": "other"
+    },
+    {
       "itemId": "ch:antigravity-google",
       "name": "Google Antigravity",
       "group": "product",
@@ -2202,6 +2203,25 @@
       "periodTag": "monthly"
     },
     {
+      "itemId": "ch:workbuddy-ai",
+      "name": "WorkBuddy 国际版",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 78,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://www.workbuddy.ai/",
+      "domain": "workbuddy.ai",
+      "omrProviderIds": [],
+      "omrChannelIds": [
+        "workbuddy-ai",
+        "workbuddy-cn"
+      ],
+      "periodTag": "other"
+    },
+    {
       "itemId": "ch:xiaohuanxiong-com",
       "name": "商汤 小浣熊",
       "group": "product",
@@ -2266,5 +2286,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T13:29:02.633Z"
+  "syncedAt": "2026-12-31T14:10:07.401Z"
 }
