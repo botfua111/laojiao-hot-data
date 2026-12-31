@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 20,
-  "updatedAt": "2026-12-31T12:07:46.699Z",
+  "version": 21,
+  "updatedAt": "2026-12-31T12:21:09.290Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -1470,7 +1470,9 @@
       "baseUrl": "https://gateway.vlm.run/openai",
       "homepage": "https://vlm.run",
       "domain": "gateway.vlm.run",
-      "omrProviderIds": [],
+      "omrProviderIds": [
+        "builtin:vlm-run"
+      ],
       "omrChannelIds": []
     },
     {
@@ -1485,7 +1487,9 @@
       "baseUrl": "https://api.vmodel.ai",
       "homepage": "https://vmodel.ai",
       "domain": "api.vmodel.ai",
-      "omrProviderIds": [],
+      "omrProviderIds": [
+        "builtin:vmodel-ai"
+      ],
       "omrChannelIds": []
     },
     {
@@ -2244,5 +2248,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T12:08:16.056Z"
+  "syncedAt": "2026-12-31T12:21:52.776Z"
 }

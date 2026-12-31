@@ -4,8 +4,8 @@
   "stats": {
     "channels": 154,
     "offers": 183,
-    "api": 104,
-    "product": 50,
+    "api": 106,
+    "product": 48,
     "dropped": 9,
     "rawOffers": 192,
     "bySource": {
@@ -32861,7 +32861,7 @@
           "provider": "七牛云",
           "key": "ft:d880e08357",
           "source": "perk",
-          "group": "product",
+          "group": "api",
           "name": "七牛云",
           "title": "七牛云 Conatus 每天免费用 1 亿 Token",
           "summary": "免费（每天 1 亿 Token，输入和输出共用）",
@@ -32880,58 +32880,84 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "normal",
-          "score": 72,
+          "grade": "other",
+          "score": 75,
           "scoreBreakdown": {
-            "quotaValue": 80,
+            "quotaValue": 85,
             "availability": 85,
-            "modelCapability": 65,
+            "modelCapability": 75,
             "entryBarrier": 45,
-            "stability": 70
+            "stability": 60
           },
-          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
               "https://www.qiniu.com/ai/free-models/conatus-2026",
-              "https://www.qiniu.com/ai/models"
+              "https://api.qnaigc.com/v1/models"
             ],
             "facts": {
               "name": "七牛云",
               "itemId": "ch:qiniu-com",
-              "homepage": "https://www.qiniu.com/ai/free-models/conatus-2026",
-              "baseUrl": "",
+              "homepage": "https://www.qiniu.com",
+              "baseUrl": "https://api.qnaigc.com/v1",
               "registerUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
               "needsAccount": true,
               "anonymous": false,
-              "apiCompatible": false,
-              "callable": true,
-              "quota": "Conatus 每天免费 1 亿 Token，输入输出共用，每日 00:00 重置不结转；充值大于 100 元后提升至每日 10 亿 Token",
-              "howTo": "七牛云 AI 大模型广场 Conatus Free 模型页，实名认证后获取 API Key 调用",
-              "limits": [
-                "需登录七牛云账号并完成实名认证",
-                "活动限时：2026-10-24 至 2026-12-31，结束后停止调用",
-                "仅支持活动免费额度，不支持付费续用"
-              ],
+              "callable": false,
+              "quota": "实名认证后每日免费 1 亿 Token，活动至 2027-01-31",
               "models": [
                 "qiniu/conatus-free"
               ],
               "modelDetails": [
                 {
                   "id": "qiniu/conatus-free",
-                  "vendor": "",
+                  "vendor": "七牛云",
                   "mainstream": false,
                   "contextWindow": 1000000,
-                  "callable": true
+                  "callable": false
                 }
               ],
-              "expiresAt": "2026-12-31"
+              "expiresAt": "2027-01-31",
+              "intro": "七牛云 Conatus 聚合大模型，实名认证后每日送 1 亿 Token，活动至 2027-01-31",
+              "logoSource": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.qiniu.com.png",
+              "quotaGrants": [
+                {
+                  "period": "activity",
+                  "label": "活动免费额度",
+                  "amount": "实名认证后每日免费 1 亿 Token，充值满 100 元提升至每日 10 亿",
+                  "startAt": "2026-10-24",
+                  "endAt": "2027-01-31"
+                }
+              ],
+              "access": {
+                "baseUrl": "https://api.qnaigc.com/v1",
+                "registerUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
+                "homepage": "https://www.qiniu.com",
+                "docsUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "yes",
+                "phone": "unknown",
+                "card": "none",
+                "oauth": null
+              },
+              "notes": [
+                "需登录并完成实名认证才能使用免费额度",
+                "每日 00:00 重置，未用额度不结转",
+                "活动 2027-01-31 23:59 结束后停止调用"
+              ],
+              "tags": [
+                "official",
+                "realname",
+                "limited"
+              ]
             },
-            "verifiedAt": "2026-12-29T21:12:24.864Z"
+            "verifiedAt": "2026-12-31T12:07:31.158Z"
           },
-          "lastCheckedAt": "2026-12-29T21:12:24.864Z",
-          "gradeReason": "可调用免费模型上下文 1M ≥ 100K"
+          "lastCheckedAt": "2026-12-31T12:07:31.158Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -34518,7 +34544,7 @@
       "domain": "landing.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/landing.ai.png?v=f923e2b4",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/landing.ai.png?v=786568d2",
           "name": "LandingAI",
           "intro": "LandingAI 官方文档提取 API 平台，新用户送 1000 积分"
         },
@@ -34872,7 +34898,7 @@
       "domain": "livekit.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/livekit.com.png?v=84303057",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/livekit.com.jpg?v=2480d644",
           "name": "LiveKit",
           "intro": "LiveKit 官方云平台，Build 档每月送 $2.50 推理额度"
         },
@@ -35482,7 +35508,7 @@
       "sources": [
         "perk"
       ],
-      "group": "product",
+      "group": "api",
       "name": "VLM Run",
       "title": "VLM Run 新用户送 10 美元",
       "summary": "≈¥67（10 美元，按模型榜汇率）",
@@ -35564,7 +35590,7 @@
           "provider": "VLM Run",
           "key": "ft:fcde17168e",
           "source": "perk",
-          "group": "product",
+          "group": "api",
           "name": "VLM Run",
           "title": "VLM Run 新用户送 10 美元",
           "summary": "≈¥67（10 美元，按模型榜汇率）",
@@ -35582,48 +35608,36 @@
           "updatedAt": "",
           "display": "active",
           "grade": "other",
-          "score": 73,
+          "score": 66,
           "scoreBreakdown": {
-            "quotaValue": 55,
-            "availability": 85,
-            "modelCapability": 80,
+            "quotaValue": 60,
+            "availability": 65,
+            "modelCapability": 60,
             "entryBarrier": 85,
-            "stability": 65
+            "stability": 70
           },
-          "periodTag": "newcomer",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://vlm.run/pricing"
+              "https://vlm.run/pricing",
+              "https://docs.vlm.run/gateway/authentication.md",
+              "https://docs.vlm.run/gateway/quickstart.md"
             ],
             "facts": {
               "name": "VLM Run",
               "itemId": "ch:vlm-run",
               "homepage": "https://vlm.run",
-              "baseUrl": "",
-              "registerUrl": "https://app.vlm.run",
+              "baseUrl": "https://gateway.vlm.run/openai",
+              "registerUrl": "https://app.vlm.run/sign-in",
               "needsAccount": true,
-              "anonymous": false,
-              "apiCompatible": false,
-              "callable": true,
-              "quota": "新用户注册送 $10 余额（≈¥67），无需信用卡（Starter $0/mo 档说明与定价页 FAQ 均明示）",
-              "howTo": "注册 Starter 免费档即得 $10 余额，按调用量扣减",
-              "limits": [
-                "一次性新用户额度，用完需升级或充值",
-                "Starter 档限 10 请求/分钟"
-              ],
+              "anonymous": true,
+              "callable": false,
+              "quota": "新用户送 10 美元免费额度，无需信用卡",
               "models": [
                 "vlmrun-orion-2:fast",
-                "vlmrun-orion-2:auto",
-                "vlmrun-orion-2:pro",
-                "vlmrun-orion-2:qwen3.6-35b-a3b",
-                "vlmrun-orion-2:gemma4-26b-a4b",
-                "vlmrun-orion-2:kimi-2.6",
-                "vlmrun-orion-2:gemini-flash-3.7",
-                "vlmrun-orion-2:sonnet-5",
-                "vlmrun-orion-2:opus-4.8",
-                "vlmrun-orion-2:gpt-5.6-sol"
+                "qwen/qwen3.5-0.8b",
+                "vlm-run/ocr:auto"
               ],
               "modelDetails": [
                 {
@@ -35631,82 +35645,95 @@
                   "vendor": "VLM Run",
                   "mainstream": false,
                   "contextWindow": null,
-                  "callable": true
+                  "callable": false
                 },
                 {
-                  "id": "vlmrun-orion-2:qwen3.6-35b-a3b",
+                  "id": "qwen/qwen3.5-0.8b",
                   "vendor": "阿里 Qwen",
                   "mainstream": true,
                   "contextWindow": null,
-                  "callable": true
+                  "callable": false
                 },
                 {
-                  "id": "vlmrun-orion-2:gemini-flash-3.7",
-                  "vendor": "Google",
-                  "mainstream": true,
+                  "id": "vlm-run/ocr:auto",
+                  "vendor": "VLM Run",
+                  "mainstream": false,
                   "contextWindow": null,
-                  "callable": true
-                },
-                {
-                  "id": "vlmrun-orion-2:opus-4.8",
-                  "vendor": "Anthropic",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": true
+                  "callable": false
                 }
               ],
-              "expiresAt": ""
+              "expiresAt": "",
+              "intro": "VLM Run 视觉模型网关，新用户送 10 美元，匿名可调用",
+              "logoSource": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/vlm.run.png",
+              "quotaGrants": [
+                {
+                  "period": "once",
+                  "label": "新人礼",
+                  "amount": "新用户注册送 10 美元免费额度，无需信用卡",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://gateway.vlm.run/openai",
+                "registerUrl": "https://app.vlm.run/sign-in",
+                "homepage": "https://vlm.run",
+                "docsUrl": "https://docs.vlm.run",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "yes",
+                "phone": "unknown",
+                "card": "none",
+                "oauth": null
+              },
+              "notes": [
+                "匿名可调用，每 IP 每日 2 美元额度上限",
+                "免费额度用完后按量付费",
+                "匿名调用有速度与每日额度限制"
+              ],
+              "tags": [
+                "relay"
+              ]
             },
-            "verifiedAt": "2026-12-30T00:07:06.395Z"
+            "verifiedAt": "2026-12-31T12:07:31.158Z"
           },
-          "lastCheckedAt": "2026-12-30T00:07:06.395Z",
-          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
+          "lastCheckedAt": "2026-12-31T12:07:31.158Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 73,
+      "score": 66,
       "scoreBreakdown": {
-        "quotaValue": 55,
-        "availability": 85,
-        "modelCapability": 80,
+        "quotaValue": 60,
+        "availability": 65,
+        "modelCapability": 60,
         "entryBarrier": 85,
-        "stability": 65
+        "stability": 70
       },
-      "periodTag": "newcomer",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://vlm.run/pricing"
+          "https://vlm.run/pricing",
+          "https://docs.vlm.run/gateway/authentication.md",
+          "https://docs.vlm.run/gateway/quickstart.md"
         ],
         "facts": {
           "name": "VLM Run",
           "itemId": "ch:vlm-run",
           "homepage": "https://vlm.run",
-          "baseUrl": "",
-          "registerUrl": "https://app.vlm.run",
+          "baseUrl": "https://gateway.vlm.run/openai",
+          "registerUrl": "https://app.vlm.run/sign-in",
           "needsAccount": true,
-          "anonymous": false,
-          "apiCompatible": false,
-          "callable": true,
-          "quota": "新用户注册送 $10 余额（≈¥67），无需信用卡（Starter $0/mo 档说明与定价页 FAQ 均明示）",
-          "howTo": "注册 Starter 免费档即得 $10 余额，按调用量扣减",
-          "limits": [
-            "一次性新用户额度，用完需升级或充值",
-            "Starter 档限 10 请求/分钟"
-          ],
+          "anonymous": true,
+          "callable": false,
+          "quota": "新用户送 10 美元免费额度，无需信用卡",
           "models": [
             "vlmrun-orion-2:fast",
-            "vlmrun-orion-2:auto",
-            "vlmrun-orion-2:pro",
-            "vlmrun-orion-2:qwen3.6-35b-a3b",
-            "vlmrun-orion-2:gemma4-26b-a4b",
-            "vlmrun-orion-2:kimi-2.6",
-            "vlmrun-orion-2:gemini-flash-3.7",
-            "vlmrun-orion-2:sonnet-5",
-            "vlmrun-orion-2:opus-4.8",
-            "vlmrun-orion-2:gpt-5.6-sol"
+            "qwen/qwen3.5-0.8b",
+            "vlm-run/ocr:auto"
           ],
           "modelDetails": [
             {
@@ -35714,69 +35741,106 @@
               "vendor": "VLM Run",
               "mainstream": false,
               "contextWindow": null,
-              "callable": true
+              "callable": false
             },
             {
-              "id": "vlmrun-orion-2:qwen3.6-35b-a3b",
+              "id": "qwen/qwen3.5-0.8b",
               "vendor": "阿里 Qwen",
               "mainstream": true,
               "contextWindow": null,
-              "callable": true
+              "callable": false
             },
             {
-              "id": "vlmrun-orion-2:gemini-flash-3.7",
-              "vendor": "Google",
-              "mainstream": true,
+              "id": "vlm-run/ocr:auto",
+              "vendor": "VLM Run",
+              "mainstream": false,
               "contextWindow": null,
-              "callable": true
-            },
-            {
-              "id": "vlmrun-orion-2:opus-4.8",
-              "vendor": "Anthropic",
-              "mainstream": true,
-              "contextWindow": null,
-              "callable": true
+              "callable": false
             }
           ],
-          "expiresAt": ""
+          "expiresAt": "",
+          "intro": "VLM Run 视觉模型网关，新用户送 10 美元，匿名可调用",
+          "logoSource": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/vlm.run.png",
+          "quotaGrants": [
+            {
+              "period": "once",
+              "label": "新人礼",
+              "amount": "新用户注册送 10 美元免费额度，无需信用卡",
+              "startAt": "",
+              "endAt": ""
+            }
+          ],
+          "access": {
+            "baseUrl": "https://gateway.vlm.run/openai",
+            "registerUrl": "https://app.vlm.run/sign-in",
+            "homepage": "https://vlm.run",
+            "docsUrl": "https://docs.vlm.run",
+            "claimUrl": ""
+          },
+          "signup": {
+            "email": "yes",
+            "phone": "unknown",
+            "card": "none",
+            "oauth": null
+          },
+          "notes": [
+            "匿名可调用，每 IP 每日 2 美元额度上限",
+            "免费额度用完后按量付费",
+            "匿名调用有速度与每日额度限制"
+          ],
+          "tags": [
+            "relay"
+          ]
         },
-        "verifiedAt": "2026-12-30T00:07:06.395Z"
+        "verifiedAt": "2026-12-31T12:07:31.158Z"
       },
-      "lastCheckedAt": "2026-12-30T00:07:06.395Z",
-      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
-      "domain": "vlm.run",
+      "lastCheckedAt": "2026-12-31T12:07:31.158Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "domain": "gateway.vlm.run",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/vlm.run.png?v=725a3071",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/gateway.vlm.run.png?v=725a3071",
           "name": "VLM Run",
-          "intro": "≈¥67（10 美元，按模型榜汇率）"
+          "intro": "VLM Run 视觉模型网关，新用户送 10 美元，匿名可调用"
         },
-        "tags": [],
+        "tags": [
+          {
+            "code": "relay",
+            "label": "第三方中转",
+            "tone": "warn"
+          },
+          {
+            "code": "no-signup",
+            "label": "免注册",
+            "tone": "good"
+          },
+          {
+            "code": "no-card",
+            "label": "免绑卡",
+            "tone": "good"
+          }
+        ],
         "quota": {
           "grants": [
             {
-              "period": "newcomer",
-              "label": "",
-              "amount": "新用户注册送 $10 余额（≈¥67），无需信用卡（Starter $0/mo 档说明与定价页 FAQ 均明示）",
+              "period": "once",
+              "label": "新人礼",
+              "amount": "新用户注册送 10 美元免费额度，无需信用卡",
               "startAt": "",
               "endAt": ""
             }
           ]
         },
         "models": {
-          "total": 4,
+          "total": 3,
           "filtered": false,
           "items": [
             {
-              "name": "vlmrun-orion-2:gemini-flash-3.7",
+              "name": "qwen/qwen3.5-0.8b",
               "context": null
             },
             {
-              "name": "vlmrun-orion-2:opus-4.8",
-              "context": null
-            },
-            {
-              "name": "vlmrun-orion-2:qwen3.6-35b-a3b",
+              "name": "vlm-run/ocr:auto",
               "context": null
             },
             {
@@ -35786,20 +35850,22 @@
           ]
         },
         "access": {
-          "baseUrl": "",
-          "registerUrl": "https://app.vlm.run",
+          "baseUrl": "https://gateway.vlm.run/openai",
+          "registerUrl": "https://app.vlm.run/sign-in",
           "homepage": "https://vlm.run",
-          "docsUrl": "",
+          "docsUrl": "https://docs.vlm.run",
           "claimUrl": "https://vlm.run/pricing"
         },
         "signup": {
-          "email": "unknown",
+          "email": "yes",
           "phone": "unknown",
-          "card": "unknown",
+          "card": "none",
           "oauth": null
         },
         "notes": [
-          "10 美元，按模型榜汇率"
+          "匿名可调用，每 IP 每日 2 美元额度上限",
+          "免费额度用完后按量付费",
+          "匿名调用有速度与每日额度限制"
         ]
       }
     },
@@ -35809,7 +35875,7 @@
       "sources": [
         "perk"
       ],
-      "group": "product",
+      "group": "api",
       "name": "VModel",
       "title": "VModel 新用户送 10 美元模型调用额度",
       "summary": "≈¥67（10 美元，按模型榜汇率）",
@@ -35891,7 +35957,7 @@
           "provider": "VModel",
           "key": "ft:fd3cf00ca3",
           "source": "perk",
-          "group": "product",
+          "group": "api",
           "name": "VModel",
           "title": "VModel 新用户送 10 美元模型调用额度",
           "summary": "≈¥67（10 美元，按模型榜汇率）",
@@ -35911,154 +35977,215 @@
           "grade": "other",
           "score": 73,
           "scoreBreakdown": {
-            "quotaValue": 55,
-            "availability": 85,
-            "modelCapability": 80,
+            "quotaValue": 60,
+            "availability": 80,
+            "modelCapability": 70,
             "entryBarrier": 85,
-            "stability": 65
+            "stability": 80
           },
-          "periodTag": "newcomer",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
               "https://vmodel.ai/docs/api/pricing.html",
-              "https://vmodel.ai/models/"
+              "https://vmodel.ai/docs/api/guides/authentication.html",
+              "https://vmodel.ai/"
             ],
             "facts": {
               "name": "VModel",
               "itemId": "ch:vmodel-ai",
               "homepage": "https://vmodel.ai",
-              "baseUrl": "",
+              "baseUrl": "https://api.vmodel.ai",
               "registerUrl": "https://vmodel.ai/",
               "needsAccount": true,
               "anonymous": false,
-              "apiCompatible": false,
-              "callable": true,
-              "quota": "新用户注册送 $10 模型调用额度（≈¥67），无需信用卡，全部模型（图像/视频/文本）可用",
-              "howTo": "官网注册即得免费额度，网页与 API 统一计费",
-              "limits": [
-                "一次性新用户额度，用完后需充值，服务在余额不足时暂停"
-              ],
+              "callable": false,
+              "quota": "新用户送 10 美元免费额度，无需信用卡",
               "models": [
-                "google/nano-banana",
-                "bytedance/seedream-4",
-                "openai/gpt-image-2-5",
-                "wan/3-0-prime"
+                "google/Nano Banana",
+                "bytedance/Seedream 4",
+                "vmodel/v-editor"
               ],
               "modelDetails": [
                 {
-                  "id": "google/nano-banana",
+                  "id": "google/Nano Banana",
                   "vendor": "Google",
                   "mainstream": true,
                   "contextWindow": null,
-                  "callable": true
+                  "callable": false
                 },
                 {
-                  "id": "bytedance/seedream-4",
+                  "id": "bytedance/Seedream 4",
                   "vendor": "字节 豆包",
                   "mainstream": true,
                   "contextWindow": null,
-                  "callable": true
+                  "callable": false
                 },
                 {
-                  "id": "openai/gpt-image-2-5",
-                  "vendor": "OpenAI",
-                  "mainstream": true,
+                  "id": "vmodel/v-editor",
+                  "vendor": "VModel",
+                  "mainstream": false,
                   "contextWindow": null,
-                  "callable": true
+                  "callable": false
                 }
               ],
-              "expiresAt": ""
+              "expiresAt": "",
+              "intro": "VModel AI 模型平台，新用户送 10 美元，无需信用卡，积分永久有效",
+              "logoSource": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/vmodel.ai.png",
+              "quotaGrants": [
+                {
+                  "period": "once",
+                  "label": "新人礼",
+                  "amount": "新用户注册送 10 美元免费额度，无需信用卡",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://api.vmodel.ai",
+                "registerUrl": "https://vmodel.ai/",
+                "homepage": "https://vmodel.ai",
+                "docsUrl": "https://vmodel.ai/docs/api/pricing.html",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "yes",
+                "phone": "unknown",
+                "card": "none",
+                "oauth": null
+              },
+              "notes": [
+                "积分购买后永久有效，不设订阅",
+                "仅支持手动充值，余额不足暂停服务"
+              ],
+              "tags": [
+                "relay"
+              ]
             },
-            "verifiedAt": "2026-12-30T00:07:06.395Z"
+            "verifiedAt": "2026-12-31T12:07:31.158Z"
           },
-          "lastCheckedAt": "2026-12-30T00:07:06.395Z",
-          "gradeReason": "部分模型上下文窗口未知，无法确认是否全部低于 100K"
+          "lastCheckedAt": "2026-12-31T12:07:31.158Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
       "grade": "other",
       "score": 73,
       "scoreBreakdown": {
-        "quotaValue": 55,
-        "availability": 85,
-        "modelCapability": 80,
+        "quotaValue": 60,
+        "availability": 80,
+        "modelCapability": 70,
         "entryBarrier": 85,
-        "stability": 65
+        "stability": 80
       },
-      "periodTag": "newcomer",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
           "https://vmodel.ai/docs/api/pricing.html",
-          "https://vmodel.ai/models/"
+          "https://vmodel.ai/docs/api/guides/authentication.html",
+          "https://vmodel.ai/"
         ],
         "facts": {
           "name": "VModel",
           "itemId": "ch:vmodel-ai",
           "homepage": "https://vmodel.ai",
-          "baseUrl": "",
+          "baseUrl": "https://api.vmodel.ai",
           "registerUrl": "https://vmodel.ai/",
           "needsAccount": true,
           "anonymous": false,
-          "apiCompatible": false,
-          "callable": true,
-          "quota": "新用户注册送 $10 模型调用额度（≈¥67），无需信用卡，全部模型（图像/视频/文本）可用",
-          "howTo": "官网注册即得免费额度，网页与 API 统一计费",
-          "limits": [
-            "一次性新用户额度，用完后需充值，服务在余额不足时暂停"
-          ],
+          "callable": false,
+          "quota": "新用户送 10 美元免费额度，无需信用卡",
           "models": [
-            "google/nano-banana",
-            "bytedance/seedream-4",
-            "openai/gpt-image-2-5",
-            "wan/3-0-prime"
+            "google/Nano Banana",
+            "bytedance/Seedream 4",
+            "vmodel/v-editor"
           ],
           "modelDetails": [
             {
-              "id": "google/nano-banana",
+              "id": "google/Nano Banana",
               "vendor": "Google",
               "mainstream": true,
               "contextWindow": null,
-              "callable": true
+              "callable": false
             },
             {
-              "id": "bytedance/seedream-4",
+              "id": "bytedance/Seedream 4",
               "vendor": "字节 豆包",
               "mainstream": true,
               "contextWindow": null,
-              "callable": true
+              "callable": false
             },
             {
-              "id": "openai/gpt-image-2-5",
-              "vendor": "OpenAI",
-              "mainstream": true,
+              "id": "vmodel/v-editor",
+              "vendor": "VModel",
+              "mainstream": false,
               "contextWindow": null,
-              "callable": true
+              "callable": false
             }
           ],
-          "expiresAt": ""
+          "expiresAt": "",
+          "intro": "VModel AI 模型平台，新用户送 10 美元，无需信用卡，积分永久有效",
+          "logoSource": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/vmodel.ai.png",
+          "quotaGrants": [
+            {
+              "period": "once",
+              "label": "新人礼",
+              "amount": "新用户注册送 10 美元免费额度，无需信用卡",
+              "startAt": "",
+              "endAt": ""
+            }
+          ],
+          "access": {
+            "baseUrl": "https://api.vmodel.ai",
+            "registerUrl": "https://vmodel.ai/",
+            "homepage": "https://vmodel.ai",
+            "docsUrl": "https://vmodel.ai/docs/api/pricing.html",
+            "claimUrl": ""
+          },
+          "signup": {
+            "email": "yes",
+            "phone": "unknown",
+            "card": "none",
+            "oauth": null
+          },
+          "notes": [
+            "积分购买后永久有效，不设订阅",
+            "仅支持手动充值，余额不足暂停服务"
+          ],
+          "tags": [
+            "relay"
+          ]
         },
-        "verifiedAt": "2026-12-30T00:07:06.395Z"
+        "verifiedAt": "2026-12-31T12:07:31.158Z"
       },
-      "lastCheckedAt": "2026-12-30T00:07:06.395Z",
-      "gradeReason": "部分模型上下文窗口未知，无法确认是否全部低于 100K",
-      "domain": "vmodel.ai",
+      "lastCheckedAt": "2026-12-31T12:07:31.158Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "domain": "api.vmodel.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/vmodel.ai.png?v=181c5172",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.vmodel.ai.png?v=181c5172",
           "name": "VModel",
-          "intro": "≈¥67（10 美元，按模型榜汇率）"
+          "intro": "VModel AI 模型平台，新用户送 10 美元，无需信用卡，积分永久有效"
         },
-        "tags": [],
+        "tags": [
+          {
+            "code": "relay",
+            "label": "第三方中转",
+            "tone": "warn"
+          },
+          {
+            "code": "no-card",
+            "label": "免绑卡",
+            "tone": "good"
+          }
+        ],
         "quota": {
           "grants": [
             {
-              "period": "newcomer",
-              "label": "",
-              "amount": "新用户注册送 $10 模型调用额度（≈¥67），无需信用卡，全部模型（图像/视频/文本）可用",
+              "period": "once",
+              "label": "新人礼",
+              "amount": "新用户注册送 10 美元免费额度，无需信用卡",
               "startAt": "",
               "endAt": ""
             }
@@ -36069,34 +36196,35 @@
           "filtered": false,
           "items": [
             {
-              "name": "bytedance/seedream-4",
+              "name": "bytedance/Seedream 4",
               "context": null
             },
             {
-              "name": "google/nano-banana",
+              "name": "google/Nano Banana",
               "context": null
             },
             {
-              "name": "openai/gpt-image-2-5",
+              "name": "vmodel/v-editor",
               "context": null
             }
           ]
         },
         "access": {
-          "baseUrl": "",
+          "baseUrl": "https://api.vmodel.ai",
           "registerUrl": "https://vmodel.ai/",
           "homepage": "https://vmodel.ai",
-          "docsUrl": "",
+          "docsUrl": "https://vmodel.ai/docs/api/pricing.html",
           "claimUrl": "https://vmodel.ai/docs/api/pricing.html"
         },
         "signup": {
-          "email": "unknown",
+          "email": "yes",
           "phone": "unknown",
-          "card": "unknown",
+          "card": "none",
           "oauth": null
         },
         "notes": [
-          "10 美元，按模型榜汇率"
+          "积分购买后永久有效，不设订阅",
+          "仅支持手动充值，余额不足暂停服务"
         ]
       }
     },
@@ -51282,6 +51410,6 @@
     }
   ],
   "contractVersion": 5,
-  "verdictsUpdatedAt": "2026-12-31T11:40:02.136Z",
-  "syncedAt": "2026-12-31T11:40:38.408Z"
+  "verdictsUpdatedAt": "2026-12-31T12:20:25.444Z",
+  "syncedAt": "2026-12-31T12:21:52.726Z"
 }
