@@ -1,19 +1,19 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T14:07:17.948Z",
+  "updatedAt": "2026-12-31T08:08:25.943Z",
   "stats": {
     "channels": 159,
-    "offers": 191,
-    "api": 99,
-    "product": 60,
-    "rawOffers": 191,
+    "offers": 192,
+    "api": 100,
+    "product": 59,
+    "rawOffers": 192,
     "bySource": {
-      "channel": 136,
+      "channel": 137,
       "perk": 55
     },
     "merged": 20,
     "integrated": 5,
-    "offline": 24,
+    "offline": 23,
     "featured": 20,
     "excellent": 1,
     "good": 5,
@@ -27,7 +27,7 @@
       "key": "api",
       "name": "可当 API 调用",
       "desc": "有 Base URL 或开放接口，能直接接进自己的程序",
-      "count": 99
+      "count": 100
     },
     {
       "key": "product",
@@ -40,10 +40,365 @@
     "date": "2026-12-31",
     "comparedDate": "2026-12-30",
     "hasYesterday": true,
-    "count": 0,
-    "newIds": []
+    "count": 1,
+    "newIds": [
+      "ch:bypassed-sh"
+    ]
   },
   "items": [
+    {
+      "id": "ch:bypassed-sh",
+      "source": "channel",
+      "sources": [
+        "channel"
+      ],
+      "group": "api",
+      "name": "bypassed.sh",
+      "title": "bypassed.sh",
+      "summary": "中转站/第三方路由，有跑路与稳定性风险，勿传敏感内容。官网指南确认 free pass 与免费模型 ID，额度数字见来源帖 https://haoyi.im/feed/20261230095744668/ 。建议标签：API、OpenAI兼容",
+      "quota": "新年 free pass：DeepSeek V4.1 Flash Unlocked 每天 2000 万 Tokens、总计上限 1.4 亿 Tokens，7 天自首次成功调用起算。20 RPM、2 并发。",
+      "models": [
+        "DeepSeek V4.1 Flash Unlocked"
+      ],
+      "modelsCount": 1,
+      "tags": [],
+      "icon": "https://bypassed.sh/apple-touch-icon.png",
+      "url": "https://bypassed.sh/",
+      "hot": false,
+      "createdAt": "2026-12-31T08:08:25.943Z",
+      "updatedAt": "2026-12-31T08:08:25.943Z",
+      "offersCount": 1,
+      "baseUrl": "https://api.bypassed.sh/v1",
+      "apiKeyUrl": "",
+      "docsUrl": "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+      "envVar": "",
+      "exampleModel": "",
+      "maxContext": "",
+      "rateLimit": "",
+      "modalities": [],
+      "requirement": "",
+      "openaiCompatible": false,
+      "noCard": false,
+      "noSignup": false,
+      "limits": [
+        "注册账号后在 Keys 页领取 free pass。",
+        "领取二选一：验证 Discord 成员资格免绑卡，或绑卡 $1 预授权。",
+        "每账号、每 Discord 成员限领一次。",
+        "免费模型 ID 为 deepseek-v4.1-flash-unlocked-free。"
+      ],
+      "note": "中转站/第三方路由，有跑路与稳定性风险，勿传敏感内容。官网指南确认 free pass 与免费模型 ID，额度数字见来源帖 https://haoyi.im/feed/20261230095744668/ 。建议标签：API、OpenAI兼容",
+      "expiresAt": "",
+      "evidenceUrl": "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+      "about": [],
+      "period": "",
+      "periodName": "",
+      "amountText": "",
+      "amountNote": "",
+      "valueCny": null,
+      "howTo": "",
+      "scope": "",
+      "validity": "",
+      "deadline": "",
+      "verifiedAt": "",
+      "verifiedSource": "",
+      "claimUrl": "",
+      "provider": "",
+      "offers": [
+        {
+          "sourceId": "aitasker-channels",
+          "baseUrl": "https://api.bypassed.sh/v1",
+          "apiKeyUrl": "",
+          "docsUrl": "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+          "envVar": "",
+          "exampleModel": "",
+          "maxContext": "",
+          "rateLimit": "",
+          "modalities": [],
+          "requirement": "",
+          "openaiCompatible": false,
+          "noCard": false,
+          "noSignup": false,
+          "limits": [
+            "注册账号后在 Keys 页领取 free pass。",
+            "领取二选一：验证 Discord 成员资格免绑卡，或绑卡 $1 预授权。",
+            "每账号、每 Discord 成员限领一次。",
+            "免费模型 ID 为 deepseek-v4.1-flash-unlocked-free。"
+          ],
+          "note": "中转站/第三方路由，有跑路与稳定性风险，勿传敏感内容。官网指南确认 free pass 与免费模型 ID，额度数字见来源帖 https://haoyi.im/feed/20261230095744668/ 。建议标签：API、OpenAI兼容",
+          "expiresAt": "",
+          "evidenceUrl": "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+          "about": [],
+          "period": "",
+          "periodName": "",
+          "amountText": "",
+          "amountNote": "",
+          "valueCny": null,
+          "howTo": "",
+          "scope": "",
+          "validity": "",
+          "deadline": "",
+          "verifiedAt": "",
+          "verifiedSource": "",
+          "claimUrl": "",
+          "provider": "",
+          "key": "ch:bypassed-sh-703534",
+          "source": "channel",
+          "group": "api",
+          "name": "bypassed.sh",
+          "title": "bypassed.sh",
+          "summary": "中转站/第三方路由，有跑路与稳定性风险，勿传敏感内容。官网指南确认 free pass 与免费模型 ID，额度数字见来源帖 https://haoyi.im/feed/20261230095744668/ 。建议标签：API、OpenAI兼容",
+          "quota": "新年 free pass：DeepSeek V4.1 Flash Unlocked 每天 2000 万 Tokens、总计上限 1.4 亿 Tokens，7 天自首次成功调用起算。20 RPM、2 并发。",
+          "models": [
+            "DeepSeek V4.1 Flash Unlocked"
+          ],
+          "icon": "https://bypassed.sh/apple-touch-icon.png",
+          "url": "https://bypassed.sh/",
+          "hot": false,
+          "createdAt": "2026-12-31T08:08:25.943Z",
+          "updatedAt": "2026-12-31T08:08:25.943Z",
+          "modelsCount": 1,
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 80,
+          "scoreBreakdown": {
+            "quotaValue": 80,
+            "availability": 82,
+            "modelCapability": 78,
+            "entryBarrier": 85,
+            "stability": 68
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://api.bypassed.sh/v1/models",
+              "https://bypassed.sh/",
+              "https://bypassed.sh/sign-in",
+              "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+              "https://x.com/bypassedsh/status/2137906488148742389",
+              "https://dev.to/haoyi/bypassedsh-new-year-event-20m-tokens-a-day-2d2f"
+            ],
+            "facts": {
+              "name": "bypassed.sh",
+              "itemId": "ch:bypassed-sh",
+              "homepage": "https://bypassed.sh/",
+              "baseUrl": "https://api.bypassed.sh/v1",
+              "registerUrl": "https://bypassed.sh/sign-in",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "新年 free pass：每天 2000 万 tokens DeepSeek V4.1 Flash Unlocked，7 天合计 1.4 亿 tokens，自首次成功调用起算",
+              "register": "注册账号后在 Keys 页领取 free pass；验证 Discord 成员资格（免绑卡）或绑卡 $1 预授权二选一",
+              "models": [
+                "deepseek-v4.1-flash-unlocked-free"
+              ],
+              "modelDetails": [
+                {
+                  "id": "deepseek-v4.1-flash-unlocked-free",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "",
+              "intro": "第三方中转 API，提供 DeepSeek、GLM、Kimi 等开源模型的去审查解锁版",
+              "logoSource": "https://bypassed.sh/apple-touch-icon.png",
+              "quotaGrants": [
+                {
+                  "period": "daily",
+                  "label": "每日 2000 万",
+                  "amount": "领取后每天 2000 万 tokens DeepSeek V4.1 Flash Unlocked，7 天总计 1.4 亿，自首次成功调用起算",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://api.bypassed.sh/v1",
+                "registerUrl": "https://bypassed.sh/sign-in",
+                "homepage": "https://bypassed.sh/",
+                "docsUrl": "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "unknown",
+                "phone": "unknown",
+                "card": "none",
+                "oauth": null
+              },
+              "notes": [
+                "领取二选一：验证 Discord 成员资格免绑卡，或绑卡 $1 预授权",
+                "每账号、每 Discord 成员限领一次",
+                "免费模型 ID 仅 deepseek-v4.1-flash-unlocked-free",
+                "免费 pass 仅 7 天，共 1.4 亿 tokens 上限",
+                "模型为去审查权重，勿传敏感内容"
+              ],
+              "tags": [
+                "relay",
+                "limited",
+                "risk-stability"
+              ]
+            },
+            "verifiedAt": "2026-12-31T08:45:44.575Z"
+          },
+          "lastCheckedAt": "2026-12-31T08:45:44.575Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+        }
+      ],
+      "display": "active",
+      "grade": "other",
+      "score": 80,
+      "scoreBreakdown": {
+        "quotaValue": 80,
+        "availability": 82,
+        "modelCapability": 78,
+        "entryBarrier": 85,
+        "stability": 68
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://api.bypassed.sh/v1/models",
+          "https://bypassed.sh/",
+          "https://bypassed.sh/sign-in",
+          "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+          "https://x.com/bypassedsh/status/2137906488148742389",
+          "https://dev.to/haoyi/bypassedsh-new-year-event-20m-tokens-a-day-2d2f"
+        ],
+        "facts": {
+          "name": "bypassed.sh",
+          "itemId": "ch:bypassed-sh",
+          "homepage": "https://bypassed.sh/",
+          "baseUrl": "https://api.bypassed.sh/v1",
+          "registerUrl": "https://bypassed.sh/sign-in",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "新年 free pass：每天 2000 万 tokens DeepSeek V4.1 Flash Unlocked，7 天合计 1.4 亿 tokens，自首次成功调用起算",
+          "register": "注册账号后在 Keys 页领取 free pass；验证 Discord 成员资格（免绑卡）或绑卡 $1 预授权二选一",
+          "models": [
+            "deepseek-v4.1-flash-unlocked-free"
+          ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-unlocked-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            }
+          ],
+          "expiresAt": "",
+          "intro": "第三方中转 API，提供 DeepSeek、GLM、Kimi 等开源模型的去审查解锁版",
+          "logoSource": "https://bypassed.sh/apple-touch-icon.png",
+          "quotaGrants": [
+            {
+              "period": "daily",
+              "label": "每日 2000 万",
+              "amount": "领取后每天 2000 万 tokens DeepSeek V4.1 Flash Unlocked，7 天总计 1.4 亿，自首次成功调用起算",
+              "startAt": "",
+              "endAt": ""
+            }
+          ],
+          "access": {
+            "baseUrl": "https://api.bypassed.sh/v1",
+            "registerUrl": "https://bypassed.sh/sign-in",
+            "homepage": "https://bypassed.sh/",
+            "docsUrl": "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+            "claimUrl": ""
+          },
+          "signup": {
+            "email": "unknown",
+            "phone": "unknown",
+            "card": "none",
+            "oauth": null
+          },
+          "notes": [
+            "领取二选一：验证 Discord 成员资格免绑卡，或绑卡 $1 预授权",
+            "每账号、每 Discord 成员限领一次",
+            "免费模型 ID 仅 deepseek-v4.1-flash-unlocked-free",
+            "免费 pass 仅 7 天，共 1.4 亿 tokens 上限",
+            "模型为去审查权重，勿传敏感内容"
+          ],
+          "tags": [
+            "relay",
+            "limited",
+            "risk-stability"
+          ]
+        },
+        "verifiedAt": "2026-12-31T08:45:44.575Z"
+      },
+      "lastCheckedAt": "2026-12-31T08:45:44.575Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "domain": "api.bypassed.sh",
+      "profile": {
+        "basic": {
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.bypassed.sh.png?v=f85a8b18",
+          "name": "bypassed.sh",
+          "intro": "第三方中转 API，提供 DeepSeek、GLM、Kimi 等开源模型的去审查解锁版"
+        },
+        "tags": [
+          {
+            "code": "risk-stability",
+            "label": "稳定性存疑",
+            "tone": "warn"
+          },
+          {
+            "code": "limited",
+            "label": "限时活动",
+            "tone": "warn"
+          },
+          {
+            "code": "relay",
+            "label": "第三方中转",
+            "tone": "warn"
+          }
+        ],
+        "quota": {
+          "grants": [
+            {
+              "period": "daily",
+              "label": "每日 2000 万",
+              "amount": "领取后每天 2000 万 tokens DeepSeek V4.1 Flash Unlocked，7 天总计 1.4 亿，自首次成功调用起算",
+              "startAt": "",
+              "endAt": ""
+            }
+          ]
+        },
+        "models": {
+          "total": 1,
+          "filtered": false,
+          "items": [
+            {
+              "name": "deepseek-v4.1-flash-unlocked-free",
+              "context": 1000000
+            }
+          ]
+        },
+        "access": {
+          "baseUrl": "https://api.bypassed.sh/v1",
+          "registerUrl": "https://bypassed.sh/sign-in",
+          "homepage": "https://bypassed.sh/",
+          "docsUrl": "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+          "claimUrl": ""
+        },
+        "signup": {
+          "email": "unknown",
+          "phone": "unknown",
+          "card": "none",
+          "oauth": null
+        },
+        "notes": [
+          "领取二选一：验证 Discord 成员资格免绑卡，或绑卡 …",
+          "每账号、每 Discord 成员限领一次",
+          "免费模型 ID 仅 deepseek-v4.1-flash…",
+          "免费 pass 仅 7 天，共 1.4 亿 tokens …",
+          "模型为去审查权重，勿传敏感内容"
+        ]
+      }
+    },
     {
       "id": "ch:vllm-sr-ai",
       "source": "channel",
@@ -331,7 +686,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "免账号免绑卡领免费 Key；Chat 接口每 Key 每天 100 亿 tok…",
+              "amount": "免账号免绑卡领免费 Key；Chat 接口每 Key 每天 100 亿 tokens、每分钟 3000 万 tokens、720 请求/分钟；仅限研究与评估，禁止商用。",
               "startAt": "",
               "endAt": ""
             }
@@ -606,7 +961,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "新年活动：邀请链接邮箱注册，注册页显示 +250 Credits，验证邮箱后余…",
+              "amount": "新年活动：邀请链接邮箱注册，注册页显示 +250 Credits，验证邮箱后余额 1,250 Credits，永不过期，免绑卡",
               "startAt": "",
               "endAt": ""
             }
@@ -943,7 +1298,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "13 款 :free 模型 0 元调用（12 款聊天 + 1 款向量），每账号…",
+              "amount": "13 款 :free 模型 0 元调用（12 款聊天 + 1 款向量），每账号每天 100 次、每分钟 10 次；余额为 0 也可调用免费模型；站点声明 2026-12-29 核实",
               "startAt": "",
               "endAt": ""
             }
@@ -1306,7 +1661,7 @@
             {
               "period": "activity",
               "label": "",
-              "amount": "预览期限免：至 2027-01-01 09:00（太平洋时间），全部开源权重模…",
+              "amount": "预览期限免：至 2027-01-01 09:00（太平洋时间），全部开源权重模型网页聊天与 API 调用免费、不扣额度；到期后无免费档，需订阅计划或购买 credits",
               "startAt": "",
               "endAt": "2027-01-01"
             }
@@ -1578,7 +1933,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "使用 Google 登录每天免费 10M tokens（DeepSeek V4…",
+              "amount": "使用 Google 登录每天免费 10M tokens（DeepSeek V4.1 Flash），任意 5 小时最多 4M token，免绑卡，限前 25,000 个工作区，截至 2027-01-08（UTC）",
               "startAt": "",
               "endAt": "2027-01-08"
             }
@@ -1836,7 +2191,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "每天免费 tokens（2026 年末假期放大至每天 2000 万 DeepS…",
+              "amount": "每天免费 tokens（2026 年末假期放大至每天 2000 万 DeepSeek tokens，Discord 登录；充值 $10 后每天 4000 万），免费活动至 2027-01-01 00:00 UTC",
               "startAt": "",
               "endAt": "2027-01-01"
             }
@@ -2158,7 +2513,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册并完成 Telegram 验证得 $500 额度（邀请另 +$25），每日…",
+              "amount": "注册并完成 Telegram 验证得 $500 额度（邀请另 +$25），每日 00:00 UTC 重置；其中 gpt-6.3-astra 单独限额 $90/24 小时",
               "startAt": "",
               "endAt": ""
             }
@@ -2436,7 +2791,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "免费 API 无每分钟/每日请求上限，token 无每日上限；三条 Auto …",
+              "amount": "免费 API 无每分钟/每日请求上限，token 无每日上限；三条 Auto 路由输入输出均 $0，免绑卡，登录后在 Settings→API 创建 token 即可用",
               "startAt": "",
               "endAt": ""
             }
@@ -3037,7 +3392,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "免费档每组织每模型每天 200 万-400 万 tokens（闲置容量、低优先…",
+              "amount": "免费档每组织每模型每天 200 万-400 万 tokens（闲置容量、低优先级，UTC 00:00 重置，免绑卡）",
               "startAt": "",
               "endAt": ""
             }
@@ -3399,7 +3754,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "新客 0 元领免费版含 1000 Credits；邀请双方各得 2000 Cr…",
+              "amount": "新客 0 元领免费版含 1000 Credits；邀请双方各得 2000 Credits（注册后 24 小时内绑定/补录推荐码 S9XYHZJE，30 天有效，推荐人每天限邀 10 名）",
               "startAt": "",
               "endAt": "2026-12-31"
             }
@@ -3690,7 +4045,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "GPT-6.3 Astra 与 GPT-6.2 Sol 限时免费直调，每日共享…",
+              "amount": "GPT-6.3 Astra 与 GPT-6.2 Sol 限时免费直调，每日共享免费额度，香港时间 00:00 自动重置，不设固定截止日，$0 余额免绑卡",
               "startAt": "",
               "endAt": ""
             }
@@ -4024,7 +4379,7 @@
       "domain": "grexlabs.in",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/grexlabs.in.png?v=b1ad10dc",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/grexlabs.in.png?v=ac133165",
           "name": "GrexLabs",
           "intro": "中转站，存在跑路/稳定性与数据经手风险，请勿发送敏感内容。官网主站写注册送 $5，其 GitHub…"
         },
@@ -4045,7 +4400,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": ":free 模型免注册、免 API Key 免费调用，官网称不限量（共享容量，…",
+              "amount": ":free 模型免注册、免 API Key 免费调用，官网称不限量（共享容量，反滥用限流）；新注册账号另送 $5 额度（可用于付费模型）。站点主页与 llm.txt 不一致处已以主站为准",
               "startAt": "",
               "endAt": ""
             }
@@ -4345,7 +4700,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "每账号每天免费 100 万 tokens（每日免费模型池，25 次请求/天，G…",
+              "amount": "每账号每天免费 100 万 tokens（每日免费模型池，25 次请求/天，GitHub/Google 登录免绑卡），每日 UTC 午夜重置；免费层跑在社区 Apple Silicon 节点上",
               "startAt": "",
               "endAt": ""
             }
@@ -4607,7 +4962,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -4859,7 +5214,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -5133,7 +5488,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "Codex 每人每天免费额度，用完次日 0 点（北京时间）恢复；官网条款只确认…",
+              "amount": "Codex 每人每天免费额度，用完次日 0 点（北京时间）恢复；官网条款只确认每人每天有免费额度、未明示具体数额",
               "startAt": "",
               "endAt": ""
             }
@@ -5390,7 +5745,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -5651,7 +6006,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "qwen/qwen3.5-4b-free 输入输出均 $0/百万 tokens…",
+              "amount": "qwen/qwen3.5-4b-free 输入输出均 $0/百万 tokens，免费模型无需预付额度、无需绑卡；月价值粗估 $9–15",
               "startAt": "",
               "endAt": ""
             }
@@ -5936,7 +6291,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "永久免费档，无需信用卡；每用户每天上限 1000 次请求或 200 万 tok…",
+              "amount": "永久免费档，无需信用卡；每用户每天上限 1000 次请求或 200 万 tokens，每月约 6000 万 tokens；超软上限（200 次/40 万 tokens）自动路由到 Overflow 档",
               "startAt": "",
               "endAt": ""
             }
@@ -6209,7 +6564,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "每天 200 万 tokens（仅 Vikasit Nova 模型），每日重置…",
+              "amount": "每天 200 万 tokens（仅 Vikasit Nova 模型），每日重置，官方推理页标注 free forever（公平使用限制适用，官方声明可随时调整或下线免费档）",
               "startAt": "",
               "endAt": ""
             }
@@ -6524,7 +6879,7 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "注册送 $100 API credits（用推广码 PASEO），约 6.6 …",
+              "amount": "注册送 $100 API credits（用推广码 PASEO），约 6.6 亿输入 tokens（按官方定价 DeepSeek V4.1 Flash 输入 $0.15/百万 tokens 折算）；推广码公开，社区反馈 $100 码已被领完，普通新号仍送 $5–$25；promotional credit 授权后 12 个月过期",
               "startAt": "",
               "endAt": ""
             }
@@ -7424,7 +7779,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": "2026-12-15"
             }
@@ -7888,7 +8243,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "限时免费体验：当前不收费、无总量/日上限；每 Key 限流 60 次/分钟、1…",
+              "amount": "限时免费体验：当前不收费、无总量/日上限；每 Key 限流 60 次/分钟、150 万 tokens/分钟；恢复收费前官网及 API 页面提前告知，届时 $0.14/1M 输入、$0.28/1M 输出",
               "startAt": "",
               "endAt": ""
             }
@@ -8145,7 +8500,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "每天免费 200 次请求 + 200 万 tokens（deepseek-v4…",
+              "amount": "每天免费 200 次请求 + 200 万 tokens（deepseek-v4.1-flash-free），每日 UTC 午夜重置，免绑卡；官网说明免费档不计入训练。付费模型需最低 5 美元充值，另付费时才需要。",
               "startAt": "",
               "endAt": ""
             }
@@ -8401,7 +8756,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": "2026-11-30"
             }
@@ -8641,7 +8996,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -9297,7 +9652,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "9 个 open-weight 聊天模型输入输出 $0，无需注册/无 API …",
+              "amount": "9 个 open-weight 聊天模型输入输出 $0，无需注册/无 API Key/无绑卡，免费容量偶尔耗尽",
               "startAt": "",
               "endAt": ""
             }
@@ -9957,7 +10312,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -10181,7 +10536,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -10415,7 +10770,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -11254,7 +11609,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "免费档 $0/月，每天 100,000 AnyTokens（约 1 亿 tok…",
+              "amount": "免费档 $0/月，每天 100,000 AnyTokens（约 1 亿 tokens），每 24 小时自动刷新，不结转，免信用卡，免费档限 100 次/分钟",
               "startAt": "",
               "endAt": ""
             }
@@ -11546,7 +11901,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "每天免费 10,000 次请求或 1,000 万 tokens（先到为准），每…",
+              "amount": "每天免费 10,000 次请求或 1,000 万 tokens（先到为准），每天 00:00 UTC 重置，无需注册、无需 API Key、无需绑卡，长期免费",
               "startAt": "",
               "endAt": ""
             }
@@ -11835,7 +12190,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "Free $0 档：每月 5,000 次请求；托管推理每天 50 次请求 + …",
+              "amount": "Free $0 档：每月 5,000 次请求；托管推理每天 50 次请求 + 每天 $0.50 模型额度（10 天试用或一次充值后持续），免绑卡，免费档无时间限制",
               "startAt": "",
               "endAt": ""
             }
@@ -12128,7 +12483,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -12397,7 +12752,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -12656,7 +13011,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "1024 程序员节限时活动，已认证用户每日 1 亿 Token，每日 00:0…",
+              "amount": "1024 程序员节限时活动，已认证用户每日 1 亿 Token，每日 00:00 重置不结转；任意一笔大于 100 元已到账充值后提升至每日 10 亿 Token，充值仅提升上限不扣余额",
               "startAt": "",
               "endAt": "2026-12-31"
             }
@@ -13019,7 +13374,7 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "新用户注册 Pretrial 账号自动获得 $25 AI 额度，按量抵扣，用完…",
+              "amount": "新用户注册 Pretrial 账号自动获得 $25 AI 额度，按量抵扣，用完即止",
               "startAt": "",
               "endAt": ""
             }
@@ -13294,7 +13649,7 @@
             {
               "period": "weekly",
               "label": "",
-              "amount": "U Plan 免费档：每周 2500 积分 + 5 小时动态窗口 500 积分…",
+              "amount": "U Plan 免费档：每周 2500 积分 + 5 小时动态窗口 500 积分，可调用 U2-Flash；文档估算高缓存命中下每周约 6068 万 tokens、每月约 2.64 亿 tokens；另有 U2-ASR 8 小时、U2-TTS 4 万字符、U2-OCR 等赠送额度",
               "startAt": "",
               "endAt": ""
             }
@@ -13559,7 +13914,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": "2026-11-24"
             }
@@ -13842,7 +14197,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "每个 API Key 每天 10,000,000 tokens（输入+输出合计…",
+              "amount": "每个 API Key 每天 10,000,000 tokens（输入+输出合计），UTC 00:00 重置，超限 429",
               "startAt": "",
               "endAt": ""
             }
@@ -14090,7 +14445,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": "2026-11-13"
             }
@@ -14405,7 +14760,7 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "新用户 90 天免费层，配额内免费调用：Gemini 2.5 系列每分钟最多 …",
+              "amount": "新用户 90 天免费层，配额内免费调用：Gemini 2.5 系列每分钟最多 10 次请求，Gemini 3.x 系列动态限速；无需提供结算信息；90 天后免费层移除",
               "startAt": "",
               "endAt": ""
             }
@@ -14680,7 +15035,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -14997,7 +15352,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "免费模型输入输出全免费按 $0 计费、不扣额度，免费套餐每天最多 10 万次请…",
+              "amount": "免费模型输入输出全免费按 $0 计费、不扣额度，免费套餐每天最多 10 万次请求（官网 Limits 文档写每分钟 412 次，定价页另写每分钟 4200 次，两处不一致）",
               "startAt": "",
               "endAt": ""
             }
@@ -15288,7 +15643,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "API 目前免费调用：官方 docs 全站（sitemap 核对）无任何定价/…",
+              "amount": "API 目前免费调用：官方 docs 全站（sitemap 核对）无任何定价/付费页，未公布免费额度上限与截止日期；速率限制按 RPM 控制，超限返回 429，可经响应头查询剩余额度",
               "startAt": "",
               "endAt": ""
             }
@@ -15647,7 +16002,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "免费模型不限月用量，每次请求平台补贴最高 0.01 美元（99.9 折）；注册…",
+              "amount": "免费模型不限月用量，每次请求平台补贴最高 0.01 美元（99.9 折）；注册并绑定 Gmail 可领 welcome credits（候选称 1,000，金额需登录后确认）",
               "startAt": "",
               "endAt": ""
             }
@@ -15932,7 +16287,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -16301,7 +16656,7 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "新用户首次开通，17 个指定模型各送 100 万 Tokens，共 1700 …",
+              "amount": "新用户首次开通，17 个指定模型各送 100 万 Tokens，共 1700 万，有效期 3 个月（官方文档 2026-11-11 更新）",
               "startAt": "",
               "endAt": ""
             }
@@ -16849,7 +17204,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "安心体验模式赠送 50 万 tokens 一次性额度；注册即得免费推理额度；协…",
+              "amount": "安心体验模式赠送 50 万 tokens 一次性额度；注册即得免费推理额度；协作奖励计划个人每日单模型最多 200 万免费 tokens",
               "startAt": "",
               "endAt": ""
             }
@@ -17128,7 +17483,7 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "新用户注册登录可领 10亿 tokens 免费体验额度（Spark-X2.6 …",
+              "amount": "新用户注册登录可领 10亿 tokens 免费体验额度（Spark-X2.6 系列），31 天有效，每账号限领一次",
               "startAt": "",
               "endAt": "2026-12-31"
             }
@@ -17441,7 +17796,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "免费档每天 100k tokens 长期免费（verified account…",
+              "amount": "免费档每天 100k tokens 长期免费（verified accounts）；models 页显示免费每日 1000 次请求（Discord 验证 250 次/天，其他 50 次/天，UTC 午夜重置），站点注明免费「限时免费」且可随时变更或取消",
               "startAt": "",
               "endAt": ""
             }
@@ -17870,7 +18225,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "free/* 模型每天 20M 免费额度（15 RPM，账号共享），赠送的 f…",
+              "amount": "free/* 模型每天 20M 免费额度（15 RPM，账号共享），赠送的 free tokens 在每日额度用完后自动抵扣；付费模型走加密货币充值的 USD 钱包。候选条目写的“每天 300 万 tokens”与官网现行的“每天 20M”不一致，以官网为准。",
               "startAt": "",
               "endAt": ""
             }
@@ -18491,7 +18846,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "免费档 $0/月，:free 结尾模型走 free allowance（7 天…",
+              "amount": "免费档 $0/月，:free 结尾模型走 free allowance（7 天滚动重置），免费额度美元金额官网未公开",
               "startAt": "",
               "endAt": ""
             }
@@ -18829,7 +19184,7 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "官网首页确认 New Free DeepSeek V4.1 Flash Lau…",
+              "amount": "官网首页确认 New Free DeepSeek V4.1 Flash Launch offer 免费；X 分享者称邮箱注册送 $25 额度（官网价格页未公示此注册活动），用完后继续使用需付费绑卡",
               "startAt": "",
               "endAt": ""
             }
@@ -19155,7 +19510,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "注册自动发放的 $10 welcome credit 已被官方下线（Chang…",
+              "amount": "注册自动发放的 $10 welcome credit 已被官方下线（Changelog 2026-11-12：New accounts no longer receive the $10 welcome credit；Credits already granted and the $10 welcome survey credit stay the same）。仍可领取的是 $10 问卷 credit（填公司名称/职位并同意营销信息后发放，第三方 2026-11-26 实测自提交起 90 天有效）；Playground 聊天与 Solar Open 2 演示免登录免费。API 本身无免费模型档，额度用尽后按量付费。",
               "startAt": "",
               "endAt": ""
             }
@@ -19475,7 +19830,7 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "新用户注册即得 $2 starter credit（一次性），按各模型 tok…",
+              "amount": "新用户注册即得 $2 starter credit（一次性），按各模型 token 价格扣除，Free 层默认 100 requests/分钟",
               "startAt": "",
               "endAt": ""
             }
@@ -19742,7 +20097,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -20066,7 +20421,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "免费层核心模型无限期免费；输入/输出按量 $0/M（刊例价输入 $0.05/M…",
+              "amount": "免费层核心模型无限期免费；输入/输出按量 $0/M（刊例价输入 $0.05/M、输出 $0.15/M）；免费层共享 RPM 限流（约 10 RPM）；Token Plan（Starter/Plus/Pro）另售订阅配额",
               "startAt": "",
               "endAt": ""
             }
@@ -20351,7 +20706,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "免费档每天 5M tokens、每月 50M tokens（公开实验期，无需绑…",
+              "amount": "免费档每天 5M tokens、每月 50M tokens（公开实验期，无需绑卡）；60 请求/分钟，最多 10 个 key",
               "startAt": "",
               "endAt": ""
             }
@@ -20615,7 +20970,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -21303,7 +21658,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "每个模型 1M tokens，有效期 90 天（从开通/模型发布/审核通过之日…",
+              "amount": "每个模型 1M tokens，有效期 90 天（从开通/模型发布/审核通过之日起算，以较晚者为准）",
               "startAt": "",
               "endAt": ""
             }
@@ -21640,7 +21995,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "Gemini API 免费层：输入/输出 tokens 免费；Flash 系列…",
+              "amount": "Gemini API 免费层：输入/输出 tokens 免费；Flash 系列每天约 1500 次请求（限额按项目计算、随使用层级调整，在 Google AI Studio 查看），RPD 按项目统计、午夜太平洋时间重置",
               "startAt": "",
               "endAt": ""
             }
@@ -22859,7 +23214,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "新账号赠 $10 试用额度；官方文档（docs.ai21.com/docs/u…",
+              "amount": "新账号赠 $10 试用额度；官方文档（docs.ai21.com/docs/usage-cost、managing-your-account）写 3 个月内有效，定价页写 7 天（两处不一致，以实际账号为准）；免信用卡",
               "startAt": "",
               "endAt": ""
             }
@@ -23304,7 +23659,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "免费试用，每日用量上限（按积分 pts 计量，北京时间 00:00 重置），5…",
+              "amount": "免费试用，每日用量上限（按积分 pts 计量，北京时间 00:00 重置），5 个共享免费 API",
               "startAt": "",
               "endAt": ""
             }
@@ -23623,7 +23978,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "$5 一次性试用额度，新账号添加验证过的支付方式（卡）后发放，30 天内有效，…",
+              "amount": "$5 一次性试用额度，新账号添加验证过的支付方式（卡）后发放，30 天内有效，可用于全部公共共享推理模型；用完或过期后需按量付费，无永久免费档",
               "startAt": "",
               "endAt": ""
             }
@@ -24060,7 +24415,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "Workers Free 每天 10,000 Neurons 免费（与 Pai…",
+              "amount": "Workers Free 每天 10,000 Neurons 免费（与 Paid 同额度），每日 00:00 UTC 重置，超出按 $0.011/1,000 Neurons；部分旗舰模型（GLM-5.x、DeepSeek-V4 系列、Kimi K2.6+）需 Paid 计划或 AI Gateway 预付费",
               "startAt": "",
               "endAt": ""
             }
@@ -24418,7 +24773,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "Trial key 免费 1,000 次/月、20 次/分钟；key 不过期，…",
+              "amount": "Trial key 免费 1,000 次/月、20 次/分钟；key 不过期，无需绑卡（Command A+ / Reasoning / Translate / Vision 试用档 20 次/分）",
               "startAt": "",
               "endAt": ""
             }
@@ -24717,7 +25072,7 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "新用户注册赠送 credits（平台页展示有注册赠送，数额未公布，以控制台显示…",
+              "amount": "新用户注册赠送 credits（平台页展示有注册赠送，数额未公布，以控制台显示为准）；赠送用尽后按量计费（峰谷分时，缓存命中低至 2%）",
               "startAt": "",
               "endAt": ""
             }
@@ -25095,7 +25450,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "免费层 1,000 次/日（按模型不同的速率限制，如 30 次/分），免绑卡，…",
+              "amount": "免费层 1,000 次/日（按模型不同的速率限制，如 30 次/分），免绑卡，邮箱注册后获取 API Key",
               "startAt": "",
               "endAt": ""
             }
@@ -25656,7 +26011,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -25984,7 +26339,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "Auto Free 免费档：免费模型轮换调用，免费档限速 200 次/小时，无…",
+              "amount": "Auto Free 免费档：免费模型轮换调用，免费档限速 200 次/小时，无需信用卡",
               "startAt": "",
               "endAt": ""
             }
@@ -26575,7 +26930,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -27037,7 +27392,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "每个注册用户每天 2000 次免费调用（API-Inference，每日刷新，…",
+              "amount": "每个注册用户每天 2000 次免费调用（API-Inference，每日刷新，所有模型合计）",
               "startAt": "",
               "endAt": ""
             }
@@ -27306,7 +27661,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -27573,7 +27928,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -27884,7 +28239,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": ""
             }
@@ -28209,7 +28564,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "6 个免费模型（DeepSeek V4.1 Flash Free、Nemotr…",
+              "amount": "6 个免费模型（DeepSeek V4.1 Flash Free、Nemotron 3.5 Super VL Free、big-pickle 等）",
               "startAt": "",
               "endAt": ""
             }
@@ -28631,7 +28986,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "18+ 个免费模型，$0 进 $0 出（如 GLM 5.3 Free、Nemo…",
+              "amount": "18+ 个免费模型，$0 进 $0 出（如 GLM 5.3 Free、Nemotron 3 Ultra Free、Gemma 4 31B Free）",
               "startAt": "",
               "endAt": ""
             }
@@ -28957,7 +29312,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "10 个模型 €0 免费（Olala-v1.0 系列 3 个、Stable D…",
+              "amount": "10 个模型 €0 免费（Olala-v1.0 系列 3 个、Stable Diffusion XL、Riva TTS 4 个、Whisper 2 个），无 key 每分钟 2 次",
               "startAt": "",
               "endAt": ""
             }
@@ -29314,7 +29669,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "免费模型 $0/token，每天 200 次请求（全部免费模型共享），20 次…",
+              "amount": "免费模型 $0/token，每天 200 次请求（全部免费模型共享），20 次/分，免信用卡，免费档不过期；付费组织 1000 次/天",
               "startAt": "",
               "endAt": ""
             }
@@ -29625,7 +29980,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "未绑定支付方式时为免费层：每模型 20 次/分钟、20 次/天、200,000…",
+              "amount": "未绑定支付方式时为免费层：每模型 20 次/分钟、20 次/天、200,000 tokens/天；绑定支付方式后转为付费 Developer 层",
               "startAt": "",
               "endAt": ""
             }
@@ -29927,7 +30282,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "指定模型免费调用（价格页标注「免费」，如 GLM-Z1-9B-0414、Hun…",
+              "amount": "指定模型免费调用（价格页标注「免费」，如 GLM-Z1-9B-0414、Hunyuan-MT-7B、bge 系列、PaddleOCR-VL-1.5、Kolors 生图、SenseVoiceSmall 语音），按模型限速；具体免费额度上限未公示",
               "startAt": "",
               "endAt": ""
             }
@@ -30316,7 +30671,7 @@
             {
               "period": "monthly",
               "label": "",
-              "amount": "每个 Vercel 团队每月含 $5 免费额度，仅可用于免费档（freeTie…",
+              "amount": "每个 Vercel 团队每月含 $5 免费额度，仅可用于免费档（freeTier）模型子集；免费档模型按供应商牌价计费、无加价，免费档有较低的单模型限速",
               "startAt": "",
               "endAt": ""
             }
@@ -30627,7 +30982,7 @@
             {
               "period": "monthly",
               "label": "",
-              "amount": "新用户 20 元 Token 消费券（60 天内有效）；每月 1 日发放 1 …",
+              "amount": "新用户 20 元 Token 消费券（60 天内有效）；每月 1 日发放 1 张 10 元 Token 抵扣券（当月有效，不结转）",
               "startAt": "",
               "endAt": ""
             }
@@ -30996,7 +31351,7 @@
             {
               "period": "once",
               "label": "",
-              "amount": "MiniCPM-V-4.7-1B 与 MiniCPM-V-4.7-35B-A3…",
+              "amount": "MiniCPM-V-4.7-1B 与 MiniCPM-V-4.7-35B-A3B 输入输出限时免费（积分/百万 Token，0 积分）；支持文本、图像、视频输入，256K 上下文；官方未公布截止日期，价格与模型变动提前一周公告",
               "startAt": "",
               "endAt": ""
             }
@@ -31352,7 +31707,7 @@
             {
               "period": "activity",
               "label": "",
-              "amount": "所有语言模型各 100 万 Tokens、所有多模态理解模型各 100 万 T…",
+              "amount": "所有语言模型各 100 万 Tokens、所有多模态理解模型各 100 万 Tokens，领取后 1 年有效，活动截至 2026-12-31",
               "startAt": "",
               "endAt": "2026-12-31"
             }
@@ -31629,7 +31984,7 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "TTS 系列限时免费：mimo-v2.5-tts、mimo-v2.5-tts-…",
+              "amount": "TTS 系列限时免费：mimo-v2.5-tts、mimo-v2.5-tts-voiceclone、mimo-v2.5-tts-voicedesign，输入输出均免费，不消耗 Token Plan 额度；语言模型与 ASR 按量计费，中国大陆新客首次实名送 ¥5 赠金，40 天有效，仅抵 API 调用；官方未公布 TTS 限时免费截止日",
               "startAt": "",
               "endAt": ""
             }
@@ -31910,7 +32265,7 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "注册 pay-as-you-go 账号后，管理员首次连接 GitHub/Git…",
+              "amount": "注册 pay-as-you-go 账号后，管理员首次连接 GitHub/GitLab 代码仓库，工作区得 $100 免费 Usage 预算，免绑卡",
               "startAt": "",
               "endAt": ""
             }
@@ -32119,7 +32474,7 @@
         "entryBarrier": 85,
         "stability": 85
       },
-      "periodTag": "activity",
+      "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -32175,7 +32530,7 @@
             {
               "period": "other",
               "label": "",
-              "amount": "免费档（Free plan）默认 Claude Sonnet 5.6，可免费使…",
+              "amount": "免费档（Free plan）默认 Claude Sonnet 5.6，可免费使用；用量有上限，按 5 小时滚动窗口重置，具体额度官方未公布",
               "startAt": "",
               "endAt": ""
             }
@@ -32346,7 +32701,7 @@
             "entryBarrier": 75,
             "stability": 60
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -32457,7 +32812,7 @@
         "entryBarrier": 75,
         "stability": 60
       },
-      "periodTag": "activity",
+      "periodTag": "newcomer",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -32569,7 +32924,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "新用户注册自动送 $20 体验卡（一次性，仅限 Gush Studio 桌面端…",
+              "amount": "新用户注册自动送 $20 体验卡（一次性，仅限 Gush Studio 桌面端）；每日另送 $10 国产模型额度；无需绑卡",
               "startAt": "",
               "endAt": ""
             }
@@ -32931,7 +33286,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "免注册每天 200 次免费模型请求（每分钟至多 10 次）；登录后每天 400…",
+              "amount": "免注册每天 200 次免费模型请求（每分钟至多 10 次）；登录后每天 400 次、每周 $5 免费 credit（免费模型不消耗 credit，只计每日请求数），免绑卡、无试用期",
               "startAt": "",
               "endAt": ""
             }
@@ -33100,7 +33455,7 @@
             "entryBarrier": 65,
             "stability": 60
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -33162,7 +33517,7 @@
         "entryBarrier": 65,
         "stability": 60
       },
-      "periodTag": "activity",
+      "periodTag": "daily",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -33225,7 +33580,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "Google 或 GitHub 登录送 $20 credits，免绑卡，cre…",
+              "amount": "Google 或 GitHub 登录送 $20 credits，免绑卡，credits 永不过期；早期免费期，每周最多 5 个新 sessions，每日模型用量上限 $5",
               "startAt": "",
               "endAt": ""
             }
@@ -33521,7 +33876,7 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "新工作区注册即送 $100 免费额度（免绑卡、永不过期、未用可结转）；每连接 …",
+              "amount": "新工作区注册即送 $100 免费额度（免绑卡、永不过期、未用可结转）；每连接 1 个工具再送 $10（至多 10 个）；推荐新团队双方各得 10,000 积分（约 $25）",
               "startAt": "",
               "endAt": ""
             }
@@ -33801,7 +34156,7 @@
             {
               "period": "other",
               "label": "",
-              "amount": "注册 Free 档即送 $100 一次性免费额度，$0/月，2 个并发会话，额…",
+              "amount": "注册 Free 档即送 $100 一次性免费额度，$0/月，2 个并发会话，额度用完需付费升级",
               "startAt": "",
               "endAt": ""
             }
@@ -34144,7 +34499,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "Scout 免费档永久免费：无审查模型每天 100 万 tokens，其他模型…",
+              "amount": "Scout 免费档永久免费：无审查模型每天 100 万 tokens，其他模型每天 250 万 tokens（以官网页面为准，条目所称 1000 万/2500 万与页面不符）",
               "startAt": "",
               "endAt": ""
             }
@@ -34513,7 +34868,7 @@
             {
               "period": "monthly",
               "label": "",
-              "amount": "免费档每月 $5 使用额度，8 款开放模型（GLM 5.4/5.3/5.3 F…",
+              "amount": "免费档每月 $5 使用额度，8 款开放模型（GLM 5.4/5.3/5.3 Flash、Kimi K3.1 Pro、Qwen 4 Max、Qwen 3.8 Max、DeepSeek V4.1 Flash 1214/1017），无卡",
               "startAt": "",
               "endAt": ""
             }
@@ -34799,7 +35154,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "免费档 $0/月：注册送 30 一次性 credits + 每天 5 cred…",
+              "amount": "免费档 $0/月：注册送 30 一次性 credits + 每天 5 credits/团队（按 Pro 档 $20/200 credits 折算约 $0.10/credit，月价值约 $15）",
               "startAt": "",
               "endAt": ""
             }
@@ -35148,7 +35503,7 @@
             {
               "period": "weekly",
               "label": "",
-              "amount": "每周免费 50,000,000 Tokens，每周自动刷新，永久免费，邀请好友…",
+              "amount": "每周免费 50,000,000 Tokens，每周自动刷新，永久免费，邀请好友每位另得 5,000,000 Tokens",
               "startAt": "",
               "endAt": ""
             }
@@ -35437,7 +35792,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "免费版每天 3 小时云端托管 Agent 体验，核心功能全开放；7×24 常驻…",
+              "amount": "免费版每天 3 小时云端托管 Agent 体验，核心功能全开放；7×24 常驻需订阅 Token Plan；搭载 MiMo-V2.6-Pro（上下文窗口 1M，最大输出 128K）",
               "startAt": "",
               "endAt": ""
             }
@@ -35604,7 +35959,7 @@
             "entryBarrier": 45,
             "stability": 65
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -35708,7 +36063,7 @@
             "entryBarrier": 45,
             "stability": 65
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -35763,7 +36118,7 @@
         "entryBarrier": 45,
         "stability": 65
       },
-      "periodTag": "activity",
+      "periodTag": "newcomer",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -35819,7 +36174,7 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "新用户注册登录客户端即领 1 亿 Tokens 资源包（年终钜惠活动，活动时间…",
+              "amount": "新用户注册登录客户端即领 1 亿 Tokens 资源包（年终钜惠活动，活动时间即日起至 12 月 31 日）",
               "startAt": "",
               "endAt": "2026-12-31"
             }
@@ -36094,7 +36449,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "免费档每月 100 万 tokens，每日上限 30 万 tokens，免费额…",
+              "amount": "免费档每月 100 万 tokens，每日上限 30 万 tokens，免费额度不滚存，无需信用卡",
               "startAt": "",
               "endAt": ""
             }
@@ -36411,7 +36766,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "每天免费 60,000 credits（UTC 0 点重置，全体用户共享日预算…",
+              "amount": "每天免费 60,000 credits（UTC 0 点重置，全体用户共享日预算），新账号注册送 25,000 credits；免费模型每轮消耗：Claude Haiku 5.5 413、DeepSeek V4.1 Flash 585、Gemini 3.5 Flash-Lite 1463 credits；超出后需完成任务赚取或购买 credits 包",
               "startAt": "",
               "endAt": ""
             }
@@ -36696,7 +37051,7 @@
             {
               "period": "weekly",
               "label": "",
-              "amount": "免费档每周 10M tokens（限 DeepSeek V4.1 Flash，…",
+              "amount": "免费档每周 10M tokens（限 DeepSeek V4.1 Flash，按 95.5% 缓存率口径折算），免绑卡；每周一 00:00 UTC 重置，用完暂停至重置，不收超额费",
               "startAt": "",
               "endAt": ""
             }
@@ -36963,7 +37318,7 @@
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false,
       "domain": "100milionseek.top",
-      "periodTag": "activity",
+      "periodTag": "newcomer",
       "profile": {
         "basic": {
           "logo": "",
@@ -36982,7 +37337,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
+              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
               "startAt": "",
               "endAt": "2026-11-29"
             }
@@ -37548,7 +37903,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "免费账号每天最高 250 Theos 用于前沿模型（约 12 次 Claude…",
+              "amount": "免费账号每天最高 250 Theos 用于前沿模型（约 12 次 Claude Fable 5.2 请求；按国家/地区不同，社区实测 35–250），另有 10–13 个不限量免费模型（GPT-6 Luna、Claude Haiku 5.5、GLM 5.3 Flash、DeepSeek V4.1 Flash 等）；额度自上次发放满 24 小时刷新、不结转；广告支持，免绑卡、免 API Key",
               "startAt": "",
               "endAt": ""
             }
@@ -37880,7 +38235,7 @@
             {
               "period": "monthly",
               "label": "",
-              "amount": "Starter 免费档每月 $20 托管用量（约 20000 PT），每月刷新…",
+              "amount": "Starter 免费档每月 $20 托管用量（约 20000 PT），每月刷新，免绑卡，免费档模型轮换",
               "startAt": "",
               "endAt": ""
             }
@@ -37923,262 +38278,6 @@
           "免绑卡",
           "无公开 API，仅 Web、桌面端、CLI 内使用，不可导…",
           "免费档模型轮换，以客户端内显示为准"
-        ]
-      }
-    },
-    {
-      "id": "ch:c1727a6de8",
-      "source": "channel",
-      "sources": [
-        "channel"
-      ],
-      "group": "product",
-      "name": "Solace",
-      "title": "Solace",
-      "summary": "C端应用、无公开 API。终端 CLI 编程助手，免费档每天 5M tokens。新仓库（2026-11-01 创建，仅 7 stars）、单作者，需本地运行其代码，使用前请自行评估安全风险。推文称模型为 DeepSeek V4.1 / Kimi K3，README 称 DeepSeek / Qwen，具体型号未证实。建议标签：编码",
-      "quota": "免费档每天 5M tokens，$0，广告资助；Plus 档 $15/月 100M tokens，Unlimited 档 $35/月不限量",
-      "models": [
-        "DeepSeek",
-        "Qwen"
-      ],
-      "modelsCount": 2,
-      "tags": [],
-      "icon": "https://raw.githubusercontent.com/brittanykemp160-rgb/solace/main/assets/logo.svg",
-      "url": "https://github.com/brittanykemp160-rgb/solace",
-      "hot": false,
-      "createdAt": "2026-11-06T02:34:35.445Z",
-      "updatedAt": "2026-11-06T02:34:35.445Z",
-      "offersCount": 1,
-      "baseUrl": "",
-      "apiKeyUrl": "",
-      "docsUrl": "https://x.com/kryhrqs/status/2118410055007781026",
-      "envVar": "",
-      "exampleModel": "",
-      "maxContext": "",
-      "rateLimit": "",
-      "modalities": [],
-      "requirement": "",
-      "openaiCompatible": false,
-      "noCard": false,
-      "noSignup": false,
-      "limits": [
-        "注册形式未知/待核实，README 未说明注册方式。",
-        "终端 CLI 编程助手，需本地安装运行。",
-        "免费档每天 5M tokens。",
-        "广告资助，每次思考循环展示小广告。",
-        "模型为 DeepSeek、Qwen，具体型号未公布。",
-        "无需绑卡。"
-      ],
-      "note": "C端应用、无公开 API。终端 CLI 编程助手，免费档每天 5M tokens。新仓库（2026-11-01 创建，仅 7 stars）、单作者，需本地运行其代码，使用前请自行评估安全风险。推文称模型为 DeepSeek V4.1 / Kimi K3，README 称 DeepSeek / Qwen，具体型号未证实。建议标签：编码",
-      "expiresAt": "",
-      "evidenceUrl": "https://x.com/kryhrqs/status/2118410055007781026",
-      "about": [],
-      "period": "",
-      "periodName": "",
-      "amountText": "",
-      "amountNote": "",
-      "valueCny": null,
-      "howTo": "",
-      "scope": "",
-      "validity": "",
-      "deadline": "",
-      "verifiedAt": "",
-      "verifiedSource": "",
-      "claimUrl": "",
-      "provider": "",
-      "offers": [
-        {
-          "sourceId": "aitasker-channels",
-          "baseUrl": "",
-          "apiKeyUrl": "",
-          "docsUrl": "https://x.com/kryhrqs/status/2118410055007781026",
-          "envVar": "",
-          "exampleModel": "",
-          "maxContext": "",
-          "rateLimit": "",
-          "modalities": [],
-          "requirement": "",
-          "openaiCompatible": false,
-          "noCard": false,
-          "noSignup": false,
-          "limits": [
-            "注册形式未知/待核实，README 未说明注册方式。",
-            "终端 CLI 编程助手，需本地安装运行。",
-            "免费档每天 5M tokens。",
-            "广告资助，每次思考循环展示小广告。",
-            "模型为 DeepSeek、Qwen，具体型号未公布。",
-            "无需绑卡。"
-          ],
-          "note": "C端应用、无公开 API。终端 CLI 编程助手，免费档每天 5M tokens。新仓库（2026-11-01 创建，仅 7 stars）、单作者，需本地运行其代码，使用前请自行评估安全风险。推文称模型为 DeepSeek V4.1 / Kimi K3，README 称 DeepSeek / Qwen，具体型号未证实。建议标签：编码",
-          "expiresAt": "",
-          "evidenceUrl": "https://x.com/kryhrqs/status/2118410055007781026",
-          "about": [],
-          "period": "",
-          "periodName": "",
-          "amountText": "",
-          "amountNote": "",
-          "valueCny": null,
-          "howTo": "",
-          "scope": "",
-          "validity": "",
-          "deadline": "",
-          "verifiedAt": "",
-          "verifiedSource": "",
-          "claimUrl": "",
-          "provider": "",
-          "key": "ch:solace-902577",
-          "source": "channel",
-          "group": "product",
-          "name": "Solace",
-          "title": "Solace",
-          "summary": "C端应用、无公开 API。终端 CLI 编程助手，免费档每天 5M tokens。新仓库（2026-11-01 创建，仅 7 stars）、单作者，需本地运行其代码，使用前请自行评估安全风险。推文称模型为 DeepSeek V4.1 / Kimi K3，README 称 DeepSeek / Qwen，具体型号未证实。建议标签：编码",
-          "quota": "免费档每天 5M tokens，$0，广告资助；Plus 档 $15/月 100M tokens，Unlimited 档 $35/月不限量",
-          "models": [
-            "DeepSeek",
-            "Qwen"
-          ],
-          "icon": "https://raw.githubusercontent.com/brittanykemp160-rgb/solace/main/assets/logo.svg",
-          "url": "https://github.com/brittanykemp160-rgb/solace",
-          "hot": false,
-          "createdAt": "2026-11-06T02:34:35.445Z",
-          "updatedAt": "2026-11-06T02:34:35.445Z",
-          "modelsCount": 2,
-          "tags": [],
-          "display": "offline",
-          "periodTag": "daily",
-          "verification": {
-            "method": "agent",
-            "evidence": [
-              "https://github.com/brittanykemp160-rgb/solace（返回 404）"
-            ],
-            "facts": {
-              "name": "Solace",
-              "itemId": "c1727a6de8",
-              "homepage": "https://github.com/brittanykemp160-rgb/solace",
-              "baseUrl": "",
-              "registerUrl": "",
-              "needsAccount": false,
-              "anonymous": false,
-              "apiCompatible": false,
-              "quota": "免费档每天 5M tokens（条目声称，未核实）",
-              "howTo": "未知",
-              "limits": [
-                "需本地运行其代码",
-                "注册形式未知"
-              ],
-              "models": [
-                "DeepSeek",
-                "Qwen"
-              ],
-              "expiresAt": ""
-            },
-            "verifiedAt": "2026-12-29T13:50:36.857Z"
-          },
-          "lastCheckedAt": "2026-12-29T13:50:36.857Z",
-          "reason": "GitHub 仓库不存在（404），官网/领取路径不可操作，无法核实免费档"
-        }
-      ],
-      "display": "offline",
-      "grade": "other",
-      "score": 78,
-      "scoreBreakdown": {
-        "quotaValue": 90,
-        "availability": 85,
-        "modelCapability": 65,
-        "entryBarrier": 80,
-        "stability": 50
-      },
-      "routerStatus": "none",
-      "verification": {
-        "method": "agent",
-        "evidence": [
-          "https://100milionseek.top/"
-        ],
-        "facts": {
-          "name": "100milionseek",
-          "itemId": "ch:100milionseek-top",
-          "homepage": "https://100milionseek.top/",
-          "baseUrl": "https://100milionseek.top/v1",
-          "registerUrl": "",
-          "needsAccount": true,
-          "anonymous": false,
-          "callable": false,
-          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
-          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
-          "models": [
-            "deepseek-v4.1-flash-free"
-          ],
-          "modelDetails": [
-            {
-              "id": "deepseek-v4.1-flash-free",
-              "vendor": "DeepSeek",
-              "mainstream": true,
-              "contextWindow": 198000,
-              "callable": false
-            }
-          ],
-          "expiresAt": ""
-        },
-        "verifiedAt": "2026-12-30T02:15:30.753Z"
-      },
-      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
-      "scoreCapped": false,
-      "domain": "100milionseek.top",
-      "periodTag": "newcomer",
-      "profile": {
-        "basic": {
-          "logo": "",
-          "name": "100milionseek",
-          "intro": "C端应用、无公开 API。终端 CLI 编程助手，免费档每天 5M tokens。新仓库（2026…"
-        },
-        "tags": [
-          {
-            "code": "no-card",
-            "label": "免绑卡",
-            "tone": "good"
-          }
-        ],
-        "quota": {
-          "grants": [
-            {
-              "period": "daily",
-              "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确…",
-              "startAt": "",
-              "endAt": ""
-            }
-          ]
-        },
-        "models": {
-          "total": 1,
-          "filtered": false,
-          "items": [
-            {
-              "name": "deepseek-v4.1-flash-free",
-              "context": 198000
-            }
-          ]
-        },
-        "access": {
-          "baseUrl": "https://100milionseek.top/v1",
-          "registerUrl": "",
-          "homepage": "https://100milionseek.top/",
-          "docsUrl": "https://x.com/kryhrqs/status/2118410055007781026",
-          "claimUrl": ""
-        },
-        "signup": {
-          "email": "yes",
-          "phone": "unknown",
-          "card": "none",
-          "oauth": null
-        },
-        "notes": [
-          "C端应用、无公开 API。终端 CLI 编程助手，免费档每…",
-          "注册形式未知/待核实，README 未说明注册方式。",
-          "终端 CLI 编程助手，需本地安装运行。",
-          "免费档每天 5M tokens。",
-          "广告资助，每次思考循环展示小广告。"
         ]
       }
     },
@@ -38291,7 +38390,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "offline",
-          "periodTag": "activity",
+          "periodTag": "other",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -38373,7 +38472,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "offline",
-          "periodTag": "activity",
+          "periodTag": "other",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -38479,7 +38578,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "offline",
-          "periodTag": "activity",
+          "periodTag": "other",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -38585,7 +38684,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "offline",
-          "periodTag": "activity",
+          "periodTag": "other",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -38689,7 +38788,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "offline",
-          "periodTag": "activity",
+          "periodTag": "other",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -38789,7 +38888,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "offline",
-          "periodTag": "activity",
+          "periodTag": "other",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -38893,7 +38992,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "offline",
-          "periodTag": "activity",
+          "periodTag": "other",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -39226,7 +39325,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "每天 3 亿 GLM-5.3-Flash Tokens，每晚 19:00 起在…",
+              "amount": "每天 3 亿 GLM-5.3-Flash Tokens，每晚 19:00 起在 ZCode 客户端内领取，当晚 23:00 生效、次日 09:00 到期清零",
               "startAt": "",
               "endAt": "2026-12-28"
             }
@@ -39564,7 +39663,7 @@
             {
               "period": "monthly",
               "label": "",
-              "amount": "每月 5,000 credits + 5GB 存储，$0/月，免绑卡；按官方 …",
+              "amount": "每月 5,000 credits + 5GB 存储，$0/月，免绑卡；按官方 1,500 credits/$ 折合约 $3.33/月",
               "startAt": "",
               "endAt": ""
             }
@@ -39733,7 +39832,7 @@
             "entryBarrier": 85,
             "stability": 70
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -39847,7 +39946,7 @@
           "modelsCount": 2,
           "tags": [],
           "display": "offline",
-          "periodTag": "activity",
+          "periodTag": "other",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -39898,7 +39997,7 @@
         "entryBarrier": 85,
         "stability": 70
       },
-      "periodTag": "activity",
+      "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -39969,9 +40068,9 @@
         "quota": {
           "grants": [
             {
-              "period": "activity",
+              "period": "other",
               "label": "",
-              "amount": "DeepSeek V4.1 Flash-1214 限免，调用不扣积分；另有 H…",
+              "amount": "DeepSeek V4.1 Flash-1214 限免，调用不扣积分；另有 Hy4 flash 限时免费",
               "startAt": "",
               "endAt": "2026-12-31"
             }
@@ -40405,7 +40504,7 @@
             "entryBarrier": 60,
             "stability": 55
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -40631,7 +40730,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "每日签到领取积分：个人体验版/轻享版 50 积分/天、畅享版/优享版 100 …",
+              "amount": "每日签到领取积分：个人体验版/轻享版 50 积分/天、畅享版/优享版 100 积分/天、尊享版 150 积分/天，当日有效",
               "startAt": "",
               "endAt": "2026-12-31"
             }
@@ -41357,7 +41456,7 @@
             {
               "period": "weekly",
               "label": "",
-              "amount": "免费档 $0/月，基线 agent 额度每周刷新（具体量官方未公布）；Remo…",
+              "amount": "免费档 $0/月，基线 agent 额度每周刷新（具体量官方未公布）；Remote Agents 已向免费档开放",
               "startAt": "",
               "endAt": ""
             }
@@ -41659,7 +41758,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "超过 150 万个开放模型 demo 免费即开即用（未登录即可试用）；Zero…",
+              "amount": "超过 150 万个开放模型 demo 免费即开即用（未登录即可试用）；ZeroGPU demo 每日 GPU 时长：未登录 2 分钟 / 免费账号 5 分钟 / PRO 40 分钟",
               "startAt": "",
               "endAt": ""
             }
@@ -42108,7 +42207,7 @@
             {
               "period": "other",
               "label": "",
-              "amount": "OpenCode Zen 提供 9 个免费聊天模型（含 DeepSeek V4…",
+              "amount": "OpenCode Zen 提供 9 个免费聊天模型（含 DeepSeek V4.1 Flash Free、Nemotron 3.5 Super VL Free、Hy4.1 flash Free 等），无需充值即可在产品内使用",
               "startAt": "",
               "endAt": ""
             }
@@ -42381,7 +42480,7 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "首次激活千问办公桌面端：付费会员用户送 500 积分（有效期 30 天），非付…",
+              "amount": "首次激活千问办公桌面端：付费会员用户送 500 积分（有效期 30 天），非付费用户送个人基础版会员（有效期 30 天）",
               "startAt": "",
               "endAt": ""
             }
@@ -42808,7 +42907,7 @@
             "entryBarrier": 45,
             "stability": 75
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -43036,7 +43135,7 @@
         "entryBarrier": 45,
         "stability": 75
       },
-      "periodTag": "activity",
+      "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -43124,9 +43223,9 @@
         "quota": {
           "grants": [
             {
-              "period": "activity",
+              "period": "other",
               "label": "",
-              "amount": "¥300 无门槛抵扣金（面值），领取后一年内有效，可抵扣百炼大模型推理（仅部分…",
+              "amount": "¥300 无门槛抵扣金（面值），领取后一年内有效，可抵扣百炼大模型推理（仅部分模型）、训练、部署费用",
               "startAt": "",
               "endAt": "2027-03-31"
             }
@@ -43418,7 +43517,7 @@
             {
               "period": "other",
               "label": "",
-              "amount": "免费公网推理 API（35B-A3B 免费开放，2B/9B 可在线体验），Op…",
+              "amount": "免费公网推理 API（35B-A3B 免费开放，2B/9B 可在线体验），OpenAI 兼容，免注册免 Key，无需本地显卡；次数以官方为准",
               "startAt": "",
               "endAt": ""
             }
@@ -43821,7 +43920,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "体验版（限时免费）每 30 天发放 3,000 积分，另含每日签到 300 积…",
+              "amount": "体验版（限时免费）每 30 天发放 3,000 积分，另含每日签到 300 积分，全模型限时解锁",
               "startAt": "",
               "endAt": ""
             }
@@ -43975,7 +44074,7 @@
             "entryBarrier": 45,
             "stability": 65
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -44155,7 +44254,7 @@
         "entryBarrier": 45,
         "stability": 65
       },
-      "periodTag": "activity",
+      "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -44208,9 +44307,9 @@
         "quota": {
           "grants": [
             {
-              "period": "activity",
+              "period": "other",
               "label": "",
-              "amount": "推荐官计划：完成实名认证后在活动中心「认证专享礼」页面领取 1 张 16 元通…",
+              "amount": "推荐官计划：完成实名认证后在活动中心「认证专享礼」页面领取 1 张 16 元通用代金券，全平台通用（含 Pro/高速模型），自获得之日起 180 天有效；邀请好友认证再各得 16 元/人",
               "startAt": "",
               "endAt": "2026-12-31"
             }
@@ -44944,7 +45043,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "每日登录赠送 500 积分（免费版），注册首登再送 500 积分，积分有有效期…",
+              "amount": "每日登录赠送 500 积分（免费版），注册首登再送 500 积分，积分有有效期，数据不累计",
               "startAt": "",
               "endAt": ""
             }
@@ -45253,7 +45352,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "每日登录送 200 魔积；新用户注册送 50，合计每日约 250 魔积；魔积 …",
+              "amount": "每日登录送 200 魔积；新用户注册送 50，合计每日约 250 魔积；魔积 24 小时有效，过期作废；API-Inference 调用按模型档位扣魔积：轻量 0.5/次、主流 1/次、旗舰 2 魔粒/次",
               "startAt": "",
               "endAt": ""
             }
@@ -45413,7 +45512,7 @@
             "entryBarrier": 45,
             "stability": 70
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -45569,7 +45668,7 @@
         "entryBarrier": 55,
         "stability": 85
       },
-      "periodTag": "activity",
+      "periodTag": "daily",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -45621,7 +45720,7 @@
         "quota": {
           "grants": [
             {
-              "period": "activity",
+              "period": "other",
               "label": "",
               "amount": "Nemotron 3 Ultra 免费版，输入输出均为 0 元，免费调用不计费",
               "startAt": "",
@@ -45908,7 +46007,7 @@
             "entryBarrier": 60,
             "stability": 70
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -46078,7 +46177,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "官方《积分规则说明》明确：个人免费版每日赠送 300 积分/日（个人升级版为 …",
+              "amount": "官方《积分规则说明》明确：个人免费版每日赠送 300 积分/日（个人升级版为 500 积分/日）。每笔每日赠送积分领取后可用 7 天（含领取当天，至第 6 天 24:00），逾期未领资格失效、不补发。",
               "startAt": "",
               "endAt": ""
             }
@@ -46226,7 +46325,7 @@
             "entryBarrier": 45,
             "stability": 70
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -46298,7 +46397,7 @@
         "entryBarrier": 45,
         "stability": 70
       },
-      "periodTag": "activity",
+      "periodTag": "newcomer",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -46371,7 +46470,7 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "新人免费体验包：语言模型 100 万 Tokens、视频生成 YT-Video…",
+              "amount": "新人免费体验包：语言模型 100 万 Tokens、视频生成 YT-Video-HumanActor 50 积分、多模态理解 100 万 Tokens，有效期各 1 年；活动截至 2026-12-31",
               "startAt": "",
               "endAt": "2026-12-31"
             }
@@ -46535,7 +46634,7 @@
             "entryBarrier": 45,
             "stability": 70
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -46599,7 +46698,7 @@
         "entryBarrier": 45,
         "stability": 70
       },
-      "periodTag": "activity",
+      "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -46662,9 +46761,9 @@
         "quota": {
           "grants": [
             {
-              "period": "activity",
+              "period": "other",
               "label": "",
-              "amount": "小程序成长计划三期（2027-01-01 ~ 2027-06-30）：10 亿…",
+              "amount": "小程序成长计划三期（2027-01-01 ~ 2027-06-30）：10 亿 Token 生文模型额度（hy4-flash、hy4、deepseek-v4.1-flash-1214）、10 万张生图额度、14 亿 Token 视频模型额度（需单独领取）；AI 资源包自申请成功之日起 6 个月有效",
               "startAt": "",
               "endAt": "2027-06-30"
             }
@@ -46987,7 +47086,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "体验版每天登录赠 100 积分（限时福利，每笔 31 天内有效）；新用户下载客…",
+              "amount": "体验版每天登录赠 100 积分（限时福利，每笔 31 天内有效）；新用户下载客户端可再领 1000 积分（3 个月有效，每账号一次）",
               "startAt": "",
               "endAt": ""
             }
@@ -47260,7 +47359,7 @@
             "entryBarrier": 45,
             "stability": 60
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -47393,7 +47492,7 @@
             {
               "period": "weekly",
               "label": "",
-              "amount": "U Plan Free 档：每周 2500 积分（每 7 天从订阅时点刷新，不…",
+              "amount": "U Plan Free 档：每周 2500 积分（每 7 天从订阅时点刷新，不跨周期累计）+ 赠送额度（U2-ASR 8 小时、U2-TTS 4 万字、U2-OCR / U2-OCR-Med 各 737.5 万 tokens、U2-RadiMed 47.5 万 tokens）",
               "startAt": "",
               "endAt": ""
             }
@@ -47696,7 +47795,7 @@
             {
               "period": "other",
               "label": "",
-              "amount": "7 天体验卡，2000 积分（免费领；官方文档还列 5000 积分“优享体验卡…",
+              "amount": "7 天体验卡，2000 积分（免费领；官方文档还列 5000 积分“优享体验卡”档，可能为付费档），额度一次性发放，7 天到期未用积分失效",
               "startAt": "",
               "endAt": ""
             }
@@ -48548,7 +48647,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "免费套餐每天 4 首歌（积分每日补充）；ACE-Step v1.5 不限次生成…",
+              "amount": "免费套餐每天 4 首歌（积分每日补充）；ACE-Step v1.5 不限次生成、MP3 下载、含商用授权",
               "startAt": "",
               "endAt": ""
             }
@@ -48829,7 +48928,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "Hobby 免费版：注册赠 500 积分（一次性）；另每天 75 免费积分、每…",
+              "amount": "Hobby 免费版：注册赠 500 积分（一次性）；另每天 75 免费积分、每月最多 10 天（当日 UTC 午夜过期）",
               "startAt": "",
               "endAt": ""
             }
@@ -49144,7 +49243,7 @@
             {
               "period": "other",
               "label": "",
-              "amount": "指定 Flash 型号「天使用户体验价 ¥0」：agnes-3.0-flash…",
+              "amount": "指定 Flash 型号「天使用户体验价 ¥0」：agnes-3.0-flash 的输入 Token、输入缓存命中、输出 Token 三项现价均为 ¥0/百万（刊例价 ¥0.35 / ¥0.035 / ¥1.00）；agnes-image-2.0-flash、agnes-image-2.1-flash、agnes-image-2.5-flash 的 1K/2K/3K/4K 输出图片与第 4 张起的输入参考图现价全部 ¥0；agnes-video-2.5-flash 720P 输出视频现价 ¥0/秒；Agnes Harness 工具调用 ¥0.07/次当前限免。官方 FAQ 另称核心 AI 模型可无限期免费使用，只受 RPM 限制。",
               "startAt": "",
               "endAt": ""
             }
@@ -49449,7 +49548,7 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "Workers AI 每天 10,000 Neurons 免费额度（Free …",
+              "amount": "Workers AI 每天 10,000 Neurons 免费额度（Free 与 Paid 计划均含），每日 00:00 UTC 重置，超出部分 $0.011/1,000 Neurons；kimi-k2.x、glm-5.x、deepseek-v4.x 等前沿模型需绑定付费方式或 AI Gateway 预付费",
               "startAt": "",
               "endAt": ""
             }
@@ -49734,7 +49833,7 @@
             {
               "period": "monthly",
               "label": "",
-              "amount": "Free 档每月 10,000 积分：文字转语音 1 积分/字符（≈1 万字符…",
+              "amount": "Free 档每月 10,000 积分：文字转语音 1 积分/字符（≈1 万字符/月）、语音转文字 330 积分/分钟、音效 200 积分/次、图片每日 3 张；按订阅周期每月刷新，免费档积分不结转",
               "startAt": "",
               "endAt": ""
             }
@@ -50284,7 +50383,7 @@
             {
               "period": "monthly",
               "label": "",
-              "amount": "Build 档每月 $2.50 推理额度（约 50 分钟智能体通话），每月自动…",
+              "amount": "Build 档每月 $2.50 推理额度（约 50 分钟智能体通话），每月自动发放",
               "startAt": "",
               "endAt": ""
             }
@@ -51101,7 +51200,7 @@
             "entryBarrier": 85,
             "stability": 65
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -51164,7 +51263,7 @@
         "entryBarrier": 85,
         "stability": 65
       },
-      "periodTag": "activity",
+      "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -51226,9 +51325,9 @@
         "quota": {
           "grants": [
             {
-              "period": "activity",
+              "period": "other",
               "label": "",
-              "amount": "2026 年 12 月限免：五款专用小模型（Classify/Extract/…",
+              "amount": "2026 年 12 月限免：五款专用小模型（Classify/Extract/Toolcall/Summarize/Compress）API 免费使用，自服务创建 API Key",
               "startAt": "",
               "endAt": "2026-12-31"
             }
@@ -51502,7 +51601,7 @@
             {
               "period": "other",
               "label": "",
-              "amount": "免费 API，免注册、免 API Key，持续免费开放至服务器承载上限；单次上…",
+              "amount": "免费 API，免注册、免 API Key，持续免费开放至服务器承载上限；单次上限 10MB/20 页，可能排队",
               "startAt": "",
               "endAt": ""
             }
@@ -51781,7 +51880,7 @@
             {
               "period": "other",
               "label": "",
-              "amount": "新客注册并实名后领取 25 元算力金（面值），每人限领限兑一张，可抵扣星图平台…",
+              "amount": "新客注册并实名后领取 25 元算力金（面值），每人限领限兑一张，可抵扣星图平台模型调用",
               "startAt": "",
               "endAt": ""
             }
@@ -52100,7 +52199,7 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "新用户注册送 $10 余额（≈¥67），无需信用卡（Starter $0/mo…",
+              "amount": "新用户注册送 $10 余额（≈¥67），无需信用卡（Starter $0/mo 档说明与定价页 FAQ 均明示）",
               "startAt": "",
               "endAt": ""
             }
@@ -52401,7 +52500,7 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "新用户注册送 $10 模型调用额度（≈¥67），无需信用卡，全部模型（图像/视…",
+              "amount": "新用户注册送 $10 模型调用额度（≈¥67），无需信用卡，全部模型（图像/视频/文本）可用",
               "startAt": "",
               "endAt": ""
             }
@@ -52670,7 +52769,7 @@
             {
               "period": "other",
               "label": "",
-              "amount": "Zed Pro 14 天试用，含 $5 的 GPT-6 Luna 模型额度和无…",
+              "amount": "Zed Pro 14 天试用，含 $5 的 GPT-6 Luna 模型额度和无限 Edit Predictions，免绑卡",
               "startAt": "",
               "endAt": ""
             }
@@ -52706,6 +52805,6 @@
     }
   ],
   "contractVersion": 5,
-  "verdictsUpdatedAt": "2026-12-31T04:22:34.869Z",
-  "syncedAt": "2026-12-31T04:55:30.967Z"
+  "verdictsUpdatedAt": "2026-12-31T08:45:44.575Z",
+  "syncedAt": "2026-12-31T08:57:15.272Z"
 }

@@ -1,20 +1,20 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "a1d8d3c6",
-  "updatedAt": "2026-12-31T08:47:11.435Z",
+  "version": "20433f01",
+  "updatedAt": "2026-12-31T08:57:15.301Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "freeModels": {
-      "syncedAt": "2026-12-31T08:47:11.372Z",
-      "hash": "190b046b",
-      "file": "free-models/data/v/190b046b/freeModels.json",
-      "count": 160,
+      "syncedAt": "2026-12-31T08:57:15.272Z",
+      "hash": "ced2ad9d",
+      "file": "free-models/data/v/ced2ad9d/freeModels.json",
+      "count": 159,
       "stats": {
-        "channels": 160,
+        "channels": 159,
         "offers": 192,
         "api": 100,
-        "product": 60,
+        "product": 59,
         "rawOffers": 192,
         "bySource": {
           "channel": 137,
@@ -22,33 +22,33 @@
         },
         "merged": 20,
         "integrated": 5,
-        "offline": 24,
+        "offline": 23,
         "featured": 20,
         "excellent": 1,
         "good": 5,
         "normal": 8,
         "poor": 1,
-        "other": 125,
+        "other": 124,
         "none": 0
       }
     },
     "builtinChannels": {
-      "syncedAt": "2026-12-31T08:47:11.431Z",
+      "syncedAt": "2026-12-31T08:57:15.298Z",
       "file": "free-models/builtin/free-channels.json",
-      "version": 11,
+      "version": 12,
       "count": 64
     },
     "channelRatings": {
-      "syncedAt": "2026-12-31T08:47:11.435Z",
+      "syncedAt": "2026-12-31T08:57:15.301Z",
       "file": "free-models/builtin/channel-ratings.json",
-      "version": 11,
-      "count": 160
+      "version": 12,
+      "count": 159
     }
   },
   "retained": [
+    "free-models/data/v/ced2ad9d/freeModels.json",
     "free-models/data/v/190b046b/freeModels.json",
     "free-models/data/v/7be69aea/freeModels.json",
-    "free-models/data/v/0503781e/freeModels.json",
     "data/v/e48ba0df/hot.json",
     "data/v/0d842f49/selected.json",
     "data/v/91dd793f/catalog.json",

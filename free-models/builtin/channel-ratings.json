@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 11,
-  "updatedAt": "2026-12-31T08:46:14.348Z",
+  "version": 12,
+  "updatedAt": "2026-12-31T08:56:40.349Z",
   "items": [
     {
       "itemId": "ch:100milionseek-top",
@@ -346,7 +346,9 @@
       "baseUrl": "https://api.bypassed.sh/v1",
       "homepage": "https://bypassed.sh/",
       "domain": "api.bypassed.sh",
-      "omrProviderIds": [],
+      "omrProviderIds": [
+        "builtin:bypassed-sh"
+      ],
       "omrChannelIds": []
     },
     {
@@ -1846,7 +1848,7 @@
       "domain": "help.aliyun.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "activity"
+      "periodTag": "other"
     },
     {
       "itemId": "ch:antigravity-google",
@@ -1894,7 +1896,7 @@
       "domain": "100milionseek.top",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "activity"
+      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:bigmodel-cn-product",
@@ -1945,22 +1947,6 @@
       "periodTag": "daily"
     },
     {
-      "itemId": "ch:c1727a6de8",
-      "name": "Solace",
-      "group": "product",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 78,
-      "display": "offline",
-      "routerStatus": "none",
-      "baseUrl": "https://100milionseek.top/v1",
-      "homepage": "https://100milionseek.top/",
-      "domain": "100milionseek.top",
-      "omrProviderIds": [],
-      "omrChannelIds": [],
-      "periodTag": "newcomer"
-    },
-    {
       "itemId": "ch:ccode-si-product",
       "name": "CCode",
       "group": "product",
@@ -1990,7 +1976,7 @@
       "domain": "claude.ai",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "activity"
+      "periodTag": "other"
     },
     {
       "itemId": "ch:clixad-io",
@@ -2022,7 +2008,7 @@
       "domain": "docs.cloudbase.net",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "activity"
+      "periodTag": "other"
     },
     {
       "itemId": "ch:cloudflare-com-product",
@@ -2150,7 +2136,7 @@
       "domain": "gush.cc",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "activity"
+      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:haimian-com",
@@ -2182,7 +2168,7 @@
       "domain": "hive.codes",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "activity"
+      "periodTag": "daily"
     },
     {
       "itemId": "ch:huaweicloud-com",
@@ -2407,7 +2393,7 @@
       "domain": "qiniu.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "activity"
+      "periodTag": "daily"
     },
     {
       "itemId": "ch:qoder-cn",
@@ -2492,7 +2478,7 @@
         "builtin:scaledown-ai"
       ],
       "omrChannelIds": [],
-      "periodTag": "activity"
+      "periodTag": "other"
     },
     {
       "itemId": "ch:scnet-cn",
@@ -2508,7 +2494,7 @@
       "domain": "scnet.cn",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "activity"
+      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:scoutcode-dev",
@@ -2540,7 +2526,7 @@
       "domain": "siliconflow.cn",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "activity"
+      "periodTag": "other"
     },
     {
       "itemId": "ch:somark-cn",
@@ -2590,7 +2576,7 @@
       "domain": "cloud.tencent.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "activity"
+      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:trae-cn",
@@ -2711,7 +2697,7 @@
         "workbuddy-ai",
         "workbuddy-cn"
       ],
-      "periodTag": "activity"
+      "periodTag": "other"
     },
     {
       "itemId": "ch:xiaohuanxiong-com",
@@ -2778,5 +2764,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T08:47:11.435Z"
+  "syncedAt": "2026-12-31T08:57:15.301Z"
 }
