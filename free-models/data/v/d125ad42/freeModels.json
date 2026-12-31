@@ -2,33 +2,33 @@
   "schemaVersion": 2,
   "updatedAt": "2026-12-31T08:08:25.943Z",
   "stats": {
-    "channels": 155,
-    "offers": 187,
-    "api": 108,
+    "channels": 156,
+    "offers": 190,
+    "api": 109,
     "product": 47,
-    "dropped": 3,
+    "dropped": 0,
     "rawOffers": 190,
     "bySource": {
       "channel": 137,
       "perk": 53
     },
-    "merged": 21,
+    "merged": 23,
     "integrated": 5,
-    "offline": 28,
-    "featured": 18,
+    "offline": 27,
+    "featured": 19,
     "excellent": 1,
     "good": 5,
     "normal": 6,
     "poor": 0,
-    "other": 99,
-    "none": 26
+    "other": 100,
+    "none": 25
   },
   "groups": [
     {
       "key": "api",
       "name": "可当 API 调用",
       "desc": "有 Base URL 或开放接口，能直接接进自己的程序",
-      "count": 112
+      "count": 113
     },
     {
       "key": "product",
@@ -41,10 +41,11 @@
     "date": "2026-12-31",
     "comparedDate": "2026-12-30",
     "hasYesterday": true,
-    "count": 2,
+    "count": 3,
     "newIds": [
       "ch:06f18dfb6b",
-      "ch:bypassed-sh"
+      "ch:bypassed-sh",
+      "ch:modelverse-cn"
     ]
   },
   "items": [
@@ -31467,26 +31468,28 @@
       ],
       "group": "api",
       "name": "阿里云百炼",
-      "title": "阿里云百炼新人部分模型各送 100 万 Token",
-      "summary": "≈¥0.6 起（100 万 Token，按 DeepSeek V4.1 Flash 官方价，每个模型各一份）",
-      "quota": "≈¥0.6 起（100 万 Token，按 DeepSeek V4.1 Flash 官方价，每个模型各一份）",
+      "title": "阿里云在读学生领 300 元模型抵扣金",
+      "summary": "¥300（面值）",
+      "quota": "¥300（面值）",
       "models": [],
       "modelsCount": 0,
       "tags": [
+        "仅在读学生",
         "要实名",
-        "只限北京地域",
-        "需通用 API Key",
-        "用完自动转付费"
+        "超额按量收费",
+        "每日限量",
+        "优惠账单不可抵扣",
+        "有账户余额要求"
       ],
       "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/help.aliyun.com.png",
-      "url": "https://help.aliyun.com/zh/model-studio/new-free-quota",
+      "url": "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu",
       "hot": false,
       "createdAt": "",
       "updatedAt": "",
-      "offersCount": 1,
-      "baseUrl": "",
+      "offersCount": 2,
+      "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
       "apiKeyUrl": "",
-      "docsUrl": "",
+      "docsUrl": "https://help.aliyun.com/zh/model-studio/get-api-key",
       "envVar": "",
       "exampleModel": "",
       "maxContext": "",
@@ -31497,24 +31500,181 @@
       "noCard": false,
       "noSignup": false,
       "limits": [],
-      "note": "100 万 Token，按 DeepSeek V4.1 Flash 官方价，每个模型各一份",
-      "expiresAt": "",
+      "note": "面值",
+      "expiresAt": "2027-03-31 23:59（北京时间）",
       "evidenceUrl": "",
       "about": [],
       "period": "other",
       "periodName": "其他福利",
-      "amountText": "≈¥0.6 起（100 万 Token，按 DeepSeek V4.1 Flash 官方价，每个模型各一份）",
-      "amountNote": "100 万 Token，按 DeepSeek V4.1 Flash 官方价，每个模型各一份",
-      "valueCny": 0.6,
-      "howTo": "首次实名开通百炼自动发放。同一人及证件、手机或邮箱关联的账号限领一次，其他账号已领则按量收费。各模型额度独立。另送 Qwen-Audio-4 语音识别（普通、流式）和实时对话各 10 小时，语音合成 1 万字符。实时对话的 Responses 模式另计后台模型用量。用通用 API Key 调用实时推理，批量推理、调优、部署、存储和套餐专属 Key 不适用。旧额度可用至耗尽或到期，之后按量收费，可开启「免费额度用完即停」。",
-      "scope": "北京地域的部分模型，例如 qwen4-max、qwen3.8-max、qwen3.8-flash、kimi-k3.1-pro、kimi-k2.7-code、deepseek-v4.1-flash 和 deepseek-v4-pro-0813。带 1017 的 V4.1 Flash、带 0902 的 Qwen3.8 Max、无后缀的 DeepSeek V4 Pro 和 Kimi K3 无新手额度。；Qwen4 Max、Kimi K3.1 Pro、Kimi K2.7 Code、DeepSeek V4.1 Flash、DeepSeek V4 Pro 0813",
-      "validity": "自开通、模型发布或获批较晚日起 90 天",
-      "deadline": "",
-      "verifiedAt": "2026-12-11 00:41（北京时间）",
+      "amountText": "¥300（面值）",
+      "amountNote": "面值",
+      "valueCny": 300,
+      "howTo": "中国高校在读学生完成学生实名认证后可领 300 元，认证有效期内每 12 个月可领一次。后付费调用须满足账户余额要求，余额须大于当月冻结金额。使用不适用的模型、超额或过期会按资费收费。",
+      "scope": "百炼后付费推理、训练、部署、知识库；可抵高校 AI 通行证和 Qoder CN 专业版首月各一次。不抵三方直供、Happy、万相、向量排序、垂类、百聆语音、千问语音、千问全模态、百炼 Token Plan 订阅、万镜一刻和优惠账单，以商品名称为准。",
+      "validity": "领取后一年",
+      "deadline": "2027-03-31 23:59（北京时间）",
+      "verifiedAt": "2026-12-31 00:41（北京时间）",
       "verifiedSource": "官方页面",
-      "claimUrl": "https://help.aliyun.com/zh/model-studio/new-free-quota",
+      "claimUrl": "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu",
       "provider": "阿里云百炼",
       "offers": [
+        {
+          "sourceId": "omr-free-tokens",
+          "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+          "apiKeyUrl": "",
+          "docsUrl": "https://help.aliyun.com/zh/model-studio/get-api-key",
+          "envVar": "",
+          "exampleModel": "",
+          "maxContext": "",
+          "rateLimit": "",
+          "modalities": [],
+          "requirement": "",
+          "openaiCompatible": false,
+          "noCard": false,
+          "noSignup": false,
+          "limits": [],
+          "note": "面值",
+          "expiresAt": "2027-03-31 23:59（北京时间）",
+          "evidenceUrl": "",
+          "about": [],
+          "period": "other",
+          "periodName": "其他福利",
+          "amountText": "¥300（面值）",
+          "amountNote": "面值",
+          "valueCny": 300,
+          "howTo": "中国高校在读学生完成学生实名认证后可领 300 元，认证有效期内每 12 个月可领一次。后付费调用须满足账户余额要求，余额须大于当月冻结金额。使用不适用的模型、超额或过期会按资费收费。",
+          "scope": "百炼后付费推理、训练、部署、知识库；可抵高校 AI 通行证和 Qoder CN 专业版首月各一次。不抵三方直供、Happy、万相、向量排序、垂类、百聆语音、千问语音、千问全模态、百炼 Token Plan 订阅、万镜一刻和优惠账单，以商品名称为准。",
+          "validity": "领取后一年",
+          "deadline": "2027-03-31 23:59（北京时间）",
+          "verifiedAt": "2026-12-31 00:41（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu",
+          "provider": "阿里云百炼",
+          "key": "ft:3466c201a0",
+          "source": "perk",
+          "group": "api",
+          "name": "阿里云百炼",
+          "title": "阿里云在读学生领 300 元模型抵扣金",
+          "summary": "¥300（面值）",
+          "quota": "¥300（面值）",
+          "tags": [
+            "仅在读学生",
+            "要实名",
+            "超额按量收费",
+            "每日限量",
+            "优惠账单不可抵扣",
+            "有账户余额要求"
+          ],
+          "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/help.aliyun.com.png",
+          "url": "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu",
+          "models": [],
+          "modelsCount": 0,
+          "hot": false,
+          "createdAt": "",
+          "updatedAt": "",
+          "groupEvidence": {
+            "via": "site",
+            "url": "https://help.aliyun.com/zh/model-studio/get-api-key",
+            "group": "api",
+            "reason": "官方文档给出 base URL（https://help.aliyun.com/zh/model-studio/get-api-key）"
+          },
+          "display": "active",
+          "grade": "other",
+          "score": 59,
+          "scoreBreakdown": {
+            "quotaValue": 55,
+            "availability": 65,
+            "modelCapability": 60,
+            "entryBarrier": 45,
+            "stability": 70
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://help.aliyun.com",
+              "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu",
+              "https://dashscope.aliyuncs.com/compatible-mode/v1/models"
+            ],
+            "facts": {
+              "name": "阿里云百炼",
+              "itemId": "ch:aliyun-com",
+              "homepage": "https://help.aliyun.com",
+              "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+              "registerUrl": "https://www.aliyun.com/",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "在读学生完成实名认证后，一次性领取 ¥300 模型抵扣金，自领取起一年内有效",
+              "register": "注册阿里云账号并完成学生实名认证",
+              "models": [
+                "qwen4-max",
+                "deepseek-v4.1-flash-1214",
+                "kimi-k3.1-pro"
+              ],
+              "modelDetails": [
+                {
+                  "id": "qwen4-max",
+                  "vendor": "Qwen",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "deepseek-v4.1-flash-1214",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "kimi-k3.1-pro",
+                  "vendor": "Kimi",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2027-03-31",
+              "intro": "阿里云百炼大模型平台：在读学生领 ¥300 模型抵扣金，OpenAI 兼容 API 调用",
+              "logoSource": "",
+              "quotaGrants": [
+                {
+                  "period": "activity",
+                  "label": "学生抵扣金",
+                  "amount": "在读学生完成实名认证后，一次性领取 ¥300 模型抵扣金，自领取起一年内有效（活动至 2027-03-31）",
+                  "startAt": "2025-11-11",
+                  "endAt": "2027-03-31"
+                }
+              ],
+              "access": {
+                "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+                "registerUrl": "https://www.aliyun.com/",
+                "homepage": "https://help.aliyun.com",
+                "docsUrl": "https://help.aliyun.com/zh/model-studio/get-api-key",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "unknown",
+                "phone": "unknown",
+                "card": "unknown",
+                "oauth": null
+              },
+              "notes": [
+                "仅面向中国高校学生，需学生实名认证",
+                "抵扣金自领取起一年内有效"
+              ],
+              "tags": [
+                "official",
+                "student",
+                "realname"
+              ]
+            },
+            "verifiedAt": "2026-12-31T14:38:06.602Z"
+          },
+          "lastCheckedAt": "2026-12-31T14:38:06.602Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+        },
         {
           "sourceId": "omr-free-tokens",
           "baseUrl": "",
@@ -31810,7 +31970,7 @@
           "registerUrl": "https://help.aliyun.com/zh/model-studio/new-free-quota",
           "homepage": "https://help.aliyun.com",
           "docsUrl": "https://help.aliyun.com/zh/model-studio/model-api-reference/",
-          "claimUrl": "https://help.aliyun.com/zh/model-studio/new-free-quota"
+          "claimUrl": "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu"
         },
         "signup": {
           "email": "unknown",
@@ -34702,7 +34862,7 @@
       "domain": "landing.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/landing.ai.png?v=f923e2b4",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/landing.ai.png?v=786568d2",
           "name": "LandingAI",
           "intro": "LandingAI 官方文档提取 API 平台，新用户送 1000 积分"
         },
@@ -35056,7 +35216,7 @@
       "domain": "livekit.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/livekit.com.png?v=84303057",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/livekit.com.jpg?v=2480d644",
           "name": "LiveKit",
           "intro": "LiveKit 官方云平台，Build 档每月送 $2.50 推理额度"
         },
@@ -35988,7 +36148,7 @@
       "domain": "coda.api.rime.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/coda.api.rime.ai.png?v=6ab17bc0",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/coda.api.rime.ai.png?v=2c706ea3",
           "name": "Rime",
           "intro": "Rime 语音模型 API：每月 50 美元免费额度，无需绑卡，支持 TTS/语音转语音"
         },
@@ -36600,6 +36760,399 @@
         },
         "notes": [
           "免费文档解析，次数以官方为准"
+        ]
+      }
+    },
+    {
+      "id": "ch:modelverse-cn",
+      "source": "perk",
+      "sources": [
+        "perk"
+      ],
+      "group": "api",
+      "name": "UCloud 星图",
+      "title": "优刻得星图新客领 25 元算力金",
+      "summary": "¥25（面值）",
+      "quota": "¥25（面值）",
+      "models": [],
+      "modelsCount": 0,
+      "tags": [
+        "要实名",
+        "限新用户",
+        "实名认证",
+        "名额有限"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.ucloud.cn.png",
+      "url": "https://www.ucloud.cn/site/active/astraflow-credit",
+      "hot": false,
+      "createdAt": "",
+      "updatedAt": "",
+      "offersCount": 1,
+      "baseUrl": "https://api.modelverse.cn",
+      "apiKeyUrl": "",
+      "docsUrl": "https://www.ucloud.cn/site/active/astraflow",
+      "envVar": "",
+      "exampleModel": "",
+      "maxContext": "",
+      "rateLimit": "",
+      "modalities": [],
+      "requirement": "",
+      "openaiCompatible": false,
+      "noCard": false,
+      "noSignup": false,
+      "limits": [],
+      "note": "面值",
+      "expiresAt": "",
+      "evidenceUrl": "",
+      "about": [],
+      "period": "other",
+      "periodName": "其他福利",
+      "amountText": "¥25（面值）",
+      "amountNote": "面值",
+      "valueCny": 25,
+      "howTo": "注册优刻得并完成实名认证后，从活动页领取 25 元星力卡，用于抵扣星图模型调用费用。新客户每人限领、限兑一张，名额有限，先到先得。",
+      "scope": "星图模型服务。活动页列出 DeepSeek、通义千问、Kimi、智谱 GLM、MiniMax 等系列，具体可抵扣型号以星力卡适用范围为准。；Kimi K3、Qwen3.8 Max",
+      "validity": "",
+      "deadline": "",
+      "verifiedAt": "2026-12-31 12:41（北京时间）",
+      "verifiedSource": "官方页面",
+      "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
+      "provider": "UCloud 星图",
+      "offers": [
+        {
+          "sourceId": "omr-free-tokens",
+          "baseUrl": "https://api.modelverse.cn",
+          "apiKeyUrl": "",
+          "docsUrl": "https://www.ucloud.cn/site/active/astraflow",
+          "envVar": "",
+          "exampleModel": "",
+          "maxContext": "",
+          "rateLimit": "",
+          "modalities": [],
+          "requirement": "",
+          "openaiCompatible": false,
+          "noCard": false,
+          "noSignup": false,
+          "limits": [],
+          "note": "面值",
+          "expiresAt": "",
+          "evidenceUrl": "",
+          "about": [],
+          "period": "other",
+          "periodName": "其他福利",
+          "amountText": "¥25（面值）",
+          "amountNote": "面值",
+          "valueCny": 25,
+          "howTo": "注册优刻得并完成实名认证后，从活动页领取 25 元星力卡，用于抵扣星图模型调用费用。新客户每人限领、限兑一张，名额有限，先到先得。",
+          "scope": "星图模型服务。活动页列出 DeepSeek、通义千问、Kimi、智谱 GLM、MiniMax 等系列，具体可抵扣型号以星力卡适用范围为准。；Kimi K3、Qwen3.8 Max",
+          "validity": "",
+          "deadline": "",
+          "verifiedAt": "2026-12-31 12:41（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
+          "provider": "UCloud 星图",
+          "key": "ft:d24eae0484",
+          "source": "perk",
+          "group": "api",
+          "name": "UCloud 星图",
+          "title": "优刻得星图新客领 25 元算力金",
+          "summary": "¥25（面值）",
+          "quota": "¥25（面值）",
+          "tags": [
+            "要实名",
+            "限新用户",
+            "实名认证",
+            "名额有限"
+          ],
+          "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.ucloud.cn.png",
+          "url": "https://www.ucloud.cn/site/active/astraflow-credit",
+          "models": [],
+          "modelsCount": 0,
+          "hot": false,
+          "createdAt": "",
+          "updatedAt": "",
+          "groupEvidence": {
+            "via": "site",
+            "url": "https://www.ucloud.cn/site/active/astraflow",
+            "group": "api",
+            "reason": "官方文档给出 base URL（https://www.ucloud.cn/site/active/astraflow）"
+          },
+          "display": "active",
+          "grade": "other",
+          "score": 68,
+          "scoreBreakdown": {
+            "quotaValue": 50,
+            "availability": 85,
+            "modelCapability": 80,
+            "entryBarrier": 45,
+            "stability": 85
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.ucloud.cn",
+              "https://www.ucloud.cn/site/active/astraflow-credit",
+              "https://api.modelverse.cn/v1/models"
+            ],
+            "facts": {
+              "name": "UCloud 星图",
+              "itemId": "ch:modelverse-cn",
+              "homepage": "https://www.ucloud.cn",
+              "baseUrl": "https://api.modelverse.cn",
+              "registerUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "新客注册并完成实名认证后，一次性领取 ¥25 算力金，每人限领一张",
+              "register": "需注册 UCloud 账号并完成实名认证",
+              "models": [
+                "hy4.1-flash",
+                "deepseek-v4.1-flash-1214",
+                "qwen4-35b-a3b",
+                "kimi-k3.2-flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "hy4.1-flash",
+                  "vendor": "腾讯混元",
+                  "mainstream": true,
+                  "contextWindow": 1048000,
+                  "callable": false
+                },
+                {
+                  "id": "deepseek-v4.1-flash-1214",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                },
+                {
+                  "id": "qwen4-35b-a3b",
+                  "vendor": "Qwen",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                },
+                {
+                  "id": "kimi-k3.2-flash",
+                  "vendor": "Kimi",
+                  "mainstream": true,
+                  "contextWindow": 1024000,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "",
+              "intro": "UCloud 星图大模型平台：新客注册并实名后领 ¥25 算力金，直连 200+ 主流大模型",
+              "logoSource": "https://static.ucloud.cn/8120934057431ce2e79af1bb18f91b28.png",
+              "quotaGrants": [
+                {
+                  "period": "newcomer",
+                  "label": "新人礼",
+                  "amount": "新客注册并完成实名认证后，一次性领取 ¥25 算力金，每人限领一张",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://api.modelverse.cn",
+                "registerUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
+                "homepage": "https://www.ucloud.cn",
+                "docsUrl": "https://www.ucloud.cn/site/active/astraflow",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "unknown",
+                "phone": "unknown",
+                "card": "unknown",
+                "oauth": null
+              },
+              "notes": [
+                "需实名认证后才能领取 ¥25 算力金",
+                "新客专属，每人限领一次"
+              ],
+              "tags": [
+                "official",
+                "realname"
+              ]
+            },
+            "verifiedAt": "2026-12-31T14:38:06.602Z"
+          },
+          "lastCheckedAt": "2026-12-31T14:38:06.602Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+        }
+      ],
+      "display": "active",
+      "grade": "other",
+      "score": 68,
+      "scoreBreakdown": {
+        "quotaValue": 50,
+        "availability": 85,
+        "modelCapability": 80,
+        "entryBarrier": 45,
+        "stability": 85
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://www.ucloud.cn",
+          "https://www.ucloud.cn/site/active/astraflow-credit",
+          "https://api.modelverse.cn/v1/models"
+        ],
+        "facts": {
+          "name": "UCloud 星图",
+          "itemId": "ch:modelverse-cn",
+          "homepage": "https://www.ucloud.cn",
+          "baseUrl": "https://api.modelverse.cn",
+          "registerUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "新客注册并完成实名认证后，一次性领取 ¥25 算力金，每人限领一张",
+          "register": "需注册 UCloud 账号并完成实名认证",
+          "models": [
+            "hy4.1-flash",
+            "deepseek-v4.1-flash-1214",
+            "qwen4-35b-a3b",
+            "kimi-k3.2-flash"
+          ],
+          "modelDetails": [
+            {
+              "id": "hy4.1-flash",
+              "vendor": "腾讯混元",
+              "mainstream": true,
+              "contextWindow": 1048000,
+              "callable": false
+            },
+            {
+              "id": "deepseek-v4.1-flash-1214",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            },
+            {
+              "id": "qwen4-35b-a3b",
+              "vendor": "Qwen",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            },
+            {
+              "id": "kimi-k3.2-flash",
+              "vendor": "Kimi",
+              "mainstream": true,
+              "contextWindow": 1024000,
+              "callable": false
+            }
+          ],
+          "expiresAt": "",
+          "intro": "UCloud 星图大模型平台：新客注册并实名后领 ¥25 算力金，直连 200+ 主流大模型",
+          "logoSource": "https://static.ucloud.cn/8120934057431ce2e79af1bb18f91b28.png",
+          "quotaGrants": [
+            {
+              "period": "newcomer",
+              "label": "新人礼",
+              "amount": "新客注册并完成实名认证后，一次性领取 ¥25 算力金，每人限领一张",
+              "startAt": "",
+              "endAt": ""
+            }
+          ],
+          "access": {
+            "baseUrl": "https://api.modelverse.cn",
+            "registerUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
+            "homepage": "https://www.ucloud.cn",
+            "docsUrl": "https://www.ucloud.cn/site/active/astraflow",
+            "claimUrl": ""
+          },
+          "signup": {
+            "email": "unknown",
+            "phone": "unknown",
+            "card": "unknown",
+            "oauth": null
+          },
+          "notes": [
+            "需实名认证后才能领取 ¥25 算力金",
+            "新客专属，每人限领一次"
+          ],
+          "tags": [
+            "official",
+            "realname"
+          ]
+        },
+        "verifiedAt": "2026-12-31T14:38:06.602Z"
+      },
+      "lastCheckedAt": "2026-12-31T14:38:06.602Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "domain": "api.modelverse.cn",
+      "profile": {
+        "basic": {
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.modelverse.cn.png?v=e0cf64b7",
+          "name": "UCloud 星图",
+          "intro": "UCloud 星图大模型平台：新客注册并实名后领 ¥25 算力金，直连 200+ 主流大模型"
+        },
+        "tags": [
+          {
+            "code": "official",
+            "label": "官方直营",
+            "tone": "good"
+          },
+          {
+            "code": "realname",
+            "label": "需实名",
+            "tone": "warn"
+          }
+        ],
+        "quota": {
+          "grants": [
+            {
+              "period": "newcomer",
+              "label": "新人礼",
+              "amount": "新客注册并完成实名认证后，一次性领取 ¥25 算力金，每人限领一张",
+              "startAt": "",
+              "endAt": ""
+            }
+          ]
+        },
+        "models": {
+          "total": 4,
+          "filtered": false,
+          "items": [
+            {
+              "name": "hy4.1-flash",
+              "context": 1048000
+            },
+            {
+              "name": "kimi-k3.2-flash",
+              "context": 1024000
+            },
+            {
+              "name": "deepseek-v4.1-flash-1214",
+              "context": 1000000
+            },
+            {
+              "name": "qwen4-35b-a3b",
+              "context": 1000000
+            }
+          ]
+        },
+        "access": {
+          "baseUrl": "https://api.modelverse.cn",
+          "registerUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
+          "homepage": "https://www.ucloud.cn",
+          "docsUrl": "https://www.ucloud.cn/site/active/astraflow",
+          "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit"
+        },
+        "signup": {
+          "email": "unknown",
+          "phone": "unknown",
+          "card": "unknown",
+          "oauth": null
+        },
+        "notes": [
+          "需实名认证后才能领取 ¥25 算力金",
+          "新客专属，每人限领一次"
         ]
       }
     },
@@ -45256,25 +45809,26 @@
         "channel"
       ],
       "group": "product",
-      "name": "腾讯 WorkBuddy",
-      "title": "腾讯 WorkBuddy",
-      "summary": "领取方式：下载 WorkBuddy 国内版客户端 → 新建对话 → 模型选择器选择 Hy3 / Hy4 preview → 直接开聊，无需申请。C端应用、无公开API；限时免费至 2026-10-31（官方 2026 年 9 月 30 日公告延期）；腾讯官方出品。",
-      "quota": "Hy3 模型全天免费使用（至 2026-10-31）；Hy4 preview 每日 23:00–次日 8:00 免费体验（至 2026-10-31）",
+      "name": "WorkBuddy 国际版",
+      "title": "WorkBuddy 国际版",
+      "summary": "大概日均 2 亿 token",
+      "quota": "大概日均 2 亿 token",
       "models": [
+        "DeepSeek-V4.1-Flash-1214",
         "Hy3",
         "Hy4 preview"
       ],
-      "modelsCount": 2,
+      "modelsCount": 3,
       "tags": [],
       "icon": "https://download.codebuddy.ai/web/workbuddy/913b2390aae396c66b937bd9143ae5259306d7d7/assets/logo.svg",
-      "url": "https://workbuddy.ai",
+      "url": "https://www.workbuddy.ai/",
       "hot": false,
       "createdAt": "2026-10-15T02:11:24.769Z",
-      "updatedAt": "2026-10-15T02:11:24.769Z",
-      "offersCount": 1,
+      "updatedAt": "2026-12-16T02:30:13.475Z",
+      "offersCount": 2,
       "baseUrl": "",
       "apiKeyUrl": "",
-      "docsUrl": "https://www.ithome.com/1/009/222.htm",
+      "docsUrl": "",
       "envVar": "",
       "exampleModel": "",
       "maxContext": "",
@@ -45285,11 +45839,11 @@
       "noCard": false,
       "noSignup": false,
       "limits": [
-        "免绑卡；Hy4 preview 新用户 14 天免费额度通道已于 2026-10-10 23:59 关闭，现在只能走夜间时段；之前体验过 Hy4 preview 的用户仅夜间时段免费，其余时间正常消耗积分；高峰时段可能排队；Hy4 preview 无多模态能力，图像/视频任务会自动切换其他模型按正常积分计费"
+        "免费期延长到 12 月 31 日"
       ],
-      "note": "领取方式：下载 WorkBuddy 国内版客户端 → 新建对话 → 模型选择器选择 Hy3 / Hy4 preview → 直接开聊，无需申请。C端应用、无公开API；限时免费至 2026-10-31（官方 2026 年 9 月 30 日公告延期）；腾讯官方出品。",
+      "note": "",
       "expiresAt": "",
-      "evidenceUrl": "https://www.ithome.com/1/009/222.htm",
+      "evidenceUrl": "",
       "about": [],
       "period": "",
       "periodName": "",
@@ -45305,6 +45859,134 @@
       "claimUrl": "",
       "provider": "",
       "offers": [
+        {
+          "sourceId": "aitasker-channels",
+          "baseUrl": "",
+          "apiKeyUrl": "",
+          "docsUrl": "",
+          "envVar": "",
+          "exampleModel": "",
+          "maxContext": "",
+          "rateLimit": "",
+          "modalities": [],
+          "requirement": "",
+          "openaiCompatible": false,
+          "noCard": false,
+          "noSignup": false,
+          "limits": [
+            "免费期延长到 12 月 31 日"
+          ],
+          "note": "",
+          "expiresAt": "",
+          "evidenceUrl": "",
+          "about": [],
+          "period": "",
+          "periodName": "",
+          "amountText": "",
+          "amountNote": "",
+          "valueCny": null,
+          "howTo": "",
+          "scope": "",
+          "validity": "",
+          "deadline": "",
+          "verifiedAt": "",
+          "verifiedSource": "",
+          "claimUrl": "",
+          "provider": "",
+          "key": "ch:workbuddy-d62563",
+          "source": "channel",
+          "group": "product",
+          "name": "WorkBuddy 国际版",
+          "title": "WorkBuddy 国际版",
+          "summary": "大概日均 2 亿 token",
+          "quota": "大概日均 2 亿 token",
+          "models": [
+            "DeepSeek-V4.1-Flash-1214"
+          ],
+          "icon": "",
+          "url": "https://www.workbuddy.ai/",
+          "hot": false,
+          "createdAt": "2026-12-16T02:30:13.475Z",
+          "updatedAt": "2026-12-16T02:30:13.475Z",
+          "modelsCount": 1,
+          "tags": [],
+          "groupEvidence": {
+            "via": "site",
+            "url": "https://www.workbuddy.ai/",
+            "group": "product",
+            "reason": "官网是产品页（命中「Download for Mac」）"
+          },
+          "display": "active",
+          "grade": "featured",
+          "score": 78,
+          "scoreBreakdown": {
+            "quotaValue": 70,
+            "availability": 80,
+            "modelCapability": 85,
+            "entryBarrier": 85,
+            "stability": 70
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.workbuddy.ai/",
+              "https://bricksub.com/d/workbuddy-deepseek-v41-flash-free",
+              "https://juejin.cn/post/7722767952169205796"
+            ],
+            "facts": {
+              "name": "WorkBuddy 国际版",
+              "itemId": "ch:workbuddy-ai",
+              "homepage": "https://www.workbuddy.ai/",
+              "baseUrl": "",
+              "registerUrl": "https://www.workbuddy.ai/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "DeepSeek V4.1 Flash-1214 限免，调用不扣积分；另有 Hy4 flash 限时免费",
+              "howTo": "下载 workbuddy.ai 客户端或网页版登录，模型切到 DeepSeek-V4.1-Flash-1214",
+              "limits": [
+                "仅国际版 workbuddy.ai，非 workbuddy.cn",
+                "只免 DeepSeek-V4.1-Flash 一个模型，其他模型及联网搜索/沙箱等附加能力按积分计",
+                "免费期延长到 2026-12-31"
+              ],
+              "models": [
+                "DeepSeek-V4.1-Flash-1214",
+                "Hy3",
+                "Hy4 preview"
+              ],
+              "modelDetails": [
+                {
+                  "id": "DeepSeek-V4.1-Flash-1214",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": true
+                },
+                {
+                  "id": "Hy4 preview",
+                  "vendor": "腾讯 混元",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "Hy3",
+                  "vendor": "腾讯 混元",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "2026-12-31"
+            },
+            "verifiedAt": "2026-12-30T01:48:30.686Z"
+          },
+          "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+          "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用"
+        },
         {
           "sourceId": "aitasker-channels",
           "baseUrl": "",
@@ -45399,14 +46081,24 @@
           "reason": "该免费窗口已过期：条目自述 Hy3 全天免费、Hy4 preview 每日 23:00–次日 8:00 免费均「至 2026-10-31」，今天是 2026-12-30，已过去近两个月；2026-11-17 国际版客户端实测的 20 款模型列表里已无混元 Hy3 与 Hy4 preview（Hy3 仅在国内版曾延至 2026-11-15），当前限免对象改成了新上架的 Hy4 flash（国内版公告延期至 2026-12-31）。原条目记录的是已结束的活动与已下线的模型，故下线。"
         }
       ],
-      "display": "offline",
-      "periodTag": "newcomer",
+      "display": "active",
+      "grade": "featured",
+      "score": 78,
+      "scoreBreakdown": {
+        "quotaValue": 70,
+        "availability": 80,
+        "modelCapability": 85,
+        "entryBarrier": 85,
+        "stability": 70
+      },
+      "periodTag": "other",
+      "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
           "https://www.workbuddy.ai/",
-          "https://models.hummingg.com/c/workbuddy-ai",
-          "https://mp.weixin.qq.com/s/O2Sg_kDe1jaOxuDaA0L5SQ"
+          "https://bricksub.com/d/workbuddy-deepseek-v41-flash-free",
+          "https://juejin.cn/post/7722767952169205796"
         ],
         "facts": {
           "name": "WorkBuddy 国际版",
@@ -45417,14 +46109,34 @@
           "needsAccount": true,
           "anonymous": false,
           "apiCompatible": false,
-          "callable": false,
-          "quota": "已过期：Hy3 全天免费与 Hy4 preview 夜间免费均至 2026-10-31；现行为 Hy4 flash 限免（国内版公告延至 2026-12-31），国际版另有 Free 计划 100 Credits/月、Pro 10 美元/月 2000 Credits",
+          "callable": true,
+          "quota": "DeepSeek V4.1 Flash-1214 限免，调用不扣积分；另有 Hy4 flash 限时免费",
+          "howTo": "下载 workbuddy.ai 客户端或网页版登录，模型切到 DeepSeek-V4.1-Flash-1214",
+          "limits": [
+            "仅国际版 workbuddy.ai，非 workbuddy.cn",
+            "只免 DeepSeek-V4.1-Flash 一个模型，其他模型及联网搜索/沙箱等附加能力按积分计",
+            "免费期延长到 2026-12-31"
+          ],
           "models": [
-            "Hy4 flash",
+            "DeepSeek-V4.1-Flash-1214",
             "Hy3",
             "Hy4 preview"
           ],
           "modelDetails": [
+            {
+              "id": "DeepSeek-V4.1-Flash-1214",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": true
+            },
+            {
+              "id": "Hy4 preview",
+              "vendor": "腾讯 混元",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
             {
               "id": "Hy3",
               "vendor": "腾讯 混元",
@@ -45433,19 +46145,18 @@
               "callable": false
             }
           ],
-          "expiresAt": "2026-10-31"
+          "expiresAt": "2026-12-31"
         },
-        "verifiedAt": "2026-12-30T00:40:23.699Z"
+        "verifiedAt": "2026-12-30T01:48:30.686Z"
       },
-      "lastCheckedAt": "2026-12-30T00:40:23.699Z",
-      "reason": "该免费窗口已过期：条目自述 Hy3 全天免费、Hy4 preview 每日 23:00–次日 8:00 免费均「至 2026-10-31」，今天是 2026-12-30，已过去近两个月；2026-11-17 国际版客户端实测的 20 款模型列表里已无混元 Hy3 与 Hy4 preview（Hy3 仅在国内版曾延至 2026-11-15），当前限免对象改成了新上架的 Hy4 flash（国内版公告延期至 2026-12-31）。原条目记录的是已结束的活动与已下线的模型，故下线。",
-      "routerStatus": "none",
+      "lastCheckedAt": "2026-12-30T01:48:30.686Z",
+      "gradeReason": "主流厂商模型上下文 1M ≥ 1M 且可正常调用",
       "domain": "workbuddy.ai",
       "profile": {
         "basic": {
           "logo": "",
           "name": "WorkBuddy 国际版",
-          "intro": "领取方式：下载 WorkBuddy 国内版客户端 → 新建对话 → 模型选择器选择 Hy3 / H…"
+          "intro": "大概日均 2 亿 token"
         },
         "tags": [],
         "quota": {
@@ -45453,18 +46164,26 @@
             {
               "period": "other",
               "label": "",
-              "amount": "已过期：Hy3 全天免费与 Hy4 preview 夜间免费均至 2026-10-31；现行为 Hy4 flash 限免（国内版公告延至 2026-12-31），国际版另有 Free 计划 100 Credits/月、Pro 10 美元/月 2000 Credits",
+              "amount": "DeepSeek V4.1 Flash-1214 限免，调用不扣积分；另有 Hy4 flash 限时免费",
               "startAt": "",
-              "endAt": "2026-10-31"
+              "endAt": "2026-12-31"
             }
           ]
         },
         "models": {
-          "total": 1,
+          "total": 3,
           "filtered": false,
           "items": [
             {
+              "name": "DeepSeek-V4.1-Flash-1214",
+              "context": 1000000
+            },
+            {
               "name": "Hy3",
+              "context": null
+            },
+            {
+              "name": "Hy4 preview",
               "context": null
             }
           ]
@@ -45473,7 +46192,7 @@
           "baseUrl": "",
           "registerUrl": "https://www.workbuddy.ai/",
           "homepage": "https://www.workbuddy.ai/",
-          "docsUrl": "https://www.ithome.com/1/009/222.htm",
+          "docsUrl": "",
           "claimUrl": ""
         },
         "signup": {
@@ -45483,11 +46202,7 @@
           "oauth": null
         },
         "notes": [
-          "无需申请。",
-          "C端应用、无公开API",
-          "限时免费至 2026-10-31（官方 2026 年 9 月 30 日公告延期）",
-          "腾讯官方出品。",
-          "免绑卡"
+          "免费期延长到 12 月 31 日"
         ]
       }
     },
@@ -52331,6 +53046,6 @@
     }
   ],
   "contractVersion": 5,
-  "verdictsUpdatedAt": "2026-12-31T13:36:06.254Z",
-  "syncedAt": "2026-12-31T13:36:56.495Z"
+  "verdictsUpdatedAt": "2026-12-31T14:47:57.896Z",
+  "syncedAt": "2026-12-31T14:52:38.108Z"
 }

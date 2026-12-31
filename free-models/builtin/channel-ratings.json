@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 26,
-  "updatedAt": "2026-12-31T14:38:41.369Z",
+  "version": 27,
+  "updatedAt": "2026-12-31T14:51:58.833Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -932,7 +932,9 @@
       "baseUrl": "https://api.modelverse.cn",
       "homepage": "https://www.ucloud.cn",
       "domain": "api.modelverse.cn",
-      "omrProviderIds": [],
+      "omrProviderIds": [
+        "builtin:modelverse-cn"
+      ],
       "omrChannelIds": []
     },
     {
@@ -2300,5 +2302,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T14:39:30.324Z"
+  "syncedAt": "2026-12-31T14:52:38.159Z"
 }
