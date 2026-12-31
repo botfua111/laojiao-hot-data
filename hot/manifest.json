@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "4dc415dc",
-  "updatedAt": "2026-12-31T10:30:25.976Z",
+  "version": "e1c1270a",
+  "updatedAt": "2026-12-31T10:45:18.161Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-31T10:30:25.976Z",
-      "hash": "41d7d002",
-      "file": "hot/data/v/41d7d002/hot.json",
+      "syncedAt": "2026-12-31T10:45:18.161Z",
+      "hash": "d537944f",
+      "file": "hot/data/v/d537944f/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -55,10 +55,11 @@
               "original": "https://mp.weixin.qq.com/s/B0l1T1zspyqptlQtQd70HQ",
               "story": "http://localhost:3000/story/ea1a9ea5-dfb0-425a-81fb-264daba434ff"
             },
-            "sourceCount": 6,
+            "sourceCount": 7,
             "signalCount": 0,
-            "participantCount": 6,
+            "participantCount": 7,
             "sourceNames": [
+              "cxuanAI",
               "沃垠AI",
               "爱范儿",
               "APPSO",
@@ -66,7 +67,7 @@
               "苍何",
               "IT之家·人工智能"
             ],
-            "latestAt": "2026-12-31T08:35:42.000Z"
+            "latestAt": "2026-12-31T10:34:56.000Z"
           },
           {
             "rank": 3,
@@ -263,7 +264,7 @@
             "latestAt": "2026-12-31T03:11:59.000Z"
           }
         ],
-        "syncedAt": "2026-12-31T10:30:25.976Z"
+        "syncedAt": "2026-12-31T10:45:18.161Z"
       }
     },
     "selected": {
@@ -303,13 +304,13 @@
     }
   },
   "retained": [
-    "hot/data/v/41d7d002/hot.json",
+    "hot/data/v/d537944f/hot.json",
     "hot/data/v/348baa25/selected.json",
     "hot/data/v/91dd793f/catalog.json",
+    "hot/data/v/41d7d002/hot.json",
     "hot/data/v/0112c221/hot.json",
     "hot/data/v/dbc73d00/selected.json",
     "hot/data/v/00caa5a8/selected.json",
-    "hot/data/v/2d4ab864/hot.json",
     "data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
     "data/v/f38fcb24/freeModels.json",

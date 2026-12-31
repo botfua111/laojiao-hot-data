@@ -43,10 +43,11 @@
         "original": "https://mp.weixin.qq.com/s/B0l1T1zspyqptlQtQd70HQ",
         "story": "http://localhost:3000/story/ea1a9ea5-dfb0-425a-81fb-264daba434ff"
       },
-      "sourceCount": 6,
+      "sourceCount": 7,
       "signalCount": 0,
-      "participantCount": 6,
+      "participantCount": 7,
       "sourceNames": [
+        "cxuanAI",
         "沃垠AI",
         "爱范儿",
         "APPSO",
@@ -54,7 +55,7 @@
         "苍何",
         "IT之家·人工智能"
       ],
-      "latestAt": "2026-12-31T08:35:42.000Z"
+      "latestAt": "2026-12-31T10:34:56.000Z"
     },
     {
       "rank": 3,
@@ -84,6 +85,31 @@
     },
     {
       "rank": 4,
+      "id": "ada9e2f3vv54vwei8ooel38ke",
+      "storyPublicId": "ec14b39d-b78b-46ff-ae16-6236e4b9ee2d",
+      "title": "阿里发布Qwen-Audio-4系列语音模型，三款API上线千问平台",
+      "source": {
+        "name": "千问AI平台"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ada9e2f3vv54vwei8ooel38ke",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563080&idx=1&sn=8d49b5de654405f15547e704abf55a82&chksm=e84178e47314e6a994433f405690b3f4969b4ae0277bc0d68fe6e71cf413806ee1d3225fb65b&xtrack=1",
+        "story": "http://localhost:3000/story/ec14b39d-b78b-46ff-ae16-6236e4b9ee2d"
+      },
+      "sourceCount": 5,
+      "signalCount": 0,
+      "participantCount": 5,
+      "sourceNames": [
+        "MarkTechPost",
+        "千问AI平台",
+        "阿里云",
+        "IT之家·人工智能",
+        "雷峰网"
+      ],
+      "latestAt": "2026-12-31T08:32:43.000Z"
+    },
+    {
+      "rank": 5,
       "id": "rcbbgmb5l4ncl3112z02nu4oz",
       "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
       "title": "Anthropic 因设备指纹采集被起诉，客户端仍留脚本",
@@ -108,7 +134,7 @@
       "latestAt": "2026-12-31T08:00:10.000Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "kwsa7dw1zttnsscxf7jgbkka0",
       "storyPublicId": "817c30d8-5ac1-478c-81f1-fa3a0cec91a1",
       "title": "Anthropic 因 SpaceX 滥用模型训练 Grok 而切断员工权限",
@@ -130,30 +156,6 @@
         "IT之家·人工智能"
       ],
       "latestAt": "2026-12-31T00:48:22.000Z"
-    },
-    {
-      "rank": 6,
-      "id": "ada9e2f3vv54vwei8ooel38ke",
-      "storyPublicId": "ec14b39d-b78b-46ff-ae16-6236e4b9ee2d",
-      "title": "阿里发布Qwen-Audio-4系列语音模型，三款API上线千问平台",
-      "source": {
-        "name": "千问AI平台"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ada9e2f3vv54vwei8ooel38ke",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563080&idx=1&sn=8d49b5de654405f15547e704abf55a82&chksm=e84178e47314e6a994433f405690b3f4969b4ae0277bc0d68fe6e71cf413806ee1d3225fb65b&xtrack=1",
-        "story": "http://localhost:3000/story/ec14b39d-b78b-46ff-ae16-6236e4b9ee2d"
-      },
-      "sourceCount": 4,
-      "signalCount": 0,
-      "participantCount": 4,
-      "sourceNames": [
-        "千问AI平台",
-        "阿里云",
-        "IT之家·人工智能",
-        "雷峰网"
-      ],
-      "latestAt": "2026-12-31T05:32:33.000Z"
     },
     {
       "rank": 7,
@@ -182,15 +184,15 @@
     },
     {
       "rank": 8,
-      "id": "f5s1dcs1ldjhm7q19oxh2k2yi",
+      "id": "i97v123w1xlf8zjzoylug6x3v",
       "storyPublicId": "90e52621-1bd6-4ff9-a773-860ba7201069",
       "title": "Meta AI负责人道歉并称贬低人类言论是思想实验",
       "source": {
-        "name": "CNN Business Tech"
+        "name": "The Decoder"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/f5s1dcs1ldjhm7q19oxh2k2yi",
-        "original": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
+        "laojiao-hot": "http://localhost:3000/items/i97v123w1xlf8zjzoylug6x3v",
+        "original": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
         "story": "http://localhost:3000/story/90e52621-1bd6-4ff9-a773-860ba7201069"
       },
       "sourceCount": 4,
@@ -250,5 +252,5 @@
       "latestAt": "2026-12-31T03:11:59.000Z"
     }
   ],
-  "syncedAt": "2026-12-31T09:00:12.792Z"
+  "syncedAt": "2026-12-31T10:45:18.161Z"
 }
