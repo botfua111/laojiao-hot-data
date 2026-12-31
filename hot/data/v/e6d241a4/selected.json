@@ -4,6 +4,29 @@
   "count": 57,
   "items": [
     {
+      "id": "y3bmnelp67ru9k9klvcoc73ad",
+      "title": "2026年AI数据中心如何重塑美国能源版图",
+      "originalTitle": "2026’s biggest power play",
+      "summary": "2026年生成式AI推动美国大规模数据中心建设，科技公司成为能源领域的重要力量。Meta在路易斯安那州的AI数据中心项目规模从270亿美元膨胀至500亿美元，Entergy计划新建的燃气电厂从3座增至10座。",
+      "source": {
+        "name": "The Verge · AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/y3bmnelp67ru9k9klvcoc73ad",
+        "original": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+      },
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "discoveredAt": "2026-12-31T12:12:00.518Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "原文梳理了AI数据中心扩张对能源格局的冲击，并给出居民补贴行业的量化证据，可帮助读者理解这一趋势的规模与争议。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/y3bmnelp67ru9k9klvcoc73ad"
+      }
+    },
+    {
       "id": "gycymhjbv6652rys471wsu21t",
       "title": "Claudebus：430 行、仅标准库的 AI 编码代理局域网消息总线",
       "originalTitle": "Claudebus – A 430-line, stdlib-only LAN message bus for AI coding agents",
@@ -189,9 +212,9 @@
     },
     {
       "id": "f1ga8jvx31thjhz0gr5avcisy",
-      "title": "美国 NSA 与白宫网络办公室等机构警告 AI 进展可能削弱互联网加密",
-      "originalTitle": "AI advances could weaken internet encryption, US agencies warn",
-      "summary": "美国国家安全局、白宫网络办公室等联邦机构周三警告，人工智能进展可能威胁保护互联网用户的加密标准，呼吁各组织加强网络防御，这是联邦机构首次公开指出这类加密弱点。",
+      "title": "美国联邦机构警告 AI 进展威胁加密标准，呼吁尽快迁移椭圆曲线加密",
+      "originalTitle": "function imageLoadError(img) { const fallbackImage = '/media/sites/cnn/cnn-fallback-image.jpg'; img.removeAttribute('onerror'); img.src = fallbackImage; let element = img.previousElementSibling; while (element && element.tagName === 'SOURCE') { element.srcset = fallbackImage; // If we fall back to a JPG, drop any format-specific <source type>. element.removeAttribute('type'); element = element.previousElementSibling; } img.dataset.imgCssVars?.split(',').forEach((property) => { img.style.removeProperty(property); }); } Brooks Kraft/Corbis Historical/Getty Images/File",
+      "summary": "美国国家安全局、白宫网络办公室等联邦机构周三警告，AI 进展可能威胁保护互联网用户的加密标准，这是联邦机构首次公开指出此类漏洞。声明列出四类可能受 AI 威胁的加密算法，其中椭圆曲线加密被要求尽快迁移，官员称 Anthropic、OpenAI 等实验室的演示提高了紧迫性。目前尚无立即或广泛的攻击风险，但政府此前已呼吁加速向抗量子加密迁移。",
       "source": {
         "name": "CNN Business Tech"
       },
@@ -202,9 +225,9 @@
       "publishedAt": "2026-12-31T00:40:47.252Z",
       "discoveredAt": "2026-12-31T01:16:03.176Z",
       "category": "industry",
-      "score": 76,
+      "score": 82,
       "selected": true,
-      "reason": "美国联邦机构公开提示 AI 进展可能削弱椭圆曲线加密，并解释了组织向更安全的后量子加密迁移为何更紧迫。",
+      "reason": "美国联邦机构公开指出 AI 进展可能威胁椭圆曲线加密，并援引 Anthropic、OpenAI 等实验室的演示，说明加密迁移的紧迫性。",
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/f1ga8jvx31thjhz0gr5avcisy"
@@ -1269,29 +1292,6 @@
       }
     },
     {
-      "id": "ofrl5iqrtovlten5p2j70orr7",
-      "title": "AI Council 发布多模型盲评工具，用 Devil's Advocate 对抗 LLM 迎合",
-      "originalTitle": "AI Council: Counter LLM sycophancy with blind peer critique and Devil's Advocate",
-      "summary": "AI Council 发布一个只读的多模型评审工具，把命题、权衡或代码快照交给 Analyst、Critic、Practical 三个专家模型和 Coordinator，通过匿名轮换的同行评审与 Devil's Advocate 环节强制指出弱点。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ofrl5iqrtovlten5p2j70orr7",
-        "original": "https://github.com/arora-raghav/ai-council"
-      },
-      "publishedAt": "2026-12-28T14:03:37.000Z",
-      "discoveredAt": "2026-12-28T14:15:06.010Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "原文给出多模型盲评、强制弱点与 SHA-256 引用校验的具体机制，可用于判断它如何缓解单一 LLM 的迎合倾向。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ofrl5iqrtovlten5p2j70orr7"
-      }
-    },
-    {
       "id": "rcbbgmb5l4ncl3112z02nu4oz",
       "title": "Claude 桌面客户端被曝内置隐藏扫描模块，Anthropic 称用于识别账号贩子",
       "originalTitle": "全网炸锅！Claude客户端内置木马被发现，A社远程激活，全盘扫描",
@@ -1315,5 +1315,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-31T10:30:11.917Z"
+  "syncedAt": "2026-12-31T14:15:25.069Z"
 }
