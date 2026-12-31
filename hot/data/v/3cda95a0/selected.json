@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 55,
+  "count": 56,
   "items": [
+    {
+      "id": "o4lyedc7p52bhcrg0linbb65i",
+      "title": "TRAE 与剪映专业版联动升级，「智能剪同款」上线",
+      "originalTitle": "TRAE × 剪映专业版：从素材整理到短剧创作新可能",
+      "summary": "TRAE 与剪映专业版电脑端能力联动升级，「智能剪同款」已在剪映 Hub 正式上线。用户安装剪映插件后，在 TRAE 中输入一句需求即可唤起剪映 Hub 完成素材剪辑或零实拍成片生成，成片可转入剪映多轨道继续精修。该能力支持分屏快切、日系电影、抠像拼贴、无限穿梭四种风格，并覆盖反转带货短剧、高奢产品广告、3D 奇幻漫剧等创作场景。",
+      "source": {
+        "name": "TRAE.ai"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/o4lyedc7p52bhcrg0linbb65i",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzkxMTY4NTAyNQ==&mid=2247525355&idx=2&sn=baf45a0f2e2d650d03c2a83f8a2ce8f0&chksm=c0ea527a13d549d286df817fe6fd9b707aec5f154919f715f9b740e24f5f95d8f38c1c65e9a4&xtrack=1"
+      },
+      "publishedAt": "2026-12-31T08:00:00.000Z",
+      "discoveredAt": "2026-12-31T08:10:24.000Z",
+      "category": "ai-products",
+      "score": 62,
+      "selected": true,
+      "reason": "原文给出了TRAE与剪映专业版联动的接入步骤、核心功能和实操答疑，读者可以据此判断这一能力如何改变视频创作流程。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/o4lyedc7p52bhcrg0linbb65i"
+      }
+    },
+    {
+      "id": "hn8qsaoezwves5w24bs411kf7",
+      "title": "Qoder 发布 Qoder Video 插件与云端多模态视频工作台",
+      "originalTitle": "把整条云端视频产线搬进 Qoder：拆解Qoder Video 插件与背后的云端引擎",
+      "summary": "Qoder 上线视频制作插件 Qoder Video，在 Qoder 内描述想法或拖入参考素材即可制作视频，支持分镜查看、生成进度跟踪、字幕与转场精修。任务规划、多镜头生成、剪辑和渲染在云端由 Qoder Cloud Agents 完成，关掉电脑任务仍可继续。",
+      "source": {
+        "name": "Qoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hn8qsaoezwves5w24bs411kf7",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzE5ODI2NzI5Nw==&mid=2247496044&idx=1&sn=8658000ed93465a729aa87f167fdbf91&chksm=977dd0af986abb66160dace6f369b5e6ec100728ac6158e91fd93a85e9991ffbdbceface663c&xtrack=1"
+      },
+      "publishedAt": "2026-12-31T07:08:29.000Z",
+      "discoveredAt": "2026-12-31T07:14:37.000Z",
+      "category": "ai-products",
+      "score": 65,
+      "selected": true,
+      "reason": "原文拆解了Qoder Video插件的端云协同架构，并给出Agent API接入方式与实测成本，便于评估其视频生产工作流。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hn8qsaoezwves5w24bs411kf7"
+      }
+    },
     {
       "id": "x2mar5qfx4ciben7jpsgwghbg",
       "title": "马斯克称 SpaceX 已运行超 120 万块 Blackwell GPU，成全球最大 AI 超算",
@@ -970,26 +1016,26 @@
       }
     },
     {
-      "id": "tn6us848nju1mz8972grpe26k",
-      "title": "Claude 桌面与移动端均含设备检测代码，Anthropic 公布测试范围与收集数据",
-      "originalTitle": "越描越黑！手机端 Claude 也埋内置木马，这回真得卸载全家桶了",
-      "summary": "Anthropic 公布 Claude 设备检测测试的详细回应：桌面端测试从 12 月 15 日持续至 27 日，覆盖不到 10% 的 Free、Pro、Max 和 Ultra 账号，收集七类设备与系统信息；iOS 和 Android 版 Claude 也包含类似检测代码，相关检测已关闭并着手删除数据，但移动端代码仍需后续版本更新移除。",
+      "id": "dt5tl2h5j7uoh2kbqvjib5hi4",
+      "title": "Anthropic 被曝在 Claude 桌面端悄悄收集电脑信息，引发众怒后紧急停用",
+      "originalTitle": "Anthropic 被曝悄悄引入电脑信息收集工具，引发众怒后又紧急停用",
+      "summary": "Anthropic 在 Claude 桌面应用中悄悄加入收集用户电脑信息的工具，曝光后引发众怒并被指形同间谍软件，随后停用该工具。据彭博社报道，该工具用于测试反欺诈功能，收集安全设置、硬件配置及是否使用 VPN 等信息并在用户不知情时回传，测试于 12 月 15 日至 27 日进行，涉及 Free、Pro、Max 和 Ultra 套餐中不到 10% 的用户。",
       "source": {
-        "name": "APPSO"
+        "name": "IT之家·人工智能"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/tn6us848nju1mz8972grpe26k",
-        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123955&idx=1&sn=6f69f39774c1c690c13ac14fb897f444&chksm=bcc743a991b5a1310d851e098a49e2e91d861ab9cb2b0e66e9a7aeb2010ae21305f13cd971d9&xtrack=1"
+        "laojiao-hot": "http://localhost:3000/items/dt5tl2h5j7uoh2kbqvjib5hi4",
+        "original": "https://www.ithome.com/1/050/382.htm"
       },
-      "publishedAt": "2026-12-29T04:32:24.000Z",
-      "discoveredAt": "2026-12-29T04:39:18.000Z",
+      "publishedAt": "2026-12-31T07:24:18.000Z",
+      "discoveredAt": "2026-12-31T07:33:00.690Z",
       "category": "industry",
-      "score": 76,
+      "score": 77,
       "selected": true,
-      "reason": "Anthropic 公布了桌面与移动端设备检测测试的范围、收集数据与后续处理，读者可据此了解隐私争议的最新进展。",
+      "reason": "Anthropic 在 Claude 桌面端测试反欺诈时收集了超出需要的电脑信息，引发用户退订，也暴露出安全卖点与信任之间的张力。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/tn6us848nju1mz8972grpe26k"
+        "url": "http://localhost:3000/items/dt5tl2h5j7uoh2kbqvjib5hi4"
       }
     },
     {
@@ -1200,29 +1246,6 @@
       }
     },
     {
-      "id": "qju96xkmv29ikuco08zrr8hu3",
-      "title": "OpenAI 总裁布罗克曼：使用 Skydive 就是活在未来",
-      "originalTitle": null,
-      "summary": "OpenAI 联合创始人兼总裁格雷格·布罗克曼在 X 平台发文称，使用 Skydive 就是活在未来，并转发了用户对其改变人生般体验的评价。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/qju96xkmv29ikuco08zrr8hu3",
-        "original": "https://www.ithome.com/1/048/496.htm"
-      },
-      "publishedAt": "2026-12-28T07:49:36.000Z",
-      "discoveredAt": "2026-12-28T08:03:01.008Z",
-      "category": "opinion",
-      "score": 78,
-      "selected": true,
-      "reason": "布罗克曼的评价把 Skydive 定位为实时桌面智能体，读者可据此理解其与传统截屏式操控的差异。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/qju96xkmv29ikuco08zrr8hu3"
-      }
-    },
-    {
       "id": "rcbbgmb5l4ncl3112z02nu4oz",
       "title": "Claude 桌面客户端被曝内置隐藏扫描模块，Anthropic 称用于识别账号贩子",
       "originalTitle": "全网炸锅！Claude客户端内置木马被发现，A社远程激活，全盘扫描",
@@ -1269,5 +1292,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-31T07:15:05.026Z"
+  "syncedAt": "2026-12-31T08:15:06.358Z"
 }
