@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 28,
-  "updatedAt": "2026-12-31T19:46:37.463Z",
+  "version": 29,
+  "updatedAt": "2026-12-31T19:55:56.891Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -1911,35 +1911,6 @@
       "periodTag": "daily"
     },
     {
-      "itemId": "ch:huaweicloud-com",
-      "name": "华为云码道 CodeArts（码力续航计划）",
-      "group": "product",
-      "grade": "featured",
-      "gradeLabel": "精选",
-      "score": 70,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "",
-      "homepage": "https://support.huaweicloud.com",
-      "domain": "support.huaweicloud.com",
-      "omrProviderIds": [],
-      "omrChannelIds": [
-        "codearts"
-      ],
-      "periodTag": "daily",
-      "usage": {
-        "attempts": 3,
-        "successes": 0,
-        "failures": 3,
-        "successRate": 0,
-        "kinds": {
-          "auth": 3
-        },
-        "evaluatedAt": "2026-12-30T21:00:26.667Z"
-      },
-      "ratedAt": "2026-12-30T21:00:26.667Z"
-    },
-    {
       "itemId": "ch:huggingface-co-product",
       "name": "Hugging Face Spaces",
       "group": "product",
@@ -2302,5 +2273,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T19:47:07.507Z"
+  "syncedAt": "2026-12-31T19:56:24.069Z"
 }
