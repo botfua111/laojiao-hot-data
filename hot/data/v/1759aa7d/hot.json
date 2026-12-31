@@ -43,10 +43,11 @@
         "original": "https://mp.weixin.qq.com/s/B0l1T1zspyqptlQtQd70HQ",
         "story": "http://localhost:3000/story/ea1a9ea5-dfb0-425a-81fb-264daba434ff"
       },
-      "sourceCount": 6,
+      "sourceCount": 7,
       "signalCount": 0,
-      "participantCount": 6,
+      "participantCount": 7,
       "sourceNames": [
+        "cxuanAI",
         "沃垠AI",
         "爱范儿",
         "APPSO",
@@ -54,7 +55,7 @@
         "苍何",
         "IT之家·人工智能"
       ],
-      "latestAt": "2026-12-31T08:35:42.000Z"
+      "latestAt": "2026-12-31T10:34:56.000Z"
     },
     {
       "rank": 3,
@@ -120,15 +121,13 @@
         "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973868&idx=1&sn=e3d38c9aade4f6e2126bfefdb30fb2dc&chksm=e98097f80c0f9b3bdab1d13e0b73827207c5ae6918ea474feb603a6f957ca9969adb18dcb062&xtrack=1",
         "story": "http://localhost:3000/story/8687a1fe-7d62-4c40-8b93-5a0a88e5f132"
       },
-      "sourceCount": 5,
+      "sourceCount": 3,
       "signalCount": 0,
-      "participantCount": 5,
+      "participantCount": 3,
       "sourceNames": [
         "IT之家·人工智能",
         "蓝点网",
-        "量子位",
-        "The Verge · AI",
-        "t3n"
+        "量子位"
       ],
       "latestAt": "2026-12-31T08:00:10.000Z"
     },
@@ -207,6 +206,28 @@
     },
     {
       "rank": 9,
+      "id": "dx8lcq19pv7eezl6qmyemdlh6",
+      "storyPublicId": "6e73da46-c635-427f-a527-e2ac15f4c98c",
+      "title": "美国五机构呼吁加速淘汰P-256等密码算法",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/dx8lcq19pv7eezl6qmyemdlh6",
+        "original": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
+        "story": "http://localhost:3000/story/6e73da46-c635-427f-a527-e2ac15f4c98c"
+      },
+      "sourceCount": 2,
+      "signalCount": 0,
+      "participantCount": 2,
+      "sourceNames": [
+        "Hacker News AI",
+        "9to5Mac"
+      ],
+      "latestAt": "2026-12-31T11:04:10.000Z"
+    },
+    {
+      "rank": 10,
       "id": "dt5tl2h5j7uoh2kbqvjib5hi4",
       "storyPublicId": "e6b53d9d-e07d-428b-8cf3-612ffab86acd",
       "title": "Anthropic终止Claude桌面端反欺诈测试并删除数据",
@@ -227,29 +248,7 @@
         "CNBC Technology"
       ],
       "latestAt": "2026-12-31T07:24:18.000Z"
-    },
-    {
-      "rank": 10,
-      "id": "xx8n87hajpjez81pu1jgkj7tn",
-      "storyPublicId": "e9bf7b1f-a99b-4233-83d4-467d6a855e14",
-      "title": "匿名上传朗兰兹互反律证明代码，被指与Anthropic研究员有关",
-      "source": {
-        "name": "爱范儿"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/xx8n87hajpjez81pu1jgkj7tn",
-        "original": "https://www.ifanr.com/1705713?utm_source=rss&utm_medium=rss&utm_campaign",
-        "story": "http://localhost:3000/story/e9bf7b1f-a99b-4233-83d4-467d6a855e14"
-      },
-      "sourceCount": 2,
-      "signalCount": 0,
-      "participantCount": 2,
-      "sourceNames": [
-        "APPSO",
-        "爱范儿"
-      ],
-      "latestAt": "2026-12-31T03:11:59.000Z"
     }
   ],
-  "syncedAt": "2026-12-31T10:30:25.976Z"
+  "syncedAt": "2026-12-31T11:30:18.759Z"
 }
