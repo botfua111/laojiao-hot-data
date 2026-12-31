@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 7,
-  "updatedAt": "2026-12-30T23:26:47.380Z",
+  "version": 8,
+  "updatedAt": "2026-12-31T01:33:52.638Z",
   "items": [
     {
       "itemId": "ch:100milionseek-top",
@@ -14,6 +14,7 @@
       "routerStatus": "none",
       "baseUrl": "https://100milionseek.top/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "100milionseek.top",
       "omrProviderIds": [
         "builtin:100milionseek-top"
       ],
@@ -30,6 +31,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.ai21.com/studio/v1",
       "homepage": "https://studio.ai21.com/account/api-key",
+      "domain": "api.ai21.com",
       "omrProviderIds": [
         "builtin:ai21-com"
       ],
@@ -46,6 +48,7 @@
       "routerStatus": "none",
       "baseUrl": "https://aiplatform.googleapis.com/v1",
       "homepage": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview",
+      "domain": "aiplatform.googleapis.com",
       "omrProviderIds": [
         "builtin:aiplatform-googleapis-com"
       ],
@@ -62,6 +65,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.alifenqi.com:8188",
       "homepage": "https://100milionseek.top/",
+      "domain": "api.alifenqi.com",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -76,6 +80,7 @@
       "routerStatus": "none",
       "baseUrl": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
       "homepage": "https://bailian.console.alibabacloud.com/",
+      "domain": "dashscope-intl.aliyuncs.com",
       "omrProviderIds": [
         "builtin:aliyuncs-com"
       ],
@@ -92,6 +97,7 @@
       "routerStatus": "none",
       "baseUrl": "https://developer.amd.com.cn/radeon/api/v1",
       "homepage": "https://developer.amd.com.cn/radeon/tokenfactory",
+      "domain": "developer.amd.com.cn",
       "omrProviderIds": [
         "amd"
       ],
@@ -121,6 +127,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.ant-ling.com/v1",
       "homepage": "https://developer.ant-ling.com/",
+      "domain": "api.ant-ling.com",
       "omrProviderIds": [
         "builtin:ant-ling-com"
       ],
@@ -137,6 +144,7 @@
       "routerStatus": "none",
       "baseUrl": "https://maas.antdigital.com/v1",
       "homepage": "https://maas.antdigital.com/",
+      "domain": "maas.antdigital.com",
       "omrProviderIds": [
         "builtin:antdigital-com"
       ],
@@ -153,6 +161,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.anyapi.ai/v1",
       "homepage": "https://anyapi.ai/",
+      "domain": "api.anyapi.ai",
       "omrProviderIds": [
         "anyapi"
       ],
@@ -169,6 +178,7 @@
       "routerStatus": "none",
       "baseUrl": "https://apihub.agnes-ai.com/v1",
       "homepage": "https://agnes-ai.com",
+      "domain": "apihub.agnes-ai.com",
       "omrProviderIds": [
         "agnes-com"
       ],
@@ -196,6 +206,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.apinex.bond/v1",
       "homepage": "https://apinex.bond/",
+      "domain": "api.apinex.bond",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -210,6 +221,7 @@
       "routerStatus": "integrated",
       "baseUrl": "https://api.apisfreellm.com/v1",
       "homepage": "https://apisfreellm.com/",
+      "domain": "api.apisfreellm.com",
       "omrProviderIds": [
         "builtin:apisfreellm-com"
       ],
@@ -226,6 +238,7 @@
       "routerStatus": "none",
       "baseUrl": "https://ark.cn-beijing.volces.com/api/v3",
       "homepage": "https://www.volcengine.com/product/ark",
+      "domain": "ark.cn-beijing.volces.com",
       "omrProviderIds": [
         "builtin:ark-cn-beijing-volces-com"
       ],
@@ -242,6 +255,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.beatapi.io/v1",
       "homepage": "https://beatapi.io",
+      "domain": "api.beatapi.io",
       "omrProviderIds": [
         "beatapi"
       ],
@@ -269,6 +283,7 @@
       "routerStatus": "none",
       "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
       "homepage": "https://bigmodel.cn",
+      "domain": "open.bigmodel.cn",
       "omrProviderIds": [
         "zhipu-bigmodel"
       ],
@@ -296,6 +311,7 @@
       "routerStatus": "integrated",
       "baseUrl": "https://blockrun.ai/api/v1",
       "homepage": "https://blockrun.ai",
+      "domain": "blockrun.ai",
       "omrProviderIds": [
         "blockrun"
       ],
@@ -312,6 +328,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.braintrust.dev/v1/proxy",
       "homepage": "https://www.braintrust.dev/",
+      "domain": "api.braintrust.dev",
       "omrProviderIds": [
         "builtin:braintrust-dev"
       ],
@@ -328,6 +345,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.cantrustai.xyz/v1",
       "homepage": "https://cantrustai.xyz/",
+      "domain": "api.cantrustai.xyz",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -342,6 +360,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.ccode.si/v1",
       "homepage": "https://ccode.si",
+      "domain": "api.ccode.si",
       "omrProviderIds": [
         "builtin:ccode-si"
       ],
@@ -358,6 +377,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.cent-ai.dev/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "api.cent-ai.dev",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -372,6 +392,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.cerebras.ai/v1",
       "homepage": "https://cerebras.ai/inference",
+      "domain": "api.cerebras.ai",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -386,6 +407,7 @@
       "routerStatus": "none",
       "baseUrl": "https://cheapllm.shop/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "cheapllm.shop",
       "omrProviderIds": [
         "cheapllm"
       ],
@@ -402,6 +424,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1",
       "homepage": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "domain": "api.cloudflare.com",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -416,6 +439,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.codiv.ai/v1",
       "homepage": "https://codiv.ai",
+      "domain": "api.codiv.ai",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -430,6 +454,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.cohere.com/compatibility/v1",
       "homepage": "https://cohere.com",
+      "domain": "api.cohere.com",
       "omrProviderIds": [
         "cohere"
       ],
@@ -446,6 +471,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.deepseek.com/v1",
       "homepage": "https://platform.deepseek.com/api_keys",
+      "domain": "api.deepseek.com",
       "omrProviderIds": [
         "builtin:deepseek-com"
       ],
@@ -462,6 +488,7 @@
       "routerStatus": "none",
       "baseUrl": "https://discovery-api.intern-ai.org.cn/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "discovery-api.intern-ai.org.cn",
       "omrProviderIds": [
         "intern-ai"
       ],
@@ -478,6 +505,7 @@
       "routerStatus": "none",
       "baseUrl": "https://note3-prev-api.askdiandian.com",
       "homepage": "https://dots.ai/platform/docs",
+      "domain": "note3-prev-api.askdiandian.com",
       "omrProviderIds": [
         "dots-ai",
         "builtin:dots-ai"
@@ -508,6 +536,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.eurouter.ai/api/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "api.eurouter.ai",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -522,6 +551,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.exaone.ai",
       "homepage": "https://docs.exaone.ai/",
+      "domain": "api.exaone.ai",
       "omrProviderIds": [
         "builtin:exaone-ai"
       ],
@@ -538,6 +568,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.fikraapi.co.ke/v1",
       "homepage": "https://fikraapi.co.ke/",
+      "domain": "api.fikraapi.co.ke",
       "omrProviderIds": [
         "builtin:fikraapi-co-ke"
       ],
@@ -554,6 +585,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.fortytwo.network/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "api.fortytwo.network",
       "omrProviderIds": [
         "fortytwo"
       ],
@@ -570,6 +602,7 @@
       "routerStatus": "none",
       "baseUrl": "https://www.freeai.com/api/v1",
       "homepage": "https://www.freeai.com/",
+      "domain": "freeai.com",
       "omrProviderIds": [
         "builtin:freeai-com"
       ],
@@ -586,6 +619,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.freeaiapikey.com/v1",
       "homepage": "https://freeaiapikey.com",
+      "domain": "api.freeaiapikey.com",
       "omrProviderIds": [
         "builtin:freeaiapikey-com"
       ],
@@ -602,6 +636,7 @@
       "routerStatus": "none",
       "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai",
       "homepage": "https://aistudio.google.com/",
+      "domain": "generativelanguage.googleapis.com",
       "omrProviderIds": [
         "google-ai-studio"
       ],
@@ -618,6 +653,7 @@
       "routerStatus": "none",
       "baseUrl": "https://getheli.ru/v1",
       "homepage": "https://getheli.ru/",
+      "domain": "getheli.ru",
       "omrProviderIds": [
         "builtin:getheli-ru"
       ],
@@ -634,6 +670,7 @@
       "routerStatus": "none",
       "baseUrl": "https://www.grexlabs.in/api/v1",
       "homepage": "https://www.grexlabs.in/",
+      "domain": "grexlabs.in",
       "omrProviderIds": [
         "builtin:grexlabs-in"
       ],
@@ -650,6 +687,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.groq.com/openai/v1",
       "homepage": "https://groq.com/",
+      "domain": "api.groq.com",
       "omrProviderIds": [
         "groq"
       ],
@@ -666,6 +704,7 @@
       "routerStatus": "none",
       "baseUrl": "https://inference.hetzner.com/api/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "inference.hetzner.com",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -680,6 +719,7 @@
       "routerStatus": "none",
       "baseUrl": "https://hollow.kz.ci/v1",
       "homepage": "https://hollowapi.cv/",
+      "domain": "hollow.kz.ci",
       "omrProviderIds": [
         "builtin:hollow-kz-ci"
       ],
@@ -696,6 +736,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.hub.sybil.com/v1",
       "homepage": "https://sybil.com/",
+      "domain": "api.hub.sybil.com",
       "omrProviderIds": [
         "builtin:hub-sybil-com"
       ],
@@ -712,6 +753,7 @@
       "routerStatus": "none",
       "baseUrl": "https://router.huggingface.co/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "router.huggingface.co",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -726,6 +768,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.ifm.ai/v1",
       "homepage": "https://platform.ifm.ai/",
+      "domain": "api.ifm.ai",
       "omrProviderIds": [
         "builtin:ifm-ai"
       ],
@@ -742,6 +785,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.indicstack.ai/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "api.indicstack.ai",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -756,6 +800,7 @@
       "routerStatus": "none",
       "baseUrl": "https://inferaft.com/v1",
       "homepage": "https://inferaft.com/",
+      "domain": "inferaft.com",
       "omrProviderIds": [
         "builtin:inferaft-com"
       ],
@@ -772,6 +817,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.inferbase.ai/v1",
       "homepage": "https://inferbase.ai/",
+      "domain": "api.inferbase.ai",
       "omrProviderIds": [
         "inferbase"
       ],
@@ -788,6 +834,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.inferway.ai/v1",
       "homepage": "https://inferway.ai/",
+      "domain": "api.inferway.ai",
       "omrProviderIds": [
         "builtin:inferway-ai"
       ],
@@ -804,6 +851,7 @@
       "routerStatus": "none",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "homepage": "https://build.nvidia.com/",
+      "domain": "integrate.api.nvidia.com",
       "omrProviderIds": [
         "nvidia"
       ],
@@ -832,6 +880,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.iteracompute.com/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "api.iteracompute.com",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -846,6 +895,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.kado.so/v1",
       "homepage": "https://kado.so",
+      "domain": "api.kado.so",
       "omrProviderIds": [
         "kado"
       ],
@@ -862,6 +912,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.kilo.ai/api/gateway",
       "homepage": "https://kilocode.ai",
+      "domain": "api.kilo.ai",
       "omrProviderIds": [
         "builtin:kilo-ai"
       ],
@@ -878,6 +929,7 @@
       "routerStatus": "integrated",
       "baseUrl": "https://api.llm7.io/v1",
       "homepage": "https://llm7.io",
+      "domain": "api.llm7.io",
       "omrProviderIds": [
         "builtin:llm7-io"
       ],
@@ -894,6 +946,7 @@
       "routerStatus": "none",
       "baseUrl": "https://llmtr.com/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "llmtr.com",
       "omrProviderIds": [
         "llmtr"
       ],
@@ -910,6 +963,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.logits.com/v1",
       "homepage": "https://logits.com/",
+      "domain": "api.logits.com",
       "omrProviderIds": [
         "builtin:logits-com"
       ],
@@ -926,6 +980,7 @@
       "routerStatus": "none",
       "baseUrl": "https://maas-api.unisound.com/v1",
       "homepage": "https://maas.unisound.com",
+      "domain": "maas-api.unisound.com",
       "omrProviderIds": [
         "builtin:maas-api-unisound-com"
       ],
@@ -942,6 +997,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.malibu.tech/v1",
       "homepage": "https://malibu.tech",
+      "domain": "api.malibu.tech",
       "omrProviderIds": [
         "builtin:malibu-tech"
       ],
@@ -958,6 +1014,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.megaseek.dev/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "api.megaseek.dev",
       "omrProviderIds": [
         "megaseek"
       ],
@@ -974,6 +1031,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.xiaomimimo.com/v1",
       "homepage": "https://mimo.mi.com/",
+      "domain": "api.xiaomimimo.com",
       "omrProviderIds": [
         "builtin:mimo-mi-com"
       ],
@@ -990,6 +1048,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.mistral.ai/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "api.mistral.ai",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -1004,6 +1063,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.modelbest.cn/v1",
       "homepage": "https://platform.modelbest.cn/",
+      "domain": "api.modelbest.cn",
       "omrProviderIds": [
         "builtin:modelbest-cn"
       ],
@@ -1020,6 +1080,7 @@
       "routerStatus": "none",
       "baseUrl": "https://models.mixlayer.ai/v1",
       "homepage": "https://www.mixlayer.com/",
+      "domain": "models.mixlayer.ai",
       "omrProviderIds": [
         "mixlayer"
       ],
@@ -1036,6 +1097,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api-inference.modelscope.cn/v1",
       "homepage": "https://modelscope.cn",
+      "domain": "api-inference.modelscope.cn",
       "omrProviderIds": [
         "modelscope"
       ],
@@ -1063,6 +1125,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.mosi.cn/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "api.mosi.cn",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -1077,6 +1140,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.munito.ai/inference/v1",
       "homepage": "https://munito.ai/",
+      "domain": "api.munito.ai",
       "omrProviderIds": [
         "munito"
       ],
@@ -1093,6 +1157,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.studio.nebius.com/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "api.studio.nebius.com",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -1107,6 +1172,7 @@
       "routerStatus": "none",
       "baseUrl": "https://inference.api.nscale.com/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "inference.api.nscale.com",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -1121,6 +1187,7 @@
       "routerStatus": "none",
       "baseUrl": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
       "homepage": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+      "domain": "oai.endpoints.kepler.ai.cloud.ovh.net",
       "omrProviderIds": [
         "ovh-ai-endpoints"
       ],
@@ -1137,6 +1204,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.ollama.com/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "api.ollama.com",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -1151,6 +1219,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.oneaiapikey.com/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "api.oneaiapikey.com",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -1165,6 +1234,7 @@
       "routerStatus": "none",
       "baseUrl": "https://opencode.ai/zen/v1",
       "homepage": "https://opencode.ai",
+      "domain": "opencode.ai",
       "omrProviderIds": [
         "builtin:opencode-ai"
       ],
@@ -1181,6 +1251,7 @@
       "routerStatus": "none",
       "baseUrl": "https://openminds.one/v1",
       "homepage": "https://openminds.one",
+      "domain": "openminds.one",
       "omrProviderIds": [
         "builtin:openminds-one"
       ],
@@ -1197,6 +1268,7 @@
       "routerStatus": "none",
       "baseUrl": "https://openrouter.ai/api/v1",
       "homepage": "https://openrouter.ai",
+      "domain": "openrouter.ai",
       "omrProviderIds": [
         "openrouter"
       ],
@@ -1224,6 +1296,7 @@
       "routerStatus": "none",
       "baseUrl": "https://<用户名>.optracloud.com/v1（注册后分配子域名，未直接探测）",
       "homepage": "https://optracloud.com",
+      "domain": "optracloud.com",
       "omrProviderIds": [
         "builtin:optracloud-com"
       ],
@@ -1240,6 +1313,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.packet.ai/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "api.packet.ai",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -1254,6 +1328,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.pirouter.ai/v1",
       "homepage": "https://pirouter.ai/",
+      "domain": "api.pirouter.ai",
       "omrProviderIds": [
         "builtin:pirouter-ai"
       ],
@@ -1270,6 +1345,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.prod.adaptionlabs.ai/api/v1",
       "homepage": "https://adaptionlabs.ai",
+      "domain": "api.prod.adaptionlabs.ai",
       "omrProviderIds": [
         "builtin:prod-adaptionlabs-ai"
       ],
@@ -1286,6 +1362,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.publicai.co/v1",
       "homepage": "https://publicai.co",
+      "domain": "api.publicai.co",
       "omrProviderIds": [
         "builtin:publicai-co"
       ],
@@ -1302,6 +1379,7 @@
       "routerStatus": "none",
       "baseUrl": "https://qianfan.baidubce.com/v2",
       "homepage": "https://qianfan.cloud.baidu.com/",
+      "domain": "qianfan.baidubce.com",
       "omrProviderIds": [
         "builtin:qianfan-baidubce-com"
       ],
@@ -1318,6 +1396,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.qnaigc.com/v1",
       "homepage": "https://www.qiniu.com/ai/free-models/conatus-2026",
+      "domain": "api.qnaigc.com",
       "omrProviderIds": [
         "builtin:qnaigc-com"
       ],
@@ -1334,6 +1413,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.quotum.org/v1",
       "homepage": "https://quotum.org/",
+      "domain": "api.quotum.org",
       "omrProviderIds": [
         "builtin:quotum-org"
       ],
@@ -1350,6 +1430,7 @@
       "routerStatus": "none",
       "baseUrl": "https://router.requesty.ai/v1",
       "homepage": "https://app.requesty.ai/api-keys",
+      "domain": "router.requesty.ai",
       "omrProviderIds": [
         "requesty"
       ],
@@ -1366,6 +1447,7 @@
       "routerStatus": "none",
       "baseUrl": "https://gateway.respan.ai/v1",
       "homepage": "https://www.respan.ai/",
+      "domain": "gateway.respan.ai",
       "omrProviderIds": [
         "builtin:respan-ai"
       ],
@@ -1382,6 +1464,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.river.ai/v1",
       "homepage": "https://river.ai/",
+      "domain": "api.river.ai",
       "omrProviderIds": [
         "builtin:river-ai"
       ],
@@ -1398,6 +1481,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.sambanova.ai/v1",
       "homepage": "https://cloud.sambanova.ai",
+      "domain": "api.sambanova.ai",
       "omrProviderIds": [
         "builtin:sambanova-ai"
       ],
@@ -1414,6 +1498,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.siliconflow.cn/v1",
       "homepage": "https://cloud.siliconflow.cn/i/yzsyS3xL",
+      "domain": "api.siliconflow.cn",
       "omrProviderIds": [
         "siliconflow"
       ],
@@ -1430,6 +1515,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.silvrai.net/v1",
       "homepage": "https://silvrai.net/",
+      "domain": "api.silvrai.net",
       "omrProviderIds": [
         "builtin:silvrai-net"
       ],
@@ -1446,6 +1532,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.subq.ai/v1",
       "homepage": "https://subq.ai/",
+      "domain": "api.subq.ai",
       "omrProviderIds": [
         "builtin:subq-ai"
       ],
@@ -1462,6 +1549,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api-maas.teleai.com.cn/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "api-maas.teleai.com.cn",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -1476,6 +1564,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.telnyx.com/v2/ai/openai",
       "homepage": "https://telnyx.com",
+      "domain": "api.telnyx.com",
       "omrProviderIds": [
         "builtin:telnyx-com"
       ],
@@ -1492,6 +1581,7 @@
       "routerStatus": "none",
       "baseUrl": "https://tokenhub.tencentmaas.com/v1",
       "homepage": "https://cloud.tencent.com/document/product/1823/130053",
+      "domain": "tokenhub.tencentmaas.com",
       "omrProviderIds": [
         "builtin:tencent-com"
       ],
@@ -1508,6 +1598,7 @@
       "routerStatus": "none",
       "baseUrl": "https://tokenharbor.ai/v1",
       "homepage": "https://tokenharbor.ai",
+      "domain": "tokenharbor.ai",
       "omrProviderIds": [
         "token-harbor"
       ],
@@ -1524,6 +1615,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.tokenjuice.ai/v1",
       "homepage": "https://tokenjuice.ai/",
+      "domain": "api.tokenjuice.ai",
       "omrProviderIds": [
         "builtin:tokenjuice-ai"
       ],
@@ -1540,6 +1632,7 @@
       "routerStatus": "none",
       "baseUrl": "https://tokenpapa.ai/v1",
       "homepage": "https://tokenpapa.ai",
+      "domain": "tokenpapa.ai",
       "omrProviderIds": [
         "builtin:tokenpapa-ai"
       ],
@@ -1556,6 +1649,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.upstage.ai/v1",
       "homepage": "https://console.upstage.ai",
+      "domain": "api.upstage.ai",
       "omrProviderIds": [
         "builtin:upstage-ai"
       ],
@@ -1572,6 +1666,7 @@
       "routerStatus": "none",
       "baseUrl": "https://ai-gateway.vercel.sh/v1",
       "homepage": "https://vercel.com/ai-gateway",
+      "domain": "ai-gateway.vercel.sh",
       "omrProviderIds": [
         "vercel-ai-gateway"
       ],
@@ -1588,6 +1683,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.vikasit.ai/v1",
       "homepage": "https://vikasit.ai/",
+      "domain": "api.vikasit.ai",
       "omrProviderIds": [
         "builtin:vikasit-ai"
       ],
@@ -1604,6 +1700,7 @@
       "routerStatus": "integrated",
       "baseUrl": "https://app.vllm-sr.ai/v1",
       "homepage": "https://app.vllm-sr.ai/",
+      "domain": "app.vllm-sr.ai",
       "omrProviderIds": [
         "builtin:vllm-sr-ai"
       ],
@@ -1620,6 +1717,7 @@
       "routerStatus": "none",
       "baseUrl": "https://maas.xfyun.cn/v2",
       "homepage": "https://maas.xfyun.cn",
+      "domain": "maas.xfyun.cn",
       "omrProviderIds": [
         "builtin:xfyun-cn"
       ],
@@ -1636,6 +1734,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.zrouter.dev/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "api.zrouter.dev",
       "omrProviderIds": [],
       "omrChannelIds": []
     },
@@ -1650,6 +1749,7 @@
       "routerStatus": "integrated",
       "baseUrl": "https://index-translate.bilibili.com/v1",
       "homepage": "https://index-translate.bilibili.com/site/home.html",
+      "domain": "index-translate.bilibili.com",
       "omrProviderIds": [
         "builtin:340c3ae118"
       ],
@@ -1667,6 +1767,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://acemusic.ai/zh/pricing/",
+      "domain": "acemusic.ai",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "daily"
@@ -1682,6 +1783,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://agent.xfyun.cn/studio-guide/pricing",
+      "domain": "agent.xfyun.cn",
       "omrProviderIds": [],
       "omrChannelIds": [
         "loomy"
@@ -1711,9 +1813,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://www.agenta.ai/pricing",
+      "domain": "agenta.ai",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:aider-chat",
@@ -1726,9 +1829,10 @@
       "routerStatus": "none",
       "baseUrl": "https://100milionseek.top/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "100milionseek.top",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:aliyun-com",
@@ -1741,9 +1845,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu",
+      "domain": "help.aliyun.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "activity"
     },
     {
       "itemId": "ch:antigravity-google",
@@ -1756,6 +1861,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://antigravity.google/",
+      "domain": "antigravity.google",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "weekly"
@@ -1771,9 +1877,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://argoai.top/",
+      "domain": "argoai.top",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "daily"
     },
     {
       "itemId": "ch:autoclaw-z-ai",
@@ -1786,9 +1893,10 @@
       "routerStatus": "none",
       "baseUrl": "https://100milionseek.top/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "100milionseek.top",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "activity"
     },
     {
       "itemId": "ch:bigmodel-cn-product",
@@ -1801,6 +1909,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM",
+      "domain": "bigmodel.cn",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "other"
@@ -1816,6 +1925,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://bolt.new/",
+      "domain": "bolt.new",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "monthly"
@@ -1831,9 +1941,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://aistudio.google.com",
+      "domain": "aistudio.google.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "daily"
     },
     {
       "itemId": "ch:c1727a6de8",
@@ -1846,9 +1957,10 @@
       "routerStatus": "none",
       "baseUrl": "https://100milionseek.top/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "100milionseek.top",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:ccode-si-product",
@@ -1861,6 +1973,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://ccode.si",
+      "domain": "ccode.si",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "monthly"
@@ -1876,9 +1989,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://claude.ai/",
+      "domain": "claude.ai",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "activity"
     },
     {
       "itemId": "ch:cline-bot",
@@ -1891,11 +2005,12 @@
       "routerStatus": "none",
       "baseUrl": "https://100milionseek.top/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "100milionseek.top",
       "omrProviderIds": [],
       "omrChannelIds": [
         "cline"
       ],
-      "periodTag": "other"
+      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:clixad-io",
@@ -1908,6 +2023,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://clixad.io/",
+      "domain": "clixad.io",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "daily"
@@ -1923,9 +2039,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+      "domain": "docs.cloudbase.net",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "activity"
     },
     {
       "itemId": "ch:cloudflare-com-product",
@@ -1938,6 +2055,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "domain": "developers.cloudflare.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "daily"
@@ -1953,6 +2071,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://code.phanthy.com/",
+      "domain": "code.phanthy.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "monthly"
@@ -1968,9 +2087,10 @@
       "routerStatus": "none",
       "baseUrl": "https://100milionseek.top/v1",
       "homepage": "https://100milionseek.top/",
+      "domain": "100milionseek.top",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:creao-ai",
@@ -1983,6 +2103,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://creao.ai/",
+      "domain": "creao.ai",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "daily"
@@ -1998,9 +2119,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://dashpup.ai/",
+      "domain": "dashpup.ai",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:deepai-org",
@@ -2013,6 +2135,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://deepai.org/chat/ai-code",
+      "domain": "deepai.org",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "daily"
@@ -2028,6 +2151,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://directionallylocal.com/",
+      "domain": "directionallylocal.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "weekly"
@@ -2043,6 +2167,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://elevenlabs.io",
+      "domain": "elevenlabs.io",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "monthly"
@@ -2058,9 +2183,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://gush.cc/",
+      "domain": "gush.cc",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "activity"
     },
     {
       "itemId": "ch:haimian-com",
@@ -2073,6 +2199,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://www.haimian.com/",
+      "domain": "haimian.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "daily"
@@ -2088,9 +2215,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://hive.codes/",
+      "domain": "hive.codes",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "activity"
     },
     {
       "itemId": "ch:huaweicloud-com",
@@ -2103,6 +2231,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://codearts.huaweicloud.com",
+      "domain": "codearts.huaweicloud.com",
       "omrProviderIds": [],
       "omrChannelIds": [
         "codearts"
@@ -2131,9 +2260,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://huggingface.co/spaces",
+      "domain": "huggingface.co",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "daily"
     },
     {
       "itemId": "ch:landing-ai",
@@ -2146,9 +2276,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://landing.ai/pricing-agentic-apis",
+      "domain": "landing.ai",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:livekit-com",
@@ -2161,6 +2292,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://livekit.com/pricing",
+      "domain": "livekit.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "monthly"
@@ -2176,6 +2308,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://docs.meoo.com/pricing",
+      "domain": "docs.meoo.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "daily"
@@ -2191,11 +2324,12 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://mimo.mi.com/",
+      "domain": "mimo.mi.com",
       "omrProviderIds": [],
       "omrChannelIds": [
         "mimo"
       ],
-      "periodTag": "other"
+      "periodTag": "daily"
     },
     {
       "itemId": "ch:modelscope-cn-product",
@@ -2208,6 +2342,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api-inference.modelscope.cn/v1",
       "homepage": "https://www.modelscope.cn/",
+      "domain": "modelscope.cn",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "daily"
@@ -2223,6 +2358,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://console.nace.ai/docs/drex/reference/pricing",
+      "domain": "console.nace.ai",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "monthly"
@@ -2238,6 +2374,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://opencode.ai",
+      "domain": "opencode.ai",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "other"
@@ -2253,6 +2390,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://party.build",
+      "domain": "party.build",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "other"
@@ -2268,6 +2406,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://www.perchai.app/",
+      "domain": "perchai.app",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "monthly"
@@ -2283,6 +2422,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://perfloop.ai/",
+      "domain": "perfloop.ai",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "other"
@@ -2298,9 +2438,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://www.qiniu.com/ai/models",
+      "domain": "qiniu.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "activity"
     },
     {
       "itemId": "ch:qoder-cn",
@@ -2313,12 +2454,13 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://docs.qoder.cn/product-overview/billing-description",
+      "domain": "docs.qoder.cn",
       "omrProviderIds": [],
       "omrChannelIds": [
         "qoder",
         "qodercn"
       ],
-      "periodTag": "other"
+      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:qwenwork-cn",
@@ -2331,6 +2473,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://docs.qwenwork.cn/activity/desktop-activation-benefit",
+      "domain": "docs.qwenwork.cn",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "other"
@@ -2346,6 +2489,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://www.rime.ai/pricing",
+      "domain": "rime.ai",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "monthly"
@@ -2361,6 +2505,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://rusherai.com/",
+      "domain": "rusherai.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "weekly"
@@ -2376,11 +2521,12 @@
       "routerStatus": "none",
       "baseUrl": "https://api.scaledown.ai",
       "homepage": "https://docs.scaledown.ai/introduction",
+      "domain": "docs.scaledown.ai",
       "omrProviderIds": [
         "builtin:scaledown-ai"
       ],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "activity"
     },
     {
       "itemId": "ch:scnet-cn",
@@ -2393,9 +2539,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://www.scnet.cn/home/subject/double11/index.html",
+      "domain": "scnet.cn",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "activity"
     },
     {
       "itemId": "ch:scoutcode-dev",
@@ -2408,6 +2555,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://www.scoutcode.dev/",
+      "domain": "scoutcode.dev",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "daily"
@@ -2423,9 +2571,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
+      "domain": "siliconflow.cn",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "activity"
     },
     {
       "itemId": "ch:somark-cn",
@@ -2438,6 +2587,7 @@
       "routerStatus": "none",
       "baseUrl": "https://free-oxr.somark.cn/api/v1",
       "homepage": "https://somark.cn/oxr",
+      "domain": "somark.cn",
       "omrProviderIds": [
         "builtin:somark-cn"
       ],
@@ -2455,6 +2605,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://superapp.chat/",
+      "domain": "superapp.chat",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "monthly"
@@ -2470,9 +2621,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://cloud.tencent.com",
+      "domain": "cloud.tencent.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "activity"
     },
     {
       "itemId": "ch:trae-cn",
@@ -2485,6 +2637,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://docs.trae.cn/ide_plans-and-billing",
+      "domain": "docs.trae.cn",
       "omrProviderIds": [],
       "omrChannelIds": [
         "trae"
@@ -2502,9 +2655,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://www.ucloud.cn/site/active/astraflow-credit",
+      "domain": "ucloud.cn",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:unisound-com",
@@ -2517,6 +2671,7 @@
       "routerStatus": "none",
       "baseUrl": "https://maas-api.unisound.com/v1",
       "homepage": "https://maas.unisound.com",
+      "domain": "maas.unisound.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "weekly"
@@ -2532,9 +2687,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://vlm.run",
+      "domain": "vlm.run",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:vmodel-ai",
@@ -2547,9 +2703,10 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://vmodel.ai",
+      "domain": "vmodel.ai",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:wiki-agnes-ai-cn",
@@ -2562,6 +2719,7 @@
       "routerStatus": "none",
       "baseUrl": "https://api.agnes-ai.cn/v1",
       "homepage": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+      "domain": "wiki.agnes-ai.cn",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "other"
@@ -2577,12 +2735,13 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://www.workbuddy.ai/",
+      "domain": "workbuddy.ai",
       "omrProviderIds": [],
       "omrChannelIds": [
         "workbuddy-ai",
         "workbuddy-cn"
       ],
-      "periodTag": "other"
+      "periodTag": "activity"
     },
     {
       "itemId": "ch:xiaohuanxiong-com",
@@ -2595,6 +2754,7 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://xiaohuanxiong.com/",
+      "domain": "xiaohuanxiong.com",
       "omrProviderIds": [],
       "omrChannelIds": [
         "raccoon"
@@ -2623,12 +2783,13 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://zcode.z.ai",
+      "domain": "zcode.z.ai",
       "omrProviderIds": [],
       "omrChannelIds": [
         "zcode",
         "zcode-global"
       ],
-      "periodTag": "other"
+      "periodTag": "daily"
     },
     {
       "itemId": "ch:zed-dev",
@@ -2641,10 +2802,11 @@
       "routerStatus": "none",
       "baseUrl": "",
       "homepage": "https://zed.dev",
+      "domain": "zed.dev",
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-30T23:26:52.182Z"
+  "syncedAt": "2026-12-31T01:33:57.806Z"
 }

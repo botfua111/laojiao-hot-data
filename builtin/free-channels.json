@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 9,
-  "updatedAt": "2026-12-30T21:00:27.093Z",
+  "version": 10,
+  "updatedAt": "2026-12-31T01:33:52.638Z",
   "channels": [
     {
       "key": "builtin:340c3ae118",
@@ -20,7 +20,9 @@
       "note": "",
       "group": "product",
       "grade": "other",
-      "score": 82
+      "score": 82,
+      "domain": "index-translate.bilibili.com",
+      "periodTag": "other"
     },
     {
       "key": "builtin:apisfreellm-com",
@@ -37,7 +39,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 79
+      "score": 79,
+      "domain": "api.apisfreellm.com"
     },
     {
       "key": "builtin:100milionseek-top",
@@ -54,7 +57,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 78
+      "score": 78,
+      "domain": "100milionseek.top"
     },
     {
       "key": "builtin:ai21-com",
@@ -72,7 +76,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 65
+      "score": 65,
+      "domain": "api.ai21.com"
     },
     {
       "key": "builtin:aiplatform-googleapis-com",
@@ -92,7 +97,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 77
+      "score": 77,
+      "domain": "aiplatform.googleapis.com"
     },
     {
       "key": "builtin:aliyuncs-com",
@@ -112,7 +118,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 74
+      "score": 74,
+      "domain": "dashscope-intl.aliyuncs.com"
     },
     {
       "key": "builtin:ant-ling-com",
@@ -132,7 +139,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 68
+      "score": 68,
+      "domain": "api.ant-ling.com"
     },
     {
       "key": "builtin:antdigital-com",
@@ -154,7 +162,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 74
+      "score": 74,
+      "domain": "maas.antdigital.com"
     },
     {
       "key": "builtin:apinex-945d71",
@@ -195,7 +204,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 75
+      "score": 75,
+      "domain": "api.apinex.bond"
     },
     {
       "key": "builtin:ark-cn-beijing-volces-com",
@@ -212,7 +222,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 71
+      "score": 71,
+      "domain": "ark.cn-beijing.volces.com"
     },
     {
       "key": "builtin:braintrust-dev",
@@ -232,7 +243,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 64
+      "score": 64,
+      "domain": "api.braintrust.dev"
     },
     {
       "key": "builtin:cantrustai-14cdb9",
@@ -256,7 +268,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 72
+      "score": 72,
+      "domain": "api.cantrustai.xyz"
     },
     {
       "key": "builtin:ccode-si",
@@ -278,7 +291,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 72
+      "score": 72,
+      "domain": "api.ccode.si"
     },
     {
       "key": "builtin:cerebras",
@@ -297,7 +311,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 53
+      "score": 53,
+      "domain": "api.cerebras.ai"
     },
     {
       "key": "builtin:cloudflare-workers-ai",
@@ -325,7 +340,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 79
+      "score": 79,
+      "domain": "api.cloudflare.com"
     },
     {
       "key": "builtin:codiv-ae5219",
@@ -343,7 +359,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 75
+      "score": 75,
+      "domain": "api.codiv.ai"
     },
     {
       "key": "builtin:cohere",
@@ -366,7 +383,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 77
+      "score": 77,
+      "domain": "api.cohere.com"
     },
     {
       "key": "builtin:deepseek-com",
@@ -384,24 +402,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 71
-    },
-    {
-      "key": "builtin:dots-ai",
-      "name": "Dots（小红书）",
-      "baseUrl": "https://note3-prev-api.askdiandian.com",
-      "protocol": "openai",
-      "models": [
-        "dots3-note-prev"
-      ],
-      "homepage": "https://dots.ai/platform",
-      "registerUrl": "https://dots.ai/platform",
-      "needAccount": true,
-      "sourceItemId": "ch:dots-ai",
-      "note": "",
-      "group": "api",
-      "grade": "good",
-      "score": 73
+      "score": 71,
+      "domain": "api.deepseek.com"
     },
     {
       "key": "builtin:exaone-ai",
@@ -418,7 +420,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 80
+      "score": 80,
+      "domain": "api.exaone.ai"
     },
     {
       "key": "builtin:fikraapi-co-ke",
@@ -435,7 +438,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 79
+      "score": 79,
+      "domain": "api.fikraapi.co.ke"
     },
     {
       "key": "builtin:freeai-com",
@@ -455,7 +459,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 75
+      "score": 75,
+      "domain": "freeai.com"
     },
     {
       "key": "builtin:freeaiapikey-com",
@@ -474,7 +479,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 64
+      "score": 64,
+      "domain": "api.freeaiapikey.com"
     },
     {
       "key": "builtin:getheli-ru",
@@ -494,7 +500,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 68
+      "score": 68,
+      "domain": "getheli.ru"
     },
     {
       "key": "builtin:grexlabs-in",
@@ -518,7 +525,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 75
+      "score": 75,
+      "domain": "grexlabs.in"
     },
     {
       "key": "builtin:hollow-kz-ci",
@@ -538,7 +546,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 65
+      "score": 65,
+      "domain": "hollowapi.cv"
     },
     {
       "key": "builtin:hub-sybil-com",
@@ -560,7 +569,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 79
+      "score": 79,
+      "domain": "api.hub.sybil.com"
     },
     {
       "key": "builtin:ifm-ai",
@@ -578,7 +588,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 82
+      "score": 82,
+      "domain": "api.ifm.ai"
     },
     {
       "key": "builtin:inferaft-com",
@@ -595,7 +606,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 79
+      "score": 79,
+      "domain": "inferaft.com"
     },
     {
       "key": "builtin:inferway-ai",
@@ -613,7 +625,8 @@
       "note": "",
       "group": "api",
       "grade": "featured",
-      "score": 79
+      "score": 79,
+      "domain": "api.inferway.ai"
     },
     {
       "key": "builtin:kilo-ai",
@@ -631,7 +644,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 67
+      "score": 67,
+      "domain": "api.kilo.ai"
     },
     {
       "key": "builtin:llm7-io",
@@ -649,7 +663,8 @@
       "note": "",
       "group": "api",
       "grade": "normal",
-      "score": 69
+      "score": 69,
+      "domain": "api.llm7.io"
     },
     {
       "key": "builtin:logits-com",
@@ -669,7 +684,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 79
+      "score": 79,
+      "domain": "api.logits.com"
     },
     {
       "key": "builtin:maas-api-unisound-com",
@@ -686,7 +702,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 70
+      "score": 70,
+      "domain": "maas-api.unisound.com"
     },
     {
       "key": "builtin:malibu-tech",
@@ -704,7 +721,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 76
+      "score": 76,
+      "domain": "api.malibu.tech"
     },
     {
       "key": "builtin:mimo-mi-com",
@@ -723,7 +741,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 53
+      "score": 53,
+      "domain": "api.xiaomimimo.com"
     },
     {
       "key": "builtin:modelbest-cn",
@@ -741,7 +760,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 64
+      "score": 64,
+      "domain": "api.modelbest.cn"
     },
     {
       "key": "builtin:opencode-ai",
@@ -761,7 +781,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 81
+      "score": 81,
+      "domain": "opencode.ai"
     },
     {
       "key": "builtin:openminds-one",
@@ -778,7 +799,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 71
+      "score": 71,
+      "domain": "openminds.one"
     },
     {
       "key": "builtin:optracloud-com",
@@ -795,7 +817,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 65
+      "score": 65,
+      "domain": "optracloud.com"
     },
     {
       "key": "builtin:pirouter-ai",
@@ -813,7 +836,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 76
+      "score": 76,
+      "domain": "api.pirouter.ai"
     },
     {
       "key": "builtin:prod-adaptionlabs-ai",
@@ -830,7 +854,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 70
+      "score": 70,
+      "domain": "api.prod.adaptionlabs.ai"
     },
     {
       "key": "builtin:publicai-co",
@@ -850,7 +875,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 64
+      "score": 64,
+      "domain": "api.publicai.co"
     },
     {
       "key": "builtin:qianfan-baidubce-com",
@@ -883,7 +909,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 76
+      "score": 76,
+      "domain": "qianfan.baidubce.com"
     },
     {
       "key": "builtin:qnaigc-com",
@@ -900,7 +927,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 71
+      "score": 71,
+      "domain": "api.qnaigc.com"
     },
     {
       "key": "builtin:quotum-org",
@@ -917,7 +945,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 66
+      "score": 66,
+      "domain": "api.quotum.org"
     },
     {
       "key": "builtin:respan-ai",
@@ -936,7 +965,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 67
+      "score": 67,
+      "domain": "gateway.respan.ai"
     },
     {
       "key": "builtin:river-ai",
@@ -956,7 +986,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 67
+      "score": 67,
+      "domain": "api.river.ai"
     },
     {
       "key": "builtin:sambanova-ai",
@@ -974,7 +1005,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 71
+      "score": 71,
+      "domain": "api.sambanova.ai"
     },
     {
       "key": "builtin:scaledown-ai",
@@ -995,7 +1027,9 @@
       "note": "",
       "group": "product",
       "grade": "normal",
-      "score": 68
+      "score": 68,
+      "domain": "docs.scaledown.ai",
+      "periodTag": "activity"
     },
     {
       "key": "builtin:silvrai-net",
@@ -1015,7 +1049,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 84
+      "score": 84,
+      "domain": "api.silvrai.net"
     },
     {
       "key": "builtin:somark-cn",
@@ -1032,7 +1067,9 @@
       "note": "",
       "group": "product",
       "grade": "other",
-      "score": 70
+      "score": 70,
+      "domain": "somark.cn",
+      "periodTag": "other"
     },
     {
       "key": "builtin:subq-ai",
@@ -1049,7 +1086,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 69
+      "score": 69,
+      "domain": "api.subq.ai"
     },
     {
       "key": "builtin:telnyx-com",
@@ -1071,7 +1109,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 73
+      "score": 73,
+      "domain": "api.telnyx.com"
     },
     {
       "key": "builtin:tencent-com",
@@ -1089,7 +1128,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 74
+      "score": 74,
+      "domain": "tokenhub.tencentmaas.com"
     },
     {
       "key": "builtin:tokenjuice-ai",
@@ -1106,7 +1146,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 81
+      "score": 81,
+      "domain": "api.tokenjuice.ai"
     },
     {
       "key": "builtin:tokenpapa-ai",
@@ -1127,7 +1168,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 78
+      "score": 78,
+      "domain": "tokenpapa.ai"
     },
     {
       "key": "builtin:upstage-ai",
@@ -1147,7 +1189,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 61
+      "score": 61,
+      "domain": "api.upstage.ai"
     },
     {
       "key": "builtin:vikasit-ai",
@@ -1164,7 +1207,8 @@
       "note": "核实当时 https://api.vikasit.ai/v1/models 与 /v1/chat/completions 均返回 502（nginx Bad Gateway），域名存活但 API 服务当时异常，本次未实测调用成功",
       "group": "api",
       "grade": "other",
-      "score": 71
+      "score": 71,
+      "domain": "api.vikasit.ai"
     },
     {
       "key": "builtin:xfyun-cn",
@@ -1182,7 +1226,8 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 71
+      "score": 71,
+      "domain": "maas.xfyun.cn"
     },
     {
       "key": "builtin:vllm-sr-ai",
@@ -1202,8 +1247,76 @@
       "note": "",
       "group": "api",
       "grade": "featured",
-      "score": 82
+      "score": 82,
+      "domain": "app.vllm-sr.ai"
+    },
+    {
+      "key": "builtin:modelscope-cn-product",
+      "name": "魔积（ModelScope）",
+      "baseUrl": "https://api-inference.modelscope.cn/v1",
+      "protocol": "openai",
+      "models": [
+        "Qwen/Qwen4-35B-A3B",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "Qwen/Qwen3.8-Flash-Next"
+      ],
+      "homepage": "https://www.modelscope.cn/",
+      "registerUrl": "https://modelscope.cn/magicube/usage",
+      "needAccount": true,
+      "sourceItemId": "ch:modelscope-cn-product",
+      "note": "",
+      "group": "product",
+      "periodTag": "daily",
+      "domain": "modelscope.cn",
+      "grade": "featured",
+      "score": 73
+    },
+    {
+      "key": "builtin:unisound-com",
+      "name": "云知声 Unisound Token Hub",
+      "baseUrl": "https://maas-api.unisound.com/v1",
+      "protocol": "openai",
+      "models": [
+        "u2-flash",
+        "u2-med",
+        "u2-radimed",
+        "u2-asr",
+        "u2-tts",
+        "u2-ocr",
+        "u2-ocr-med"
+      ],
+      "homepage": "https://maas.unisound.com",
+      "registerUrl": "https://maas.unisound.com/token-plan",
+      "needAccount": true,
+      "sourceItemId": "ch:unisound-com",
+      "note": "",
+      "group": "product",
+      "periodTag": "weekly",
+      "domain": "maas.unisound.com",
+      "grade": "normal",
+      "score": 76
+    },
+    {
+      "key": "builtin:wiki-agnes-ai-cn",
+      "name": "Agnes AI",
+      "baseUrl": "https://api.agnes-ai.cn/v1",
+      "protocol": "openai",
+      "models": [
+        "agnes-3.0-flash",
+        "agnes-image-2.5-flash",
+        "agnes-video-2.5-flash"
+      ],
+      "homepage": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+      "registerUrl": "https://platform.agnes-ai.cn",
+      "needAccount": true,
+      "sourceItemId": "ch:wiki-agnes-ai-cn",
+      "note": "",
+      "group": "product",
+      "periodTag": "other",
+      "domain": "wiki.agnes-ai.cn",
+      "grade": "other",
+      "score": 73
     }
   ],
-  "syncedAt": "2026-12-30T21:00:42.238Z"
+  "syncedAt": "2026-12-31T01:33:57.802Z"
 }
