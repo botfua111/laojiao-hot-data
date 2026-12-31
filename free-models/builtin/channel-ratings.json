@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 16,
-  "updatedAt": "2026-12-31T11:20:38.851Z",
+  "version": 17,
+  "updatedAt": "2026-12-31T11:23:35.406Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -69,21 +69,6 @@
       "omrProviderIds": [
         "builtin:aiplatform-googleapis-com"
       ],
-      "omrChannelIds": []
-    },
-    {
-      "itemId": "ch:alifenqi-com",
-      "name": "海狸云筑",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://api.alifenqi.com:8188",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "api.alifenqi.com",
-      "omrProviderIds": [],
       "omrChannelIds": []
     },
     {
@@ -390,21 +375,6 @@
       "omrChannelIds": []
     },
     {
-      "itemId": "ch:cent-ai-dev",
-      "name": "Cent AI",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://api.cent-ai.dev/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "api.cent-ai.dev",
-      "omrProviderIds": [],
-      "omrChannelIds": []
-    },
-    {
       "itemId": "ch:cerebras-ai",
       "name": "Cerebras",
       "group": "api",
@@ -417,23 +387,6 @@
       "homepage": "https://cerebras.ai/inference",
       "domain": "api.cerebras.ai",
       "omrProviderIds": [],
-      "omrChannelIds": []
-    },
-    {
-      "itemId": "ch:cheapllm-shop",
-      "name": "cheapllm.shop",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://cheapllm.shop/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "cheapllm.shop",
-      "omrProviderIds": [
-        "cheapllm"
-      ],
       "omrChannelIds": []
     },
     {
@@ -501,23 +454,6 @@
       "omrChannelIds": []
     },
     {
-      "itemId": "ch:discovery-api-intern-ai-org-cn",
-      "name": "书生·端砚（上海人工智能实验室）",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://discovery-api.intern-ai.org.cn/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "discovery-api.intern-ai.org.cn",
-      "omrProviderIds": [
-        "intern-ai"
-      ],
-      "omrChannelIds": []
-    },
-    {
       "itemId": "ch:dots-ai",
       "name": "Dots（小红书）",
       "group": "api",
@@ -546,21 +482,6 @@
         "evaluatedAt": "2026-12-30T21:00:26.667Z"
       },
       "ratedAt": "2026-12-30T21:00:26.667Z"
-    },
-    {
-      "itemId": "ch:eurouter-ai",
-      "name": "EUrouter",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://api.eurouter.ai/api/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "api.eurouter.ai",
-      "omrProviderIds": [],
-      "omrChannelIds": []
     },
     {
       "itemId": "ch:exaone-ai",
@@ -593,23 +514,6 @@
       "domain": "api.fikraapi.co.ke",
       "omrProviderIds": [
         "builtin:fikraapi-co-ke"
-      ],
-      "omrChannelIds": []
-    },
-    {
-      "itemId": "ch:fortytwo-network",
-      "name": "Fortytwo",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://api.fortytwo.network/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "api.fortytwo.network",
-      "omrProviderIds": [
-        "fortytwo"
       ],
       "omrChannelIds": []
     },
@@ -716,21 +620,6 @@
       "omrChannelIds": []
     },
     {
-      "itemId": "ch:hetzner-com",
-      "name": "Hetzner Inference API（Hetzner 实验推理平台）",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://inference.hetzner.com/api/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "inference.hetzner.com",
-      "omrProviderIds": [],
-      "omrChannelIds": []
-    },
-    {
       "itemId": "ch:hollow-kz-ci",
       "name": "Hollow API",
       "group": "api",
@@ -765,21 +654,6 @@
       "omrChannelIds": []
     },
     {
-      "itemId": "ch:huggingface-co",
-      "name": "Hugging Face",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://router.huggingface.co/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "router.huggingface.co",
-      "omrProviderIds": [],
-      "omrChannelIds": []
-    },
-    {
       "itemId": "ch:ifm-ai",
       "name": "IFM K2 Horizon",
       "group": "api",
@@ -794,21 +668,6 @@
       "omrProviderIds": [
         "builtin:ifm-ai"
       ],
-      "omrChannelIds": []
-    },
-    {
-      "itemId": "ch:indicstack-ai",
-      "name": "IndicStack",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://api.indicstack.ai/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "api.indicstack.ai",
-      "omrProviderIds": [],
       "omrChannelIds": []
     },
     {
@@ -892,21 +751,6 @@
       "ratedAt": "2026-12-30T21:00:26.667Z"
     },
     {
-      "itemId": "ch:iteracompute-com",
-      "name": "IteraCompute",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://api.iteracompute.com/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "api.iteracompute.com",
-      "omrProviderIds": [],
-      "omrChannelIds": []
-    },
-    {
       "itemId": "ch:kado-so",
       "name": "Kado",
       "group": "api",
@@ -958,23 +802,6 @@
       "omrChannelIds": []
     },
     {
-      "itemId": "ch:llmtr-com",
-      "name": "LLMTR",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://llmtr.com/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "llmtr.com",
-      "omrProviderIds": [
-        "llmtr"
-      ],
-      "omrChannelIds": []
-    },
-    {
       "itemId": "ch:logits-com",
       "name": "Logits",
       "group": "api",
@@ -1009,23 +836,6 @@
       "omrChannelIds": []
     },
     {
-      "itemId": "ch:megaseek-dev",
-      "name": "MegaSeek",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://api.megaseek.dev/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "api.megaseek.dev",
-      "omrProviderIds": [
-        "megaseek"
-      ],
-      "omrChannelIds": []
-    },
-    {
       "itemId": "ch:mimo-mi-com",
       "name": "小米 MiMo",
       "group": "api",
@@ -1040,21 +850,6 @@
       "omrProviderIds": [
         "builtin:mimo-mi-com"
       ],
-      "omrChannelIds": []
-    },
-    {
-      "itemId": "ch:mistral-ai",
-      "name": "Mistral",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://api.mistral.ai/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "api.mistral.ai",
-      "omrProviderIds": [],
       "omrChannelIds": []
     },
     {
@@ -1109,21 +904,6 @@
       "omrChannelIds": []
     },
     {
-      "itemId": "ch:mosi-cn",
-      "name": "MOSS API",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://api.mosi.cn/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "api.mosi.cn",
-      "omrProviderIds": [],
-      "omrChannelIds": []
-    },
-    {
       "itemId": "ch:munito-ai",
       "name": "Munito AI",
       "group": "api",
@@ -1141,36 +921,6 @@
       "omrChannelIds": []
     },
     {
-      "itemId": "ch:nebius-com",
-      "name": "Nebius",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://api.studio.nebius.com/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "api.studio.nebius.com",
-      "omrProviderIds": [],
-      "omrChannelIds": []
-    },
-    {
-      "itemId": "ch:nscale-com",
-      "name": "Nscale",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://inference.api.nscale.com/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "inference.api.nscale.com",
-      "omrProviderIds": [],
-      "omrChannelIds": []
-    },
-    {
       "itemId": "ch:oai-endpoints-kepler-ai-cloud-ovh-net",
       "name": "OVHcloud AI",
       "group": "api",
@@ -1185,36 +935,6 @@
       "omrProviderIds": [
         "ovh-ai-endpoints"
       ],
-      "omrChannelIds": []
-    },
-    {
-      "itemId": "ch:ollama-com",
-      "name": "Ollama 云",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://api.ollama.com/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "api.ollama.com",
-      "omrProviderIds": [],
-      "omrChannelIds": []
-    },
-    {
-      "itemId": "ch:oneaiapikey-com",
-      "name": "One AI API Key",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://api.oneaiapikey.com/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "api.oneaiapikey.com",
-      "omrProviderIds": [],
       "omrChannelIds": []
     },
     {
@@ -1294,21 +1014,6 @@
       "omrProviderIds": [
         "builtin:optracloud-com"
       ],
-      "omrChannelIds": []
-    },
-    {
-      "itemId": "ch:packet-ai",
-      "name": "Packet AI",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://api.packet.ai/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "api.packet.ai",
-      "omrProviderIds": [],
       "omrChannelIds": []
     },
     {
@@ -1544,7 +1249,9 @@
       "baseUrl": "https://free-oxr.somark.cn/api/v1",
       "homepage": "https://somark.cn/oxr",
       "domain": "free-oxr.somark.cn",
-      "omrProviderIds": [],
+      "omrProviderIds": [
+        "builtin:somark-cn"
+      ],
       "omrChannelIds": []
     },
     {
@@ -1562,21 +1269,6 @@
       "omrProviderIds": [
         "builtin:subq-ai"
       ],
-      "omrChannelIds": []
-    },
-    {
-      "itemId": "ch:teleai-com-cn",
-      "name": "中国电信天翼AI",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://api-maas.teleai.com.cn/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "api-maas.teleai.com.cn",
-      "omrProviderIds": [],
       "omrChannelIds": []
     },
     {
@@ -1676,7 +1368,9 @@
       "baseUrl": "https://maas-api.unisound.com/v1",
       "homepage": "https://maas.unisound.com",
       "domain": "maas-api.unisound.com",
-      "omrProviderIds": [],
+      "omrProviderIds": [
+        "builtin:maas-api-unisound-com"
+      ],
       "omrChannelIds": []
     },
     {
@@ -1762,21 +1456,6 @@
       "omrProviderIds": [
         "builtin:xfyun-cn"
       ],
-      "omrChannelIds": []
-    },
-    {
-      "itemId": "ch:zrouter-dev",
-      "name": "zrouter.dev",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
-      "routerStatus": "integrated",
-      "baseUrl": "https://api.zrouter.dev/v1",
-      "homepage": "https://index-translate.bilibili.com/site/home.html",
-      "domain": "api.zrouter.dev",
-      "omrProviderIds": [],
       "omrChannelIds": []
     },
     {
@@ -2016,6 +1695,22 @@
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "monthly"
+    },
+    {
+      "itemId": "ch:continue-dev",
+      "name": "Continue",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 67,
+      "display": "offline",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://continue.dev",
+      "domain": "continue.dev",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "other"
     },
     {
       "itemId": "ch:creao-ai",
@@ -2550,5 +2245,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T11:21:26.041Z"
+  "syncedAt": "2026-12-31T11:24:19.942Z"
 }
