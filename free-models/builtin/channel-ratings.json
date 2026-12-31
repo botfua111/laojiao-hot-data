@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 21,
-  "updatedAt": "2026-12-31T12:21:09.290Z",
+  "version": 22,
+  "updatedAt": "2026-12-31T12:37:30.686Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -1877,7 +1877,7 @@
     },
     {
       "itemId": "ch:huaweicloud-com",
-      "name": "华为云码道",
+      "name": "华为云码道 CodeArts（码力续航计划）",
       "group": "product",
       "grade": "other",
       "gradeLabel": "其它",
@@ -1985,6 +1985,22 @@
         "mimo"
       ],
       "periodTag": "daily"
+    },
+    {
+      "itemId": "ch:nace-ai",
+      "name": "Nace AI",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 71,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://console.nace.ai",
+      "homepage": "https://console.nace.ai/docs/drex/reference/pricing",
+      "domain": "console.nace.ai",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "monthly"
     },
     {
       "itemId": "ch:opencode-ai-product",
@@ -2100,6 +2116,22 @@
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "other"
+    },
+    {
+      "itemId": "ch:rime-ai",
+      "name": "Rime",
+      "group": "product",
+      "grade": "normal",
+      "gradeLabel": "一般",
+      "score": 79,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://www.rime.ai/pricing",
+      "domain": "rime.ai",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "monthly"
     },
     {
       "itemId": "ch:rusherai-com",
@@ -2248,5 +2280,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T12:21:52.776Z"
+  "syncedAt": "2026-12-31T12:38:10.509Z"
 }
