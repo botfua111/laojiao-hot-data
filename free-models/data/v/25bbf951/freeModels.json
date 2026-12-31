@@ -1,19 +1,19 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T14:07:17.948Z",
+  "updatedAt": "2026-12-31T08:08:25.943Z",
   "stats": {
     "channels": 159,
-    "offers": 191,
-    "api": 99,
-    "product": 60,
-    "rawOffers": 191,
+    "offers": 192,
+    "api": 100,
+    "product": 59,
+    "rawOffers": 192,
     "bySource": {
-      "channel": 136,
+      "channel": 137,
       "perk": 55
     },
     "merged": 20,
     "integrated": 5,
-    "offline": 24,
+    "offline": 23,
     "featured": 20,
     "excellent": 1,
     "good": 5,
@@ -27,7 +27,7 @@
       "key": "api",
       "name": "可当 API 调用",
       "desc": "有 Base URL 或开放接口，能直接接进自己的程序",
-      "count": 99
+      "count": 100
     },
     {
       "key": "product",
@@ -40,10 +40,365 @@
     "date": "2026-12-31",
     "comparedDate": "2026-12-30",
     "hasYesterday": true,
-    "count": 0,
-    "newIds": []
+    "count": 1,
+    "newIds": [
+      "ch:bypassed-sh"
+    ]
   },
   "items": [
+    {
+      "id": "ch:bypassed-sh",
+      "source": "channel",
+      "sources": [
+        "channel"
+      ],
+      "group": "api",
+      "name": "bypassed.sh",
+      "title": "bypassed.sh",
+      "summary": "中转站/第三方路由，有跑路与稳定性风险，勿传敏感内容。官网指南确认 free pass 与免费模型 ID，额度数字见来源帖 https://haoyi.im/feed/20261230095744668/ 。建议标签：API、OpenAI兼容",
+      "quota": "新年 free pass：DeepSeek V4.1 Flash Unlocked 每天 2000 万 Tokens、总计上限 1.4 亿 Tokens，7 天自首次成功调用起算。20 RPM、2 并发。",
+      "models": [
+        "DeepSeek V4.1 Flash Unlocked"
+      ],
+      "modelsCount": 1,
+      "tags": [],
+      "icon": "https://bypassed.sh/apple-touch-icon.png",
+      "url": "https://bypassed.sh/",
+      "hot": false,
+      "createdAt": "2026-12-31T08:08:25.943Z",
+      "updatedAt": "2026-12-31T08:08:25.943Z",
+      "offersCount": 1,
+      "baseUrl": "https://api.bypassed.sh/v1",
+      "apiKeyUrl": "",
+      "docsUrl": "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+      "envVar": "",
+      "exampleModel": "",
+      "maxContext": "",
+      "rateLimit": "",
+      "modalities": [],
+      "requirement": "",
+      "openaiCompatible": false,
+      "noCard": false,
+      "noSignup": false,
+      "limits": [
+        "注册账号后在 Keys 页领取 free pass。",
+        "领取二选一：验证 Discord 成员资格免绑卡，或绑卡 $1 预授权。",
+        "每账号、每 Discord 成员限领一次。",
+        "免费模型 ID 为 deepseek-v4.1-flash-unlocked-free。"
+      ],
+      "note": "中转站/第三方路由，有跑路与稳定性风险，勿传敏感内容。官网指南确认 free pass 与免费模型 ID，额度数字见来源帖 https://haoyi.im/feed/20261230095744668/ 。建议标签：API、OpenAI兼容",
+      "expiresAt": "",
+      "evidenceUrl": "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+      "about": [],
+      "period": "",
+      "periodName": "",
+      "amountText": "",
+      "amountNote": "",
+      "valueCny": null,
+      "howTo": "",
+      "scope": "",
+      "validity": "",
+      "deadline": "",
+      "verifiedAt": "",
+      "verifiedSource": "",
+      "claimUrl": "",
+      "provider": "",
+      "offers": [
+        {
+          "sourceId": "aitasker-channels",
+          "baseUrl": "https://api.bypassed.sh/v1",
+          "apiKeyUrl": "",
+          "docsUrl": "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+          "envVar": "",
+          "exampleModel": "",
+          "maxContext": "",
+          "rateLimit": "",
+          "modalities": [],
+          "requirement": "",
+          "openaiCompatible": false,
+          "noCard": false,
+          "noSignup": false,
+          "limits": [
+            "注册账号后在 Keys 页领取 free pass。",
+            "领取二选一：验证 Discord 成员资格免绑卡，或绑卡 $1 预授权。",
+            "每账号、每 Discord 成员限领一次。",
+            "免费模型 ID 为 deepseek-v4.1-flash-unlocked-free。"
+          ],
+          "note": "中转站/第三方路由，有跑路与稳定性风险，勿传敏感内容。官网指南确认 free pass 与免费模型 ID，额度数字见来源帖 https://haoyi.im/feed/20261230095744668/ 。建议标签：API、OpenAI兼容",
+          "expiresAt": "",
+          "evidenceUrl": "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+          "about": [],
+          "period": "",
+          "periodName": "",
+          "amountText": "",
+          "amountNote": "",
+          "valueCny": null,
+          "howTo": "",
+          "scope": "",
+          "validity": "",
+          "deadline": "",
+          "verifiedAt": "",
+          "verifiedSource": "",
+          "claimUrl": "",
+          "provider": "",
+          "key": "ch:bypassed-sh-703534",
+          "source": "channel",
+          "group": "api",
+          "name": "bypassed.sh",
+          "title": "bypassed.sh",
+          "summary": "中转站/第三方路由，有跑路与稳定性风险，勿传敏感内容。官网指南确认 free pass 与免费模型 ID，额度数字见来源帖 https://haoyi.im/feed/20261230095744668/ 。建议标签：API、OpenAI兼容",
+          "quota": "新年 free pass：DeepSeek V4.1 Flash Unlocked 每天 2000 万 Tokens、总计上限 1.4 亿 Tokens，7 天自首次成功调用起算。20 RPM、2 并发。",
+          "models": [
+            "DeepSeek V4.1 Flash Unlocked"
+          ],
+          "icon": "https://bypassed.sh/apple-touch-icon.png",
+          "url": "https://bypassed.sh/",
+          "hot": false,
+          "createdAt": "2026-12-31T08:08:25.943Z",
+          "updatedAt": "2026-12-31T08:08:25.943Z",
+          "modelsCount": 1,
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 80,
+          "scoreBreakdown": {
+            "quotaValue": 80,
+            "availability": 82,
+            "modelCapability": 78,
+            "entryBarrier": 85,
+            "stability": 68
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://api.bypassed.sh/v1/models",
+              "https://bypassed.sh/",
+              "https://bypassed.sh/sign-in",
+              "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+              "https://x.com/bypassedsh/status/2137906488148742389",
+              "https://dev.to/haoyi/bypassedsh-new-year-event-20m-tokens-a-day-2d2f"
+            ],
+            "facts": {
+              "name": "bypassed.sh",
+              "itemId": "ch:bypassed-sh",
+              "homepage": "https://bypassed.sh/",
+              "baseUrl": "https://api.bypassed.sh/v1",
+              "registerUrl": "https://bypassed.sh/sign-in",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "新年 free pass：每天 2000 万 tokens DeepSeek V4.1 Flash Unlocked，7 天合计 1.4 亿 tokens，自首次成功调用起算",
+              "register": "注册账号后在 Keys 页领取 free pass；验证 Discord 成员资格（免绑卡）或绑卡 $1 预授权二选一",
+              "models": [
+                "deepseek-v4.1-flash-unlocked-free"
+              ],
+              "modelDetails": [
+                {
+                  "id": "deepseek-v4.1-flash-unlocked-free",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                }
+              ],
+              "expiresAt": "",
+              "intro": "第三方中转 API，提供 DeepSeek、GLM、Kimi 等开源模型的去审查解锁版",
+              "logoSource": "https://bypassed.sh/apple-touch-icon.png",
+              "quotaGrants": [
+                {
+                  "period": "daily",
+                  "label": "每日 2000 万",
+                  "amount": "领取后每天 2000 万 tokens DeepSeek V4.1 Flash Unlocked，7 天总计 1.4 亿，自首次成功调用起算",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://api.bypassed.sh/v1",
+                "registerUrl": "https://bypassed.sh/sign-in",
+                "homepage": "https://bypassed.sh/",
+                "docsUrl": "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "unknown",
+                "phone": "unknown",
+                "card": "none",
+                "oauth": null
+              },
+              "notes": [
+                "领取二选一：验证 Discord 成员资格免绑卡，或绑卡 $1 预授权",
+                "每账号、每 Discord 成员限领一次",
+                "免费模型 ID 仅 deepseek-v4.1-flash-unlocked-free",
+                "免费 pass 仅 7 天，共 1.4 亿 tokens 上限",
+                "模型为去审查权重，勿传敏感内容"
+              ],
+              "tags": [
+                "relay",
+                "limited",
+                "risk-stability"
+              ]
+            },
+            "verifiedAt": "2026-12-31T08:45:44.575Z"
+          },
+          "lastCheckedAt": "2026-12-31T08:45:44.575Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+        }
+      ],
+      "display": "active",
+      "grade": "other",
+      "score": 80,
+      "scoreBreakdown": {
+        "quotaValue": 80,
+        "availability": 82,
+        "modelCapability": 78,
+        "entryBarrier": 85,
+        "stability": 68
+      },
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://api.bypassed.sh/v1/models",
+          "https://bypassed.sh/",
+          "https://bypassed.sh/sign-in",
+          "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+          "https://x.com/bypassedsh/status/2137906488148742389",
+          "https://dev.to/haoyi/bypassedsh-new-year-event-20m-tokens-a-day-2d2f"
+        ],
+        "facts": {
+          "name": "bypassed.sh",
+          "itemId": "ch:bypassed-sh",
+          "homepage": "https://bypassed.sh/",
+          "baseUrl": "https://api.bypassed.sh/v1",
+          "registerUrl": "https://bypassed.sh/sign-in",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "新年 free pass：每天 2000 万 tokens DeepSeek V4.1 Flash Unlocked，7 天合计 1.4 亿 tokens，自首次成功调用起算",
+          "register": "注册账号后在 Keys 页领取 free pass；验证 Discord 成员资格（免绑卡）或绑卡 $1 预授权二选一",
+          "models": [
+            "deepseek-v4.1-flash-unlocked-free"
+          ],
+          "modelDetails": [
+            {
+              "id": "deepseek-v4.1-flash-unlocked-free",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            }
+          ],
+          "expiresAt": "",
+          "intro": "第三方中转 API，提供 DeepSeek、GLM、Kimi 等开源模型的去审查解锁版",
+          "logoSource": "https://bypassed.sh/apple-touch-icon.png",
+          "quotaGrants": [
+            {
+              "period": "daily",
+              "label": "每日 2000 万",
+              "amount": "领取后每天 2000 万 tokens DeepSeek V4.1 Flash Unlocked，7 天总计 1.4 亿，自首次成功调用起算",
+              "startAt": "",
+              "endAt": ""
+            }
+          ],
+          "access": {
+            "baseUrl": "https://api.bypassed.sh/v1",
+            "registerUrl": "https://bypassed.sh/sign-in",
+            "homepage": "https://bypassed.sh/",
+            "docsUrl": "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+            "claimUrl": ""
+          },
+          "signup": {
+            "email": "unknown",
+            "phone": "unknown",
+            "card": "none",
+            "oauth": null
+          },
+          "notes": [
+            "领取二选一：验证 Discord 成员资格免绑卡，或绑卡 $1 预授权",
+            "每账号、每 Discord 成员限领一次",
+            "免费模型 ID 仅 deepseek-v4.1-flash-unlocked-free",
+            "免费 pass 仅 7 天，共 1.4 亿 tokens 上限",
+            "模型为去审查权重，勿传敏感内容"
+          ],
+          "tags": [
+            "relay",
+            "limited",
+            "risk-stability"
+          ]
+        },
+        "verifiedAt": "2026-12-31T08:45:44.575Z"
+      },
+      "lastCheckedAt": "2026-12-31T08:45:44.575Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "domain": "api.bypassed.sh",
+      "profile": {
+        "basic": {
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.bypassed.sh.png?v=f85a8b18",
+          "name": "bypassed.sh",
+          "intro": "第三方中转 API，提供 DeepSeek、GLM、Kimi 等开源模型的去审查解锁版"
+        },
+        "tags": [
+          {
+            "code": "risk-stability",
+            "label": "稳定性存疑",
+            "tone": "warn"
+          },
+          {
+            "code": "limited",
+            "label": "限时活动",
+            "tone": "warn"
+          },
+          {
+            "code": "relay",
+            "label": "第三方中转",
+            "tone": "warn"
+          }
+        ],
+        "quota": {
+          "grants": [
+            {
+              "period": "daily",
+              "label": "每日 2000 万",
+              "amount": "领取后每天 2000 万 tokens DeepSeek V4.1 Flash Unlocked，7 天总计 1.4 亿，自首次成功调用起算",
+              "startAt": "",
+              "endAt": ""
+            }
+          ]
+        },
+        "models": {
+          "total": 1,
+          "filtered": false,
+          "items": [
+            {
+              "name": "deepseek-v4.1-flash-unlocked-free",
+              "context": 1000000
+            }
+          ]
+        },
+        "access": {
+          "baseUrl": "https://api.bypassed.sh/v1",
+          "registerUrl": "https://bypassed.sh/sign-in",
+          "homepage": "https://bypassed.sh/",
+          "docsUrl": "https://bypassed.sh/guides/opencode-unlocked-deepseek",
+          "claimUrl": ""
+        },
+        "signup": {
+          "email": "unknown",
+          "phone": "unknown",
+          "card": "none",
+          "oauth": null
+        },
+        "notes": [
+          "领取二选一：验证 Discord 成员资格免绑卡，或绑卡 $1 预授权",
+          "每账号、每 Discord 成员限领一次",
+          "免费模型 ID 仅 deepseek-v4.1-flash-unlocked-free",
+          "免费 pass 仅 7 天，共 1.4 亿 tokens 上限",
+          "模型为去审查权重，勿传敏感内容"
+        ]
+      }
+    },
     {
       "id": "ch:vllm-sr-ai",
       "source": "channel",
@@ -373,7 +728,7 @@
           "oauth": null
         },
         "notes": [
-          "中转站/第三方聚合路由（语义路由选开源模型），有跑路/稳定…",
+          "中转站/第三方聚合路由（语义路由选开源模型），有跑路/稳定性风险",
           "免注册，在 Keys 页一键领 Key。",
           "仅限研究与评估、禁止商用，需满 18 岁。",
           "请求会被记录，勿传敏感内容。",
@@ -638,11 +993,11 @@
           ]
         },
         "notes": [
-          "官方平台新年活动，邀请链接注册。API 为 OpenAI …",
-          "注册形式：邮箱注册，不要用 Google 一键登录，国家选…",
+          "官方平台新年活动，邀请链接注册。",
+          "API 为 OpenAI 兼容格式（/chat/completions，Bearer Key 鉴权）",
+          "注册形式：邮箱注册，不要用 Google 一键登录，国家选 United States。",
           "免绑卡，不用充值。",
-          "注册后需去邮箱点验证链接，并填写姓名、语言（English…",
-          "余额在 Settings > Payment detail…"
+          "注册后需去邮箱点验证链接，并填写姓名、语言（English）"
         ]
       }
     },
@@ -987,11 +1342,11 @@
           ]
         },
         "notes": [
-          "中转站，有跑路/稳定性风险。含高级模型 GLM-5.3 免…",
+          "中转站，有跑路/稳定性风险。",
+          "含高级模型 GLM-5.3 免费调用（官网免费模型页核实）",
           "邮箱注册，需确认邮箱后建 Key。",
           "免绑卡，余额为 0 可用免费模型。",
-          "官方主打俄罗斯境内免 VPN 使用，境外可用性官方未明示。",
-          "高峰可能返回 429；个别模型请求可能被存储，勿发敏感内容。"
+          "官方主打俄罗斯境内免 VPN 使用，境外可用性官方未明示。"
         ]
       }
     },
@@ -1611,7 +1966,10 @@
         },
         "notes": [
           "中转站/第三方推理平台，有跑路与规则变动风险",
-          "Google 账号登录注册。免绑卡。免费额度仅限 Deep…"
+          "Google 账号登录注册。",
+          "免绑卡。",
+          "免费额度仅限 DeepSeek V4.1 Flash。",
+          "任意 5 小时至多 200 万 tokens。"
         ]
       }
     },
@@ -1866,8 +2224,10 @@
           "oauth": null
         },
         "notes": [
-          "中转站/第三方自建 GPU 服务，去审查模型，有跑路、数据…",
-          "Discord 账号登录领取。Discord 账号满 1 …"
+          "中转站/第三方自建 GPU 服务，去审查模型，有跑路、数据与规则变动风险",
+          "Discord 账号登录领取。",
+          "Discord 账号满 1 个月免绑卡。",
+          "不满 1 个月须先付费一次。"
         ]
       }
     },
@@ -2200,7 +2560,7 @@
           "oauth": null
         },
         "notes": [
-          "中转站，2026-12-21 新站，跑路/稳定性风险高，额…",
+          "中转站，2026-12-21 新站，跑路/稳定性风险高，额度随时可能调整",
           "邮箱/密码注册，无需邮箱验证",
           "免绑卡",
           "免费模型有动态倍率（高峰1.5-2.5倍计价）"
@@ -2466,10 +2826,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站/第三方聚合，有跑路与稳定性风险；靠广告赞助维持免费…",
-          "Cheaper Inference 账号登录（登录即建免费…",
+          "中转站/第三方聚合，有跑路与稳定性风险",
+          "靠广告赞助维持免费，部分上游可能用提示词训练，敏感内容慎用",
+          "Cheaper Inference 账号登录（登录即建免费账号）",
           "免绑卡、无需充值",
-          "Auto 路由实际模型按可用容量分配，容量不足时可能 42…"
+          "Auto 路由实际模型按可用容量分配，容量不足时可能 429 或切换模型"
         ]
       }
     },
@@ -3071,7 +3432,8 @@
           "oauth": null
         },
         "notes": [
-          "中转站/第三方推理平台，有稳定性与模型轮换风险。OpenA…",
+          "中转站/第三方推理平台，有稳定性与模型轮换风险。",
+          "OpenAI 与 Anthropic 双协议兼容",
           "注册须验证手机号。",
           "免费档使用闲置容量、低优先级，高峰可能限流。",
           "单请求上下文上限 256K。"
@@ -3445,11 +3807,11 @@
           "oauth": null
         },
         "notes": [
-          "官方渠道。蚂蚁集团官方大模型 MaaS 平台，141个模型…",
-          "邀请奖励不是注册即得，注册后24小时内必须完成绑定才发放，…",
-          "已注册用户可在左下角「邀请新人-补录推荐码」补录邀请码 S…",
-          "每位推荐人每天限邀10名",
-          "2000 Credits有效期30天"
+          "官方渠道。",
+          "蚂蚁集团官方大模型 MaaS 平台，141个模型在架。",
+          "邀请码：S9XYHZJE（官网链接即带码注册入口）。",
+          "邀请奖励不是注册即得，注册后24小时内必须完成绑定才发放，超时作废",
+          "已注册用户可在左下角「邀请新人-补录推荐码」补录邀请码 S9XYHZJE"
         ]
       }
     },
@@ -3724,10 +4086,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站，高级模型免费。第三方 API 中转，存在跑路/稳定…",
+          "中转站，高级模型免费。",
+          "第三方 API 中转，存在跑路/稳定性风险，数据经第三方转发",
           "注册形式官网未明示，待核实。",
           "$0 余额可用，免绑卡。",
-          "每日共享池额度，用满当日关闭，次日 00:00（香港时间）…"
+          "每日共享池额度，用满当日关闭，次日 00:00（香港时间）重置。"
         ]
       }
     },
@@ -4091,10 +4454,11 @@
           "oauth": []
         },
         "notes": [
-          "中转站，存在跑路/稳定性与数据经手风险，请勿发送敏感内容。…",
-          "邮箱注册领 $5 额度；:free 模型免注册、免 Key…",
-          "免绑卡",
-          ":free 模型共享容量，高峰可能排队或限流"
+          "中转站，存在跑路/稳定性与数据经手风险，请勿发送敏感内容。",
+          "官网主站写注册送 $5，其 GitHub Pages 页写 $10，两处不一致，以主站 $5 为准",
+          "邮箱注册领 $5 额度",
+          ":free 模型免注册、免 Key 直接调用",
+          "免绑卡"
         ]
       }
     },
@@ -4381,11 +4745,11 @@
           ]
         },
         "notes": [
-          "中转站。去中心化 AI 路由，免费模型为第三方去审查版本；…",
-          "注册形式：GitHub 登录或钱包登录（Phantom/M…",
-          "免绑卡，无需信用卡、无 KYC。",
-          "每天 100 万 tokens，仅限 Apple Sili…",
-          "超出免费额度后按 USDC on Base 付费，无余额时…"
+          "中转站。",
+          "去中心化 AI 路由，免费模型为第三方去审查版本",
+          "免费层跑在社区节点上，隐私风险",
+          "月价值按自家价目（GLM 5.3 Flash Uncensored 输入 $0.096/百万",
+          "输出 $0.32/百万）输入输出各半粗估约 $6.24/月，区间约 $2.88–$9.60"
         ]
       }
     },
@@ -4637,11 +5001,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站。第三方 API 中转，运营方未知、无公司/团队信息…",
+          "中转站。",
+          "第三方 API 中转，运营方未知、无公司/团队信息，跑路/断供风险高",
+          "额度按 DeepSeek V4.1 Flash 官方价折算月价值远超 $5",
           "注册形式：邮箱注册。",
-          "免绑卡，无需信用卡。",
-          "每天 1 亿 tokens 额度，每日 00:00 UTC…",
-          "限速 10 RPM。"
+          "免绑卡，无需信用卡。"
         ]
       }
     },
@@ -4889,10 +5253,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站。第三方 API 聚合网关，OpenAI 兼容；注册…",
-          "注册形式：邮箱 / Google / GitHub 注册。",
-          "注册页无绑卡字段，Free 档 €0/月。",
-          "€5 为注册即得一次性额度，不含签到/邀请。"
+          "中转站。",
+          "第三方 API 聚合网关，OpenAI 兼容",
+          "注册送 €5（约 $5.8）。",
+          "注意跑路/稳定性风险",
+          "注册形式：邮箱 / Google / GitHub 注册。"
         ]
       }
     },
@@ -5163,11 +5528,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站/第三方产品：社区公益中转站，非 OpenAI、An…",
+          "中转站/第三方产品：社区公益中转站，非 OpenAI、Anthropic、Google 官方渠道",
+          "共享上游额度，稳定性与跑路风险自担",
           "邮箱注册并验证即可，开放注册、无邀请码。",
           "免绑卡，站点未开通支付功能。",
-          "仅供个人使用 Codex CLI、Claude Code、…",
-          "注册需通过 Cloudflare Turnstile 人机…"
+          "仅供个人使用 Codex CLI、Claude Code、Gemini CLI 编程。"
         ]
       }
     },
@@ -5420,11 +5785,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站/第三方产品：第三方推理平台，非 DeepSeek …",
+          "中转站/第三方产品：第三方推理平台，非 DeepSeek 官方渠道",
+          "免费额度为每日限额、长期有效",
           "邮箱注册，创建 API 密钥即可使用。",
           "免绑卡，官网明确无需信用卡。",
-          "免费模型的提示词与响应会被存储并用于改进服务。",
-          "每小时另有 50 万未缓存输入、10 万输出上限，超限返回…"
+          "免费模型的提示词与响应会被存储并用于改进服务。"
         ]
       }
     },
@@ -5681,11 +6046,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站/第三方产品：无服务器开源模型 API 网关，非模型…",
+          "中转站/第三方产品：无服务器开源模型 API 网关，非模型厂商官方渠道",
+          "仅 Qwen3.5-4B 一款免费模型，其余付费",
+          "稳定性与持续性存在调整/下线风险。",
           "注册 Mixlayer 账号，控制台创建 API Key。",
-          "免费模型无需预付额度，无需绑卡（绑卡仅用于付费充值）。",
-          "免费模型限速按组织与模型动态调整，官方不公布固定值，超限返…",
-          "免费模型定位为原型与短期低风险任务。"
+          "免费模型无需预付额度，无需绑卡（绑卡仅用于付费充值）。"
         ]
       }
     },
@@ -5972,11 +6337,11 @@
           ]
         },
         "notes": [
-          "中转站/第三方产品：第三方免费推理网关，广告分成维持，底层…",
+          "中转站/第三方产品：第三方免费推理网关，广告分成维持",
+          "底层模型托管于微软 Azure AI Foundry",
+          "免费档永久有效但按用户每日限额，稳定性与持续性依赖广告收入，存在调整/下线风险。",
           "Google 账号注册登录。",
-          "免绑卡，官网明确无需信用卡。",
-          "每次请求须传 safety_identifier（用户标识…",
-          "并发 5 个请求，突发上限 60 次/分钟，超每日硬上限返…"
+          "免绑卡，官网明确无需信用卡。"
         ]
       }
     },
@@ -6241,11 +6606,11 @@
           ]
         },
         "notes": [
-          "官方渠道。免费档为厂商自家 Vikasit Nova 模型",
+          "官方渠道。",
+          "免费档为厂商自家 Vikasit Nova 模型",
           "GitHub 账号登录注册，数秒可领 API Key。",
           "免绑卡。",
-          "免费档仅限 Vikasit Nova 模型。",
-          "每日 200 万额度，每日重置。"
+          "免费档仅限 Vikasit Nova 模型。"
         ]
       }
     },
@@ -6568,11 +6933,11 @@
           ]
         },
         "notes": [
-          "中转站：第三方 API 聚合网关，转售 DeepSeek、…",
+          "中转站：第三方 API 聚合网关，转售 DeepSeek、Kimi 模型，存在跑路/稳定性风险。",
+          "额度 $100 据 X 分享者称，官网公开文档未写明具体赠送额度，API、模型与定价已由官网核实。",
+          "官方文档：https://logits.com/docs",
           "邮箱验证码或 Google 账号注册。",
-          "注册页不要求绑定信用卡。",
-          "须使用推广码 PASEO 注册，推广码公开。",
-          "额度有效期未知/待核实。"
+          "注册页不要求绑定信用卡。"
         ]
       }
     },
@@ -6829,11 +7194,11 @@
           "oauth": null
         },
         "notes": [
-          "官方渠道免费 API：Subquadratic 官方自家模…",
-          "邮箱注册，在 console.subq.ai 注册并创建 …",
+          "官方渠道免费 API：Subquadratic 官方自家模型 API，非中转站。",
+          "来源：Muse 空间",
+          "邮箱注册，在 console.subq.ai 注册并创建 API Key。",
           "按量付费，无订阅。",
-          "前 1 万名先到先得，名额以控制台实际为准。",
-          "推广额度可能过期，以领取时条款为准。"
+          "前 1 万名先到先得，名额以控制台实际为准。"
         ]
       }
     },
@@ -7128,11 +7493,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站/第三方产品：第三方 AI 模型网关（聚合 Anth…",
-          "邮箱注册，免绑卡（官网明确 No credit card,…",
-          "账户无可用余额时自动走免费通道，免费请求不扣钱包。",
-          "免费档仅适用于 Uncensored 系列模型。",
-          "免费额度每天刷新。"
+          "中转站/第三方产品：第三方 AI 模型网关（聚合 Anthropic、DeepSeek",
+          "Z.ai 等模型与自托管模型），有跑路/稳定性风险，不要传输敏感内容。",
+          "官方文档：https://inferway.ai/docs",
+          "模型与价格接口：https://api.inferway.ai/v1/models",
+          "邮箱注册，免绑卡（官网明确 No credit card, no invite）。"
         ]
       }
     },
@@ -7454,11 +7819,11 @@
           "oauth": null
         },
         "notes": [
-          "官方Agent；中国电信官方出品，285B MoE 模型，…",
+          "官方Agent",
+          "中国电信官方出品，285B MoE 模型，1M 上下文，OpenAI/Anthropic 双兼容",
+          "领取入口为官网首页横幅与领券页",
           "手机号加短信验证码注册。",
-          "平台实名认证后可用核心功能，个人可刷脸认证。",
-          "每账号限领一次。",
-          "领券后 10 日内须核销，逾期失效。"
+          "平台实名认证后可用核心功能，个人可刷脸认证。"
         ]
       }
     },
@@ -7918,11 +8283,11 @@
           "oauth": null
         },
         "notes": [
-          "官方渠道免费 API；高级模型免费（Dots 家族旗舰 d…",
-          "手机号登录（+86，支持小红书 App 扫码）",
-          "免绑卡",
-          "是否需实名未知/待核实",
-          "模型为 preview 版"
+          "官方渠道免费 API",
+          "高级模型免费（Dots 家族旗舰 dots3-note-prev，280B MoE",
+          "512K 上下文，多模态，OpenAI/Anthropic 双兼容）。",
+          "认证用 api-key 请求头，非 Bearer。",
+          "手机号登录（+86，支持小红书 App 扫码）"
         ]
       }
     },
@@ -8175,11 +8540,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站，跑路/稳定性风险。高级模型免费（Qwen3.8 系…",
+          "中转站，跑路/稳定性风险。",
+          "高级模型免费（Qwen3.8 系列）",
           "邮箱注册，免绑卡。",
-          "每天 200 次请求、200 万 tokens 上限，超限…",
-          "免费模型提示词可能被用于训练，勿传敏感内容。",
-          "付费模型需最低 5 美元充值，仅付费时需要。"
+          "每天 200 次请求、200 万 tokens 上限，超限返回 402。",
+          "免费模型提示词可能被用于训练，勿传敏感内容。"
         ]
       }
     },
@@ -8431,11 +8796,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站；提供高级模型腾讯混元 Hy4 Flash 免费调用…",
-          "Google 账号登录注册（OAuth 一键登录）。",
-          "免绑卡，无需信用卡。",
-          "免费模型仅 hy4-flash:free 一款，输入输出均…",
-          "免费至 2026 年 11 月 30 日，官网注明可能提前…"
+          "中转站",
+          "提供高级模型腾讯混元 Hy4 Flash 免费调用。",
+          "免费端点 24 小时可用率约 53%、30 天约 88%，稳定性风险",
+          "新站，活动可能提前结束",
+          "Google 账号登录注册（OAuth 一键登录）。"
         ]
       }
     },
@@ -8671,11 +9036,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站。Beta 期免费随时可能结束，结束后只剩每小时免费…",
+          "中转站。",
+          "Beta 期免费随时可能结束，结束后只剩每小时免费额度，稳定性有风险",
           "邮箱注册",
           "Beta 结束时间官网未公布，随时可能结束",
-          "Beta 结束后只剩每小时免费额度",
-          "按量付费价为输入 $0.05/百万 tokens"
+          "Beta 结束后只剩每小时免费额度"
         ]
       }
     },
@@ -9024,10 +9389,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站，高级模型免费（DeepSeek V4.1 Flas…",
-          "邮箱注册 API Key",
-          "免费模型随时可能限量或下线，无固定可用期限",
-          "付费模型按量计费，DeepSeek V4.1 Flash …"
+          "中转站，高级模型免费（DeepSeek V4.1 Flash",
+          "GLM-5.3-Flash 均为最新高级模型）。",
+          "免费额度随时可能限量或下线。",
+          "https://beatapi.io/models/hy4-flash-free",
+          "邮箱注册 API Key"
         ]
       }
     },
@@ -9327,10 +9693,11 @@
           "oauth": []
         },
         "notes": [
-          "中转站。免费模型 $0 但容量有限、偶尔耗尽；付费模型需 …",
+          "中转站。",
+          "免费模型 $0 但容量有限、偶尔耗尽",
+          "付费模型需 USDC 钱包支付，稳定性有风险",
           "无需注册、无需 API Key",
-          "免费模型容量有限，高峰时可能返回容量耗尽错误，需稍后再试",
-          "付费模型按 x402 协议用 USDC 按次支付"
+          "免费模型容量有限，高峰时可能返回容量耗尽错误，需稍后再试"
         ]
       }
     },
@@ -9699,11 +10066,11 @@
           ]
         },
         "notes": [
-          "终端编程 Agent（C 端应用，CLI 安装 npm i…",
-          "GitHub 账号注册，每个 GitHub 账号限绑 1 …",
-          "免绑卡，无需信用卡。",
-          "免费档仅 6 款开源模型，Claude 与 GPT 模型需…",
-          "额度每 30 天发放，未用完过期。"
+          "终端编程 Agent（C 端应用，CLI 安装 npm i -g @ccode-si/cli）",
+          "同时提供 OpenAI 兼容 API。",
+          "免费档每月 $10 usage credits，免绑卡",
+          "GitHub 账号注册，每个 GitHub 账号限绑 1 个 CCode 账号。",
+          "免绑卡，无需信用卡。"
         ]
       }
     },
@@ -10211,10 +10578,11 @@
           "oauth": null
         },
         "notes": [
-          "第三方产品；GPU 云厂商 Packet AI 的 Ser…",
+          "第三方产品",
+          "免费期至 2026-12-16，之后按量计费",
           "邮箱、Google 或 GitHub 注册。",
           "首次调用前须手机短信验证，每个账号验证一次。",
-          "12 月 16 日起按量计费，钱包余额不足可能扣成负数，不…"
+          "12 月 16 日起按量计费，钱包余额不足可能扣成负数，不要充值或绑卡。"
         ]
       }
     },
@@ -10445,8 +10813,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站；第三方 API 聚合网关，免费模型为腾讯混元 Hy…",
-          "GitHub 或 Google 注册登录。免绑卡，不自动扣…"
+          "中转站",
+          "第三方 API 聚合网关，免费模型为腾讯混元 Hy4 Flash（高级模型）",
+          "免费至 11 月 30 日，之后按量计费",
+          "GitHub 或 Google 注册登录。",
+          "免绑卡，不自动扣费。"
         ]
       }
     },
@@ -10769,11 +11140,11 @@
           "oauth": null
         },
         "notes": [
-          "官方渠道：Braintrust 官方 AI 网关/代理，O…",
+          "官方渠道：Braintrust 官方 AI 网关/代理，OpenAI 兼容，支持 100+ 模型",
+          "凭 Braintrust API Key 调用",
           "邮箱注册（第三方账号登录方式未知/待核实）。",
           "免绑卡，官方定价页明确 Starter 无需信用卡。",
-          "每月 $10 模型额度仅用于平台内置模型与 AI 功能，无…",
-          "额度每月发放，不结转。"
+          "每月 $10 模型额度仅用于平台内置模型与 AI 功能，无需自带 API Key。"
         ]
       }
     },
@@ -11300,11 +11671,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站：第三方 API 聚合网关，非官方厂商渠道，请求经其…",
-          "注册形式未知/待核实，官网仅有注册入口，未说明邮箱或第三方…",
-          "免绑卡，官网定价页明确写 No credit card r…",
-          "免费额度每天清零，不结转。",
-          "旗舰模型单价较高，同样额度能换的 tokens 较少。"
+          "中转站：第三方 API 聚合网关，非官方厂商渠道，请求经其服务器转发，存在跑路与稳定性风险",
+          "不要传输敏感内容。",
+          "有效期：免费档无时间限制，额度每天刷新",
+          "注册形式未知/待核实，官网仅有注册入口，未说明邮箱或第三方账号方式。",
+          "免绑卡，官网定价页明确写 No credit card required。"
         ]
       }
     },
@@ -11576,11 +11947,11 @@
           "oauth": []
         },
         "notes": [
-          "中转站：第三方托管的单模型免费 API（非官方厂商渠道），…",
+          "中转站：第三方托管的单模型免费 API（非官方厂商渠道），有跑路/停服风险",
+          "模型为无审核层（uncensored）微调模型，请注意内容合规",
           "无需注册，任意字符串可作 API Key（如 free）",
           "无需绑卡",
-          "按 IP 地址限流",
-          "32K 上下文"
+          "按 IP 地址限流"
         ]
       }
     },
@@ -11869,11 +12240,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站/第三方产品：AI 模型网关，提供托管推理与自带 K…",
+          "中转站/第三方产品：AI 模型网关，提供托管推理与自带 Key 路由，请求经其服务器转发",
+          "有跑路/稳定性风险，不要传输敏感内容 有效期：免费档无时间限制",
+          "额度每月 1 号 UTC 0 点重置。",
           "注册形式未知/待核实，官网注册页未说明邮箱或第三方账号方式。",
-          "免绑卡，官网定价页明确写 No card required。",
-          "免费托管单次请求上限 8192 输入 / 1024 输出 …",
-          "组织级限速 10 RPM。"
+          "免绑卡，官网定价页明确写 No card required。"
         ]
       }
     },
@@ -12158,11 +12529,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站：第三方 API 聚合网关，非官方渠道，存在跑路/稳…",
-          "Google 账号（Gmail）一键注册，免绑卡。",
-          "24 个免费模型每天共享 100 次请求和 500 万 t…",
-          "10 美元注册额度优先抵扣，额度有效期官网未注明。",
-          "免费模型调用失败会重试 3 次，之后可能自动回退到付费模型…"
+          "中转站：第三方 API 聚合网关，非官方渠道，存在跑路/稳定性风险。",
+          "提供 GPT-6.2 Astra、Claude Opus 5.5",
+          "Claude Sonnet 5.5、Claude Fable 5.1 等高级模型免费调用。",
+          "免费模型名单每日轮换",
+          "Google 账号（Gmail）一键注册，免绑卡。"
         ]
       }
     },
@@ -12427,11 +12798,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站；第三方单模型免费站，有跑路和稳定性风险；提示词与回…",
+          "中转站",
+          "第三方单模型免费站，有跑路和稳定性风险",
+          "提示词与回复不存储",
           "邮箱注册加人机验证",
-          "免绑卡，无需信用卡",
-          "仅提供 DeepSeek V4.1 Flash 一个模型",
-          "最多 5 个并发请求"
+          "免绑卡，无需信用卡"
         ]
       }
     },
@@ -12686,11 +13057,11 @@
           "oauth": null
         },
         "notes": [
-          "官方渠道；七牛云 1024 程序员节限时免费模型活动；融合…",
-          "七牛云账号注册，需完成实名认证，未认证无额度。",
-          "仅 qiniu/conatus-free 模型可用活动免费…",
-          "每日额度 00:00 重置，不结转。",
-          "用完直接报错，不自动扣费。"
+          "官方渠道",
+          "七牛云 1024 程序员节限时免费模型活动",
+          "融合模型，统一 API 接入",
+          "活动结束后停止调用",
+          "七牛云账号注册，需完成实名认证，未认证无额度。"
         ]
       }
     },
@@ -13065,11 +13436,11 @@
           "oauth": null
         },
         "notes": [
-          "官方渠道；Telnyx 官方 Pretrial 账号；25…",
-          "邮箱注册，魔法链接登录，无需信用卡。",
-          "额度仅限 Telnyx AI 产品（推理、AI 助手等），…",
-          "额度用完后需升级并充值才能继续使用。",
-          "Pretrial 额度有使用天数限制，具体天数官网未明示。"
+          "官方渠道",
+          "Telnyx 官方 Pretrial 账号",
+          "25 美元 AI 额度免绑卡",
+          "OpenAI 兼容接口",
+          "邮箱注册，魔法链接登录，无需信用卡。"
         ]
       }
     },
@@ -13589,11 +13960,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站/第三方产品：第三方推理网关，聚合 Qwen、Dee…",
-          "邮箱注册并验证，或用 Google 账号登录，无需绑定信用…",
-          "每月 1 日 00:00 UTC 重置额度，未用完不结转。",
-          "模型 Auto 不固定具体模型，按空闲算力在 Qwen3.…",
-          "上下文 128K，单次输出上限 8192 tokens。"
+          "中转站/第三方产品：第三方推理网关，聚合 Qwen、DeepSeek、GLM、Kimi",
+          "MiniMax 等开源模型，存在跑路/稳定性风险。",
+          "免费额度按本站刊例价折算月价值约 $5.4–$10.4（粗估，取决于输入/输出配比与路由到的模型）。",
+          "充值 $10/$50 可分别解锁每月 100M/300M 档位，免费 30M 无需充值。",
+          "邮箱注册并验证，或用 Google 账号登录，无需绑定信用卡。"
         ]
       }
     },
@@ -13876,11 +14247,11 @@
           "oauth": null
         },
         "notes": [
-          "官方渠道：阿联酋 MBZUAI 旗下基础模型研究院 IFM…",
-          "邮箱注册账号后在平台创建 API Key。",
-          "官方文档未提及绑卡要求，无价格页。",
-          "超出每日额度返回 429，需等次日重置。",
-          "免费档政策可能调整，结束日期官方未公布。"
+          "官方渠道：阿联酋 MBZUAI 旗下基础模型研究院 IFM 官方 API 平台。",
+          "K2 Horizon 为 375B MoE 前沿推理模型，512K 上下文",
+          "支持工具调用与长链路任务。",
+          "高级模型免费（K2 家族新入窗口）",
+          "邮箱注册账号后在平台创建 API Key。"
         ]
       }
     },
@@ -14120,11 +14491,11 @@
           "oauth": null
         },
         "notes": [
-          "第三方 API 中转站，存在跑路与稳定性风险；高级模型免费…",
-          "注册形式：官网注册账号后在控制台创建 API Key（具体…",
-          "免费档仅 Qwen3.8-Max 一个模型可用。",
-          "官网未见绑卡要求，免费模型调用无需充值，注册流程未实测。",
-          "高峰期可能返回 503，需按 Retry-After 重试。"
+          "第三方 API 中转站，存在跑路与稳定性风险",
+          "高级模型免费（Qwen3.8-Max 在高级模型名单内）",
+          "免费档为限时活动，至 2026 年 11 月 13 日 08:00 结束。",
+          "注册形式：官网注册账号后在控制台创建 API Key（具体登录方式官网未明示）。",
+          "免费档仅 Qwen3.8-Max 一个模型可用。"
         ]
       }
     },
@@ -14445,11 +14816,11 @@
           ]
         },
         "notes": [
-          "官方渠道；高级模型免费（Gemini 3.1 Pro 在高…",
-          "注册形式：仅限 Google Cloud 新用户，用 @g…",
-          "免绑卡：注册免费层无需提供结算信息。",
-          "免费期 90 天，到期后免费层移除，启用结算后按量付费。",
-          "仅限官方文档列出的 8 款模型，Gemini Live A…"
+          "官方渠道",
+          "高级模型免费（Gemini 3.1 Pro 在高级名单内）",
+          "免费层 90 天，自注册起算",
+          "注册形式：仅限 Google Cloud 新用户，用 @gmail.com 账号注册。",
+          "免绑卡：注册免费层无需提供结算信息。"
         ]
       }
     },
@@ -14710,11 +15081,11 @@
           "oauth": null
         },
         "notes": [
-          "第三方 API 平台，非智谱官方渠道。Nex-N2.6 限…",
+          "第三方 API 平台，非智谱官方渠道。",
+          "Nex-N2.6 限时免费 0 积分，截止日与用量上限官网未公布，随时可能结束",
           "手机号或邮箱注册，验证码登录。",
           "免绑卡（官网未见绑卡要求）。",
-          "免费仅限 Nex-N2.6、MOSS-VL 等标注“限时免…",
-          "限时免费随时可能结束，以官网为准。"
+          "免费仅限 Nex-N2.6、MOSS-VL 等标注“限时免费”的模型。"
         ]
       }
     },
@@ -15037,11 +15408,11 @@
           ]
         },
         "notes": [
-          "中转站：第三方聚合网关（运营方 Keywords AI, …",
+          "中转站：第三方聚合网关（运营方 Keywords AI, Inc.），开源网关",
+          "提供 Gemini 4 Carbon 等高级模型免费调用，稳定性与跑路风险自担",
+          "免费模型清单见官网模型页",
           "Google 或邮箱注册，免绑卡。",
-          "免费模型注册后立即使用。",
-          "付费模型需充值，首次至少 5 美元。",
-          "免费套餐每分钟 412 次请求（官网 Limits 文档；…"
+          "免费模型注册后立即使用。"
         ]
       }
     },
@@ -15318,11 +15689,11 @@
           "oauth": null
         },
         "notes": [
-          "官方渠道；LG AI研究院官方免费API，OpenAI兼容",
+          "官方渠道",
+          "LG AI研究院官方免费API，OpenAI兼容",
           "EXAONE ID注册账号后签发API Key，每账号限1把",
           "目前免费，官方未公布免费截止日期与免费额度上限",
-          "官方设速率限制，超限返回429，可通过响应头查询剩余额度",
-          "K-EXAONE 2.5仅支持韩文与英文，纯文本"
+          "官方设速率限制，超限返回429，可通过响应头查询剩余额度"
         ]
       }
     },
@@ -15695,11 +16066,11 @@
           ]
         },
         "notes": [
-          "中转站；第三方 AI 聚合网关，提供高级模型（GPT-6 …",
-          "邮箱注册，绑定个人 Gmail 账号后领取 welcome…",
-          "免费模型每次请求补贴上限 0.01 美元，超出部分用 cr…",
-          "充值仅支持 Canton Coin 与稳定币等加密货币，不…",
-          "付费模型 5–7.5 折，每次请求补贴上限 0.10 美元。"
+          "中转站",
+          "第三方 AI 聚合网关，提供高级模型（GPT-6 Luna、DeepSeek V4.1 Flash",
+          "GLM 5.3 Flash）免费使用，跑路/稳定性风险：网站全新上线、无历史记录、充值仅支持加密货币",
+          "邮箱注册，绑定个人 Gmail 账号后领取 welcome credits",
+          "每 Google 账号限领一次。"
         ]
       }
     },
@@ -15962,11 +16333,11 @@
           "oauth": null
         },
         "notes": [
-          "自研开放模型推理平台，印度托管开源模型；新账号 ₹2,00…",
-          "邮箱注册（控制台注册）。",
-          "官网未明确说明是否需要绑定信用卡。",
-          "免费额度有效期 15 天，到期后需充值使用。",
-          "免费试用限同时 1 个请求、每分钟 20 次、1 把 AP…"
+          "自研开放模型推理平台，印度托管开源模型",
+          "新账号 ₹2,000 免费额度，15 天有效",
+          "含 DeepSeek V4.1 Flash、GLM-5.3",
+          "Qwen3.8-27B 等高级模型免费试用",
+          "邮箱注册（控制台注册）。"
         ]
       }
     },
@@ -16343,11 +16714,11 @@
           "oauth": null
         },
         "notes": [
-          "官方渠道。百度智能云千帆大模型平台新用户免费额度，Open…",
+          "官方渠道。",
+          "百度智能云千帆大模型平台新用户免费额度，OpenAI兼容",
           "百度账号注册。",
           "首次开通千帆、阅读并同意用户协议后自动发放。",
-          "发放流程中无绑卡步骤。",
-          "实名认证要求以控制台实际提示为准。"
+          "发放流程中无绑卡步骤。"
         ]
       }
     },
@@ -16614,11 +16985,11 @@
           "oauth": null
         },
         "notes": [
-          "免费 API 渠道。研究预览项目，无付费档。实测介绍见 h…",
+          "免费 API 渠道。",
+          "研究预览项目，无付费档。",
+          "实测介绍见 https://www.3520.net/free-cargo/18634.html",
           "邮箱注册，收一次性登录链接邮件即可使用，无需信用卡。",
-          "研究预览期，不保证服务可用性（无 SLA）。",
-          "官方会完整存储提示词与回复，注册即视为同意。",
-          "注册后官方可能就使用情况联系你。"
+          "研究预览期，不保证服务可用性（无 SLA）。"
         ]
       }
     },
@@ -16879,11 +17250,11 @@
           "oauth": null
         },
         "notes": [
-          "官方厂商免费层（非中转站）；其余官方文档：https://…",
+          "官方厂商免费层（非中转站）",
+          "lang=zh",
           "手机号注册火山引擎账号",
           "继续使用需实名认证（个人身份证/企业认证），免绑卡",
-          "免费额度按模型分别计算、主账号下共享",
-          "协作奖励计划中 Doubao-Seed-2.1-pro 等…"
+          "免费额度按模型分别计算、主账号下共享"
         ]
       }
     },
@@ -17162,11 +17533,11 @@
           "oauth": null
         },
         "notes": [
-          "官方厂商渠道（科大讯飞）。星火 X2.6 于 2026-1…",
-          "需注册登录领取（讯飞账号）。",
-          "注册形式（手机号/邮箱）未在公开页面明示。",
-          "实名/绑卡细则未在公开页面明示。",
-          "活动期限未知。"
+          "官方厂商渠道（科大讯飞）。",
+          "星火 X2.6 于 2026-10-22 1024 开发者节发布，端云一体旗舰模型",
+          "10亿 tokens 为官方宣传的新用户体验额度，需注册登录领取",
+          "领取细则/期限/实名要求未在公开页明示，已按未知标注",
+          "需注册登录领取（讯飞账号）。"
         ]
       }
     },
@@ -17481,11 +17852,11 @@
           ]
         },
         "notes": [
-          "第三方 API 中转站（非官方厂商渠道），存在跑路/稳定性…",
-          "注册形式：Google 一键登录（官网注册页明示）。",
-          "免费档解锁需一次性支付 $5，该金额留在账户余额中，可用于…",
-          "免费档每日限 20 次请求、每周限 100 次请求。",
-          "免费档无 extended thinking 功能，无优先…"
+          "第三方 API 中转站（非官方厂商渠道），存在跑路/稳定性风险。",
+          "高级模型免费：免费档覆盖全部模型，含高级模型名单内的 Claude Opus 5.5",
+          "GPT-6 Astra、Claude Opus 5",
+          "Kimi K3（官网 models 页与定价页“Models: All”已验证）。",
+          "新站点，第三方实测较少"
         ]
       }
     },
@@ -17918,11 +18289,11 @@
           ]
         },
         "notes": [
-          "第三方 API 中转站，非官方厂商渠道，有跑路/稳定性风险…",
-          "注册形式：仅支持个人 @gmail.com Google …",
-          "免信用卡，无需绑卡。",
-          "免费额度仅适用于 10 个免费类目模型，其余模型需订阅或按…",
-          "免费额度每日重置。"
+          "第三方 API 中转站，非官方厂商渠道，有跑路/稳定性风险",
+          "免费模型含高级模型名单内的 GPT-6 Luna、GLM-5.3、Qwen 3.8",
+          "DeepSeek V4.1 Flash、Gemini 3.8 Flash",
+          "额度为周期性每日 300 万 tokens，非一次性",
+          "注册无邀请码、无绑卡、无实名要求"
         ]
       }
     },
@@ -18175,8 +18546,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站：第三方推理服务（印度 Globussoft Tec…",
-          "注册形式：邮箱 + 手机号验证，免信用卡。免费档限速 60…"
+          "中转站：第三方推理服务（印度 Globussoft Technologies，2012 年成立",
+          "ISO 27001/27018 认证），非模型厂商官方，存在跑路/稳定性风险",
+          "提供高级模型 Qwen3.8-27B（高级模型名单内）",
+          "注册后在控制台获取",
+          "邀请好友在被邀请人实际生成 10 万 tokens 后双方各再得 150M（不计入注册即得）"
         ]
       }
     },
@@ -18533,8 +18907,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站（第三方 API 聚合网关），注意跑路/稳定性风险；…",
-          "免绑卡，免费注册即可用；免费额度美元金额官网未公开；免费模…"
+          "中转站（第三方 API 聚合网关），注意跑路/稳定性风险",
+          "用户指定提交——免费额度金额官网未公开，未达到常规中转站\"注册即得 >$5\"折算标准，特此注明。",
+          "证明链接说明：https://tokenharbor.ai/pricing 为免费档说明页",
+          "免绑卡，免费注册即可用",
+          "免费额度美元金额官网未公开"
         ]
       }
     },
@@ -18875,8 +19252,11 @@
           "oauth": null
         },
         "notes": [
-          "中转站；第三方推理 API，存在跑路/稳定性风险；模型均为…",
-          "注册领取免绑卡，额度用完后继续使用需付费绑卡；新平台，勿传…"
+          "中转站",
+          "第三方推理 API，存在跑路/稳定性风险",
+          "模型均为高级模型窗口内（DeepSeek-V4.1-Flash、GLM-5.3-Flash）",
+          "注册领取免绑卡，额度用完后继续使用需付费绑卡",
+          "新平台，勿传输敏感数据"
         ]
       }
     },
@@ -19195,8 +19575,11 @@
           ]
         },
         "notes": [
-          "韩国官方模型厂商（Upstage Solar LLM 系列…",
-          "注册领取免绑卡（据第三方实测标注：2026-09-24 与…"
+          "韩国官方模型厂商（Upstage Solar LLM 系列，非第三方中转站）",
+          "官方条款声明用户输入/输出不用于训练",
+          "Solar Pro 4 此前限时免费窗口已结束",
+          "$10 试用额度适用的具体模型与有效期以控制台为准",
+          "未逐一注册核实，请如实保留这句）"
         ]
       }
     },
@@ -19517,8 +19900,11 @@
           "oauth": null
         },
         "notes": [
-          "非营利公共推理平台（非商业第三方中转站），主打公共/主权开…",
-          "注册即得 $2 starter credit 无需绑定信用…"
+          "非营利公共推理平台（非商业第三方中转站），主打公共/主权开放模型推理",
+          "瑞士 AI Initiative Apertus 模型的官方国际部署合作伙伴",
+          "Hugging Face 官方推理提供方",
+          "官方 plans 文档原文）",
+          "Free 层默认 100 requests/分钟"
         ]
       }
     },
@@ -19772,8 +20158,11 @@
           "oauth": null
         },
         "notes": [
-          "德国主机厂商 Hetzner 官方实验性推理平台（非第三方…",
-          "需注册免费 Hetzner 账号并在官网生成 API to…"
+          "德国主机厂商 Hetzner 官方实验性推理平台（非第三方中转站），欧盟数据中心（德国/芬兰）",
+          "模型为阿里 Qwen 团队开放权重模型（Apache 2.0）",
+          "实验期间模型名单可能轮换",
+          "inference.hetzner.com 端点已验证存活（未授权访问返回 401",
+          "证明端点真实存在）"
         ]
       }
     },
@@ -20103,8 +20492,11 @@
           ]
         },
         "notes": [
-          "有效期：阶段性优惠，结束时间以 Agnes AI 平台公告…",
-          "仅邮箱注册即可（另支持 Google / GitHub 快…"
+          "有效期：阶段性优惠，结束时间以 Agnes AI 平台公告和账户账单为准（待核实）。",
+          "自研全模态基础模型厂商（非第三方中转站）",
+          "中文站 https://agnes-ai.cn，国际站 https://agnes-ai.com",
+          "运营方页脚版权为 SINGAPORE SAPIENS TECHNOLOGY PTE. LTD.",
+          "仅邮箱注册即可（另支持 Google / GitHub 快捷注册），无需绑定信用卡、无需手机号"
         ]
       }
     },
@@ -20388,8 +20780,11 @@
           ]
         },
         "notes": [
-          "自研开放模型推理平台（非第三方中转站）；官网 2026-1…",
-          "免绑卡；Google / GitHub / 邮箱注册即可；…"
+          "自研开放模型推理平台（非第三方中转站）",
+          "官网 2026-10-04 实测可达（HTTP 200）",
+          "100M 免费额度为官网公开承诺",
+          "免绑卡",
+          "Google / GitHub / 邮箱注册即可"
         ]
       }
     },
@@ -20645,8 +21040,9 @@
           "oauth": null
         },
         "notes": [
-          "帖子称每天签到、每月10积分，站内公开页面未找到该说明，待…",
-          "上海人工智能实验室统一 SSO 登录（微信扫码/手机号/G…",
+          "帖子称每天签到、每月10积分，站内公开页面未找到该说明，待核实",
+          "登录页未说明是否需要实名/绑卡",
+          "上海人工智能实验室统一 SSO 登录（微信扫码/手机号/GitHub 等）",
           "API 限速按 RPM/TPM 控制，超限返回 429",
           "墨点按月清空（一次性发放的在到期日 24:00 清空）"
         ]
@@ -31940,11 +32336,11 @@
           "oauth": null
         },
         "notes": [
-          "C端应用、无公开 API；第三方产品，预算仅限产品内代码审…",
+          "C端应用、无公开 API",
+          "第三方产品，预算仅限产品内代码审查/修复",
           "邮箱注册，免绑卡。",
           "需管理员连接 GitHub/GitLab 并选择仓库。",
-          "每个代码主机账号限领一次。",
-          "预算仅限 Perfloop 产品内使用，无公开 LLM A…"
+          "每个代码主机账号限领一次。"
         ]
       }
     },
@@ -32119,7 +32515,7 @@
         "entryBarrier": 85,
         "stability": 85
       },
-      "periodTag": "activity",
+      "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -32205,8 +32601,11 @@
           "oauth": null
         },
         "notes": [
-          "高级模型免费（官方渠道）；C端应用、无公开 API。假期活…",
-          "注册形式：邮箱或 Google 账号；免费档无需绑卡、无需…"
+          "高级模型免费（官方渠道）",
+          "C端应用、无公开 API。",
+          "假期活动：2026-12-21 至 2027-01-03 16:00 PT",
+          "符合条件的付费档使用限额最高 2 倍",
+          "注册形式：邮箱或 Google 账号"
         ]
       }
     },
@@ -32346,7 +32745,7 @@
             "entryBarrier": 75,
             "stability": 60
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -32457,7 +32856,7 @@
         "entryBarrier": 75,
         "stability": 60
       },
-      "periodTag": "activity",
+      "periodTag": "newcomer",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -32615,11 +33014,11 @@
           "oauth": null
         },
         "notes": [
-          "C端应用、第三方桌面 AI 工作台（聚合多家模型，中转性质…",
+          "C端应用、第三方桌面 AI 工作台（聚合多家模型，中转性质，有跑路/稳定性风险）",
+          "$20 卡仅限桌面端、无公开 API 额度",
           "注册形式未知/待核实（以官网注册页为准）。",
-          "$20 体验卡仅限 Gush Studio 桌面端使用，不…",
-          "桌面端需 Windows 10+ 或 macOS 14+（…",
-          "活动截止时间官网未公布。"
+          "$20 体验卡仅限 Gush Studio 桌面端使用，不通其 API。",
+          "桌面端需 Windows 10+ 或 macOS 14+（Apple Silicon）。"
         ]
       }
     },
@@ -32977,8 +33376,11 @@
           "oauth": []
         },
         "notes": [
-          "C端应用、无公开 API（桌面编码工具内使用）。第三方产品…",
-          "免注册可直接下载使用（每天 200 次、每分钟至多 10 …"
+          "C端应用、无公开 API（桌面编码工具内使用）。",
+          "第三方产品，免费模型与额度以官网为准",
+          "免注册可直接下载使用（每天 200 次、每分钟至多 10 次）",
+          "登录每周 $5 credit（登录方式以官网为准）。",
+          "免绑卡、无试用期。"
         ]
       }
     },
@@ -33100,7 +33502,7 @@
             "entryBarrier": 65,
             "stability": 60
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -33162,7 +33564,7 @@
         "entryBarrier": 65,
         "stability": 60
       },
-      "periodTag": "activity",
+      "periodTag": "daily",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -33259,8 +33661,11 @@
           "oauth": null
         },
         "notes": [
-          "C端应用、无公开 API（第三方 coding agent…",
-          "仅 Google/GitHub 登录得 credits，邮…"
+          "C端应用、无公开 API（第三方 coding agent 平台",
+          "credits 仅 Hive 内使用）",
+          "仅 Google/GitHub 登录得 credits，邮箱/Apple/SSO 登录不得",
+          "每人限领一次",
+          "免绑卡"
         ]
       }
     },
@@ -33555,7 +33960,8 @@
           "oauth": null
         },
         "notes": [
-          "C端应用、无公开 API AI 队友 Agent，在 Sl…",
+          "C端应用、无公开 API AI 队友 Agent，在 Slack/Teams/短信/邮件中工作",
+          "底层模型官网未披露",
           "邮箱或短信登录注册",
           "免绑卡，官网明示无需信用卡",
           "额度仅限平台内使用"
@@ -33832,7 +34238,7 @@
         },
         "notes": [
           "C端应用、无公开 API 来源：Muse 空间",
-          "官网点 Try Free 注册（app.party.bui…",
+          "官网点 Try Free 注册（app.party.build）。",
           "免绑卡。",
           "$100 额度一次性发放，用完需付费升级。",
           "额度仅限平台内 Agent 会话消费，无公开 API。"
@@ -34190,11 +34596,11 @@
           "oauth": null
         },
         "notes": [
-          "C端应用、无公开 API；免费档为官网证实的常态免费层，非…",
-          "Google 账号注册。",
-          "须确认年满 18 岁。",
-          "免绑卡，无需信用卡。",
-          "无公开 API，模型内置在应用内使用。"
+          "C端应用、无公开 API",
+          "免费档为官网证实的常态免费层，非限时活动",
+          "另据创始人 2026-11-30 X 帖",
+          "为庆祝 500 用户全员 24 小时无限 tokens（仅 X 帖说法，官网未见公告）",
+          "Google 账号注册。"
         ]
       }
     },
@@ -34559,8 +34965,11 @@
           "oauth": null
         },
         "notes": [
-          "C端应用、无公开 API（免费档仅限官方客户端内使用；公开…",
-          "GitHub 账号登录，邮箱注册后绑定 GitHub 亦可…"
+          "C端应用、无公开 API（免费档仅限官方客户端内使用",
+          "公开 API 需 Starter/Pro 付费档）。",
+          "高级模型免费：Kimi K3.1 Pro 在免费档内",
+          "GitHub 账号登录，邮箱注册后绑定 GitHub 亦可",
+          "一个 GitHub 账号对应一个 CCode 账号"
         ]
       }
     },
@@ -34829,11 +35238,11 @@
           "oauth": null
         },
         "notes": [
-          "C端应用、无公开 API。免费档常态，每日 5 credi…",
-          "邮箱注册，免绑卡。",
-          "免费档仅 1 名成员。",
-          "免费档可用标准模型，官网未列具体模型名。",
-          "PDF 最多 10 页，上传最大 10MB。"
+          "C端应用、无公开 API。",
+          "免费档常态，每日 5 credits + 一次性 30 credits",
+          "月价值按自家付费档折算约 $15（每日 5 credits×30 天=150 credits/月",
+          "对照 Pro 档 $20/月含 200 credits/月）。",
+          "官网首页：https://creao.ai/"
         ]
       }
     },
@@ -35194,11 +35603,11 @@
           "oauth": null
         },
         "notes": [
-          "C端应用、无公开API；每周 50M Tokens 自动刷…",
-          "邮箱或 Google 注册。",
-          "免绑卡，无订阅无试用。",
-          "无公开 API，仅网页聊天，接不进客户端。",
-          "广告支持免费。"
+          "C端应用、无公开API",
+          "每周 50M Tokens 自动刷新",
+          "模型含 GPT 6 Astra、Claude Opus 5.5 等",
+          "广告支持、无订阅无绑卡",
+          "邮箱或 Google 注册。"
         ]
       }
     },
@@ -35467,11 +35876,11 @@
           "oauth": null
         },
         "notes": [
-          "C端应用、无公开 API；小米官方 Agent",
+          "C端应用、无公开 API",
+          "小米官方 Agent",
           "小米账号注册",
           "免费版每天 3 小时",
-          "7×24 常驻需订阅 Token Plan",
-          "目前主要面向中国市场"
+          "7×24 常驻需订阅 Token Plan"
         ]
       }
     },
@@ -35604,7 +36013,7 @@
             "entryBarrier": 45,
             "stability": 65
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -35708,7 +36117,7 @@
             "entryBarrier": 45,
             "stability": 65
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -35763,7 +36172,7 @@
         "entryBarrier": 45,
         "stability": 65
       },
-      "periodTag": "activity",
+      "periodTag": "newcomer",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -35849,11 +36258,11 @@
           "oauth": null
         },
         "notes": [
-          "官方Agent；C端应用、无公开API。国家超算互联网官方…",
-          "手机号注册超算互联网账号，需完成平台身份验证。",
-          "需下载登录最新版 SCNet 客户端，在客户端「新人专享」…",
-          "仅限2026年11月9日起新注册用户，每账号限领一次。",
-          "1亿额度仅限客户端内科学计算智能体使用，用于科研文献梳理、…"
+          "官方Agent",
+          "C端应用、无公开API。",
+          "国家超算互联网官方出品的科学计算智能体客户端，单次可领1亿词元。",
+          "1亿额度仅限客户端内智能体使用，不适用于 MaaS API 直接调用",
+          "手机号注册超算互联网账号，需完成平台身份验证。"
         ]
       }
     },
@@ -36124,11 +36533,11 @@
           "oauth": null
         },
         "notes": [
-          "C端应用、无公开API；AI建站与应用生成工具，免费档在B…",
+          "C端应用、无公开API",
+          "AI建站与应用生成工具，免费档在Bolt内使用",
           "Google、GitHub或邮箱注册，无需信用卡",
           "免费档每月100万tokens，每日上限30万tokens",
-          "免费额度仅在Bolt内使用，不可导出API",
-          "生成网站带Bolt品牌标识"
+          "免费额度仅在Bolt内使用，不可导出API"
         ]
       }
     },
@@ -36449,11 +36858,11 @@
           "oauth": null
         },
         "notes": [
-          "C端应用、无公开API；终端 AI 编程助手，CLI 开源…",
-          "GitHub 账号登录，无需信用卡、无需 API Key、…",
-          "每天免费 60,000 credits，UTC 0 点重置…",
-          "免费模型每轮消耗 credits：GPT-5 Nano 2…",
-          "工作时默认显示广告/赞助内容。"
+          "C端应用、无公开API",
+          "终端 AI 编程助手，CLI 开源（Apache-2.0），免费额度仅在 Clixad 内使用",
+          "GitHub 账号登录，无需信用卡、无需 API Key、无订阅。",
+          "每天免费 60,000 credits，UTC 0 点重置，在全体用户共享的日预算内。",
+          "免费模型每轮消耗 credits：GPT-5 Nano 240"
         ]
       }
     },
@@ -36726,11 +37135,11 @@
           "oauth": null
         },
         "notes": [
-          "C端应用、无公开 API；开源本地 coding agen…",
+          "C端应用、无公开 API",
+          "开源本地 coding agent，免费额度仅在 dl 内使用",
+          "含 GPT-6 Luna 与 DeepSeek V4.1 Flash 高级模型免费使用",
           "GitHub 账号登录。",
-          "免绑卡。",
-          "新 GitHub 账号或不活跃账号初期仅可用 DeepSe…",
-          "繁忙时注册需排队。"
+          "免绑卡。"
         ]
       }
     },
@@ -36963,7 +37372,7 @@
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "scoreCapped": false,
       "domain": "100milionseek.top",
-      "periodTag": "activity",
+      "periodTag": "newcomer",
       "profile": {
         "basic": {
           "logo": "",
@@ -37012,8 +37421,11 @@
           "oauth": null
         },
         "notes": [
-          "官方Agent。第四周福利，国内站单次 100M Toke…",
-          "手机号登录（国内站），邮箱注册（国际站）。免绑卡。仅客户端…"
+          "官方Agent。",
+          "第四周福利，国内站单次 100M Tokens、国际站 50M Tokens。",
+          "国际站活动页：https://autoclaw.z.ai/en/blog/news/M11W4/。",
+          "来源：Muse 空间。",
+          "手机号登录（国内站），邮箱注册（国际站）。"
         ]
       }
     },
@@ -37594,8 +38006,11 @@
           "oauth": null
         },
         "notes": [
-          "C端应用、无公开 API。高级模型免费：免费档可用 GPT…",
-          "邮箱注册免费账号；无需绑定信用卡；无需实名认证；桌面应用，…"
+          "C端应用、无公开 API。",
+          "高级模型免费：免费档可用 GPT-6.1 Sol、Gemini 4 Argon",
+          "Claude Opus 5.5、Claude Fable 5.1",
+          "GPT-6 Astra 等高级模型，官网模型列表已核实。",
+          "有效期：长期（每日刷新）。"
         ]
       }
     },
@@ -37918,267 +38333,11 @@
           "oauth": null
         },
         "notes": [
-          "C端应用、无公开 API；AI Agent 团队助手（We…",
-          "注册形式未知/待核实",
-          "免绑卡",
-          "无公开 API，仅 Web、桌面端、CLI 内使用，不可导…",
-          "免费档模型轮换，以客户端内显示为准"
-        ]
-      }
-    },
-    {
-      "id": "ch:c1727a6de8",
-      "source": "channel",
-      "sources": [
-        "channel"
-      ],
-      "group": "product",
-      "name": "Solace",
-      "title": "Solace",
-      "summary": "C端应用、无公开 API。终端 CLI 编程助手，免费档每天 5M tokens。新仓库（2026-11-01 创建，仅 7 stars）、单作者，需本地运行其代码，使用前请自行评估安全风险。推文称模型为 DeepSeek V4.1 / Kimi K3，README 称 DeepSeek / Qwen，具体型号未证实。建议标签：编码",
-      "quota": "免费档每天 5M tokens，$0，广告资助；Plus 档 $15/月 100M tokens，Unlimited 档 $35/月不限量",
-      "models": [
-        "DeepSeek",
-        "Qwen"
-      ],
-      "modelsCount": 2,
-      "tags": [],
-      "icon": "https://raw.githubusercontent.com/brittanykemp160-rgb/solace/main/assets/logo.svg",
-      "url": "https://github.com/brittanykemp160-rgb/solace",
-      "hot": false,
-      "createdAt": "2026-11-06T02:34:35.445Z",
-      "updatedAt": "2026-11-06T02:34:35.445Z",
-      "offersCount": 1,
-      "baseUrl": "",
-      "apiKeyUrl": "",
-      "docsUrl": "https://x.com/kryhrqs/status/2118410055007781026",
-      "envVar": "",
-      "exampleModel": "",
-      "maxContext": "",
-      "rateLimit": "",
-      "modalities": [],
-      "requirement": "",
-      "openaiCompatible": false,
-      "noCard": false,
-      "noSignup": false,
-      "limits": [
-        "注册形式未知/待核实，README 未说明注册方式。",
-        "终端 CLI 编程助手，需本地安装运行。",
-        "免费档每天 5M tokens。",
-        "广告资助，每次思考循环展示小广告。",
-        "模型为 DeepSeek、Qwen，具体型号未公布。",
-        "无需绑卡。"
-      ],
-      "note": "C端应用、无公开 API。终端 CLI 编程助手，免费档每天 5M tokens。新仓库（2026-11-01 创建，仅 7 stars）、单作者，需本地运行其代码，使用前请自行评估安全风险。推文称模型为 DeepSeek V4.1 / Kimi K3，README 称 DeepSeek / Qwen，具体型号未证实。建议标签：编码",
-      "expiresAt": "",
-      "evidenceUrl": "https://x.com/kryhrqs/status/2118410055007781026",
-      "about": [],
-      "period": "",
-      "periodName": "",
-      "amountText": "",
-      "amountNote": "",
-      "valueCny": null,
-      "howTo": "",
-      "scope": "",
-      "validity": "",
-      "deadline": "",
-      "verifiedAt": "",
-      "verifiedSource": "",
-      "claimUrl": "",
-      "provider": "",
-      "offers": [
-        {
-          "sourceId": "aitasker-channels",
-          "baseUrl": "",
-          "apiKeyUrl": "",
-          "docsUrl": "https://x.com/kryhrqs/status/2118410055007781026",
-          "envVar": "",
-          "exampleModel": "",
-          "maxContext": "",
-          "rateLimit": "",
-          "modalities": [],
-          "requirement": "",
-          "openaiCompatible": false,
-          "noCard": false,
-          "noSignup": false,
-          "limits": [
-            "注册形式未知/待核实，README 未说明注册方式。",
-            "终端 CLI 编程助手，需本地安装运行。",
-            "免费档每天 5M tokens。",
-            "广告资助，每次思考循环展示小广告。",
-            "模型为 DeepSeek、Qwen，具体型号未公布。",
-            "无需绑卡。"
-          ],
-          "note": "C端应用、无公开 API。终端 CLI 编程助手，免费档每天 5M tokens。新仓库（2026-11-01 创建，仅 7 stars）、单作者，需本地运行其代码，使用前请自行评估安全风险。推文称模型为 DeepSeek V4.1 / Kimi K3，README 称 DeepSeek / Qwen，具体型号未证实。建议标签：编码",
-          "expiresAt": "",
-          "evidenceUrl": "https://x.com/kryhrqs/status/2118410055007781026",
-          "about": [],
-          "period": "",
-          "periodName": "",
-          "amountText": "",
-          "amountNote": "",
-          "valueCny": null,
-          "howTo": "",
-          "scope": "",
-          "validity": "",
-          "deadline": "",
-          "verifiedAt": "",
-          "verifiedSource": "",
-          "claimUrl": "",
-          "provider": "",
-          "key": "ch:solace-902577",
-          "source": "channel",
-          "group": "product",
-          "name": "Solace",
-          "title": "Solace",
-          "summary": "C端应用、无公开 API。终端 CLI 编程助手，免费档每天 5M tokens。新仓库（2026-11-01 创建，仅 7 stars）、单作者，需本地运行其代码，使用前请自行评估安全风险。推文称模型为 DeepSeek V4.1 / Kimi K3，README 称 DeepSeek / Qwen，具体型号未证实。建议标签：编码",
-          "quota": "免费档每天 5M tokens，$0，广告资助；Plus 档 $15/月 100M tokens，Unlimited 档 $35/月不限量",
-          "models": [
-            "DeepSeek",
-            "Qwen"
-          ],
-          "icon": "https://raw.githubusercontent.com/brittanykemp160-rgb/solace/main/assets/logo.svg",
-          "url": "https://github.com/brittanykemp160-rgb/solace",
-          "hot": false,
-          "createdAt": "2026-11-06T02:34:35.445Z",
-          "updatedAt": "2026-11-06T02:34:35.445Z",
-          "modelsCount": 2,
-          "tags": [],
-          "display": "offline",
-          "periodTag": "daily",
-          "verification": {
-            "method": "agent",
-            "evidence": [
-              "https://github.com/brittanykemp160-rgb/solace（返回 404）"
-            ],
-            "facts": {
-              "name": "Solace",
-              "itemId": "c1727a6de8",
-              "homepage": "https://github.com/brittanykemp160-rgb/solace",
-              "baseUrl": "",
-              "registerUrl": "",
-              "needsAccount": false,
-              "anonymous": false,
-              "apiCompatible": false,
-              "quota": "免费档每天 5M tokens（条目声称，未核实）",
-              "howTo": "未知",
-              "limits": [
-                "需本地运行其代码",
-                "注册形式未知"
-              ],
-              "models": [
-                "DeepSeek",
-                "Qwen"
-              ],
-              "expiresAt": ""
-            },
-            "verifiedAt": "2026-12-29T13:50:36.857Z"
-          },
-          "lastCheckedAt": "2026-12-29T13:50:36.857Z",
-          "reason": "GitHub 仓库不存在（404），官网/领取路径不可操作，无法核实免费档"
-        }
-      ],
-      "display": "offline",
-      "grade": "other",
-      "score": 78,
-      "scoreBreakdown": {
-        "quotaValue": 90,
-        "availability": 85,
-        "modelCapability": 65,
-        "entryBarrier": 80,
-        "stability": 50
-      },
-      "routerStatus": "none",
-      "verification": {
-        "method": "agent",
-        "evidence": [
-          "https://100milionseek.top/"
-        ],
-        "facts": {
-          "name": "100milionseek",
-          "itemId": "ch:100milionseek-top",
-          "homepage": "https://100milionseek.top/",
-          "baseUrl": "https://100milionseek.top/v1",
-          "registerUrl": "",
-          "needsAccount": true,
-          "anonymous": false,
-          "callable": false,
-          "quota": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
-          "register": "邮箱注册（拒收一次性邮箱域名）+ Cloudflare Turnstile 人机验证，免绑卡；每邮箱限一个账号；额度用完返回 429",
-          "models": [
-            "deepseek-v4.1-flash-free"
-          ],
-          "modelDetails": [
-            {
-              "id": "deepseek-v4.1-flash-free",
-              "vendor": "DeepSeek",
-              "mainstream": true,
-              "contextWindow": 198000,
-              "callable": false
-            }
-          ],
-          "expiresAt": ""
-        },
-        "verifiedAt": "2026-12-30T02:15:30.753Z"
-      },
-      "lastCheckedAt": "2026-12-30T02:15:30.753Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
-      "scoreCapped": false,
-      "domain": "100milionseek.top",
-      "periodTag": "newcomer",
-      "profile": {
-        "basic": {
-          "logo": "",
-          "name": "100milionseek",
-          "intro": "C端应用、无公开 API。终端 CLI 编程助手，免费档每天 5M tokens。新仓库（2026…"
-        },
-        "tags": [
-          {
-            "code": "no-card",
-            "label": "免绑卡",
-            "tone": "good"
-          }
-        ],
-        "quota": {
-          "grants": [
-            {
-              "period": "daily",
-              "label": "",
-              "amount": "注册赠 100,000,000 免费 Tokens（一次性，官网 FAQ 明确「100M tokens once, they don't refill」；原条目描述「每天重置」有误）；2026-11-17 前的 3 亿加码活动已结束",
-              "startAt": "",
-              "endAt": ""
-            }
-          ]
-        },
-        "models": {
-          "total": 1,
-          "filtered": false,
-          "items": [
-            {
-              "name": "deepseek-v4.1-flash-free",
-              "context": 198000
-            }
-          ]
-        },
-        "access": {
-          "baseUrl": "https://100milionseek.top/v1",
-          "registerUrl": "",
-          "homepage": "https://100milionseek.top/",
-          "docsUrl": "https://x.com/kryhrqs/status/2118410055007781026",
-          "claimUrl": ""
-        },
-        "signup": {
-          "email": "yes",
-          "phone": "unknown",
-          "card": "none",
-          "oauth": null
-        },
-        "notes": [
-          "C端应用、无公开 API。终端 CLI 编程助手，免费档每…",
-          "注册形式未知/待核实，README 未说明注册方式。",
-          "终端 CLI 编程助手，需本地安装运行。",
-          "免费档每天 5M tokens。",
-          "广告资助，每次思考循环展示小广告。"
+          "C端应用、无公开 API",
+          "AI Agent 团队助手（Web、桌面端、CLI 三端）",
+          "免费档每月 20 美元托管用量，每月刷新",
+          "Starter Data Program 默认开启、可在设置中关闭",
+          "Qwen 3.8 Max 免费至 2026-11-20"
         ]
       }
     },
@@ -38291,7 +38450,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "offline",
-          "periodTag": "activity",
+          "periodTag": "other",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -38373,7 +38532,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "offline",
-          "periodTag": "activity",
+          "periodTag": "other",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -38479,7 +38638,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "offline",
-          "periodTag": "activity",
+          "periodTag": "other",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -38585,7 +38744,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "offline",
-          "periodTag": "activity",
+          "periodTag": "other",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -38689,7 +38848,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "offline",
-          "periodTag": "activity",
+          "periodTag": "other",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -38789,7 +38948,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "offline",
-          "periodTag": "activity",
+          "periodTag": "other",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -38893,7 +39052,7 @@
           "modelsCount": 1,
           "tags": [],
           "display": "offline",
-          "periodTag": "activity",
+          "periodTag": "other",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -39260,8 +39419,11 @@
           "oauth": null
         },
         "notes": [
-          "官方Agent。智谱 ZCode 圣诞 GLM-5.4 大…",
-          "ZCode 账号登录（最新版官方应用内自动弹窗领取）；每账…"
+          "官方Agent。",
+          "智谱 ZCode 圣诞 GLM-5.4 大礼包",
+          "ZCode 账号登录（最新版官方应用内自动弹窗领取）",
+          "每账号、每设备限领一次，每批限量先到先得",
+          "仅限 ZCode 客户端内 Start Plan 使用，不可导出为 API Key"
         ]
       }
     },
@@ -39610,8 +39772,11 @@
           "oauth": null
         },
         "notes": [
-          "C端应用、无公开API；X 帖版本号（GPT-6 Astr…",
-          "注册形式：Google / Apple / 邮箱；纯 C …"
+          "C端应用、无公开API",
+          "X 帖版本号（GPT-6 Astra / Claude Opus 5.5）官网未证实，仅按品牌名收录",
+          "注册形式：Google / Apple / 邮箱",
+          "纯 C 端 AI 协作 App，无开发者 API / 无公开 Base URL",
+          "5,000 credits 折合约 $3.33/月"
         ]
       }
     },
@@ -39733,7 +39898,7 @@
             "entryBarrier": 85,
             "stability": 70
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -39847,7 +40012,7 @@
           "modelsCount": 2,
           "tags": [],
           "display": "offline",
-          "periodTag": "activity",
+          "periodTag": "other",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -39898,7 +40063,7 @@
         "entryBarrier": 85,
         "stability": 70
       },
-      "periodTag": "activity",
+      "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -39969,7 +40134,7 @@
         "quota": {
           "grants": [
             {
-              "period": "activity",
+              "period": "other",
               "label": "",
               "amount": "DeepSeek V4.1 Flash-1214 限免，调用不扣积分；另有 Hy4 flash 限时免费",
               "startAt": "",
@@ -40405,7 +40570,7 @@
             "entryBarrier": 60,
             "stability": 55
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -40677,8 +40842,11 @@
           "oauth": null
         },
         "notes": [
-          "官方Agent；限时福利；模型均为高级模型窗口内（GLM-…",
-          "手机号/邮箱注册登录华为云即可，免绑卡（是否需要实名未知/…"
+          "官方Agent",
+          "限时福利",
+          "模型均为高级模型窗口内（GLM-5.3-flash、DeepSeek V4 Pro）",
+          "华为云官方的 AI 编程助手，非第三方中转站",
+          "手机号/邮箱注册登录华为云即可，免绑卡（是否需要实名未知/待核实）"
         ]
       }
     },
@@ -41391,11 +41559,11 @@
           "oauth": null
         },
         "notes": [
-          "官方 Agent。2026-12-20 宣布 Remote…",
+          "官方 Agent。",
+          "2026-12-20 宣布 Remote Agents 向免费档开放，官方文档已同步。",
+          "无公开 API，仅 Antigravity 应用/CLI/网页内使用",
           "Google 账号登录，免费档无需订阅。",
-          "本地客户端需 Antigravity App 2.40.0…",
-          "云端定时 Automations 仍需 Google AI…",
-          "独立 Gemini Team 试用与 Gemini Ent…"
+          "本地客户端需 Antigravity App 2.40.0 或 CLI 1.5.28 以上"
         ]
       }
     },
@@ -42808,7 +42976,7 @@
             "entryBarrier": 45,
             "stability": 75
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -43036,7 +43204,7 @@
         "entryBarrier": 45,
         "stability": 75
       },
-      "periodTag": "activity",
+      "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -43124,7 +43292,7 @@
         "quota": {
           "grants": [
             {
-              "period": "activity",
+              "period": "other",
               "label": "",
               "amount": "¥300 无门槛抵扣金（面值），领取后一年内有效，可抵扣百炼大模型推理（仅部分模型）、训练、部署费用",
               "startAt": "",
@@ -43975,7 +44143,7 @@
             "entryBarrier": 45,
             "stability": 65
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -44155,7 +44323,7 @@
         "entryBarrier": 45,
         "stability": 65
       },
-      "periodTag": "activity",
+      "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -44208,7 +44376,7 @@
         "quota": {
           "grants": [
             {
-              "period": "activity",
+              "period": "other",
               "label": "",
               "amount": "推荐官计划：完成实名认证后在活动中心「认证专享礼」页面领取 1 张 16 元通用代金券，全平台通用（含 Pro/高速模型），自获得之日起 180 天有效；邀请好友认证再各得 16 元/人",
               "startAt": "",
@@ -45413,7 +45581,7 @@
             "entryBarrier": 45,
             "stability": 70
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -45569,7 +45737,7 @@
         "entryBarrier": 55,
         "stability": 85
       },
-      "periodTag": "activity",
+      "periodTag": "daily",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -45621,7 +45789,7 @@
         "quota": {
           "grants": [
             {
-              "period": "activity",
+              "period": "other",
               "label": "",
               "amount": "Nemotron 3 Ultra 免费版，输入输出均为 0 元，免费调用不计费",
               "startAt": "",
@@ -45908,7 +46076,7 @@
             "entryBarrier": 60,
             "stability": 70
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -46226,7 +46394,7 @@
             "entryBarrier": 45,
             "stability": 70
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -46298,7 +46466,7 @@
         "entryBarrier": 45,
         "stability": 70
       },
-      "periodTag": "activity",
+      "periodTag": "newcomer",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -46409,7 +46577,7 @@
           "oauth": null
         },
         "notes": [
-          "50 积分，按腾讯云模型价格表，YT-Video-Huma…"
+          "50 积分，按腾讯云模型价格表，YT-Video-HumanActor 每积分 1 元"
         ]
       }
     },
@@ -46535,7 +46703,7 @@
             "entryBarrier": 45,
             "stability": 70
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -46599,7 +46767,7 @@
         "entryBarrier": 45,
         "stability": 70
       },
-      "periodTag": "activity",
+      "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -46662,7 +46830,7 @@
         "quota": {
           "grants": [
             {
-              "period": "activity",
+              "period": "other",
               "label": "",
               "amount": "小程序成长计划三期（2027-01-01 ~ 2027-06-30）：10 亿 Token 生文模型额度（hy4-flash、hy4、deepseek-v4.1-flash-1214）、10 万张生图额度、14 亿 Token 视频模型额度（需单独领取）；AI 资源包自申请成功之日起 6 个月有效",
               "startAt": "",
@@ -47260,7 +47428,7 @@
             "entryBarrier": 45,
             "stability": 60
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -51101,7 +51269,7 @@
             "entryBarrier": 85,
             "stability": 65
           },
-          "periodTag": "activity",
+          "periodTag": "other",
           "routerStatus": "none",
           "verification": {
             "method": "agent",
@@ -51164,7 +51332,7 @@
         "entryBarrier": 85,
         "stability": 65
       },
-      "periodTag": "activity",
+      "periodTag": "other",
       "routerStatus": "none",
       "verification": {
         "method": "agent",
@@ -51226,7 +51394,7 @@
         "quota": {
           "grants": [
             {
-              "period": "activity",
+              "period": "other",
               "label": "",
               "amount": "2026 年 12 月限免：五款专用小模型（Classify/Extract/Toolcall/Summarize/Compress）API 免费使用，自服务创建 API Key",
               "startAt": "",
@@ -52706,6 +52874,6 @@
     }
   ],
   "contractVersion": 5,
-  "verdictsUpdatedAt": "2026-12-31T04:22:34.869Z",
-  "syncedAt": "2026-12-31T06:38:00.082Z"
+  "verdictsUpdatedAt": "2026-12-31T08:45:44.575Z",
+  "syncedAt": "2026-12-31T09:01:34.276Z"
 }
