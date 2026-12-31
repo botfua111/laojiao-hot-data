@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "b2494cc7",
-  "updatedAt": "2026-12-31T14:30:19.291Z",
+  "version": "e425176d",
+  "updatedAt": "2026-12-31T16:00:33.648Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-31T12:30:20.249Z",
-      "hash": "d63d0c96",
-      "file": "hot/data/v/d63d0c96/hot.json",
+      "syncedAt": "2026-12-31T16:00:33.648Z",
+      "hash": "778de665",
+      "file": "hot/data/v/778de665/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -240,29 +240,28 @@
           },
           {
             "rank": 10,
-            "id": "dt5tl2h5j7uoh2kbqvjib5hi4",
-            "storyPublicId": "e6b53d9d-e07d-428b-8cf3-612ffab86acd",
-            "title": "Anthropic终止Claude桌面端反欺诈测试并删除数据",
+            "id": "xx8n87hajpjez81pu1jgkj7tn",
+            "storyPublicId": "e9bf7b1f-a99b-4233-83d4-467d6a855e14",
+            "title": "匿名上传朗兰兹互反律证明代码，被指与Anthropic研究员有关",
             "source": {
-              "name": "IT之家·人工智能"
+              "name": "爱范儿"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/dt5tl2h5j7uoh2kbqvjib5hi4",
-              "original": "https://www.ithome.com/1/050/382.htm",
-              "story": "http://localhost:3000/story/e6b53d9d-e07d-428b-8cf3-612ffab86acd"
+              "laojiao-hot": "http://localhost:3000/items/xx8n87hajpjez81pu1jgkj7tn",
+              "original": "https://www.ifanr.com/1705713?utm_source=rss&utm_medium=rss&utm_campaign",
+              "story": "http://localhost:3000/story/e9bf7b1f-a99b-4233-83d4-467d6a855e14"
             },
-            "sourceCount": 3,
+            "sourceCount": 2,
             "signalCount": 0,
-            "participantCount": 3,
+            "participantCount": 2,
             "sourceNames": [
-              "IT之家·人工智能",
-              "雷峰网",
-              "CNBC Technology"
+              "APPSO",
+              "爱范儿"
             ],
-            "latestAt": "2026-12-31T07:24:18.000Z"
+            "latestAt": "2026-12-31T03:11:59.000Z"
           }
         ],
-        "syncedAt": "2026-12-31T12:30:20.249Z"
+        "syncedAt": "2026-12-31T16:00:33.648Z"
       }
     },
     "selected": {
@@ -302,13 +301,13 @@
     }
   },
   "retained": [
-    "hot/data/v/d63d0c96/hot.json",
+    "hot/data/v/778de665/hot.json",
     "hot/data/v/48a0bb9e/selected.json",
     "hot/data/v/91dd793f/catalog.json",
+    "hot/data/v/d63d0c96/hot.json",
     "hot/data/v/e6d241a4/selected.json",
     "hot/data/v/87bc0c4e/selected.json",
     "hot/data/v/9ca889ca/hot.json",
-    "hot/data/v/1759aa7d/hot.json",
     "data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
     "data/v/f38fcb24/freeModels.json",
