@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "6a0128d0",
-  "updatedAt": "2026-12-31T01:36:31.222Z",
+  "version": "a063bafc",
+  "updatedAt": "2026-12-31T02:15:36.162Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-31T01:00:24.666Z",
-      "hash": "1919bc50",
-      "file": "data/v/1919bc50/hot.json",
+      "syncedAt": "2026-12-31T02:15:36.162Z",
+      "hash": "8dae0e12",
+      "file": "data/v/8dae0e12/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -44,6 +44,30 @@
           },
           {
             "rank": 2,
+            "id": "kwsa7dw1zttnsscxf7jgbkka0",
+            "storyPublicId": "817c30d8-5ac1-478c-81f1-fa3a0cec91a1",
+            "title": "Anthropic 因 SpaceX 滥用模型训练 Grok 而切断员工权限",
+            "source": {
+              "name": "The Decoder"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/kwsa7dw1zttnsscxf7jgbkka0",
+              "original": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+              "story": "http://localhost:3000/story/817c30d8-5ac1-478c-81f1-fa3a0cec91a1"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "APPSO",
+              "Hacker News AI",
+              "The Decoder",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-31T00:48:22.000Z"
+          },
+          {
+            "rank": 3,
             "id": "cl9iekiec83o76ojak5e78ekl",
             "storyPublicId": "626738cb-3618-4bef-b34a-10b3da7f8798",
             "title": "面壁智能开源 MiniCPM-o 5.5 全模态智能体",
@@ -68,7 +92,7 @@
             "latestAt": "2026-12-30T12:58:27.000Z"
           },
           {
-            "rank": 3,
+            "rank": 4,
             "id": "f5s1dcs1ldjhm7q19oxh2k2yi",
             "storyPublicId": "90e52621-1bd6-4ff9-a773-860ba7201069",
             "title": "Meta AI负责人道歉并称贬低人类言论是思想实验",
@@ -92,7 +116,7 @@
             "latestAt": "2026-12-30T22:32:15.000Z"
           },
           {
-            "rank": 4,
+            "rank": 5,
             "id": "i3zfr276zgfgnizld0ljny72t",
             "storyPublicId": "be98442a-e731-40ab-9c11-884fb2633fc3",
             "title": "阿里发布Qwen-Image-3.5图像模型，榜单名次说法不一",
@@ -114,29 +138,6 @@
               "阿里云"
             ],
             "latestAt": "2026-12-30T10:43:15.000Z"
-          },
-          {
-            "rank": 5,
-            "id": "kwsa7dw1zttnsscxf7jgbkka0",
-            "storyPublicId": "817c30d8-5ac1-478c-81f1-fa3a0cec91a1",
-            "title": "Anthropic 因 SpaceX 滥用模型训练 Grok 而切断员工权限",
-            "source": {
-              "name": "The Decoder"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/kwsa7dw1zttnsscxf7jgbkka0",
-              "original": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-              "story": "http://localhost:3000/story/817c30d8-5ac1-478c-81f1-fa3a0cec91a1"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "Hacker News AI",
-              "The Decoder",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-30T18:09:34.000Z"
           },
           {
             "rank": 6,
@@ -258,7 +259,7 @@
             "latestAt": "2026-12-29T09:35:14.000Z"
           }
         ],
-        "syncedAt": "2026-12-31T01:00:24.666Z"
+        "syncedAt": "2026-12-31T02:15:36.162Z"
       }
     },
     "selected": {
@@ -337,16 +338,16 @@
     }
   },
   "retained": [
-    "data/v/1919bc50/hot.json",
+    "data/v/8dae0e12/hot.json",
     "data/v/695a94d6/selected.json",
     "data/v/91dd793f/catalog.json",
     "data/v/a26ba844/freeModels.json",
+    "data/v/1919bc50/hot.json",
     "data/v/96de1d04/freeModels.json",
     "data/v/26880ba3/freeModels.json",
     "data/v/bc104240/selected.json",
     "data/v/db0d1b36/hot.json",
     "data/v/2dcdce65/selected.json",
-    "data/v/8998e4c5/hot.json",
     "data/v/93224db4/catalog.json",
     "data/v/9b8739aa/catalog.json"
   ]
