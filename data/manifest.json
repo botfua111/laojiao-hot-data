@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "cfe95245",
-  "updatedAt": "2026-12-31T04:09:55.620Z",
+  "version": "704af5be",
+  "updatedAt": "2026-12-31T04:15:39.408Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-31T03:45:37.993Z",
-      "hash": "43429fd8",
-      "file": "data/v/43429fd8/hot.json",
+      "syncedAt": "2026-12-31T04:15:39.408Z",
+      "hash": "e48ba0df",
+      "file": "data/v/e48ba0df/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -190,6 +190,28 @@
           },
           {
             "rank": 8,
+            "id": "xablhoym02azs49gt3jzweden",
+            "storyPublicId": "5539ee81-7983-4777-8e05-9c39306cb16e",
+            "title": "WorkBuddy 三款 Flash 模型开启限时免费",
+            "source": {
+              "name": "腾讯WorkBuddy"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/xablhoym02azs49gt3jzweden",
+              "original": "https://mp.weixin.qq.com/s/lucrf1kiRwhiLpZ7tI2JFw",
+              "story": "http://localhost:3000/story/5539ee81-7983-4777-8e05-9c39306cb16e"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "腾讯WorkBuddy"
+            ],
+            "latestAt": "2026-12-31T03:40:39.000Z"
+          },
+          {
+            "rank": 9,
             "id": "euqhhls856q31xc70h48t2j1o",
             "storyPublicId": "9aee66bd-522b-47e9-a46e-6f5332894eb7",
             "title": "Meta 首席 AI 官汪滔争议言论与道歉",
@@ -212,7 +234,7 @@
             "latestAt": "2026-12-30T23:46:04.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "l6z79vxodbnmf20z4ko2yldcu",
             "storyPublicId": "0d64c2ce-d23b-4399-ac4b-f657cb9a6fc0",
             "title": "杭州经韬2亿元认购马赫心科技新增注册资本",
@@ -232,33 +254,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-31T00:36:08.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "tn6us848nju1mz8972grpe26k",
-            "storyPublicId": "e6b53d9d-e07d-428b-8cf3-612ffab86acd",
-            "title": "Anthropic终止Claude桌面端反欺诈测试并删除数据",
-            "source": {
-              "name": "APPSO"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/tn6us848nju1mz8972grpe26k",
-              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123955&idx=1&sn=6f69f39774c1c690c13ac14fb897f444&chksm=bcc743a991b5a1310d851e098a49e2e91d861ab9cb2b0e66e9a7aeb2010ae21305f13cd971d9&xtrack=1",
-              "story": "http://localhost:3000/story/e6b53d9d-e07d-428b-8cf3-612ffab86acd"
-            },
-            "sourceCount": 4,
-            "signalCount": 0,
-            "participantCount": 4,
-            "sourceNames": [
-              "雷峰网",
-              "IT之家·人工智能",
-              "CNBC Technology",
-              "APPSO"
-            ],
-            "latestAt": "2026-12-30T08:25:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-31T03:45:37.993Z"
+        "syncedAt": "2026-12-31T04:15:39.408Z"
       }
     },
     "selected": {
@@ -337,13 +335,13 @@
     }
   },
   "retained": [
-    "data/v/43429fd8/hot.json",
+    "data/v/e48ba0df/hot.json",
     "data/v/0d842f49/selected.json",
     "data/v/91dd793f/catalog.json",
     "data/v/f38fcb24/freeModels.json",
+    "data/v/43429fd8/hot.json",
     "data/v/96b498bd/freeModels.json",
     "data/v/a2adfbf2/hot.json",
-    "data/v/02aa26f2/hot.json",
     "data/v/bd4d3f52/selected.json",
     "data/v/a26ba844/freeModels.json",
     "data/v/695a94d6/selected.json",
