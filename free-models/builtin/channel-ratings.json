@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 29,
-  "updatedAt": "2026-12-31T19:55:56.891Z",
+  "version": 30,
+  "updatedAt": "2026-12-31T20:05:55.967Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -574,11 +574,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 80,
-      "display": "offline",
+      "score": 70,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai",
-      "homepage": "https://aistudio.google.com/",
+      "homepage": "https://aistudio.google.com",
       "domain": "generativelanguage.googleapis.com",
       "omrProviderIds": [
         "google-ai-studio"
@@ -591,11 +591,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 68,
-      "display": "offline",
+      "score": 65,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://getheli.ru/v1",
-      "homepage": "https://getheli.ru/",
+      "homepage": "https://getheli.ru",
       "domain": "getheli.ru",
       "omrProviderIds": [
         "builtin:getheli-ru"
@@ -608,11 +608,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 75,
-      "display": "offline",
+      "score": 84,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://www.grexlabs.in/api/v1",
-      "homepage": "https://www.grexlabs.in/",
+      "homepage": "https://www.grexlabs.in",
       "domain": "grexlabs.in",
       "omrProviderIds": [
         "builtin:grexlabs-in"
@@ -625,11 +625,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 77,
-      "display": "offline",
+      "score": 75,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.groq.com/openai/v1",
-      "homepage": "https://groq.com/",
+      "homepage": "https://console.groq.com",
       "domain": "api.groq.com",
       "omrProviderIds": [
         "groq"
@@ -646,7 +646,7 @@
       "display": "offline",
       "routerStatus": "none",
       "baseUrl": "https://hollow.kz.ci/v1",
-      "homepage": "https://hollowapi.cv/",
+      "homepage": "https://hollow.kz.ci",
       "domain": "hollow.kz.ci",
       "omrProviderIds": [
         "builtin:hollow-kz-ci"
@@ -659,11 +659,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 79,
-      "display": "offline",
+      "score": 80,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.hub.sybil.com/v1",
-      "homepage": "https://sybil.com/",
+      "homepage": "https://sybil.com",
       "domain": "api.hub.sybil.com",
       "omrProviderIds": [
         "builtin:hub-sybil-com"
@@ -676,11 +676,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 82,
-      "display": "offline",
+      "score": 84,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.ifm.ai/v1",
-      "homepage": "https://platform.ifm.ai/",
+      "homepage": "https://platform.ifm.ai",
       "domain": "api.ifm.ai",
       "omrProviderIds": [
         "builtin:ifm-ai"
@@ -697,7 +697,7 @@
       "display": "offline",
       "routerStatus": "none",
       "baseUrl": "https://inferaft.com/v1",
-      "homepage": "https://inferaft.com/",
+      "homepage": "https://inferaft.com",
       "domain": "inferaft.com",
       "omrProviderIds": [
         "builtin:inferaft-com"
@@ -2273,5 +2273,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T19:56:24.069Z"
+  "syncedAt": "2026-12-31T20:06:23.468Z"
 }
