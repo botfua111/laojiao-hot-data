@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 23,
-  "updatedAt": "2026-12-31T13:05:16.949Z",
+  "version": 24,
+  "updatedAt": "2026-12-31T13:28:23.875Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -949,7 +949,9 @@
       "baseUrl": "https://console.nace.ai",
       "homepage": "https://www.nace.ai",
       "domain": "console.nace.ai",
-      "omrProviderIds": [],
+      "omrProviderIds": [
+        "builtin:nace-ai"
+      ],
       "omrChannelIds": []
     },
     {
@@ -1196,7 +1198,9 @@
       "baseUrl": "https://coda.api.rime.ai/",
       "homepage": "https://www.rime.ai",
       "domain": "coda.api.rime.ai",
-      "omrProviderIds": [],
+      "omrProviderIds": [
+        "builtin:rime-ai"
+      ],
       "omrChannelIds": []
     },
     {
@@ -1874,22 +1878,6 @@
       "periodTag": "newcomer"
     },
     {
-      "itemId": "ch:haimian-com",
-      "name": "海绵音乐",
-      "group": "product",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 70,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "",
-      "homepage": "https://www.haimian.com/",
-      "domain": "haimian.com",
-      "omrProviderIds": [],
-      "omrChannelIds": [],
-      "periodTag": "daily"
-    },
-    {
       "itemId": "ch:hive-codes",
       "name": "Hive",
       "group": "product",
@@ -2278,5 +2266,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T13:05:51.347Z"
+  "syncedAt": "2026-12-31T13:29:02.633Z"
 }
