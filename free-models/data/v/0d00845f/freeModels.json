@@ -2,25 +2,25 @@
   "schemaVersion": 2,
   "updatedAt": "2026-12-31T08:08:25.943Z",
   "stats": {
-    "channels": 154,
-    "offers": 183,
+    "channels": 156,
+    "offers": 189,
     "api": 106,
-    "product": 48,
-    "dropped": 9,
+    "product": 50,
+    "dropped": 3,
     "rawOffers": 192,
     "bySource": {
       "channel": 137,
       "perk": 55
     },
-    "merged": 19,
+    "merged": 21,
     "integrated": 5,
     "offline": 28,
     "featured": 18,
     "excellent": 1,
     "good": 5,
-    "normal": 6,
+    "normal": 7,
     "poor": 0,
-    "other": 98,
+    "other": 99,
     "none": 26
   },
   "groups": [
@@ -28,7 +28,7 @@
       "key": "api",
       "name": "可当 API 调用",
       "desc": "有 Base URL 或开放接口，能直接接进自己的程序",
-      "count": 110
+      "count": 112
     },
     {
       "key": "product",
@@ -33257,22 +33257,21 @@
       ],
       "group": "api",
       "name": "腾讯云 TokenHub",
-      "title": "腾讯云 TokenHub 语言与多模态各送 100 万 Token",
-      "summary": "免费（语言与多模态理解模型各送 100 万 Token）",
-      "quota": "免费（语言与多模态理解模型各送 100 万 Token）",
+      "title": "腾讯云 TokenHub 新人领 50 积分生成人像视频",
+      "summary": "≈¥50（50 积分，按腾讯云模型价格表，YT-Video-HumanActor 每积分 1 元）",
+      "quota": "≈¥50（50 积分，按腾讯云模型价格表，YT-Video-HumanActor 每积分 1 元）",
       "models": [],
       "modelsCount": 0,
       "tags": [
         "要实名",
-        "未开后付费自动停",
-        "额度以控制台为准"
+        "图生视频"
       ],
       "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/cloud.tencent.com.png",
       "url": "https://cloud.tencent.com/document/product/1823/130053",
       "hot": false,
       "createdAt": "",
       "updatedAt": "",
-      "offersCount": 2,
+      "offersCount": 3,
       "baseUrl": "",
       "apiKeyUrl": "",
       "docsUrl": "",
@@ -33286,24 +33285,80 @@
       "noCard": false,
       "noSignup": false,
       "limits": [],
-      "note": "语言与多模态理解模型各送 100 万 Token",
+      "note": "50 积分，按腾讯云模型价格表，YT-Video-HumanActor 每积分 1 元",
       "expiresAt": "2026-12-31 23:59（北京时间）",
       "evidenceUrl": "",
       "about": [],
       "period": "other",
       "periodName": "其他福利",
-      "amountText": "免费（语言与多模态理解模型各送 100 万 Token）",
-      "amountNote": "语言与多模态理解模型各送 100 万 Token",
-      "valueCny": null,
-      "howTo": "开通 TokenHub 后，在模型广场或开通管理勾选领取（首次调用也可自动领），语言与多模态理解模型提供 100 万 Token 体验包（1 年有效）。每主账号每模型限领一次，仅抵同名默认推理服务（自建服务独立计费），未开后付费自动停止。文档另注主账号下共享额度，实际以控制台展示为准。",
-      "scope": "TokenHub 全部语言模型与多模态理解模型（含 Hy4、Hy4 flash、DeepSeek V4 Pro／V4.1 Flash、GLM-5.4／5.3、Kimi K3.1 Pro／K3、MiniMax-M4 等），视觉生成另计额度；DeepSeek V4 Pro 0813、DeepSeek V4.1 Flash 1017、GLM-5.3、Kimi K3",
-      "validity": "领取后 1 年",
+      "amountText": "≈¥50（50 积分，按腾讯云模型价格表，YT-Video-HumanActor 每积分 1 元）",
+      "amountNote": "50 积分，按腾讯云模型价格表，YT-Video-HumanActor 每积分 1 元",
+      "valueCny": 50,
+      "howTo": "开通腾讯云 TokenHub 后，在模型广场点「新用户福利免费体验」，选择 YT-Video-HumanActor 领取。每个主账号限领一次。生成 720p 视频每秒用 1 积分，1080p 每秒用 2 积分。免费额度用完后服务停止，已开启后付费的账号会继续计费。",
+      "scope": "YT-Video-HumanActor 人像视频生成",
+      "validity": "领取后 1 年有效",
       "deadline": "2026-12-31 23:59（北京时间）",
-      "verifiedAt": "2026-12-30 00:41（北京时间）",
+      "verifiedAt": "2026-12-30 00:45（北京时间）",
       "verifiedSource": "官方页面",
       "claimUrl": "https://cloud.tencent.com/document/product/1823/130053",
       "provider": "腾讯云 TokenHub",
       "offers": [
+        {
+          "sourceId": "omr-free-tokens",
+          "baseUrl": "",
+          "apiKeyUrl": "",
+          "docsUrl": "",
+          "envVar": "",
+          "exampleModel": "",
+          "maxContext": "",
+          "rateLimit": "",
+          "modalities": [],
+          "requirement": "",
+          "openaiCompatible": false,
+          "noCard": false,
+          "noSignup": false,
+          "limits": [],
+          "note": "50 积分，按腾讯云模型价格表，YT-Video-HumanActor 每积分 1 元",
+          "expiresAt": "2026-12-31 23:59（北京时间）",
+          "evidenceUrl": "",
+          "about": [],
+          "period": "other",
+          "periodName": "其他福利",
+          "amountText": "≈¥50（50 积分，按腾讯云模型价格表，YT-Video-HumanActor 每积分 1 元）",
+          "amountNote": "50 积分，按腾讯云模型价格表，YT-Video-HumanActor 每积分 1 元",
+          "valueCny": 50,
+          "howTo": "开通腾讯云 TokenHub 后，在模型广场点「新用户福利免费体验」，选择 YT-Video-HumanActor 领取。每个主账号限领一次。生成 720p 视频每秒用 1 积分，1080p 每秒用 2 积分。免费额度用完后服务停止，已开启后付费的账号会继续计费。",
+          "scope": "YT-Video-HumanActor 人像视频生成",
+          "validity": "领取后 1 年有效",
+          "deadline": "2026-12-31 23:59（北京时间）",
+          "verifiedAt": "2026-12-30 00:45（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://cloud.tencent.com/document/product/1823/130053",
+          "provider": "腾讯云 TokenHub",
+          "key": "ft:76e44f4aa4",
+          "source": "perk",
+          "group": "api",
+          "name": "腾讯云 TokenHub",
+          "title": "腾讯云 TokenHub 新人领 50 积分生成人像视频",
+          "summary": "≈¥50（50 积分，按腾讯云模型价格表，YT-Video-HumanActor 每积分 1 元）",
+          "quota": "≈¥50（50 积分，按腾讯云模型价格表，YT-Video-HumanActor 每积分 1 元）",
+          "tags": [
+            "要实名",
+            "图生视频"
+          ],
+          "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/cloud.tencent.com.png",
+          "url": "https://cloud.tencent.com/document/product/1823/130053",
+          "models": [],
+          "modelsCount": 0,
+          "hot": false,
+          "createdAt": "",
+          "updatedAt": "",
+          "groupEvidence": {
+            "via": "url",
+            "url": "https://cloud.tencent.com/document/product/1823/130053",
+            "group": "api"
+          }
+        },
         {
           "sourceId": "omr-free-tokens",
           "baseUrl": "",
@@ -33559,7 +33614,7 @@
         "basic": {
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/tokenhub.tencentmaas.com.png?v=92c260d5",
           "name": "腾讯云 TokenHub",
-          "intro": "免费（语言与多模态理解模型各送 100 万 Token）"
+          "intro": "≈¥50（50 积分，按腾讯云模型价格表，YT-Video-HumanActor 每积分 1 元）"
         },
         "tags": [],
         "quota": {
@@ -33597,7 +33652,7 @@
           "oauth": null
         },
         "notes": [
-          "语言与多模态理解模型各送 100 万 Token"
+          "50 积分，按腾讯云模型价格表，YT-Video-HumanActor 每积分 1 元"
         ]
       }
     },
@@ -34544,7 +34599,7 @@
       "domain": "landing.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/landing.ai.png?v=786568d2",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/landing.ai.png?v=f923e2b4",
           "name": "LandingAI",
           "intro": "LandingAI 官方文档提取 API 平台，新用户送 1000 积分"
         },
@@ -34956,6 +35011,688 @@
           "需注册账号",
           "免信用卡",
           "Build 档免费，无 SLA"
+        ]
+      }
+    },
+    {
+      "id": "ch:nace-ai",
+      "source": "perk",
+      "sources": [
+        "perk"
+      ],
+      "group": "product",
+      "name": "Nace AI",
+      "title": "Drex 注册满一个月起每月送 5 美元",
+      "summary": "≈¥33（每月 · 5 美元，按模型榜汇率）",
+      "quota": "≈¥33（每月 · 5 美元，按模型榜汇率）",
+      "models": [],
+      "modelsCount": 0,
+      "tags": [
+        "注册满一个月",
+        "真人账号认证",
+        "可免绑卡",
+        "免费发放有限额"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/console.nace.ai.png",
+      "url": "https://console.nace.ai/docs/drex/reference/pricing",
+      "hot": false,
+      "createdAt": "",
+      "updatedAt": "",
+      "offersCount": 2,
+      "baseUrl": "https://console.nace.ai",
+      "apiKeyUrl": "",
+      "docsUrl": "",
+      "envVar": "",
+      "exampleModel": "",
+      "maxContext": "",
+      "rateLimit": "",
+      "modalities": [],
+      "requirement": "",
+      "openaiCompatible": false,
+      "noCard": false,
+      "noSignup": false,
+      "limits": [],
+      "note": "每月 · 5 美元，按模型榜汇率",
+      "expiresAt": "",
+      "evidenceUrl": "",
+      "about": [],
+      "period": "monthly",
+      "periodName": "每月都能领",
+      "amountText": "≈¥33（每月 · 5 美元，按模型榜汇率）",
+      "amountNote": "每月 · 5 美元，按模型榜汇率",
+      "valueCny": 33,
+      "howTo": "注册满一个月才收到第一笔 5 美元月赠金，此后按注册日每月发放，新额度到账时未用完的上期额度清零。注册当日的新人赠金另算。个人邮箱可用，需通过 Google 登录、满 30 天的 GitHub 账号登录或验卡中的一种认证，受邮箱和网络限额约束。赠金也可用于文档理解和 Drex Search。Drex Max v2.5 和 v2 每百万输入 Token 均为 0.035 美元。不开自动付费，用完即停。",
+      "scope": "适用 Drex Max v2.5 和 v2，也可用于文档理解与 Drex Search。；Drex Max v2",
+      "validity": "按注册日每月发放，下次到账时旧额度失效",
+      "deadline": "",
+      "verifiedAt": "2026-12-30 12:41（北京时间）",
+      "verifiedSource": "官方页面",
+      "claimUrl": "https://console.nace.ai/docs/drex/reference/pricing",
+      "provider": "Nace AI",
+      "offers": [
+        {
+          "sourceId": "omr-free-tokens",
+          "baseUrl": "https://console.nace.ai",
+          "apiKeyUrl": "",
+          "docsUrl": "",
+          "envVar": "",
+          "exampleModel": "",
+          "maxContext": "",
+          "rateLimit": "",
+          "modalities": [],
+          "requirement": "",
+          "openaiCompatible": false,
+          "noCard": false,
+          "noSignup": false,
+          "limits": [],
+          "note": "每月 · 5 美元，按模型榜汇率",
+          "expiresAt": "",
+          "evidenceUrl": "",
+          "about": [],
+          "period": "monthly",
+          "periodName": "每月都能领",
+          "amountText": "≈¥33（每月 · 5 美元，按模型榜汇率）",
+          "amountNote": "每月 · 5 美元，按模型榜汇率",
+          "valueCny": 33,
+          "howTo": "注册满一个月才收到第一笔 5 美元月赠金，此后按注册日每月发放，新额度到账时未用完的上期额度清零。注册当日的新人赠金另算。个人邮箱可用，需通过 Google 登录、满 30 天的 GitHub 账号登录或验卡中的一种认证，受邮箱和网络限额约束。赠金也可用于文档理解和 Drex Search。Drex Max v2.5 和 v2 每百万输入 Token 均为 0.035 美元。不开自动付费，用完即停。",
+          "scope": "适用 Drex Max v2.5 和 v2，也可用于文档理解与 Drex Search。；Drex Max v2",
+          "validity": "按注册日每月发放，下次到账时旧额度失效",
+          "deadline": "",
+          "verifiedAt": "2026-12-30 12:41（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://console.nace.ai/docs/drex/reference/pricing",
+          "provider": "Nace AI",
+          "key": "ft:57abaa287b",
+          "source": "perk",
+          "group": "product",
+          "name": "Nace AI",
+          "title": "Drex 注册满一个月起每月送 5 美元",
+          "summary": "≈¥33（每月 · 5 美元，按模型榜汇率）",
+          "quota": "≈¥33（每月 · 5 美元，按模型榜汇率）",
+          "tags": [
+            "注册满一个月",
+            "真人账号认证",
+            "可免绑卡",
+            "免费发放有限额"
+          ],
+          "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/console.nace.ai.png",
+          "url": "https://console.nace.ai/docs/drex/reference/pricing",
+          "models": [],
+          "modelsCount": 0,
+          "hot": false,
+          "createdAt": "",
+          "updatedAt": "",
+          "groupEvidence": {
+            "via": "url",
+            "url": "https://console.nace.ai/docs/drex/reference/pricing",
+            "group": "api"
+          },
+          "display": "active",
+          "grade": "other",
+          "score": 71,
+          "scoreBreakdown": {
+            "quotaValue": 75,
+            "availability": 85,
+            "modelCapability": 50,
+            "entryBarrier": 60,
+            "stability": 85
+          },
+          "periodTag": "monthly",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://console.nace.ai/docs/drex/reference/pricing（官方定价文档：注册满一个月起每月 $5 月度额度，下月到期不结转）"
+            ],
+            "facts": {
+              "name": "Nace AI",
+              "itemId": "ch:nace-ai",
+              "homepage": "https://console.nace.ai/docs/drex/reference/pricing",
+              "baseUrl": "",
+              "registerUrl": "https://console.nace.ai/docs/drex/reference/pricing",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "每月 $5 月度额度（注册满一个月起，每月同日发放，下月到期不结转）",
+              "howTo": "注册 Drex 账户，首月期满后每月自动发放 $5 到余额",
+              "limits": [
+                "需注册账号",
+                "需人验（Google/GitHub 登录或绑卡验证之一）"
+              ],
+              "models": [
+                "drex-max-v2.5"
+              ],
+              "modelDetails": [
+                {
+                  "id": "drex-max-v2.5",
+                  "vendor": "",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T19:38:02.765Z"
+          },
+          "lastCheckedAt": "2026-12-29T19:38:02.765Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
+        },
+        {
+          "sourceId": "omr-free-tokens",
+          "baseUrl": "https://console.nace.ai",
+          "apiKeyUrl": "",
+          "docsUrl": "",
+          "envVar": "",
+          "exampleModel": "",
+          "maxContext": "",
+          "rateLimit": "",
+          "modalities": [],
+          "requirement": "",
+          "openaiCompatible": false,
+          "noCard": false,
+          "noSignup": false,
+          "limits": [],
+          "note": "5 美元，按模型榜汇率",
+          "expiresAt": "",
+          "evidenceUrl": "",
+          "about": [],
+          "period": "other",
+          "periodName": "其他福利",
+          "amountText": "≈¥33（5 美元，按模型榜汇率）",
+          "amountNote": "5 美元，按模型榜汇率",
+          "valueCny": 33,
+          "howTo": "免绑卡领 5 美元须用 Google 或注册满 30 天的 GitHub 账号认证，否则需验非预付卡（验证不扣费）。按 Drex Max v2.5 每百万输入 Token 0.035 美元计算，约可用 1.43 亿输入 Token，也可用于文档理解与 Drex Search。不支持临时邮箱，同网普通邮箱及同企业域名每天最多 3 个账号获赠。不开自动付费，用完即停。旧版 Drex Max Finance 的请求仍转到 v2。",
+          "scope": "适用 Drex Max v2.5 和 v2，也可用于文档理解与 Drex Search。；Drex Max v2",
+          "validity": "注册后 3 个月有效，每人一次",
+          "deadline": "",
+          "verifiedAt": "2026-12-24 18:11（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://console.nace.ai/docs/drex/reference/pricing",
+          "provider": "Nace AI",
+          "key": "ft:e7892c7499",
+          "source": "perk",
+          "group": "product",
+          "name": "Nace AI",
+          "title": "Drex 新人 5 美元模型调用额度",
+          "summary": "≈¥33（5 美元，按模型榜汇率）",
+          "quota": "≈¥33（5 美元，按模型榜汇率）",
+          "tags": [
+            "新人专享",
+            "真人账号认证",
+            "可免绑卡",
+            "免费发放有限额"
+          ],
+          "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/console.nace.ai.png",
+          "url": "https://console.nace.ai/docs/drex/reference/pricing",
+          "models": [],
+          "modelsCount": 0,
+          "hot": false,
+          "createdAt": "",
+          "updatedAt": "",
+          "groupEvidence": {
+            "via": "url",
+            "url": "https://console.nace.ai/docs/drex/reference/pricing",
+            "group": "api"
+          },
+          "display": "active",
+          "grade": "other",
+          "score": 64,
+          "scoreBreakdown": {
+            "quotaValue": 55,
+            "availability": 85,
+            "modelCapability": 50,
+            "entryBarrier": 60,
+            "stability": 75
+          },
+          "periodTag": "newcomer",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://console.nace.ai/docs/drex/reference/pricing（官方定价文档：新账户注册即得 $5 注册额度，3 个月后过期）"
+            ],
+            "facts": {
+              "name": "Nace AI",
+              "itemId": "ch:nace-ai",
+              "homepage": "https://console.nace.ai/docs/drex/reference/pricing",
+              "baseUrl": "",
+              "registerUrl": "https://console.nace.ai/docs/drex/reference/pricing",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "新人 $5 注册额度（一次性，3 个月后过期）",
+              "howTo": "注册 Drex 新账户即获 $5 注册额度",
+              "limits": [
+                "需注册账号",
+                "需人验（Google/GitHub 登录或绑卡验证之一）",
+                "注册额度 3 个月后过期"
+              ],
+              "models": [
+                "drex-max-v2.5"
+              ],
+              "modelDetails": [
+                {
+                  "id": "drex-max-v2.5",
+                  "vendor": "",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T19:38:02.765Z"
+          },
+          "lastCheckedAt": "2026-12-29T19:38:02.765Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
+        }
+      ],
+      "display": "active",
+      "grade": "other",
+      "score": 71,
+      "scoreBreakdown": {
+        "quotaValue": 75,
+        "availability": 85,
+        "modelCapability": 50,
+        "entryBarrier": 60,
+        "stability": 85
+      },
+      "periodTag": "monthly",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://console.nace.ai/docs/drex/reference/pricing（官方定价文档：注册满一个月起每月 $5 月度额度，下月到期不结转）"
+        ],
+        "facts": {
+          "name": "Nace AI",
+          "itemId": "ch:nace-ai",
+          "homepage": "https://console.nace.ai/docs/drex/reference/pricing",
+          "baseUrl": "",
+          "registerUrl": "https://console.nace.ai/docs/drex/reference/pricing",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "每月 $5 月度额度（注册满一个月起，每月同日发放，下月到期不结转）",
+          "howTo": "注册 Drex 账户，首月期满后每月自动发放 $5 到余额",
+          "limits": [
+            "需注册账号",
+            "需人验（Google/GitHub 登录或绑卡验证之一）"
+          ],
+          "models": [
+            "drex-max-v2.5"
+          ],
+          "modelDetails": [
+            {
+              "id": "drex-max-v2.5",
+              "vendor": "",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T19:38:02.765Z"
+      },
+      "lastCheckedAt": "2026-12-29T19:38:02.765Z",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
+      "domain": "console.nace.ai",
+      "profile": {
+        "basic": {
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/console.nace.ai.png?v=7cf1a9b1",
+          "name": "Nace AI",
+          "intro": "≈¥33（每月 · 5 美元，按模型榜汇率）"
+        },
+        "tags": [],
+        "quota": {
+          "grants": [
+            {
+              "period": "monthly",
+              "label": "",
+              "amount": "每月 $5 月度额度（注册满一个月起，每月同日发放，下月到期不结转）",
+              "startAt": "",
+              "endAt": ""
+            }
+          ]
+        },
+        "models": {
+          "total": 1,
+          "filtered": false,
+          "items": [
+            {
+              "name": "drex-max-v2.5",
+              "context": null
+            }
+          ]
+        },
+        "access": {
+          "baseUrl": "https://console.nace.ai",
+          "registerUrl": "https://console.nace.ai/docs/drex/reference/pricing",
+          "homepage": "https://console.nace.ai/docs/drex/reference/pricing",
+          "docsUrl": "",
+          "claimUrl": "https://console.nace.ai/docs/drex/reference/pricing"
+        },
+        "signup": {
+          "email": "unknown",
+          "phone": "unknown",
+          "card": "unknown",
+          "oauth": null
+        },
+        "notes": [
+          "每月 · 5 美元，按模型榜汇率"
+        ]
+      }
+    },
+    {
+      "id": "ch:rime-ai",
+      "source": "perk",
+      "sources": [
+        "perk"
+      ],
+      "group": "product",
+      "name": "Rime",
+      "title": "Rime 每月 50 美元语音模型额度",
+      "summary": "≈¥334（每月 · 50 美元，按模型榜汇率）",
+      "quota": "≈¥334（每月 · 50 美元，按模型榜汇率）",
+      "models": [],
+      "modelsCount": 0,
+      "tags": [
+        "无需绑卡",
+        "限商业用途",
+        "限评估和开发",
+        "年满 18 岁",
+        "不支持中文"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.rime.ai.png",
+      "url": "https://www.rime.ai/pricing",
+      "hot": false,
+      "createdAt": "",
+      "updatedAt": "",
+      "offersCount": 1,
+      "baseUrl": "",
+      "apiKeyUrl": "",
+      "docsUrl": "",
+      "envVar": "",
+      "exampleModel": "",
+      "maxContext": "",
+      "rateLimit": "",
+      "modalities": [],
+      "requirement": "",
+      "openaiCompatible": false,
+      "noCard": false,
+      "noSignup": false,
+      "limits": [],
+      "note": "每月 · 50 美元，按模型榜汇率",
+      "expiresAt": "",
+      "evidenceUrl": "",
+      "about": [],
+      "period": "monthly",
+      "periodName": "每月都能领",
+      "amountText": "≈¥334（每月 · 50 美元，按模型榜汇率）",
+      "amountNote": "每月 · 50 美元，按模型榜汇率",
+      "valueCny": 334,
+      "howTo": "全系模型不支持中文（仅支持英语、西语、日语等外语）。每月 50 美元可用于 Prism、Mist v3、Coda v2 语音合成及 Rime STT（约 1667 分钟 Mist v3），用完须自行升级绑卡。免费档限评估和开发，不得上传来电录音或健康信息，输入输出可用于训练。",
+      "scope": "所有模型；Prism、Mist v3、Coda v2、Rime STT",
+      "validity": "每月刷新，不结转",
+      "deadline": "",
+      "verifiedAt": "2026-12-30 06:41（北京时间）",
+      "verifiedSource": "官方页面",
+      "claimUrl": "https://www.rime.ai/pricing",
+      "provider": "Rime",
+      "offers": [
+        {
+          "sourceId": "omr-free-tokens",
+          "baseUrl": "",
+          "apiKeyUrl": "",
+          "docsUrl": "",
+          "envVar": "",
+          "exampleModel": "",
+          "maxContext": "",
+          "rateLimit": "",
+          "modalities": [],
+          "requirement": "",
+          "openaiCompatible": false,
+          "noCard": false,
+          "noSignup": false,
+          "limits": [],
+          "note": "每月 · 50 美元，按模型榜汇率",
+          "expiresAt": "",
+          "evidenceUrl": "",
+          "about": [],
+          "period": "monthly",
+          "periodName": "每月都能领",
+          "amountText": "≈¥334（每月 · 50 美元，按模型榜汇率）",
+          "amountNote": "每月 · 50 美元，按模型榜汇率",
+          "valueCny": 334,
+          "howTo": "全系模型不支持中文（仅支持英语、西语、日语等外语）。每月 50 美元可用于 Prism、Mist v3、Coda v2 语音合成及 Rime STT（约 1667 分钟 Mist v3），用完须自行升级绑卡。免费档限评估和开发，不得上传来电录音或健康信息，输入输出可用于训练。",
+          "scope": "所有模型；Prism、Mist v3、Coda v2、Rime STT",
+          "validity": "每月刷新，不结转",
+          "deadline": "",
+          "verifiedAt": "2026-12-30 06:41（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://www.rime.ai/pricing",
+          "provider": "Rime",
+          "key": "ft:beb6e6d565",
+          "source": "perk",
+          "group": "product",
+          "name": "Rime",
+          "title": "Rime 每月 50 美元语音模型额度",
+          "summary": "≈¥334（每月 · 50 美元，按模型榜汇率）",
+          "quota": "≈¥334（每月 · 50 美元，按模型榜汇率）",
+          "tags": [
+            "无需绑卡",
+            "限商业用途",
+            "限评估和开发",
+            "年满 18 岁",
+            "不支持中文"
+          ],
+          "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.rime.ai.png",
+          "url": "https://www.rime.ai/pricing",
+          "models": [],
+          "modelsCount": 0,
+          "hot": false,
+          "createdAt": "",
+          "updatedAt": "",
+          "groupEvidence": {
+            "via": "url",
+            "url": "https://www.rime.ai/pricing",
+            "group": "api"
+          },
+          "display": "active",
+          "grade": "normal",
+          "score": 79,
+          "scoreBreakdown": {
+            "quotaValue": 80,
+            "availability": 85,
+            "modelCapability": 60,
+            "entryBarrier": 85,
+            "stability": 85
+          },
+          "periodTag": "monthly",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.rime.ai/pricing"
+            ],
+            "facts": {
+              "name": "Rime",
+              "itemId": "ch:rime-ai",
+              "homepage": "https://www.rime.ai/pricing",
+              "baseUrl": "",
+              "registerUrl": "https://app.rime.ai/signup/",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "每月 $50 免费用量，每月自动续期，免绑卡，可用于全部模型",
+              "howTo": "注册账号后使用 Free 计划",
+              "limits": [
+                "免费额度每月刷新不结转",
+                "语音模型按分钟计量"
+              ],
+              "models": [
+                "Prism",
+                "Mist v3",
+                "Coda v2",
+                "Rime STT"
+              ],
+              "modelDetails": [
+                {
+                  "id": "Prism",
+                  "vendor": "Rime",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Mist v3",
+                  "vendor": "Rime",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Coda v2",
+                  "vendor": "Rime",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T21:41:08.061Z"
+          },
+          "lastCheckedAt": "2026-12-29T21:41:08.061Z",
+          "gradeReason": "可调用免费模型上下文 1M ≥ 100K"
+        }
+      ],
+      "display": "active",
+      "grade": "normal",
+      "score": 79,
+      "scoreBreakdown": {
+        "quotaValue": 80,
+        "availability": 85,
+        "modelCapability": 60,
+        "entryBarrier": 85,
+        "stability": 85
+      },
+      "periodTag": "monthly",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://www.rime.ai/pricing"
+        ],
+        "facts": {
+          "name": "Rime",
+          "itemId": "ch:rime-ai",
+          "homepage": "https://www.rime.ai/pricing",
+          "baseUrl": "",
+          "registerUrl": "https://app.rime.ai/signup/",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "每月 $50 免费用量，每月自动续期，免绑卡，可用于全部模型",
+          "howTo": "注册账号后使用 Free 计划",
+          "limits": [
+            "免费额度每月刷新不结转",
+            "语音模型按分钟计量"
+          ],
+          "models": [
+            "Prism",
+            "Mist v3",
+            "Coda v2",
+            "Rime STT"
+          ],
+          "modelDetails": [
+            {
+              "id": "Prism",
+              "vendor": "Rime",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Mist v3",
+              "vendor": "Rime",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Coda v2",
+              "vendor": "Rime",
+              "mainstream": false,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": ""
+        },
+        "verifiedAt": "2026-12-29T21:41:08.061Z"
+      },
+      "lastCheckedAt": "2026-12-29T21:41:08.061Z",
+      "gradeReason": "可调用免费模型上下文 1M ≥ 100K",
+      "domain": "rime.ai",
+      "profile": {
+        "basic": {
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/rime.ai.png?v=2c706ea3",
+          "name": "Rime",
+          "intro": "≈¥334（每月 · 50 美元，按模型榜汇率）"
+        },
+        "tags": [],
+        "quota": {
+          "grants": [
+            {
+              "period": "monthly",
+              "label": "",
+              "amount": "每月 $50 免费用量，每月自动续期，免绑卡，可用于全部模型",
+              "startAt": "",
+              "endAt": ""
+            }
+          ]
+        },
+        "models": {
+          "total": 3,
+          "filtered": false,
+          "items": [
+            {
+              "name": "Coda v2",
+              "context": null
+            },
+            {
+              "name": "Mist v3",
+              "context": null
+            },
+            {
+              "name": "Prism",
+              "context": null
+            }
+          ]
+        },
+        "access": {
+          "baseUrl": "",
+          "registerUrl": "https://app.rime.ai/signup/",
+          "homepage": "https://www.rime.ai/pricing",
+          "docsUrl": "",
+          "claimUrl": "https://www.rime.ai/pricing"
+        },
+        "signup": {
+          "email": "unknown",
+          "phone": "unknown",
+          "card": "unknown",
+          "oauth": null
+        },
+        "notes": [
+          "每月 · 50 美元，按模型榜汇率"
         ]
       }
     },
@@ -36164,7 +36901,7 @@
       "domain": "api.vmodel.ai",
       "profile": {
         "basic": {
-          "logo": "",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.vmodel.ai.png?v=181c5172",
           "name": "VModel",
           "intro": "VModel AI 模型平台，新用户送 10 美元，无需信用卡，积分永久有效"
         },
@@ -40049,7 +40786,8 @@
       "id": "ch:scnet-cn",
       "source": "channel",
       "sources": [
-        "channel"
+        "channel",
+        "perk"
       ],
       "group": "product",
       "name": "国家超算互联网 (SCNet)",
@@ -40062,12 +40800,12 @@
       ],
       "modelsCount": 2,
       "tags": [],
-      "icon": "",
+      "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.scnet.cn.png",
       "url": "https://www.scnet.cn",
       "hot": false,
       "createdAt": "2026-11-12T02:34:29.642Z",
       "updatedAt": "2026-11-12T02:34:29.642Z",
-      "offersCount": 1,
+      "offersCount": 2,
       "baseUrl": "",
       "apiKeyUrl": "",
       "docsUrl": "https://www.scnet.cn/home/subject/double11/index.html",
@@ -40216,6 +40954,115 @@
           },
           "lastCheckedAt": "2026-12-29T22:06:57.494Z",
           "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
+        },
+        {
+          "sourceId": "omr-free-tokens",
+          "baseUrl": "",
+          "apiKeyUrl": "",
+          "docsUrl": "",
+          "envVar": "",
+          "exampleModel": "",
+          "maxContext": "",
+          "rateLimit": "",
+          "modalities": [],
+          "requirement": "",
+          "openaiCompatible": false,
+          "noCard": false,
+          "noSignup": false,
+          "limits": [],
+          "note": "模型未收录于模型榜，暂不折价",
+          "expiresAt": "2026-12-31 23:59（北京时间）",
+          "evidenceUrl": "",
+          "about": [],
+          "period": "other",
+          "periodName": "其他福利",
+          "amountText": "1 亿 Token（模型未收录于模型榜，暂不折价）",
+          "amountNote": "模型未收录于模型榜，暂不折价",
+          "valueCny": null,
+          "howTo": "活动期间首次注册用户，下载并登录超算互联网客户端，在新人专享入口领取，每人一次，每日库存有限。到账后30天内有效，首期默认发放 GLM-5.3-Flash，实际模型以到账显示为准。赠送额度用完后会扣除现金余额，请及时停止调用。",
+          "scope": "首期 GLM-5.3-Flash，实际发放模型以到账为准",
+          "validity": "到账后30天",
+          "deadline": "2026-12-31 23:59（北京时间）",
+          "verifiedAt": "2026-12-30 00:41（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://www.scnet.cn/home/subject/double11/index.html",
+          "provider": "超算互联网",
+          "key": "ft:edd698d754",
+          "source": "perk",
+          "group": "product",
+          "name": "超算互联网",
+          "title": "超算互联网新用户免费领 1 亿 Token",
+          "summary": "1 亿 Token（模型未收录于模型榜，暂不折价）",
+          "quota": "1 亿 Token（模型未收录于模型榜，暂不折价）",
+          "tags": [
+            "新用户",
+            "每日限量"
+          ],
+          "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.scnet.cn.png",
+          "url": "https://www.scnet.cn/home/subject/double11/index.html",
+          "models": [],
+          "modelsCount": 0,
+          "hot": false,
+          "createdAt": "",
+          "updatedAt": "",
+          "groupEvidence": {
+            "via": "url",
+            "url": "https://www.scnet.cn/home/subject/double11/index.html",
+            "group": "product"
+          },
+          "display": "active",
+          "grade": "other",
+          "score": 59,
+          "scoreBreakdown": {
+            "quotaValue": 55,
+            "availability": 80,
+            "modelCapability": 45,
+            "entryBarrier": 45,
+            "stability": 65
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://www.scnet.cn/home/subject/double11/index.html"
+            ],
+            "facts": {
+              "name": "国家超算互联网 (SCNet)",
+              "itemId": "ch:scnet-cn",
+              "homepage": "https://www.scnet.cn/home/subject/double11/index.html",
+              "baseUrl": "",
+              "registerUrl": "https://www.scnet.cn",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": true,
+              "quota": "新用户注册登录客户端即领 1 亿 Tokens 资源包（年终钜惠活动，活动时间即日起至 12 月 31 日）",
+              "howTo": "注册超算互联网账号 → 下载登录客户端 → 客户端「新人专享」入口领取",
+              "limits": [
+                "需手机号注册并完成平台身份验证",
+                "需下载登录最新版 SCNet 客户端",
+                "仅限新注册用户，每账号限领一次",
+                "额度仅限客户端内使用"
+              ],
+              "models": [
+                "SCNet-Max",
+                "科学计算智能体"
+              ],
+              "modelDetails": [
+                {
+                  "id": "SCNet-Max",
+                  "vendor": "",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": "2026-12-31"
+            },
+            "verifiedAt": "2026-12-29T22:06:57.494Z"
+          },
+          "lastCheckedAt": "2026-12-29T22:06:57.494Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         }
       ],
       "display": "active",
@@ -40244,13 +41091,13 @@
           "needsAccount": true,
           "anonymous": false,
           "callable": true,
-          "quota": "新用户注册登录客户端即领 1 亿 Tokens（100,000,000）资源包，仅限客户端内科学计算智能体使用",
-          "howTo": "注册超算互联网账号（手机号）→ 下载登录最新版 SCNet 客户端 → 客户端「新人专享」入口领取 Tokens",
+          "quota": "新用户注册登录客户端即领 1 亿 Tokens 资源包（年终钜惠活动，活动时间即日起至 12 月 31 日）",
+          "howTo": "注册超算互联网账号 → 下载登录客户端 → 客户端「新人专享」入口领取",
           "limits": [
-            "需手机号注册超算互联网账号并完成平台身份验证",
+            "需手机号注册并完成平台身份验证",
             "需下载登录最新版 SCNet 客户端",
             "仅限新注册用户，每账号限领一次",
-            "1 亿额度仅限客户端内科学计算智能体使用，不适用于 MaaS API 直接调用"
+            "额度仅限客户端内使用"
           ],
           "models": [
             "SCNet-Max",
@@ -40284,7 +41131,7 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "新用户注册登录客户端即领 1 亿 Tokens（100,000,000）资源包，仅限客户端内科学计算智能体使用",
+              "amount": "新用户注册登录客户端即领 1 亿 Tokens 资源包（年终钜惠活动，活动时间即日起至 12 月 31 日）",
               "startAt": "",
               "endAt": "2026-12-31"
             }
@@ -44281,6 +45128,678 @@
       }
     },
     {
+      "id": "ch:huaweicloud-com",
+      "source": "channel",
+      "sources": [
+        "channel",
+        "perk"
+      ],
+      "group": "product",
+      "name": "华为云码道 CodeArts（码力续航计划）",
+      "title": "华为云码道 CodeArts（码力续航计划）",
+      "summary": "官方Agent；限时福利；模型均为高级模型窗口内（GLM-5.3-flash、DeepSeek V4 Pro）；华为云官方的 AI 编程助手，非第三方中转站",
+      "quota": "每日 1,000 万 Tokens 免费领取，月累计约 3 亿；限时福利第一期，先到先得，额度耗尽即结束；每日 0 点清零，不累计",
+      "models": [
+        "GLM-5.3-flash",
+        "DeepSeek V4 Pro",
+        "DeepSeek V4 Flash"
+      ],
+      "modelsCount": 3,
+      "tags": [],
+      "icon": "https://www.huaweicloud.com/favicon.ico",
+      "url": "https://activity.huaweicloud.com/codearts_agent.html",
+      "hot": false,
+      "createdAt": "2026-10-13T11:25:25.736Z",
+      "updatedAt": "2026-10-13T11:25:25.736Z",
+      "offersCount": 3,
+      "baseUrl": "",
+      "apiKeyUrl": "",
+      "docsUrl": "https://activity.huaweicloud.com/codearts_agent.html",
+      "envVar": "",
+      "exampleModel": "",
+      "maxContext": "",
+      "rateLimit": "",
+      "modalities": [],
+      "requirement": "",
+      "openaiCompatible": false,
+      "noCard": false,
+      "noSignup": false,
+      "limits": [
+        "手机号/邮箱注册登录华为云即可，免绑卡（是否需要实名未知/待核实）；额度仅限码道平台内部消费，不支持导出到第三方工具调用；不可转让、不得兑换现金；网页版入口存在，但官方领取流程主推下载 IDE/插件，网页端直接领取未验证"
+      ],
+      "note": "官方Agent；限时福利；模型均为高级模型窗口内（GLM-5.3-flash、DeepSeek V4 Pro）；华为云官方的 AI 编程助手，非第三方中转站",
+      "expiresAt": "2026-12-31",
+      "evidenceUrl": "https://activity.huaweicloud.com/codearts_agent.html",
+      "about": [],
+      "period": "",
+      "periodName": "",
+      "amountText": "",
+      "amountNote": "",
+      "valueCny": null,
+      "howTo": "",
+      "scope": "",
+      "validity": "",
+      "deadline": "",
+      "verifiedAt": "",
+      "verifiedSource": "",
+      "claimUrl": "",
+      "provider": "",
+      "offers": [
+        {
+          "sourceId": "aitasker-channels",
+          "baseUrl": "",
+          "apiKeyUrl": "",
+          "docsUrl": "https://activity.huaweicloud.com/codearts_agent.html",
+          "envVar": "",
+          "exampleModel": "",
+          "maxContext": "",
+          "rateLimit": "",
+          "modalities": [],
+          "requirement": "",
+          "openaiCompatible": false,
+          "noCard": false,
+          "noSignup": false,
+          "limits": [
+            "手机号/邮箱注册登录华为云即可，免绑卡（是否需要实名未知/待核实）；额度仅限码道平台内部消费，不支持导出到第三方工具调用；不可转让、不得兑换现金；网页版入口存在，但官方领取流程主推下载 IDE/插件，网页端直接领取未验证"
+          ],
+          "note": "官方Agent；限时福利；模型均为高级模型窗口内（GLM-5.3-flash、DeepSeek V4 Pro）；华为云官方的 AI 编程助手，非第三方中转站",
+          "expiresAt": "",
+          "evidenceUrl": "https://activity.huaweicloud.com/codearts_agent.html",
+          "about": [],
+          "period": "",
+          "periodName": "",
+          "amountText": "",
+          "amountNote": "",
+          "valueCny": null,
+          "howTo": "",
+          "scope": "",
+          "validity": "",
+          "deadline": "",
+          "verifiedAt": "",
+          "verifiedSource": "",
+          "claimUrl": "",
+          "provider": "",
+          "key": "ch:codearts-547e84",
+          "source": "channel",
+          "group": "product",
+          "name": "华为云码道 CodeArts（码力续航计划）",
+          "title": "华为云码道 CodeArts（码力续航计划）",
+          "summary": "官方Agent；限时福利；模型均为高级模型窗口内（GLM-5.3-flash、DeepSeek V4 Pro）；华为云官方的 AI 编程助手，非第三方中转站",
+          "quota": "每日 1,000 万 Tokens 免费领取，月累计约 3 亿；限时福利第一期，先到先得，额度耗尽即结束；每日 0 点清零，不累计",
+          "models": [
+            "GLM-5.3-flash",
+            "DeepSeek V4 Pro",
+            "DeepSeek V4 Flash"
+          ],
+          "icon": "https://www.huaweicloud.com/favicon.ico",
+          "url": "https://activity.huaweicloud.com/codearts_agent.html",
+          "hot": false,
+          "createdAt": "2026-10-13T11:25:25.736Z",
+          "updatedAt": "2026-10-13T11:25:25.736Z",
+          "modelsCount": 3,
+          "tags": [],
+          "display": "offline",
+          "periodTag": "daily",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://activity.huaweicloud.com/codearts_agent.html"
+            ],
+            "facts": {
+              "name": "华为云码道 CodeArts（码力续航计划）",
+              "itemId": "ch:huaweicloud-com",
+              "homepage": "https://activity.huaweicloud.com/codearts_agent.html",
+              "baseUrl": "",
+              "registerUrl": "",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": false,
+              "quota": "每日 1,000 万 Tokens 免费（限时福利第一期，先到先得，额度耗尽即结束，每日 0 点清零）",
+              "howTo": "华为云账号登录码道平台领取（网页端领取未验证）",
+              "limits": [
+                "手机号/邮箱注册，免绑卡（是否实名未知）",
+                "额度仅限码道平台内部消费，不导出到第三方工具"
+              ],
+              "models": [
+                "GLM-5.3-flash",
+                "DeepSeek V4 Pro",
+                "DeepSeek V4 Flash"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.3-flash",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "DeepSeek V4 Pro",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "DeepSeek V4 Flash",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "expiresAt": ""
+            },
+            "verifiedAt": "2026-12-29T16:47:45.158Z"
+          },
+          "lastCheckedAt": "2026-12-29T16:47:45.158Z",
+          "reason": "活动页面已返回 404，限时免费福利已结束（先到先得、额度耗尽即结束）"
+        },
+        {
+          "sourceId": "omr-free-tokens",
+          "baseUrl": "",
+          "apiKeyUrl": "",
+          "docsUrl": "",
+          "envVar": "",
+          "exampleModel": "",
+          "maxContext": "",
+          "rateLimit": "",
+          "modalities": [],
+          "requirement": "",
+          "openaiCompatible": false,
+          "noCard": false,
+          "noSignup": false,
+          "limits": [],
+          "note": "每天 · 暂无适用的积分单独售价，暂不折价",
+          "expiresAt": "2026-12-31",
+          "evidenceUrl": "",
+          "about": [],
+          "period": "daily",
+          "periodName": "每天都能领",
+          "amountText": "50 积分（每天 · 暂无适用的积分单独售价，暂不折价）",
+          "amountNote": "每天 · 暂无适用的积分单独售价，暂不折价",
+          "valueCny": null,
+          "howTo": "在码道的“活动福利”点击“每日领取”，网页端、小程序、桌面端和 IDE 均可参与。积分用完后停止调用。旧 Token 套餐需先切到积分制，已订购的旧积分套餐当前周期按原套餐规格。",
+          "scope": "码道内置模型，如 Kimi K3.1 Pro、GLM-5.3-Flash、DeepSeek V4.1 Flash；自接模型费用另计",
+          "validity": "当日领取当日有效",
+          "deadline": "2026-12-31 23:59（北京时间）",
+          "verifiedAt": "2026-12-30 00:41（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
+          "provider": "华为云码道",
+          "key": "ft:be6c6aba8e",
+          "source": "perk",
+          "group": "product",
+          "name": "华为云码道",
+          "title": "华为云码道免费版每日签到领 50 积分",
+          "summary": "50 积分（每天 · 暂无适用的积分单独售价，暂不折价）",
+          "quota": "50 积分（每天 · 暂无适用的积分单独售价，暂不折价）",
+          "tags": [
+            "限产品内使用",
+            "积分制个人体验版",
+            "需每日手动领取"
+          ],
+          "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/support.huaweicloud.com.png",
+          "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
+          "models": [],
+          "modelsCount": 0,
+          "hot": false,
+          "createdAt": "",
+          "updatedAt": "",
+          "display": "active",
+          "grade": "other",
+          "score": 50,
+          "scoreBreakdown": {
+            "quotaValue": 70,
+            "availability": 85,
+            "modelCapability": 85,
+            "entryBarrier": 45,
+            "stability": 65
+          },
+          "periodTag": "daily",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html"
+            ],
+            "facts": {
+              "name": "华为云 CodeArts 码道计划",
+              "itemId": "ch:huaweicloud-com",
+              "homepage": "https://codearts.huaweicloud.com",
+              "baseUrl": "",
+              "registerUrl": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "每日签到领取积分：个人体验版/轻享版 50 积分/天、畅享版/优享版 100 积分/天、尊享版 150 积分/天，当日有效",
+              "howTo": "登录码道IDE/插件/控制台/桌面端/网页端/小程序，在活动福利处每日领取",
+              "limits": [
+                "活动时间 2026-10-27 20:00 至 2026-12-31 23:59:59（UTC+8）",
+                "当日领取当日有效，逾期自动失效",
+                "活动仅面向升级到积分计费模式的个人版套餐用户",
+                "领取的积分仅限本人使用，不可转赠",
+                "活动期内套餐不成功升级到积分计费模式则不参与",
+                "可免费领取至活动结束",
+                "需实名认证"
+              ],
+              "models": [
+                "GLM-5.3-Flash",
+                "DeepSeek-V4.1-Flash-1017",
+                "Kimi-K3",
+                "GLM-5.3",
+                "OpenPangu-2.1-Pro"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "DeepSeek-V4.1-Flash-1017",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Kimi-K3",
+                  "vendor": "月之暗面 Kimi",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "GLM-5.3",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "OpenPangu-2.1-Pro",
+                  "vendor": "华为 盘古",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": "2026-12-31"
+            },
+            "verifiedAt": "2026-12-30T19:23:34.899Z"
+          },
+          "lastCheckedAt": "2026-12-30T19:23:34.899Z",
+          "gradeReason": "一模路通实测 3 次均失败（auth），暂无法确认可用",
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-30T21:00:26.667Z",
+            "attempts": 3,
+            "successes": 0,
+            "failures": 3,
+            "successRate": 0,
+            "kinds": {
+              "auth": 3
+            },
+            "modelsOk": [],
+            "firstAt": "2026-12-30T18:00:19.444Z",
+            "lastAt": "2026-12-30T20:00:37.230Z",
+            "sources": {
+              "providerIds": [],
+              "channelIds": [
+                "codearts"
+              ]
+            },
+            "baseScore": 71,
+            "usageScore": 0,
+            "weight": 0.3
+          },
+          "ratedAt": "2026-12-30T21:00:26.667Z"
+        },
+        {
+          "sourceId": "omr-free-tokens",
+          "baseUrl": "",
+          "apiKeyUrl": "",
+          "docsUrl": "",
+          "envVar": "",
+          "exampleModel": "",
+          "maxContext": "",
+          "rateLimit": "",
+          "modalities": [],
+          "requirement": "",
+          "openaiCompatible": false,
+          "noCard": false,
+          "noSignup": false,
+          "limits": [],
+          "note": "暂无适用的积分单独售价，暂不折价",
+          "expiresAt": "2026-12-31",
+          "evidenceUrl": "",
+          "about": [],
+          "period": "other",
+          "periodName": "其他福利",
+          "amountText": "300 积分（暂无适用的积分单独售价，暂不折价）",
+          "amountNote": "暂无适用的积分单独售价，暂不折价",
+          "valueCny": null,
+          "howTo": "新用户注册华为云码道代码智能体后获得 300 积分。个人体验版的活动积分用完后，模型调用会停止。",
+          "scope": "码道内置模型，如 Kimi K3.1 Pro、GLM-5.3-Flash、DeepSeek V4.1 Flash",
+          "validity": "自发放之日起 30 天内有效",
+          "deadline": "2026-12-31 00:00（北京时间）",
+          "verifiedAt": "2026-12-30 00:41（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://support.huaweicloud.com/wtsnew-codeartsagent/index.html",
+          "provider": "华为云码道",
+          "key": "ft:d2e6b44f41",
+          "source": "perk",
+          "group": "product",
+          "name": "华为云码道",
+          "title": "华为云码道新用户送 300 积分",
+          "summary": "300 积分（暂无适用的积分单独售价，暂不折价）",
+          "quota": "300 积分（暂无适用的积分单独售价，暂不折价）",
+          "tags": [
+            "限产品内使用"
+          ],
+          "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/support.huaweicloud.com.png",
+          "url": "https://support.huaweicloud.com/wtsnew-codeartsagent/index.html",
+          "models": [],
+          "modelsCount": 0,
+          "hot": false,
+          "createdAt": "",
+          "updatedAt": "",
+          "display": "active",
+          "grade": "other",
+          "score": 44,
+          "scoreBreakdown": {
+            "quotaValue": 45,
+            "availability": 80,
+            "modelCapability": 75,
+            "entryBarrier": 60,
+            "stability": 55
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://support.huaweicloud.com/wtsnew-codeartsagent/index.html",
+              "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0028.html"
+            ],
+            "facts": {
+              "name": "华为云码道 CodeArts（码力续航计划）",
+              "itemId": "ch:huaweicloud-com",
+              "homepage": "https://codearts.huaweicloud.com",
+              "baseUrl": "",
+              "registerUrl": "https://codearts.huaweicloud.com/portal",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "新用户注册码道代码智能体送 300 积分，自发放之日起 30 天内有效（官方 2026-11-26 公告，活动至 2026-12-31 00:00 北京时间）",
+              "howTo": "注册华为云账号并开通码道代码智能体即自动发放",
+              "limits": [
+                "活动截至 2026-12-31 00:00（北京时间）",
+                "仅限新用户",
+                "积分自发放之日起 30 天内有效"
+              ],
+              "models": [
+                "GLM-5.3-Flash",
+                "DeepSeek-V4.1-Flash-1017",
+                "Kimi-K3",
+                "GLM-5.3",
+                "OpenPangu-2.1-Pro"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GLM-5.3-Flash",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "DeepSeek-V4.1-Flash-1017",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "Kimi-K3",
+                  "vendor": "月之暗面 Kimi",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "GLM-5.3",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "OpenPangu-2.1-Pro",
+                  "vendor": "华为 盘古",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": "2026-12-31"
+            },
+            "verifiedAt": "2026-12-29T17:09:01.096Z"
+          },
+          "lastCheckedAt": "2026-12-29T17:09:01.096Z",
+          "gradeReason": "一模路通实测 3 次均失败（auth），暂无法确认可用",
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-30T21:00:26.667Z",
+            "attempts": 3,
+            "successes": 0,
+            "failures": 3,
+            "successRate": 0,
+            "kinds": {
+              "auth": 3
+            },
+            "modelsOk": [],
+            "firstAt": "2026-12-30T18:00:19.444Z",
+            "lastAt": "2026-12-30T20:00:37.230Z",
+            "sources": {
+              "providerIds": [],
+              "channelIds": [
+                "codearts"
+              ]
+            },
+            "baseScore": 63,
+            "usageScore": 0,
+            "weight": 0.3
+          },
+          "ratedAt": "2026-12-30T21:00:26.667Z"
+        }
+      ],
+      "display": "active",
+      "grade": "other",
+      "score": 50,
+      "scoreBreakdown": {
+        "quotaValue": 70,
+        "availability": 85,
+        "modelCapability": 85,
+        "entryBarrier": 45,
+        "stability": 65
+      },
+      "periodTag": "daily",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html"
+        ],
+        "facts": {
+          "name": "华为云 CodeArts 码道计划",
+          "itemId": "ch:huaweicloud-com",
+          "homepage": "https://codearts.huaweicloud.com",
+          "baseUrl": "",
+          "registerUrl": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "每日签到领取积分：个人体验版/轻享版 50 积分/天、畅享版/优享版 100 积分/天、尊享版 150 积分/天，当日有效",
+          "howTo": "登录码道IDE/插件/控制台/桌面端/网页端/小程序，在活动福利处每日领取",
+          "limits": [
+            "活动时间 2026-10-27 20:00 至 2026-12-31 23:59:59（UTC+8）",
+            "当日领取当日有效，逾期自动失效",
+            "活动仅面向升级到积分计费模式的个人版套餐用户",
+            "领取的积分仅限本人使用，不可转赠",
+            "活动期内套餐不成功升级到积分计费模式则不参与",
+            "可免费领取至活动结束",
+            "需实名认证"
+          ],
+          "models": [
+            "GLM-5.3-Flash",
+            "DeepSeek-V4.1-Flash-1017",
+            "Kimi-K3",
+            "GLM-5.3",
+            "OpenPangu-2.1-Pro"
+          ],
+          "modelDetails": [
+            {
+              "id": "GLM-5.3-Flash",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "DeepSeek-V4.1-Flash-1017",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "Kimi-K3",
+              "vendor": "月之暗面 Kimi",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "GLM-5.3",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "OpenPangu-2.1-Pro",
+              "vendor": "华为 盘古",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": "2026-12-31"
+        },
+        "verifiedAt": "2026-12-30T19:23:34.899Z"
+      },
+      "lastCheckedAt": "2026-12-30T19:23:34.899Z",
+      "gradeReason": "一模路通实测 3 次均失败（auth），暂无法确认可用",
+      "runtimeUsage": {
+        "source": "omr",
+        "evaluatedAt": "2026-12-30T21:00:26.667Z",
+        "attempts": 3,
+        "successes": 0,
+        "failures": 3,
+        "successRate": 0,
+        "kinds": {
+          "auth": 3
+        },
+        "modelsOk": [],
+        "firstAt": "2026-12-30T18:00:19.444Z",
+        "lastAt": "2026-12-30T20:00:37.230Z",
+        "sources": {
+          "providerIds": [],
+          "channelIds": [
+            "codearts"
+          ]
+        },
+        "baseScore": 71,
+        "usageScore": 0,
+        "weight": 0.3
+      },
+      "ratedAt": "2026-12-30T21:00:26.667Z",
+      "domain": "codearts.huaweicloud.com",
+      "profile": {
+        "basic": {
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/codearts.huaweicloud.com.png?v=cfb758c2",
+          "name": "华为云 CodeArts 码道计划",
+          "intro": "官方Agent；限时福利；模型均为高级模型窗口内（GLM-5.3-flash、DeepSeek V…"
+        },
+        "tags": [],
+        "quota": {
+          "grants": [
+            {
+              "period": "daily",
+              "label": "",
+              "amount": "每日签到领取积分：个人体验版/轻享版 50 积分/天、畅享版/优享版 100 积分/天、尊享版 150 积分/天，当日有效",
+              "startAt": "",
+              "endAt": "2026-12-31"
+            }
+          ]
+        },
+        "models": {
+          "total": 5,
+          "filtered": false,
+          "items": [
+            {
+              "name": "DeepSeek-V4.1-Flash-1017",
+              "context": null
+            },
+            {
+              "name": "GLM-5.3",
+              "context": null
+            },
+            {
+              "name": "GLM-5.3-Flash",
+              "context": null
+            },
+            {
+              "name": "Kimi-K3",
+              "context": null
+            },
+            {
+              "name": "OpenPangu-2.1-Pro",
+              "context": null
+            }
+          ]
+        },
+        "access": {
+          "baseUrl": "",
+          "registerUrl": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
+          "homepage": "https://codearts.huaweicloud.com",
+          "docsUrl": "https://activity.huaweicloud.com/codearts_agent.html",
+          "claimUrl": ""
+        },
+        "signup": {
+          "email": "unknown",
+          "phone": "unknown",
+          "card": "unknown",
+          "oauth": null
+        },
+        "notes": [
+          "官方Agent",
+          "限时福利",
+          "模型均为高级模型窗口内（GLM-5.3-flash、DeepSeek V4 Pro）",
+          "华为云官方的 AI 编程助手，非第三方中转站",
+          "手机号/邮箱注册登录华为云即可，免绑卡（是否需要实名未知/待核实）"
+        ]
+      }
+    },
+    {
       "id": "ch:c0a70555e2",
       "source": "channel",
       "sources": [
@@ -47598,560 +49117,6 @@
       }
     },
     {
-      "id": "ch:huaweicloud-com",
-      "source": "perk",
-      "sources": [
-        "perk"
-      ],
-      "group": "product",
-      "name": "华为云码道",
-      "title": "华为云码道免费版每日签到领 50 积分",
-      "summary": "50 积分（每天 · 暂无适用的积分单独售价，暂不折价）",
-      "quota": "50 积分（每天 · 暂无适用的积分单独售价，暂不折价）",
-      "models": [],
-      "modelsCount": 0,
-      "tags": [
-        "限产品内使用",
-        "积分制个人体验版",
-        "需每日手动领取"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/support.huaweicloud.com.png",
-      "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-      "hot": false,
-      "createdAt": "",
-      "updatedAt": "",
-      "offersCount": 2,
-      "baseUrl": "",
-      "apiKeyUrl": "",
-      "docsUrl": "",
-      "envVar": "",
-      "exampleModel": "",
-      "maxContext": "",
-      "rateLimit": "",
-      "modalities": [],
-      "requirement": "",
-      "openaiCompatible": false,
-      "noCard": false,
-      "noSignup": false,
-      "limits": [],
-      "note": "每天 · 暂无适用的积分单独售价，暂不折价",
-      "expiresAt": "2026-12-31",
-      "evidenceUrl": "",
-      "about": [],
-      "period": "daily",
-      "periodName": "每天都能领",
-      "amountText": "50 积分（每天 · 暂无适用的积分单独售价，暂不折价）",
-      "amountNote": "每天 · 暂无适用的积分单独售价，暂不折价",
-      "valueCny": null,
-      "howTo": "在码道的“活动福利”点击“每日领取”，网页端、小程序、桌面端和 IDE 均可参与。积分用完后停止调用。旧 Token 套餐需先切到积分制，已订购的旧积分套餐当前周期按原套餐规格。",
-      "scope": "码道内置模型，如 Kimi K3.1 Pro、GLM-5.3-Flash、DeepSeek V4.1 Flash；自接模型费用另计",
-      "validity": "当日领取当日有效",
-      "deadline": "2026-12-31 23:59（北京时间）",
-      "verifiedAt": "2026-12-30 00:41（北京时间）",
-      "verifiedSource": "官方页面",
-      "claimUrl": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-      "provider": "华为云码道",
-      "offers": [
-        {
-          "sourceId": "omr-free-tokens",
-          "baseUrl": "",
-          "apiKeyUrl": "",
-          "docsUrl": "",
-          "envVar": "",
-          "exampleModel": "",
-          "maxContext": "",
-          "rateLimit": "",
-          "modalities": [],
-          "requirement": "",
-          "openaiCompatible": false,
-          "noCard": false,
-          "noSignup": false,
-          "limits": [],
-          "note": "每天 · 暂无适用的积分单独售价，暂不折价",
-          "expiresAt": "2026-12-31",
-          "evidenceUrl": "",
-          "about": [],
-          "period": "daily",
-          "periodName": "每天都能领",
-          "amountText": "50 积分（每天 · 暂无适用的积分单独售价，暂不折价）",
-          "amountNote": "每天 · 暂无适用的积分单独售价，暂不折价",
-          "valueCny": null,
-          "howTo": "在码道的“活动福利”点击“每日领取”，网页端、小程序、桌面端和 IDE 均可参与。积分用完后停止调用。旧 Token 套餐需先切到积分制，已订购的旧积分套餐当前周期按原套餐规格。",
-          "scope": "码道内置模型，如 Kimi K3.1 Pro、GLM-5.3-Flash、DeepSeek V4.1 Flash；自接模型费用另计",
-          "validity": "当日领取当日有效",
-          "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-12-30 00:41（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-          "provider": "华为云码道",
-          "key": "ft:be6c6aba8e",
-          "source": "perk",
-          "group": "product",
-          "name": "华为云码道",
-          "title": "华为云码道免费版每日签到领 50 积分",
-          "summary": "50 积分（每天 · 暂无适用的积分单独售价，暂不折价）",
-          "quota": "50 积分（每天 · 暂无适用的积分单独售价，暂不折价）",
-          "tags": [
-            "限产品内使用",
-            "积分制个人体验版",
-            "需每日手动领取"
-          ],
-          "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/support.huaweicloud.com.png",
-          "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-          "models": [],
-          "modelsCount": 0,
-          "hot": false,
-          "createdAt": "",
-          "updatedAt": "",
-          "display": "active",
-          "grade": "other",
-          "score": 50,
-          "scoreBreakdown": {
-            "quotaValue": 70,
-            "availability": 85,
-            "modelCapability": 85,
-            "entryBarrier": 45,
-            "stability": 65
-          },
-          "periodTag": "daily",
-          "routerStatus": "none",
-          "verification": {
-            "method": "agent",
-            "evidence": [
-              "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html"
-            ],
-            "facts": {
-              "name": "华为云 CodeArts 码道计划",
-              "itemId": "ch:huaweicloud-com",
-              "homepage": "https://codearts.huaweicloud.com",
-              "baseUrl": "",
-              "registerUrl": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-              "needsAccount": true,
-              "anonymous": false,
-              "apiCompatible": false,
-              "callable": true,
-              "quota": "每日签到领取积分：个人体验版/轻享版 50 积分/天、畅享版/优享版 100 积分/天、尊享版 150 积分/天，当日有效",
-              "howTo": "登录码道IDE/插件/控制台/桌面端/网页端/小程序，在活动福利处每日领取",
-              "limits": [
-                "活动时间 2026-10-27 20:00 至 2026-12-31 23:59:59（UTC+8）",
-                "当日领取当日有效，逾期自动失效",
-                "活动仅面向升级到积分计费模式的个人版套餐用户",
-                "领取的积分仅限本人使用，不可转赠",
-                "活动期内套餐不成功升级到积分计费模式则不参与",
-                "可免费领取至活动结束",
-                "需实名认证"
-              ],
-              "models": [
-                "GLM-5.3-Flash",
-                "DeepSeek-V4.1-Flash-1017",
-                "Kimi-K3",
-                "GLM-5.3",
-                "OpenPangu-2.1-Pro"
-              ],
-              "modelDetails": [
-                {
-                  "id": "GLM-5.3-Flash",
-                  "vendor": "智谱 GLM",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": true
-                },
-                {
-                  "id": "DeepSeek-V4.1-Flash-1017",
-                  "vendor": "DeepSeek",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": true
-                },
-                {
-                  "id": "Kimi-K3",
-                  "vendor": "月之暗面 Kimi",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": true
-                },
-                {
-                  "id": "GLM-5.3",
-                  "vendor": "智谱 GLM",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": true
-                },
-                {
-                  "id": "OpenPangu-2.1-Pro",
-                  "vendor": "华为 盘古",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": true
-                }
-              ],
-              "expiresAt": "2026-12-31"
-            },
-            "verifiedAt": "2026-12-30T19:23:34.899Z"
-          },
-          "lastCheckedAt": "2026-12-30T19:23:34.899Z",
-          "gradeReason": "一模路通实测 3 次均失败（auth），暂无法确认可用",
-          "runtimeUsage": {
-            "source": "omr",
-            "evaluatedAt": "2026-12-30T21:00:26.667Z",
-            "attempts": 3,
-            "successes": 0,
-            "failures": 3,
-            "successRate": 0,
-            "kinds": {
-              "auth": 3
-            },
-            "modelsOk": [],
-            "firstAt": "2026-12-30T18:00:19.444Z",
-            "lastAt": "2026-12-30T20:00:37.230Z",
-            "sources": {
-              "providerIds": [],
-              "channelIds": [
-                "codearts"
-              ]
-            },
-            "baseScore": 71,
-            "usageScore": 0,
-            "weight": 0.3
-          },
-          "ratedAt": "2026-12-30T21:00:26.667Z"
-        },
-        {
-          "sourceId": "omr-free-tokens",
-          "baseUrl": "",
-          "apiKeyUrl": "",
-          "docsUrl": "",
-          "envVar": "",
-          "exampleModel": "",
-          "maxContext": "",
-          "rateLimit": "",
-          "modalities": [],
-          "requirement": "",
-          "openaiCompatible": false,
-          "noCard": false,
-          "noSignup": false,
-          "limits": [],
-          "note": "暂无适用的积分单独售价，暂不折价",
-          "expiresAt": "2026-12-31",
-          "evidenceUrl": "",
-          "about": [],
-          "period": "other",
-          "periodName": "其他福利",
-          "amountText": "300 积分（暂无适用的积分单独售价，暂不折价）",
-          "amountNote": "暂无适用的积分单独售价，暂不折价",
-          "valueCny": null,
-          "howTo": "新用户注册华为云码道代码智能体后获得 300 积分。个人体验版的活动积分用完后，模型调用会停止。",
-          "scope": "码道内置模型，如 Kimi K3.1 Pro、GLM-5.3-Flash、DeepSeek V4.1 Flash",
-          "validity": "自发放之日起 30 天内有效",
-          "deadline": "2026-12-31 00:00（北京时间）",
-          "verifiedAt": "2026-12-30 00:41（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://support.huaweicloud.com/wtsnew-codeartsagent/index.html",
-          "provider": "华为云码道",
-          "key": "ft:d2e6b44f41",
-          "source": "perk",
-          "group": "product",
-          "name": "华为云码道",
-          "title": "华为云码道新用户送 300 积分",
-          "summary": "300 积分（暂无适用的积分单独售价，暂不折价）",
-          "quota": "300 积分（暂无适用的积分单独售价，暂不折价）",
-          "tags": [
-            "限产品内使用"
-          ],
-          "icon": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/support.huaweicloud.com.png",
-          "url": "https://support.huaweicloud.com/wtsnew-codeartsagent/index.html",
-          "models": [],
-          "modelsCount": 0,
-          "hot": false,
-          "createdAt": "",
-          "updatedAt": "",
-          "display": "active",
-          "grade": "other",
-          "score": 44,
-          "scoreBreakdown": {
-            "quotaValue": 45,
-            "availability": 80,
-            "modelCapability": 75,
-            "entryBarrier": 60,
-            "stability": 55
-          },
-          "periodTag": "other",
-          "routerStatus": "none",
-          "verification": {
-            "method": "agent",
-            "evidence": [
-              "https://support.huaweicloud.com/wtsnew-codeartsagent/index.html",
-              "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0028.html"
-            ],
-            "facts": {
-              "name": "华为云码道 CodeArts（码力续航计划）",
-              "itemId": "ch:huaweicloud-com",
-              "homepage": "https://codearts.huaweicloud.com",
-              "baseUrl": "",
-              "registerUrl": "https://codearts.huaweicloud.com/portal",
-              "needsAccount": true,
-              "anonymous": false,
-              "apiCompatible": false,
-              "callable": true,
-              "quota": "新用户注册码道代码智能体送 300 积分，自发放之日起 30 天内有效（官方 2026-11-26 公告，活动至 2026-12-31 00:00 北京时间）",
-              "howTo": "注册华为云账号并开通码道代码智能体即自动发放",
-              "limits": [
-                "活动截至 2026-12-31 00:00（北京时间）",
-                "仅限新用户",
-                "积分自发放之日起 30 天内有效"
-              ],
-              "models": [
-                "GLM-5.3-Flash",
-                "DeepSeek-V4.1-Flash-1017",
-                "Kimi-K3",
-                "GLM-5.3",
-                "OpenPangu-2.1-Pro"
-              ],
-              "modelDetails": [
-                {
-                  "id": "GLM-5.3-Flash",
-                  "vendor": "智谱 GLM",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": true
-                },
-                {
-                  "id": "DeepSeek-V4.1-Flash-1017",
-                  "vendor": "DeepSeek",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": true
-                },
-                {
-                  "id": "Kimi-K3",
-                  "vendor": "月之暗面 Kimi",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": true
-                },
-                {
-                  "id": "GLM-5.3",
-                  "vendor": "智谱 GLM",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": true
-                },
-                {
-                  "id": "OpenPangu-2.1-Pro",
-                  "vendor": "华为 盘古",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": true
-                }
-              ],
-              "expiresAt": "2026-12-31"
-            },
-            "verifiedAt": "2026-12-29T17:09:01.096Z"
-          },
-          "lastCheckedAt": "2026-12-29T17:09:01.096Z",
-          "gradeReason": "一模路通实测 3 次均失败（auth），暂无法确认可用",
-          "runtimeUsage": {
-            "source": "omr",
-            "evaluatedAt": "2026-12-30T21:00:26.667Z",
-            "attempts": 3,
-            "successes": 0,
-            "failures": 3,
-            "successRate": 0,
-            "kinds": {
-              "auth": 3
-            },
-            "modelsOk": [],
-            "firstAt": "2026-12-30T18:00:19.444Z",
-            "lastAt": "2026-12-30T20:00:37.230Z",
-            "sources": {
-              "providerIds": [],
-              "channelIds": [
-                "codearts"
-              ]
-            },
-            "baseScore": 63,
-            "usageScore": 0,
-            "weight": 0.3
-          },
-          "ratedAt": "2026-12-30T21:00:26.667Z"
-        }
-      ],
-      "display": "active",
-      "grade": "other",
-      "score": 50,
-      "scoreBreakdown": {
-        "quotaValue": 70,
-        "availability": 85,
-        "modelCapability": 85,
-        "entryBarrier": 45,
-        "stability": 65
-      },
-      "periodTag": "daily",
-      "routerStatus": "none",
-      "verification": {
-        "method": "agent",
-        "evidence": [
-          "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html"
-        ],
-        "facts": {
-          "name": "华为云 CodeArts 码道计划",
-          "itemId": "ch:huaweicloud-com",
-          "homepage": "https://codearts.huaweicloud.com",
-          "baseUrl": "",
-          "registerUrl": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-          "needsAccount": true,
-          "anonymous": false,
-          "apiCompatible": false,
-          "callable": true,
-          "quota": "每日签到领取积分：个人体验版/轻享版 50 积分/天、畅享版/优享版 100 积分/天、尊享版 150 积分/天，当日有效",
-          "howTo": "登录码道IDE/插件/控制台/桌面端/网页端/小程序，在活动福利处每日领取",
-          "limits": [
-            "活动时间 2026-10-27 20:00 至 2026-12-31 23:59:59（UTC+8）",
-            "当日领取当日有效，逾期自动失效",
-            "活动仅面向升级到积分计费模式的个人版套餐用户",
-            "领取的积分仅限本人使用，不可转赠",
-            "活动期内套餐不成功升级到积分计费模式则不参与",
-            "可免费领取至活动结束",
-            "需实名认证"
-          ],
-          "models": [
-            "GLM-5.3-Flash",
-            "DeepSeek-V4.1-Flash-1017",
-            "Kimi-K3",
-            "GLM-5.3",
-            "OpenPangu-2.1-Pro"
-          ],
-          "modelDetails": [
-            {
-              "id": "GLM-5.3-Flash",
-              "vendor": "智谱 GLM",
-              "mainstream": true,
-              "contextWindow": null,
-              "callable": true
-            },
-            {
-              "id": "DeepSeek-V4.1-Flash-1017",
-              "vendor": "DeepSeek",
-              "mainstream": true,
-              "contextWindow": null,
-              "callable": true
-            },
-            {
-              "id": "Kimi-K3",
-              "vendor": "月之暗面 Kimi",
-              "mainstream": true,
-              "contextWindow": null,
-              "callable": true
-            },
-            {
-              "id": "GLM-5.3",
-              "vendor": "智谱 GLM",
-              "mainstream": true,
-              "contextWindow": null,
-              "callable": true
-            },
-            {
-              "id": "OpenPangu-2.1-Pro",
-              "vendor": "华为 盘古",
-              "mainstream": true,
-              "contextWindow": null,
-              "callable": true
-            }
-          ],
-          "expiresAt": "2026-12-31"
-        },
-        "verifiedAt": "2026-12-30T19:23:34.899Z"
-      },
-      "lastCheckedAt": "2026-12-30T19:23:34.899Z",
-      "gradeReason": "一模路通实测 3 次均失败（auth），暂无法确认可用",
-      "runtimeUsage": {
-        "source": "omr",
-        "evaluatedAt": "2026-12-30T21:00:26.667Z",
-        "attempts": 3,
-        "successes": 0,
-        "failures": 3,
-        "successRate": 0,
-        "kinds": {
-          "auth": 3
-        },
-        "modelsOk": [],
-        "firstAt": "2026-12-30T18:00:19.444Z",
-        "lastAt": "2026-12-30T20:00:37.230Z",
-        "sources": {
-          "providerIds": [],
-          "channelIds": [
-            "codearts"
-          ]
-        },
-        "baseScore": 71,
-        "usageScore": 0,
-        "weight": 0.3
-      },
-      "ratedAt": "2026-12-30T21:00:26.667Z",
-      "domain": "codearts.huaweicloud.com",
-      "profile": {
-        "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/codearts.huaweicloud.com.png?v=cfb758c2",
-          "name": "华为云 CodeArts 码道计划",
-          "intro": "50 积分（每天 · 暂无适用的积分单独售价，暂不折价）"
-        },
-        "tags": [],
-        "quota": {
-          "grants": [
-            {
-              "period": "daily",
-              "label": "",
-              "amount": "每日签到领取积分：个人体验版/轻享版 50 积分/天、畅享版/优享版 100 积分/天、尊享版 150 积分/天，当日有效",
-              "startAt": "",
-              "endAt": "2026-12-31"
-            }
-          ]
-        },
-        "models": {
-          "total": 5,
-          "filtered": false,
-          "items": [
-            {
-              "name": "DeepSeek-V4.1-Flash-1017",
-              "context": null
-            },
-            {
-              "name": "GLM-5.3",
-              "context": null
-            },
-            {
-              "name": "GLM-5.3-Flash",
-              "context": null
-            },
-            {
-              "name": "Kimi-K3",
-              "context": null
-            },
-            {
-              "name": "OpenPangu-2.1-Pro",
-              "context": null
-            }
-          ]
-        },
-        "access": {
-          "baseUrl": "",
-          "registerUrl": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-          "homepage": "https://codearts.huaweicloud.com",
-          "docsUrl": "",
-          "claimUrl": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html"
-        },
-        "signup": {
-          "email": "unknown",
-          "phone": "unknown",
-          "card": "unknown",
-          "oauth": null
-        },
-        "notes": [
-          "每天 · 暂无适用的积分单独售价，暂不折价"
-        ]
-      }
-    },
-    {
       "id": "ch:meoo-com",
       "source": "perk",
       "sources": [
@@ -51410,6 +52375,6 @@
     }
   ],
   "contractVersion": 5,
-  "verdictsUpdatedAt": "2026-12-31T12:07:31.158Z",
-  "syncedAt": "2026-12-31T12:08:15.990Z"
+  "verdictsUpdatedAt": "2026-12-31T12:49:15.404Z",
+  "syncedAt": "2026-12-31T12:50:01.085Z"
 }
