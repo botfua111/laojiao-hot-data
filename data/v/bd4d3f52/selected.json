@@ -4,6 +4,52 @@
   "count": 54,
   "items": [
     {
+      "id": "f1ga8jvx31thjhz0gr5avcisy",
+      "title": "美国 NSA 与白宫网络办公室等机构警告 AI 进展可能削弱互联网加密",
+      "originalTitle": "AI advances could weaken internet encryption, US agencies warn",
+      "summary": "美国国家安全局、白宫网络办公室等联邦机构周三警告，人工智能进展可能威胁保护互联网用户的加密标准，呼吁各组织加强网络防御，这是联邦机构首次公开指出这类加密弱点。",
+      "source": {
+        "name": "CNN Business Tech"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/f1ga8jvx31thjhz0gr5avcisy",
+        "original": "https://www.cnn.com/2026/12/30/tech/us-government-ai-encryption-cryptography"
+      },
+      "publishedAt": "2026-12-31T00:40:47.252Z",
+      "discoveredAt": "2026-12-31T01:16:03.176Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "美国联邦机构公开提示 AI 进展可能削弱椭圆曲线加密，并解释了组织向更安全的后量子加密迁移为何更紧迫。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/f1ga8jvx31thjhz0gr5avcisy"
+      }
+    },
+    {
+      "id": "g3659w2e8tu9b2e2kxr0y26gu",
+      "title": "15 个 Agent Harness 横向对比：同模型下 Codex CLI 每任务成本最低",
+      "originalTitle": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+      "summary": "MarkTechPost 对比 15 个 agent harness，在 5 个开源模型和 62 个终端任务上按每解决任务成本、权限默认值、模型兼容性、许可证和提示词大小评分。",
+      "source": {
+        "name": "MarkTechPost"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/g3659w2e8tu9b2e2kxr0y26gu",
+        "original": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/"
+      },
+      "publishedAt": "2026-12-30T22:40:23.000Z",
+      "discoveredAt": "2026-12-31T00:02:01.966Z",
+      "category": "opinion",
+      "score": 78,
+      "selected": true,
+      "reason": "原文用同一组模型横向对比 15 个 agent harness 的每任务成本、权限默认值和提示词开销，给出可复用的选型与测试方法。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/g3659w2e8tu9b2e2kxr0y26gu"
+      }
+    },
+    {
       "id": "mquyo2mx39ovpaivfxwkoyloe",
       "title": "Claude被曝暗藏两套间谍软件，Anthropic面临美国律所调查与欧洲GDPR行动",
       "originalTitle": "Claude被曝暗藏185种「木马」！暗藏两套「间谍软件」狂扫78项隐私",
@@ -1177,52 +1223,6 @@
       }
     },
     {
-      "id": "ra9u0tt2qmcgoa8xyfyfiufyo",
-      "title": "《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会初次审议",
-      "originalTitle": "我国人工智能法草案今日提请审议",
-      "summary": "《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条。草案从人工智能发展、治理和国际合作等方面作出规定，包括建立分级分类治理机制、对关键人工智能作出特别规定，并明确不履行安全义务等行为的法律责任。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ra9u0tt2qmcgoa8xyfyfiufyo",
-        "original": "https://www.ithome.com/1/048/329.htm"
-      },
-      "publishedAt": "2026-12-28T02:34:46.000Z",
-      "discoveredAt": "2026-12-28T02:43:00.909Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "草案共 6 章 81 条，覆盖发展、分级分类治理、国际合作与法律责任，可据此了解我国人工智能基础性立法的框架。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ra9u0tt2qmcgoa8xyfyfiufyo"
-      }
-    },
-    {
-      "id": "eio6hzh7fi9hllpgwaybf9qp2",
-      "title": "Claude Code 官方最佳实践更新：从写提示词转向搭建环境",
-      "originalTitle": "Claude Code 官方改了最佳实践：不再教你怎么写提示词，而是怎么搭环境",
-      "summary": "Claude Code 团队（Lydia Hallie，2026-12-16）把官方最佳实践从「怎么写提示词」整体挪到「怎么搭环境」：删掉过时的 CLAUDE.md 指令、审批交给 auto mode、不可撤销操作交给 deny 规则与沙箱、检查交给 Stop hook 与 CI。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/eio6hzh7fi9hllpgwaybf9qp2",
-        "original": "https://www.cnblogs.com/tiaforge/p/24095314"
-      },
-      "publishedAt": "2026-12-27T23:24:00.000Z",
-      "discoveredAt": "2026-12-28T00:32:01.911Z",
-      "category": "tip",
-      "score": 78,
-      "selected": true,
-      "reason": "原文把指引、批准、说不、检查四件事分别交给模型、auto mode、deny 规则与沙箱，读者可据此判断自己该删掉哪些旧指令。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/eio6hzh7fi9hllpgwaybf9qp2"
-      }
-    },
-    {
       "id": "fpl09ace5xr9fpomsqv4l8z73",
       "title": "Fermion Research 开源 Neutrino-2：26.4B 循环推理模型压缩至 4.8GB，九项评测保留原版 98.8% 得分",
       "originalTitle": "Neutrino-2 开源： 26.4B 压缩至 4.8 GB，九项评测保留原版 98.8% 得分",
@@ -1246,5 +1246,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-31T00:30:15.517Z"
+  "syncedAt": "2026-12-31T02:45:32.031Z"
 }
