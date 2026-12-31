@@ -15,9 +15,9 @@
         "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083984&idx=1&sn=44e596ba942f1cbaab18b52092018dff&chksm=8556f5d89c6c3fe83e6d5a4bc52c0991ba0bc21fc28abf8663280d1d54175edba9af1c70b3ab&xtrack=1",
         "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
       },
-      "sourceCount": 15,
+      "sourceCount": 14,
       "signalCount": 0,
-      "participantCount": 15,
+      "participantCount": 14,
       "sourceNames": [
         "t3n",
         "CNBC Technology",
@@ -110,6 +110,29 @@
     },
     {
       "rank": 5,
+      "id": "dx8lcq19pv7eezl6qmyemdlh6",
+      "storyPublicId": "6e73da46-c635-427f-a527-e2ac15f4c98c",
+      "title": "美国五机构呼吁加速淘汰P-256等密码算法",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/dx8lcq19pv7eezl6qmyemdlh6",
+        "original": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
+        "story": "http://localhost:3000/story/6e73da46-c635-427f-a527-e2ac15f4c98c"
+      },
+      "sourceCount": 3,
+      "signalCount": 0,
+      "participantCount": 3,
+      "sourceNames": [
+        "CNET",
+        "Hacker News AI",
+        "9to5Mac"
+      ],
+      "latestAt": "2026-12-31T16:59:39.000Z"
+    },
+    {
+      "rank": 6,
       "id": "rcbbgmb5l4ncl3112z02nu4oz",
       "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
       "title": "Anthropic 因设备指纹采集被起诉，客户端仍留脚本",
@@ -132,7 +155,7 @@
       "latestAt": "2026-12-31T08:00:10.000Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "kwsa7dw1zttnsscxf7jgbkka0",
       "storyPublicId": "817c30d8-5ac1-478c-81f1-fa3a0cec91a1",
       "title": "Anthropic 因 SpaceX 滥用模型训练 Grok 而切断员工权限",
@@ -156,7 +179,7 @@
       "latestAt": "2026-12-31T00:48:22.000Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "cl9iekiec83o76ojak5e78ekl",
       "storyPublicId": "626738cb-3618-4bef-b34a-10b3da7f8798",
       "title": "面壁智能开源 MiniCPM-o 5.5 全模态智能体",
@@ -181,7 +204,7 @@
       "latestAt": "2026-12-30T12:58:27.000Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "i97v123w1xlf8zjzoylug6x3v",
       "storyPublicId": "90e52621-1bd6-4ff9-a773-860ba7201069",
       "title": "Meta AI负责人道歉并称贬低人类言论是思想实验",
@@ -205,50 +228,27 @@
       "latestAt": "2026-12-31T01:32:55.000Z"
     },
     {
-      "rank": 9,
-      "id": "dx8lcq19pv7eezl6qmyemdlh6",
-      "storyPublicId": "6e73da46-c635-427f-a527-e2ac15f4c98c",
-      "title": "美国五机构呼吁加速淘汰P-256等密码算法",
+      "rank": 10,
+      "id": "ttizf1mnwyfkwbludhdaywi5b",
+      "storyPublicId": "d7882e6d-59d3-4a68-bf57-c19cc2014483",
+      "title": "CMU 提出潜空间编程 LSP，物理基准达 64.9%",
       "source": {
-        "name": "Hacker News AI"
+        "name": "机器之心"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/dx8lcq19pv7eezl6qmyemdlh6",
-        "original": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
-        "story": "http://localhost:3000/story/6e73da46-c635-427f-a527-e2ac15f4c98c"
+        "laojiao-hot": "http://localhost:3000/items/ttizf1mnwyfkwbludhdaywi5b",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084415&idx=1&sn=e6b1cc6325c17f0db431c4eaeab33052&chksm=85c2b41b9a57b7603874c7699107e94f04702ffd9b5f4e230bafaca79e161e70ff01b11db778&xtrack=1",
+        "story": "http://localhost:3000/story/d7882e6d-59d3-4a68-bf57-c19cc2014483"
       },
       "sourceCount": 2,
       "signalCount": 0,
       "participantCount": 2,
       "sourceNames": [
-        "Hacker News AI",
-        "9to5Mac"
+        "MarkTechPost",
+        "机器之心"
       ],
-      "latestAt": "2026-12-31T11:04:10.000Z"
-    },
-    {
-      "rank": 10,
-      "id": "dt5tl2h5j7uoh2kbqvjib5hi4",
-      "storyPublicId": "e6b53d9d-e07d-428b-8cf3-612ffab86acd",
-      "title": "Anthropic终止Claude桌面端反欺诈测试并删除数据",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/dt5tl2h5j7uoh2kbqvjib5hi4",
-        "original": "https://www.ithome.com/1/050/382.htm",
-        "story": "http://localhost:3000/story/e6b53d9d-e07d-428b-8cf3-612ffab86acd"
-      },
-      "sourceCount": 3,
-      "signalCount": 0,
-      "participantCount": 3,
-      "sourceNames": [
-        "IT之家·人工智能",
-        "雷峰网",
-        "CNBC Technology"
-      ],
-      "latestAt": "2026-12-31T07:24:18.000Z"
+      "latestAt": "2026-12-31T17:58:14.000Z"
     }
   ],
-  "syncedAt": "2026-12-31T12:30:20.249Z"
+  "syncedAt": "2026-12-31T18:45:37.140Z"
 }
