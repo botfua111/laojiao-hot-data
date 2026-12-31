@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 17,
-  "updatedAt": "2026-12-31T11:40:08.959Z",
+  "version": 18,
+  "updatedAt": "2026-12-31T12:07:46.699Z",
   "channels": [
     {
       "key": "builtin:340c3ae118",
@@ -1284,7 +1284,47 @@
       "domain": "dashscope.aliyuncs.com",
       "grade": "featured",
       "score": 71
+    },
+    {
+      "key": "builtin:vlm-run",
+      "name": "VLM Run",
+      "baseUrl": "https://gateway.vlm.run/openai",
+      "protocol": "openai",
+      "models": [
+        "vlmrun-orion-2:fast",
+        "qwen/qwen3.5-0.8b",
+        "vlm-run/ocr:auto"
+      ],
+      "homepage": "https://vlm.run",
+      "registerUrl": "https://app.vlm.run/sign-in",
+      "needAccount": false,
+      "sourceItemId": "ch:vlm-run",
+      "note": "",
+      "group": "api",
+      "domain": "gateway.vlm.run",
+      "grade": "other",
+      "score": 73
+    },
+    {
+      "key": "builtin:vmodel-ai",
+      "name": "VModel",
+      "baseUrl": "https://api.vmodel.ai",
+      "protocol": "openai",
+      "models": [
+        "google/Nano Banana",
+        "bytedance/Seedream 4",
+        "vmodel/v-editor"
+      ],
+      "homepage": "https://vmodel.ai",
+      "registerUrl": "https://vmodel.ai/",
+      "needAccount": true,
+      "sourceItemId": "ch:vmodel-ai",
+      "note": "",
+      "group": "api",
+      "domain": "api.vmodel.ai",
+      "grade": "other",
+      "score": 73
     }
   ],
-  "syncedAt": "2026-12-31T11:40:38.459Z"
+  "syncedAt": "2026-12-31T12:08:16.049Z"
 }

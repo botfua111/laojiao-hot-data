@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 19,
-  "updatedAt": "2026-12-31T11:55:41.191Z",
+  "version": 20,
+  "updatedAt": "2026-12-31T12:07:46.699Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -1459,6 +1459,36 @@
       "omrChannelIds": []
     },
     {
+      "itemId": "ch:vlm-run",
+      "name": "VLM Run",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 66,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://gateway.vlm.run/openai",
+      "homepage": "https://vlm.run",
+      "domain": "gateway.vlm.run",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:vmodel-ai",
+      "name": "VModel",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 73,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.vmodel.ai",
+      "homepage": "https://vmodel.ai",
+      "domain": "api.vmodel.ai",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
       "itemId": "ch:xfyun-cn",
       "name": "讯飞星辰（科大讯飞）",
       "group": "api",
@@ -2150,38 +2180,6 @@
       "periodTag": "monthly"
     },
     {
-      "itemId": "ch:vlm-run",
-      "name": "VLM Run",
-      "group": "product",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 73,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "",
-      "homepage": "https://vlm.run",
-      "domain": "vlm.run",
-      "omrProviderIds": [],
-      "omrChannelIds": [],
-      "periodTag": "newcomer"
-    },
-    {
-      "itemId": "ch:vmodel-ai",
-      "name": "VModel",
-      "group": "product",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 73,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "",
-      "homepage": "https://vmodel.ai",
-      "domain": "vmodel.ai",
-      "omrProviderIds": [],
-      "omrChannelIds": [],
-      "periodTag": "newcomer"
-    },
-    {
       "itemId": "ch:xiaohuanxiong-com",
       "name": "商汤 小浣熊",
       "group": "product",
@@ -2246,5 +2244,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T11:56:10.052Z"
+  "syncedAt": "2026-12-31T12:08:16.056Z"
 }
