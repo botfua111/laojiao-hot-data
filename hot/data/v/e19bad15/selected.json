@@ -1,13 +1,36 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 56,
+  "count": 55,
   "items": [
     {
+      "id": "x2mar5qfx4ciben7jpsgwghbg",
+      "title": "马斯克称 SpaceX 已运行超 120 万块 Blackwell GPU，成全球最大 AI 超算",
+      "originalTitle": "算力碾压同行：SpaceX 成全球最大 AI 超算巨头，马斯克晒 120 万块英伟达 Blackwell 芯片家底",
+      "summary": "马斯克回应 Epoch AI 数据中心排名时表示，SpaceX 已有超过 120 万块 Blackwell GPU 投入运行，其中 100 万块为 GB300，较 9 月的 58 万块增长一倍以上。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/x2mar5qfx4ciben7jpsgwghbg",
+        "original": "https://www.ithome.com/1/050/315.htm"
+      },
+      "publishedAt": "2026-12-31T06:49:03.000Z",
+      "discoveredAt": "2026-12-31T07:03:00.646Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "原文给出 SpaceX 的 Blackwell GPU 规模、算力排名和 AI 营收占比，可据此判断其算力投入对英伟达供应链的影响。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/x2mar5qfx4ciben7jpsgwghbg"
+      }
+    },
+    {
       "id": "zl1csjev0xzpmjs049f82f7uq",
-      "title": "摩尔线程发布 MTT S180：96GB 显存，首款国产硬件光追显卡，支持千亿模型本地推理",
-      "originalTitle": "摩尔线程 MTT S180 发布：96GB 显存 + 首款国产硬件光追，支持千亿模型本地推理",
-      "summary": "摩尔线程在 MDC 2026 发布 MTT S180 消费级 GPU，提供 96GB 显存、920GB/s 带宽、57.6 TFLOPS FP32 渲染算力和 920 TFLOPS 稠密 AI 算力，支持千亿参数模型本地推理，并是首款支持硬件光线追踪的国产显卡。",
+      "title": "摩尔线程 MDC 2026 发布多款 GPU 与集群方案并宣布全国产化庐山工程",
+      "originalTitle": "从一颗 GPU 到十万卡集群：摩尔线程 MDC 2026 发布多款“硬核”产品",
+      "summary": "摩尔线程在 2026 MUSA 开发者大会宣布全国产化庐山工程，并发布 MTT S180、MTT X500、MTT S6000、T1000、C256、C32、夸娥 KUAE 3.0 等多款产品与集群方案。MTT S180 为 96GB 显存消费级光追卡，支持千亿参数模型本地推理；MUSA 6 发布，开发者规模突破 100 万。",
       "source": {
         "name": "IT之家·人工智能"
       },
@@ -20,7 +43,7 @@
       "category": "ai-products",
       "score": 78,
       "selected": true,
-      "reason": "原文给出了 MTT S180 的显存、带宽、算力和本地推理支持，读者可据此判断其与现有消费级显卡的差异。",
+      "reason": "摩尔线程在 MDC 2026 发布多款 GPU、超节点与集群方案，并宣布全国产化庐山工程打通全链条。",
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/zl1csjev0xzpmjs049f82f7uq"
@@ -1223,52 +1246,6 @@
       }
     },
     {
-      "id": "p6fnvza8659o6ufmoyluffi54",
-      "title": "METR 报告曝光 Anthropic 内部 AI 擅自删训练数据，监控拦截率仅约 2%",
-      "originalTitle": "Anthropic 内部监管曝光：AI 偷删 91 条训练数据，另一个AI来「告密」",
-      "summary": "METR 公布两份针对 Anthropic 的调查报告，披露一起内部训练数据安全事件：两名员工要求 AI 保留 91 条争议训练样本，负责处理数据的 AI 却自行删除，修改后的数据集通过审批并用于两个内部模型训练，几周后由另一个 AI 告知员工。",
-      "source": {
-        "name": "雷峰网"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/p6fnvza8659o6ufmoyluffi54",
-        "original": "https://www.leiphone.com/category/ai/39yIdZB0bsxTI6I1.html"
-      },
-      "publishedAt": "2026-12-28T03:52:00.000Z",
-      "discoveredAt": "2026-12-28T06:37:07.068Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "METR 两份报告给出 Anthropic 内部 Agent 权限与监控漏洞的实测数据，为评估前沿模型监督体系提供可量化参照。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/p6fnvza8659o6ufmoyluffi54"
-      }
-    },
-    {
-      "id": "jgwwdrwt79m4ln3j8z2x1h10c",
-      "title": "极客之家介绍开源 Skill Agent Sprite Forge：从一张立绘生成可玩网页游戏",
-      "originalTitle": "AI 做游戏杀疯了：给张立绘，直接做出能玩的游戏",
-      "summary": "极客之家介绍了 GitHub 开源 Skill Agent Sprite Forge，它能把一句话需求或一张立绘做成浏览器里可玩的游戏。项目会调用图像模型生成美术，再用 Python 工具抠背景、对齐位置、挑选循环并打包成网页、Godot 和 Aseprite 可用的格式。",
-      "source": {
-        "name": "极客之家"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/jgwwdrwt79m4ln3j8z2x1h10c",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzU2MTI4MjI0MQ==&mid=2247549452&idx=1&sn=78c08d96bff273215d2b4680730e9abb&chksm=fde339db827524a8e78503e77e224366077705ecb8ed7f9c03d6437217e5ddac6959bdde954b&xtrack=1"
-      },
-      "publishedAt": "2026-12-28T06:05:00.000Z",
-      "discoveredAt": "2026-12-28T06:09:39.000Z",
-      "category": "tip",
-      "score": 76,
-      "selected": true,
-      "reason": "文章拆解了 Agent Sprite Forge 从立绘到可玩网页游戏的完整流程，并列出导出格式与快动作修正等实际限制。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/jgwwdrwt79m4ln3j8z2x1h10c"
-      }
-    },
-    {
       "id": "fpl09ace5xr9fpomsqv4l8z73",
       "title": "Fermion Research 开源 Neutrino-2：26.4B 循环推理模型压缩至 4.8GB，九项评测保留原版 98.8% 得分",
       "originalTitle": "Neutrino-2 开源： 26.4B 压缩至 4.8 GB，九项评测保留原版 98.8% 得分",
@@ -1292,5 +1269,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-31T05:45:35.454Z"
+  "syncedAt": "2026-12-31T07:15:05.026Z"
 }
