@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "7f1f0974",
-  "updatedAt": "2026-12-31T02:45:32.031Z",
+  "version": "5d72587a",
+  "updatedAt": "2026-12-31T02:45:44.050Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-31T02:30:37.388Z",
-      "hash": "5fedcbf5",
-      "file": "data/v/5fedcbf5/hot.json",
+      "syncedAt": "2026-12-31T02:45:44.050Z",
+      "hash": "d8f4fdec",
+      "file": "data/v/d8f4fdec/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -188,6 +188,28 @@
           },
           {
             "rank": 8,
+            "id": "l6z79vxodbnmf20z4ko2yldcu",
+            "storyPublicId": "0d64c2ce-d23b-4399-ac4b-f657cb9a6fc0",
+            "title": "杭州经韬2亿元认购马赫心科技新增注册资本",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/l6z79vxodbnmf20z4ko2yldcu",
+              "original": "https://www.ithome.com/1/050/072.htm",
+              "story": "http://localhost:3000/story/0d64c2ce-d23b-4399-ac4b-f657cb9a6fc0"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "车东西",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-31T00:36:08.000Z"
+          },
+          {
+            "rank": 9,
             "id": "tn6us848nju1mz8972grpe26k",
             "storyPublicId": "e6b53d9d-e07d-428b-8cf3-612ffab86acd",
             "title": "Anthropic终止Claude桌面端反欺诈测试并删除数据",
@@ -211,7 +233,7 @@
             "latestAt": "2026-12-30T08:25:00.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "dmsjnplr8ziut9lg1uth3x2jx",
             "storyPublicId": "a708e8fe-91c4-404e-9350-dce848b198b8",
             "title": "腾讯WorkBuddy企业版启动2026年度评选，IDC提供评审支持",
@@ -232,33 +254,9 @@
               "腾讯WorkBuddy"
             ],
             "latestAt": "2026-12-30T10:34:00.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "yrj5nciexln5brhqx832zt4rz",
-            "storyPublicId": "25ba5d4c-ede6-42b9-8171-37bd6298e7bc",
-            "title": "月之暗面发布首款Flash模型Kimi K3.2 Flash并上线API",
-            "source": {
-              "name": "新智元"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/yrj5nciexln5brhqx832zt4rz",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753159&idx=1&sn=2ea693fa9d753d711e88cdb32e71172c&chksm=f08cdb4c57d3f8a3ef0b0fccff43189bee58f8e7c3cc70379955e345facecbd4eb82551261e9&xtrack=1",
-              "story": "http://localhost:3000/story/25ba5d4c-ede6-42b9-8171-37bd6298e7bc"
-            },
-            "sourceCount": 4,
-            "signalCount": 0,
-            "participantCount": 4,
-            "sourceNames": [
-              "雷峰网",
-              "蓝点网",
-              "新智元",
-              "机器之心"
-            ],
-            "latestAt": "2026-12-30T09:00:00.000Z"
           }
         ],
-        "syncedAt": "2026-12-31T02:30:37.388Z"
+        "syncedAt": "2026-12-31T02:45:44.050Z"
       }
     },
     "selected": {
@@ -337,13 +335,13 @@
     }
   },
   "retained": [
-    "data/v/5fedcbf5/hot.json",
+    "data/v/d8f4fdec/hot.json",
     "data/v/bd4d3f52/selected.json",
     "data/v/91dd793f/catalog.json",
     "data/v/a26ba844/freeModels.json",
+    "data/v/5fedcbf5/hot.json",
     "data/v/695a94d6/selected.json",
     "data/v/8dae0e12/hot.json",
-    "data/v/1919bc50/hot.json",
     "data/v/96de1d04/freeModels.json",
     "data/v/26880ba3/freeModels.json",
     "data/v/bc104240/selected.json",
