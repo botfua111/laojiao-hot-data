@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 10,
-  "updatedAt": "2026-12-31T01:33:52.638Z",
+  "version": 11,
+  "updatedAt": "2026-12-31T08:46:14.348Z",
   "channels": [
     {
       "key": "builtin:340c3ae118",
@@ -1316,7 +1316,25 @@
       "domain": "wiki.agnes-ai.cn",
       "grade": "other",
       "score": 73
+    },
+    {
+      "key": "builtin:bypassed-sh",
+      "name": "bypassed.sh",
+      "baseUrl": "https://api.bypassed.sh/v1",
+      "protocol": "openai",
+      "models": [
+        "deepseek-v4.1-flash-unlocked-free"
+      ],
+      "homepage": "https://bypassed.sh/",
+      "registerUrl": "https://bypassed.sh/sign-in",
+      "needAccount": true,
+      "sourceItemId": "ch:bypassed-sh",
+      "note": "",
+      "group": "api",
+      "domain": "api.bypassed.sh",
+      "grade": "other",
+      "score": 80
     }
   ],
-  "syncedAt": "2026-12-31T04:55:30.998Z"
+  "syncedAt": "2026-12-31T08:47:11.431Z"
 }

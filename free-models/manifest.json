@@ -1,23 +1,23 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "923166c2",
-  "updatedAt": "2026-12-31T06:38:00.082Z",
+  "version": "a1d8d3c6",
+  "updatedAt": "2026-12-31T08:47:11.435Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "freeModels": {
-      "syncedAt": "2026-12-31T06:38:00.082Z",
-      "hash": "7be69aea",
-      "file": "free-models/data/v/7be69aea/freeModels.json",
-      "count": 159,
+      "syncedAt": "2026-12-31T08:47:11.372Z",
+      "hash": "190b046b",
+      "file": "free-models/data/v/190b046b/freeModels.json",
+      "count": 160,
       "stats": {
-        "channels": 159,
-        "offers": 191,
-        "api": 99,
+        "channels": 160,
+        "offers": 192,
+        "api": 100,
         "product": 60,
-        "rawOffers": 191,
+        "rawOffers": 192,
         "bySource": {
-          "channel": 136,
+          "channel": 137,
           "perk": 55
         },
         "merged": 20,
@@ -28,30 +28,30 @@
         "good": 5,
         "normal": 8,
         "poor": 1,
-        "other": 124,
+        "other": 125,
         "none": 0
       }
     },
     "builtinChannels": {
-      "syncedAt": "2026-12-31T04:55:30.998Z",
+      "syncedAt": "2026-12-31T08:47:11.431Z",
       "file": "free-models/builtin/free-channels.json",
-      "version": 10,
-      "count": 63
+      "version": 11,
+      "count": 64
     },
     "channelRatings": {
-      "syncedAt": "2026-12-31T04:55:31.001Z",
+      "syncedAt": "2026-12-31T08:47:11.435Z",
       "file": "free-models/builtin/channel-ratings.json",
-      "version": 10,
-      "count": 159
+      "version": 11,
+      "count": 160
     }
   },
   "retained": [
+    "free-models/data/v/190b046b/freeModels.json",
     "free-models/data/v/7be69aea/freeModels.json",
     "free-models/data/v/0503781e/freeModels.json",
     "data/v/e48ba0df/hot.json",
     "data/v/0d842f49/selected.json",
     "data/v/91dd793f/catalog.json",
-    "data/v/e1e9e6f4/freeModels.json",
     "data/v/43429fd8/hot.json",
     "data/v/a2adfbf2/hot.json",
     "data/v/bd4d3f52/selected.json",
