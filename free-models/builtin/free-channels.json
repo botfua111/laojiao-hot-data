@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 13,
-  "updatedAt": "2026-12-31T10:43:25.882Z",
+  "version": 14,
+  "updatedAt": "2026-12-31T10:48:42.663Z",
   "channels": [
     {
       "key": "builtin:340c3ae118",
@@ -1024,11 +1024,10 @@
       "needAccount": true,
       "sourceItemId": "ch:scaledown-ai",
       "note": "",
-      "group": "product",
+      "group": "api",
       "grade": "normal",
       "score": 68,
-      "domain": "docs.scaledown.ai",
-      "periodTag": "other"
+      "domain": "docs.scaledown.ai"
     },
     {
       "key": "builtin:silvrai-net",
@@ -1064,11 +1063,10 @@
       "needAccount": false,
       "sourceItemId": "ch:somark-cn",
       "note": "",
-      "group": "product",
+      "group": "api",
       "grade": "other",
       "score": 70,
-      "domain": "somark.cn",
-      "periodTag": "other"
+      "domain": "somark.cn"
     },
     {
       "key": "builtin:subq-ai",
@@ -1268,8 +1266,7 @@
       "needAccount": true,
       "sourceItemId": "ch:unisound-com",
       "note": "",
-      "group": "product",
-      "periodTag": "weekly",
+      "group": "api",
       "domain": "maas.unisound.com",
       "grade": "normal",
       "score": 76
@@ -1289,8 +1286,7 @@
       "needAccount": true,
       "sourceItemId": "ch:wiki-agnes-ai-cn",
       "note": "",
-      "group": "product",
-      "periodTag": "other",
+      "group": "api",
       "domain": "wiki.agnes-ai.cn",
       "grade": "other",
       "score": 73
@@ -1314,5 +1310,5 @@
       "score": 80
     }
   ],
-  "syncedAt": "2026-12-31T10:44:03.468Z"
+  "syncedAt": "2026-12-31T10:49:19.805Z"
 }

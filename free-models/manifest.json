@@ -1,54 +1,54 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "534b3b16",
-  "updatedAt": "2026-12-31T10:44:03.474Z",
+  "version": "81060f28",
+  "updatedAt": "2026-12-31T10:49:19.812Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "freeModels": {
-      "syncedAt": "2026-12-31T10:44:03.425Z",
-      "hash": "ecb7f392",
-      "file": "free-models/data/v/ecb7f392/freeModels.json",
-      "count": 157,
+      "syncedAt": "2026-12-31T10:49:19.763Z",
+      "hash": "a5b2bac6",
+      "file": "free-models/data/v/a5b2bac6/freeModels.json",
+      "count": 156,
       "stats": {
-        "channels": 157,
+        "channels": 156,
         "offers": 192,
-        "api": 101,
-        "product": 56,
+        "api": 103,
+        "product": 53,
         "rawOffers": 192,
         "bySource": {
           "channel": 137,
           "perk": 55
         },
-        "merged": 21,
+        "merged": 22,
         "integrated": 26,
         "offline": 22,
         "featured": 20,
         "excellent": 1,
         "good": 5,
-        "normal": 8,
+        "normal": 9,
         "poor": 1,
-        "other": 122,
+        "other": 120,
         "none": 0
       }
     },
     "builtinChannels": {
-      "syncedAt": "2026-12-31T10:44:03.468Z",
+      "syncedAt": "2026-12-31T10:49:19.805Z",
       "file": "free-models/builtin/free-channels.json",
-      "version": 13,
+      "version": 14,
       "count": 63
     },
     "channelRatings": {
-      "syncedAt": "2026-12-31T10:44:03.474Z",
+      "syncedAt": "2026-12-31T10:49:19.812Z",
       "file": "free-models/builtin/channel-ratings.json",
-      "version": 13,
-      "count": 157
+      "version": 14,
+      "count": 156
     }
   },
   "retained": [
+    "free-models/data/v/a5b2bac6/freeModels.json",
     "free-models/data/v/ecb7f392/freeModels.json",
     "free-models/data/v/25bbf951/freeModels.json",
-    "free-models/data/v/ced2ad9d/freeModels.json",
     "data/v/e48ba0df/hot.json",
     "data/v/0d842f49/selected.json",
     "data/v/91dd793f/catalog.json",

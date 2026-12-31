@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 13,
-  "updatedAt": "2026-12-31T10:43:25.882Z",
+  "version": 14,
+  "updatedAt": "2026-12-31T10:48:42.663Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -15,7 +15,9 @@
       "baseUrl": "https://index-translate.bilibili.com/v1",
       "homepage": "https://index-translate.bilibili.com/site/home.html",
       "domain": "index-translate.bilibili.com",
-      "omrProviderIds": [],
+      "omrProviderIds": [
+        "builtin:340c3ae118"
+      ],
       "omrChannelIds": []
     },
     {
@@ -32,6 +34,23 @@
       "domain": "100milionseek.top",
       "omrProviderIds": [
         "builtin:100milionseek-top"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:agnes-ai-cn",
+      "name": "Agnes AI",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 73,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://apihub.agnes-ai.com/v1",
+      "homepage": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+      "domain": "apihub.agnes-ai.com",
+      "omrProviderIds": [
+        "agnes-com"
       ],
       "omrChannelIds": []
     },
@@ -181,34 +200,6 @@
         "anyapi"
       ],
       "omrChannelIds": []
-    },
-    {
-      "itemId": "ch:apihub-agnes-ai-com",
-      "name": "Agnes AI",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 48,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "https://apihub.agnes-ai.com/v1",
-      "homepage": "https://agnes-ai.com",
-      "domain": "apihub.agnes-ai.com",
-      "omrProviderIds": [
-        "agnes-com"
-      ],
-      "omrChannelIds": [],
-      "usage": {
-        "attempts": 5,
-        "successes": 0,
-        "failures": 5,
-        "successRate": 0,
-        "kinds": {
-          "transport": 5
-        },
-        "evaluatedAt": "2026-12-30T21:00:26.667Z"
-      },
-      "ratedAt": "2026-12-30T21:00:26.667Z"
     },
     {
       "itemId": "ch:apinex-bond",
@@ -623,6 +614,21 @@
       "omrChannelIds": []
     },
     {
+      "itemId": "ch:free-oxr-somark-cn",
+      "name": "SoMark",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 70,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://free-oxr.somark.cn/api/v1",
+      "homepage": "https://somark.cn/oxr",
+      "domain": "free-oxr.somark.cn",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
       "itemId": "ch:freeai-com",
       "name": "FreeAI.com",
       "group": "api",
@@ -1004,9 +1010,9 @@
       "itemId": "ch:maas-api-unisound-com",
       "name": "云知声 Token Hub",
       "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 70,
+      "grade": "normal",
+      "gradeLabel": "一般",
+      "score": 76,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://maas-api.unisound.com/v1",
@@ -1504,6 +1510,23 @@
       "domain": "api.sambanova.ai",
       "omrProviderIds": [
         "builtin:sambanova-ai"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:scaledown-ai",
+      "name": "ScaleDown",
+      "group": "api",
+      "grade": "normal",
+      "gradeLabel": "一般",
+      "score": 68,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.scaledown.ai",
+      "homepage": "https://docs.scaledown.ai/introduction",
+      "domain": "api.scaledown.ai",
+      "omrProviderIds": [
+        "builtin:scaledown-ai"
       ],
       "omrChannelIds": []
     },
@@ -2415,24 +2438,6 @@
       "periodTag": "weekly"
     },
     {
-      "itemId": "ch:scaledown-ai",
-      "name": "ScaleDown",
-      "group": "product",
-      "grade": "normal",
-      "gradeLabel": "一般",
-      "score": 68,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "https://api.scaledown.ai",
-      "homepage": "https://docs.scaledown.ai/introduction",
-      "domain": "docs.scaledown.ai",
-      "omrProviderIds": [
-        "builtin:scaledown-ai"
-      ],
-      "omrChannelIds": [],
-      "periodTag": "other"
-    },
-    {
       "itemId": "ch:scnet-cn",
       "name": "国家超算互联网 (SCNet)",
       "group": "product",
@@ -2477,24 +2482,6 @@
       "homepage": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
       "domain": "siliconflow.cn",
       "omrProviderIds": [],
-      "omrChannelIds": [],
-      "periodTag": "other"
-    },
-    {
-      "itemId": "ch:somark-cn",
-      "name": "SoMark",
-      "group": "product",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 70,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "https://free-oxr.somark.cn/api/v1",
-      "homepage": "https://somark.cn/oxr",
-      "domain": "somark.cn",
-      "omrProviderIds": [
-        "builtin:somark-cn"
-      ],
       "omrChannelIds": [],
       "periodTag": "other"
     },
@@ -2570,17 +2557,17 @@
       "group": "product",
       "grade": "normal",
       "gradeLabel": "一般",
-      "score": 76,
+      "score": 64,
       "display": "active",
       "routerStatus": "none",
-      "baseUrl": "https://maas-api.unisound.com/v1",
+      "baseUrl": "",
       "homepage": "https://maas.unisound.com",
       "domain": "maas.unisound.com",
       "omrProviderIds": [
         "builtin:unisound-com"
       ],
       "omrChannelIds": [],
-      "periodTag": "weekly"
+      "periodTag": "other"
     },
     {
       "itemId": "ch:vlm-run",
@@ -2613,24 +2600,6 @@
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "newcomer"
-    },
-    {
-      "itemId": "ch:wiki-agnes-ai-cn",
-      "name": "Agnes AI",
-      "group": "product",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 73,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "https://api.agnes-ai.cn/v1",
-      "homepage": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
-      "domain": "wiki.agnes-ai.cn",
-      "omrProviderIds": [
-        "builtin:wiki-agnes-ai-cn"
-      ],
-      "omrChannelIds": [],
-      "periodTag": "other"
     },
     {
       "itemId": "ch:workbuddy-ai",
@@ -2716,5 +2685,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T10:44:03.474Z"
+  "syncedAt": "2026-12-31T10:49:19.812Z"
 }
