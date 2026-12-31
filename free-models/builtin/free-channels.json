@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 15,
-  "updatedAt": "2026-12-31T10:52:28.528Z",
+  "version": 16,
+  "updatedAt": "2026-12-31T11:20:38.851Z",
   "channels": [
     {
       "key": "builtin:340c3ae118",
@@ -697,7 +697,7 @@
       "homepage": "https://maas.unisound.com",
       "registerUrl": "https://maas.unisound.com/token-plan",
       "needAccount": true,
-      "sourceItemId": "ch:maas-api-unisound-com",
+      "sourceItemId": "ch:unisound-com",
       "note": "",
       "group": "api",
       "grade": "normal",
@@ -1061,7 +1061,7 @@
       "homepage": "https://somark.cn/oxr",
       "registerUrl": "https://somark.cn/oxr",
       "needAccount": false,
-      "sourceItemId": "ch:free-oxr-somark-cn",
+      "sourceItemId": "ch:somark-cn",
       "note": "",
       "group": "api",
       "grade": "other",
@@ -1266,5 +1266,5 @@
       "score": 80
     }
   ],
-  "syncedAt": "2026-12-31T10:53:05.717Z"
+  "syncedAt": "2026-12-31T11:21:26.034Z"
 }

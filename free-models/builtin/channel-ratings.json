@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 15,
-  "updatedAt": "2026-12-31T10:52:28.528Z",
+  "version": 16,
+  "updatedAt": "2026-12-31T11:20:38.851Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -34,23 +34,6 @@
       "domain": "100milionseek.top",
       "omrProviderIds": [
         "builtin:100milionseek-top"
-      ],
-      "omrChannelIds": []
-    },
-    {
-      "itemId": "ch:agnes-ai-cn",
-      "name": "Agnes AI",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 73,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "https://apihub.agnes-ai.com/v1",
-      "homepage": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
-      "domain": "apihub.agnes-ai.com",
-      "omrProviderIds": [
-        "agnes-com"
       ],
       "omrChannelIds": []
     },
@@ -198,6 +181,23 @@
       "domain": "api.anyapi.ai",
       "omrProviderIds": [
         "anyapi"
+      ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:apihub-agnes-ai-com",
+      "name": "Agnes AI",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 73,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://apihub.agnes-ai.com/v1",
+      "homepage": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+      "domain": "apihub.agnes-ai.com",
+      "omrProviderIds": [
+        "agnes-com"
       ],
       "omrChannelIds": []
     },
@@ -614,21 +614,6 @@
       "omrChannelIds": []
     },
     {
-      "itemId": "ch:free-oxr-somark-cn",
-      "name": "SoMark",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 70,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "https://free-oxr.somark.cn/api/v1",
-      "homepage": "https://somark.cn/oxr",
-      "domain": "free-oxr.somark.cn",
-      "omrProviderIds": [],
-      "omrChannelIds": []
-    },
-    {
       "itemId": "ch:freeai-com",
       "name": "FreeAI.com",
       "group": "api",
@@ -1003,23 +988,6 @@
       "domain": "api.logits.com",
       "omrProviderIds": [
         "builtin:logits-com"
-      ],
-      "omrChannelIds": []
-    },
-    {
-      "itemId": "ch:maas-api-unisound-com",
-      "name": "云知声 Token Hub",
-      "group": "api",
-      "grade": "normal",
-      "gradeLabel": "一般",
-      "score": 76,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "https://maas-api.unisound.com/v1",
-      "homepage": "https://maas.unisound.com",
-      "domain": "maas-api.unisound.com",
-      "omrProviderIds": [
-        "builtin:maas-api-unisound-com"
       ],
       "omrChannelIds": []
     },
@@ -1565,6 +1533,21 @@
       "omrChannelIds": []
     },
     {
+      "itemId": "ch:somark-cn",
+      "name": "SoMark",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 70,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://free-oxr.somark.cn/api/v1",
+      "homepage": "https://somark.cn/oxr",
+      "domain": "free-oxr.somark.cn",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
       "itemId": "ch:subq-ai",
       "name": "SubQ Savant",
       "group": "api",
@@ -1679,6 +1662,21 @@
       "omrProviderIds": [
         "builtin:tokenpapa-ai"
       ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:unisound-com",
+      "name": "云知声 Token Hub",
+      "group": "api",
+      "grade": "normal",
+      "gradeLabel": "一般",
+      "score": 76,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://maas-api.unisound.com/v1",
+      "homepage": "https://maas.unisound.com",
+      "domain": "maas-api.unisound.com",
+      "omrProviderIds": [],
       "omrChannelIds": []
     },
     {
@@ -1849,15 +1847,15 @@
       "group": "product",
       "grade": "featured",
       "gradeLabel": "精选",
-      "score": 71,
+      "score": 69,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "",
-      "homepage": "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu",
+      "homepage": "https://help.aliyun.com/zh/model-studio/new-free-quota",
       "domain": "help.aliyun.com",
       "omrProviderIds": [],
       "omrChannelIds": [],
-      "periodTag": "other"
+      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:antigravity-google",
@@ -2002,22 +2000,6 @@
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "other"
-    },
-    {
-      "itemId": "ch:cloudflare-com-product",
-      "name": "Cloudflare",
-      "group": "product",
-      "grade": "normal",
-      "gradeLabel": "一般",
-      "score": 59,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "",
-      "homepage": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
-      "domain": "developers.cloudflare.com",
-      "omrProviderIds": [],
-      "omrChannelIds": [],
-      "periodTag": "daily"
     },
     {
       "itemId": "ch:code-phanthy-com",
@@ -2165,7 +2147,7 @@
     },
     {
       "itemId": "ch:huaweicloud-com",
-      "name": "华为云码道 CodeArts（码力续航计划）",
+      "name": "华为云码道",
       "group": "product",
       "grade": "other",
       "gradeLabel": "其它",
@@ -2273,22 +2255,6 @@
         "mimo"
       ],
       "periodTag": "daily"
-    },
-    {
-      "itemId": "ch:nace-ai",
-      "name": "Nace AI",
-      "group": "product",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 71,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "",
-      "homepage": "https://console.nace.ai/docs/drex/reference/pricing",
-      "domain": "console.nace.ai",
-      "omrProviderIds": [],
-      "omrChannelIds": [],
-      "periodTag": "monthly"
     },
     {
       "itemId": "ch:opencode-ai-product",
@@ -2406,22 +2372,6 @@
       "periodTag": "other"
     },
     {
-      "itemId": "ch:rime-ai",
-      "name": "Rime",
-      "group": "product",
-      "grade": "normal",
-      "gradeLabel": "一般",
-      "score": 79,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "",
-      "homepage": "https://www.rime.ai/pricing",
-      "domain": "rime.ai",
-      "omrProviderIds": [],
-      "omrChannelIds": [],
-      "periodTag": "monthly"
-    },
-    {
       "itemId": "ch:rusherai-com",
       "name": "RusherAI",
       "group": "product",
@@ -2470,22 +2420,6 @@
       "periodTag": "daily"
     },
     {
-      "itemId": "ch:siliconflow-cn-product",
-      "name": "硅基流动",
-      "group": "product",
-      "grade": "poor",
-      "gradeLabel": "较差",
-      "score": 55,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "",
-      "homepage": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
-      "domain": "siliconflow.cn",
-      "omrProviderIds": [],
-      "omrChannelIds": [],
-      "periodTag": "other"
-    },
-    {
       "itemId": "ch:superapp-chat",
       "name": "SuperApp",
       "group": "product",
@@ -2500,22 +2434,6 @@
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "monthly"
-    },
-    {
-      "itemId": "ch:tencent-com-product",
-      "name": "腾讯云 TokenHub",
-      "group": "product",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 65,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "",
-      "homepage": "https://cloud.tencent.com",
-      "domain": "cloud.tencent.com",
-      "omrProviderIds": [],
-      "omrChannelIds": [],
-      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:trae-cn",
@@ -2534,22 +2452,6 @@
         "trae"
       ],
       "periodTag": "monthly"
-    },
-    {
-      "itemId": "ch:ucloud-cn",
-      "name": "UCloud 星图",
-      "group": "product",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 68,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "",
-      "homepage": "https://www.ucloud.cn/site/active/astraflow-credit",
-      "domain": "ucloud.cn",
-      "omrProviderIds": [],
-      "omrChannelIds": [],
-      "periodTag": "newcomer"
     },
     {
       "itemId": "ch:vlm-run",
@@ -2582,25 +2484,6 @@
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "newcomer"
-    },
-    {
-      "itemId": "ch:workbuddy-ai",
-      "name": "WorkBuddy 国际版",
-      "group": "product",
-      "grade": "featured",
-      "gradeLabel": "精选",
-      "score": 78,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "",
-      "homepage": "https://www.workbuddy.ai/",
-      "domain": "workbuddy.ai",
-      "omrProviderIds": [],
-      "omrChannelIds": [
-        "workbuddy-ai",
-        "workbuddy-cn"
-      ],
-      "periodTag": "other"
     },
     {
       "itemId": "ch:xiaohuanxiong-com",
@@ -2667,5 +2550,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T10:53:05.723Z"
+  "syncedAt": "2026-12-31T11:21:26.041Z"
 }
