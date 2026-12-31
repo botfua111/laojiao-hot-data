@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "ace6af49",
-  "updatedAt": "2026-12-31T18:15:30.201Z",
+  "version": "83b0d033",
+  "updatedAt": "2026-12-31T18:15:44.201Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-31T16:00:33.648Z",
-      "hash": "778de665",
-      "file": "hot/data/v/778de665/hot.json",
+      "syncedAt": "2026-12-31T18:15:44.201Z",
+      "hash": "22d36644",
+      "file": "hot/data/v/22d36644/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -122,6 +122,29 @@
           },
           {
             "rank": 5,
+            "id": "dx8lcq19pv7eezl6qmyemdlh6",
+            "storyPublicId": "6e73da46-c635-427f-a527-e2ac15f4c98c",
+            "title": "美国五机构呼吁加速淘汰P-256等密码算法",
+            "source": {
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/dx8lcq19pv7eezl6qmyemdlh6",
+              "original": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
+              "story": "http://localhost:3000/story/6e73da46-c635-427f-a527-e2ac15f4c98c"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "CNET",
+              "Hacker News AI",
+              "9to5Mac"
+            ],
+            "latestAt": "2026-12-31T16:59:39.000Z"
+          },
+          {
+            "rank": 6,
             "id": "rcbbgmb5l4ncl3112z02nu4oz",
             "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
             "title": "Anthropic 因设备指纹采集被起诉，客户端仍留脚本",
@@ -144,7 +167,7 @@
             "latestAt": "2026-12-31T08:00:10.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "kwsa7dw1zttnsscxf7jgbkka0",
             "storyPublicId": "817c30d8-5ac1-478c-81f1-fa3a0cec91a1",
             "title": "Anthropic 因 SpaceX 滥用模型训练 Grok 而切断员工权限",
@@ -168,7 +191,7 @@
             "latestAt": "2026-12-31T00:48:22.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "cl9iekiec83o76ojak5e78ekl",
             "storyPublicId": "626738cb-3618-4bef-b34a-10b3da7f8798",
             "title": "面壁智能开源 MiniCPM-o 5.5 全模态智能体",
@@ -193,7 +216,7 @@
             "latestAt": "2026-12-30T12:58:27.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "i97v123w1xlf8zjzoylug6x3v",
             "storyPublicId": "90e52621-1bd6-4ff9-a773-860ba7201069",
             "title": "Meta AI负责人道歉并称贬低人类言论是思想实验",
@@ -217,51 +240,29 @@
             "latestAt": "2026-12-31T01:32:55.000Z"
           },
           {
-            "rank": 9,
-            "id": "dx8lcq19pv7eezl6qmyemdlh6",
-            "storyPublicId": "6e73da46-c635-427f-a527-e2ac15f4c98c",
-            "title": "美国五机构呼吁加速淘汰P-256等密码算法",
-            "source": {
-              "name": "Hacker News AI"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/dx8lcq19pv7eezl6qmyemdlh6",
-              "original": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
-              "story": "http://localhost:3000/story/6e73da46-c635-427f-a527-e2ac15f4c98c"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "Hacker News AI",
-              "9to5Mac"
-            ],
-            "latestAt": "2026-12-31T11:04:10.000Z"
-          },
-          {
             "rank": 10,
-            "id": "xx8n87hajpjez81pu1jgkj7tn",
-            "storyPublicId": "e9bf7b1f-a99b-4233-83d4-467d6a855e14",
-            "title": "匿名上传朗兰兹互反律证明代码，被指与Anthropic研究员有关",
+            "id": "ttizf1mnwyfkwbludhdaywi5b",
+            "storyPublicId": "d7882e6d-59d3-4a68-bf57-c19cc2014483",
+            "title": "CMU 提出潜空间编程 LSP，物理基准达 64.9%",
             "source": {
-              "name": "爱范儿"
+              "name": "机器之心"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/xx8n87hajpjez81pu1jgkj7tn",
-              "original": "https://www.ifanr.com/1705713?utm_source=rss&utm_medium=rss&utm_campaign",
-              "story": "http://localhost:3000/story/e9bf7b1f-a99b-4233-83d4-467d6a855e14"
+              "laojiao-hot": "http://localhost:3000/items/ttizf1mnwyfkwbludhdaywi5b",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084415&idx=1&sn=e6b1cc6325c17f0db431c4eaeab33052&chksm=85c2b41b9a57b7603874c7699107e94f04702ffd9b5f4e230bafaca79e161e70ff01b11db778&xtrack=1",
+              "story": "http://localhost:3000/story/d7882e6d-59d3-4a68-bf57-c19cc2014483"
             },
             "sourceCount": 2,
             "signalCount": 0,
             "participantCount": 2,
             "sourceNames": [
-              "APPSO",
-              "爱范儿"
+              "MarkTechPost",
+              "机器之心"
             ],
-            "latestAt": "2026-12-31T03:11:59.000Z"
+            "latestAt": "2026-12-31T17:58:14.000Z"
           }
         ],
-        "syncedAt": "2026-12-31T16:00:33.648Z"
+        "syncedAt": "2026-12-31T18:15:44.201Z"
       }
     },
     "selected": {
@@ -301,13 +302,13 @@
     }
   },
   "retained": [
-    "hot/data/v/778de665/hot.json",
+    "hot/data/v/22d36644/hot.json",
     "hot/data/v/67eb99a8/selected.json",
     "hot/data/v/91dd793f/catalog.json",
+    "hot/data/v/778de665/hot.json",
     "hot/data/v/52cce361/selected.json",
     "hot/data/v/0216afd8/selected.json",
     "hot/data/v/d63d0c96/hot.json",
-    "hot/data/v/9ca889ca/hot.json",
     "data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
     "data/v/f38fcb24/freeModels.json",
