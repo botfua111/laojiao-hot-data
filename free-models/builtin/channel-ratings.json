@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 14,
-  "updatedAt": "2026-12-31T10:48:42.663Z",
+  "version": 15,
+  "updatedAt": "2026-12-31T10:52:28.528Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -2552,24 +2552,6 @@
       "periodTag": "newcomer"
     },
     {
-      "itemId": "ch:unisound-com",
-      "name": "云知声",
-      "group": "product",
-      "grade": "normal",
-      "gradeLabel": "一般",
-      "score": 64,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "",
-      "homepage": "https://maas.unisound.com",
-      "domain": "maas.unisound.com",
-      "omrProviderIds": [
-        "builtin:unisound-com"
-      ],
-      "omrChannelIds": [],
-      "periodTag": "other"
-    },
-    {
       "itemId": "ch:vlm-run",
       "name": "VLM Run",
       "group": "product",
@@ -2685,5 +2667,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T10:49:19.812Z"
+  "syncedAt": "2026-12-31T10:53:05.723Z"
 }

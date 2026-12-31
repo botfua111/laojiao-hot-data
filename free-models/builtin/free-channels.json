@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 14,
-  "updatedAt": "2026-12-31T10:48:42.663Z",
+  "version": 15,
+  "updatedAt": "2026-12-31T10:52:28.528Z",
   "channels": [
     {
       "key": "builtin:340c3ae118",
@@ -700,8 +700,8 @@
       "sourceItemId": "ch:maas-api-unisound-com",
       "note": "",
       "group": "api",
-      "grade": "other",
-      "score": 70,
+      "grade": "normal",
+      "score": 76,
       "domain": "maas-api.unisound.com"
     },
     {
@@ -1027,7 +1027,7 @@
       "group": "api",
       "grade": "normal",
       "score": 68,
-      "domain": "docs.scaledown.ai"
+      "domain": "api.scaledown.ai"
     },
     {
       "key": "builtin:silvrai-net",
@@ -1061,12 +1061,12 @@
       "homepage": "https://somark.cn/oxr",
       "registerUrl": "https://somark.cn/oxr",
       "needAccount": false,
-      "sourceItemId": "ch:somark-cn",
+      "sourceItemId": "ch:free-oxr-somark-cn",
       "note": "",
       "group": "api",
       "grade": "other",
       "score": 70,
-      "domain": "somark.cn"
+      "domain": "free-oxr.somark.cn"
     },
     {
       "key": "builtin:subq-ai",
@@ -1248,50 +1248,6 @@
       "domain": "app.vllm-sr.ai"
     },
     {
-      "key": "builtin:unisound-com",
-      "name": "云知声 Unisound Token Hub",
-      "baseUrl": "https://maas-api.unisound.com/v1",
-      "protocol": "openai",
-      "models": [
-        "u2-flash",
-        "u2-med",
-        "u2-radimed",
-        "u2-asr",
-        "u2-tts",
-        "u2-ocr",
-        "u2-ocr-med"
-      ],
-      "homepage": "https://maas.unisound.com",
-      "registerUrl": "https://maas.unisound.com/token-plan",
-      "needAccount": true,
-      "sourceItemId": "ch:unisound-com",
-      "note": "",
-      "group": "api",
-      "domain": "maas.unisound.com",
-      "grade": "normal",
-      "score": 76
-    },
-    {
-      "key": "builtin:wiki-agnes-ai-cn",
-      "name": "Agnes AI",
-      "baseUrl": "https://api.agnes-ai.cn/v1",
-      "protocol": "openai",
-      "models": [
-        "agnes-3.0-flash",
-        "agnes-image-2.5-flash",
-        "agnes-video-2.5-flash"
-      ],
-      "homepage": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
-      "registerUrl": "https://platform.agnes-ai.cn",
-      "needAccount": true,
-      "sourceItemId": "ch:wiki-agnes-ai-cn",
-      "note": "",
-      "group": "api",
-      "domain": "wiki.agnes-ai.cn",
-      "grade": "other",
-      "score": 73
-    },
-    {
       "key": "builtin:bypassed-sh",
       "name": "bypassed.sh",
       "baseUrl": "https://api.bypassed.sh/v1",
@@ -1310,5 +1266,5 @@
       "score": 80
     }
   ],
-  "syncedAt": "2026-12-31T10:49:19.805Z"
+  "syncedAt": "2026-12-31T10:53:05.717Z"
 }
