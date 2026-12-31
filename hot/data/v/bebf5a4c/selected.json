@@ -4,6 +4,52 @@
   "count": 58,
   "items": [
     {
+      "id": "y3bmnelp67ru9k9klvcoc73ad",
+      "title": "2026年AI数据中心如何重塑美国能源版图",
+      "originalTitle": "2026’s biggest power play",
+      "summary": "2026年生成式AI推动美国大规模数据中心建设，科技公司成为能源领域的重要力量。Meta在路易斯安那州的AI数据中心项目规模从270亿美元膨胀至500亿美元，Entergy计划新建的燃气电厂从3座增至10座。",
+      "source": {
+        "name": "The Verge · AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/y3bmnelp67ru9k9klvcoc73ad",
+        "original": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+      },
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "discoveredAt": "2026-12-31T12:12:00.518Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "原文梳理了AI数据中心扩张对能源格局的冲击，并给出居民补贴行业的量化证据，可帮助读者理解这一趋势的规模与争议。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/y3bmnelp67ru9k9klvcoc73ad"
+      }
+    },
+    {
+      "id": "gycymhjbv6652rys471wsu21t",
+      "title": "Claudebus：430 行、仅标准库的 AI 编码代理局域网消息总线",
+      "originalTitle": "Claudebus – A 430-line, stdlib-only LAN message bus for AI coding agents",
+      "summary": "Claudebus 是一个单文件、零依赖的局域网消息总线，用于让 Claude Code、Gemini 等 AI 编码代理在多台机器间直接通信，无需人工复制粘贴。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/gycymhjbv6652rys471wsu21t",
+        "original": "https://github.com/amateurhour81/claudebus"
+      },
+      "publishedAt": "2026-12-31T09:22:15.000Z",
+      "discoveredAt": "2026-12-31T10:16:12.127Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "单文件、零依赖的局域网消息总线，可让多台机器上的 AI 编码代理直接通信，并提供 HTTP API 与长轮询读取。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/gycymhjbv6652rys471wsu21t"
+      }
+    },
+    {
       "id": "pw7w3733sch7elauj091zyjsx",
       "title": "临界点灵巧手进厂造自己：双引擎框架如何自学与自纠",
       "originalTitle": "灵巧手真进厂造自己了！我们去车间看了看",
@@ -1269,52 +1315,6 @@
       }
     },
     {
-      "id": "fujcrkh5fidw8t5qg7i6xbusi",
-      "title": "Qoder 上线 Craft Studio 云端视频工作台，开放 Managed Agent API 白牌集成",
-      "originalTitle": "Craft Studio：告别「无限画布」理线，用 Managed Agent API 搭一座云端片场",
-      "summary": "Qoder 于 12 月 18 日上线 Craft Studio，一款基于 QCA Managed Agent API 的 Web 端 AI 视频工作台，支持多图参考快速出片、四阶段制片流水线和浏览器内多轨剪辑。",
-      "source": {
-        "name": "Qoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/fujcrkh5fidw8t5qg7i6xbusi",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzE5ODI2NzI5Nw==&mid=2247495990&idx=1&sn=8bf8d2c487476a37193beecf541f0577&chksm=973be6434548bd056c84f8c157abd212307bba05758ec9bf555f0568f8524c297d9f66f42ba7&xtrack=1"
-      },
-      "publishedAt": "2026-12-28T10:25:00.000Z",
-      "discoveredAt": "2026-12-28T10:28:07.000Z",
-      "category": "ai-products",
-      "score": 62,
-      "selected": true,
-      "reason": "原文展示了 AI 视频从画布工具到可集成 Agent API 的架构分层，给出了四个接口的白牌接入路径和压测数据。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/fujcrkh5fidw8t5qg7i6xbusi"
-      }
-    },
-    {
-      "id": "h35wqoeru2571elb5qvtak65g",
-      "title": "蚂蚁百灵 Ling-3.3-flash 以41分登顶全球开源 Flash 模型榜",
-      "originalTitle": null,
-      "summary": "蚂蚁百灵新一代 Flash 模型 Ling-3.3-flash 在 Artificial Analysis 榜单中以41分综合智能得分位列全球开源 Flash 模型首位。该模型于12月26日发布并开源，延续560B总参数、25B激活参数规模，支持100万 Token 上下文，综合智能得分较上一代提升11分，输出 Token 消耗减少27%，并同步开源终端编程智能体 Ling-Harness。",
-      "source": {
-        "name": "雷峰网"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/h35wqoeru2571elb5qvtak65g",
-        "original": "https://www.leiphone.com/category/industrynews/HZTaDf9kV2fcxJ1u.html"
-      },
-      "publishedAt": "2026-12-28T07:36:00.000Z",
-      "discoveredAt": "2026-12-28T09:58:02.352Z",
-      "category": "ai-models",
-      "score": 78,
-      "selected": true,
-      "reason": "榜单给出综合智能得分与效率提升的具体数字，可据此判断该模型在开源 Flash 阵营中的位置。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/h35wqoeru2571elb5qvtak65g"
-      }
-    },
-    {
       "id": "rcbbgmb5l4ncl3112z02nu4oz",
       "title": "Claude 桌面客户端被曝内置隐藏扫描模块，Anthropic 称用于识别账号贩子",
       "originalTitle": "全网炸锅！Claude客户端内置木马被发现，A社远程激活，全盘扫描",
@@ -1338,5 +1338,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-31T08:45:06.485Z"
+  "syncedAt": "2026-12-31T12:15:11.532Z"
 }
