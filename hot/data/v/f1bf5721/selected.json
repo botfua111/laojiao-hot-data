@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 55,
+  "count": 56,
   "items": [
+    {
+      "id": "h3dz1yzwhcc33nqkoh8fgedco",
+      "title": "AI 智能体提出数学新方法，专家称其思路难以理解",
+      "originalTitle": "AI is coming up with math that even experts find strange",
+      "summary": "TechCrunch 转述《纽约时报》报道称，OpenAI 今年秋天让 AI 智能体寻找数学与计算机科学突破，用被称为 tensor geometry 的方法处理了黎曼猜想，该方法源自 AI 对芯片逻辑电路问题的研究。",
+      "source": {
+        "name": "TechCrunch · AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/h3dz1yzwhcc33nqkoh8fgedco",
+        "original": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+      },
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "discoveredAt": "2026-12-31T20:03:01.469Z",
+      "category": "opinion",
+      "score": 76,
+      "selected": true,
+      "reason": "文章转述《纽约时报》报道，呈现 AI 智能体在数学与计算机科学中提出新方法后，专家对理解难度与创新定义的讨论。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/h3dz1yzwhcc33nqkoh8fgedco"
+      }
+    },
+    {
+      "id": "ga6113d70ryeaoyrgrkpwsd2h",
+      "title": "OpenAI 工程师 Brendan Gregg 分享用 AI 智能体修复性能问题的提示词",
+      "originalTitle": "OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”",
+      "summary": "OpenAI 性能工程师 Brendan Gregg 分享了他用于让 AI 智能体分析 CPU profile、按预期加速排序优化项并执行修复的提示词，他估计工程师现在每周可修复数十个性能问题。",
+      "source": {
+        "name": "The New Stack"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ga6113d70ryeaoyrgrkpwsd2h",
+        "original": "https://thenewstack.io/brendan-gregg-performance-prompts/"
+      },
+      "publishedAt": "2026-12-31T18:05:29.000Z",
+      "discoveredAt": "2026-12-31T19:03:01.829Z",
+      "category": "tip",
+      "score": 77,
+      "selected": true,
+      "reason": "原文给出 Gregg 用于让 AI 智能体分析 CPU profile、按预期加速排序并执行修复的提示词，以及 OpenAI 内部 Performance Factory 的 Codex 调查流程。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ga6113d70ryeaoyrgrkpwsd2h"
+      }
+    },
     {
       "id": "lfo6qr506gn2mmc6tyk4tmud3",
       "title": "Igotchu：面向AI编码智能体的证据门控安全与SEO审计技能发布",
@@ -1223,29 +1269,6 @@
       }
     },
     {
-      "id": "ndx7nnr3pef148djzywk2t2x2",
-      "title": "WEX 如何用 Amazon Bedrock AgentCore 构建面向人与智能体的身份感知 MCP 网关",
-      "originalTitle": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-      "summary": "WEX 与 AWS Professional Services 合作，基于 Amazon Bedrock AgentCore gateway 和 AgentCore identity 构建了共享的 WEX MCP Gateway，为约 6,500 名员工及 AI 智能体提供统一的企业系统访问入口。",
-      "source": {
-        "name": "AWS Machine Learning Blog"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ndx7nnr3pef148djzywk2t2x2",
-        "original": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
-      },
-      "publishedAt": "2026-12-28T18:05:17.000Z",
-      "discoveredAt": "2026-12-28T18:07:01.759Z",
-      "category": "tip",
-      "score": 60,
-      "selected": true,
-      "reason": "原文给出了WEX在Amazon Bedrock AgentCore上构建身份感知MCP网关的完整架构与落地经验，读者可据此评估该模式在自身企业环境中的可迁移性。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ndx7nnr3pef148djzywk2t2x2"
-      }
-    },
-    {
       "id": "rcbbgmb5l4ncl3112z02nu4oz",
       "title": "Claude 桌面客户端被曝内置隐藏扫描模块，Anthropic 称用于识别账号贩子",
       "originalTitle": "全网炸锅！Claude客户端内置木马被发现，A社远程激活，全盘扫描",
@@ -1269,5 +1292,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-31T18:00:29.539Z"
+  "syncedAt": "2026-12-31T20:15:06.761Z"
 }
