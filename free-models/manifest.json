@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "name": "laojiao-hot-data",
+  "version": "370c3a38",
+  "updatedAt": "2026-12-31T04:55:31.001Z",
+  "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
+  "channels": {
+    "freeModels": {
+      "syncedAt": "2026-12-31T04:55:30.967Z",
+      "hash": "0503781e",
+      "file": "free-models/data/v/0503781e/freeModels.json",
+      "count": 159,
+      "stats": {
+        "channels": 159,
+        "offers": 191,
+        "api": 99,
+        "product": 60,
+        "rawOffers": 191,
+        "bySource": {
+          "channel": 136,
+          "perk": 55
+        },
+        "merged": 20,
+        "integrated": 5,
+        "offline": 24,
+        "featured": 20,
+        "excellent": 1,
+        "good": 5,
+        "normal": 8,
+        "poor": 1,
+        "other": 124,
+        "none": 0
+      }
+    },
+    "builtinChannels": {
+      "syncedAt": "2026-12-31T04:55:30.998Z",
+      "file": "free-models/builtin/free-channels.json",
+      "version": 10,
+      "count": 63
+    },
+    "channelRatings": {
+      "syncedAt": "2026-12-31T04:55:31.001Z",
+      "file": "free-models/builtin/channel-ratings.json",
+      "version": 10,
+      "count": 159
+    }
+  },
+  "retained": [
+    "free-models/data/v/0503781e/freeModels.json",
+    "data/v/e48ba0df/hot.json",
+    "data/v/0d842f49/selected.json",
+    "data/v/91dd793f/catalog.json",
+    "data/v/e1e9e6f4/freeModels.json",
+    "data/v/f38fcb24/freeModels.json",
+    "data/v/43429fd8/hot.json",
+    "data/v/a2adfbf2/hot.json",
+    "data/v/bd4d3f52/selected.json",
+    "data/v/695a94d6/selected.json",
+    "data/v/93224db4/catalog.json",
+    "data/v/9b8739aa/catalog.json"
+  ]
+}
