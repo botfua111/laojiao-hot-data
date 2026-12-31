@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "7118f512",
-  "updatedAt": "2026-12-31T07:45:05.099Z",
+  "version": "2f4c8ad2",
+  "updatedAt": "2026-12-31T07:45:16.487Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-31T07:30:18.141Z",
-      "hash": "0b0a0667",
-      "file": "hot/data/v/0b0a0667/hot.json",
+      "syncedAt": "2026-12-31T07:45:16.487Z",
+      "hash": "b9deff8a",
+      "file": "hot/data/v/b9deff8a/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -215,6 +215,29 @@
           },
           {
             "rank": 9,
+            "id": "dt5tl2h5j7uoh2kbqvjib5hi4",
+            "storyPublicId": "e6b53d9d-e07d-428b-8cf3-612ffab86acd",
+            "title": "Anthropic终止Claude桌面端反欺诈测试并删除数据",
+            "source": {
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/dt5tl2h5j7uoh2kbqvjib5hi4",
+              "original": "https://www.ithome.com/1/050/382.htm",
+              "story": "http://localhost:3000/story/e6b53d9d-e07d-428b-8cf3-612ffab86acd"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "雷峰网",
+              "CNBC Technology"
+            ],
+            "latestAt": "2026-12-31T07:24:18.000Z"
+          },
+          {
+            "rank": 10,
             "id": "xablhoym02azs49gt3jzweden",
             "storyPublicId": "5539ee81-7983-4777-8e05-9c39306cb16e",
             "title": "WorkBuddy 三款 Flash 模型开启限时免费",
@@ -234,32 +257,9 @@
               "腾讯WorkBuddy"
             ],
             "latestAt": "2026-12-31T03:40:39.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "euqhhls856q31xc70h48t2j1o",
-            "storyPublicId": "9aee66bd-522b-47e9-a46e-6f5332894eb7",
-            "title": "Meta 首席 AI 官汪滔争议言论与道歉",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/euqhhls856q31xc70h48t2j1o",
-              "original": "https://www.ithome.com/1/049/445.htm",
-              "story": "http://localhost:3000/story/9aee66bd-522b-47e9-a46e-6f5332894eb7"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "CNN Business Tech",
-              "TechCrunch · AI"
-            ],
-            "latestAt": "2026-12-30T23:46:04.000Z"
           }
         ],
-        "syncedAt": "2026-12-31T07:30:18.141Z"
+        "syncedAt": "2026-12-31T07:45:16.487Z"
       }
     },
     "selected": {
@@ -299,13 +299,13 @@
     }
   },
   "retained": [
-    "hot/data/v/0b0a0667/hot.json",
+    "hot/data/v/b9deff8a/hot.json",
     "hot/data/v/cb4eb290/selected.json",
     "hot/data/v/91dd793f/catalog.json",
+    "hot/data/v/0b0a0667/hot.json",
     "hot/data/v/7bd3abf9/selected.json",
     "hot/data/v/3ad251e2/hot.json",
     "hot/data/v/e19bad15/selected.json",
-    "hot/data/v/b46e5c75/hot.json",
     "data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
     "data/v/f38fcb24/freeModels.json",
