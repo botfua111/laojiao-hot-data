@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "88204717",
-  "updatedAt": "2026-12-31T05:45:35.454Z",
+  "version": "b71a5437",
+  "updatedAt": "2026-12-31T05:45:48.834Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-31T04:15:39.408Z",
-      "hash": "e48ba0df",
-      "file": "hot/data/v/e48ba0df/hot.json",
+      "syncedAt": "2026-12-31T05:45:48.834Z",
+      "hash": "cb581e5c",
+      "file": "hot/data/v/cb581e5c/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -118,6 +118,30 @@
           },
           {
             "rank": 5,
+            "id": "ada9e2f3vv54vwei8ooel38ke",
+            "storyPublicId": "ec14b39d-b78b-46ff-ae16-6236e4b9ee2d",
+            "title": "阿里发布Qwen-Audio-4系列语音模型，三款API上线千问平台",
+            "source": {
+              "name": "千问AI平台"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ada9e2f3vv54vwei8ooel38ke",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563080&idx=1&sn=8d49b5de654405f15547e704abf55a82&chksm=e84178e47314e6a994433f405690b3f4969b4ae0277bc0d68fe6e71cf413806ee1d3225fb65b&xtrack=1",
+              "story": "http://localhost:3000/story/ec14b39d-b78b-46ff-ae16-6236e4b9ee2d"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "千问AI平台",
+              "阿里云",
+              "IT之家·人工智能",
+              "雷峰网"
+            ],
+            "latestAt": "2026-12-31T05:32:33.000Z"
+          },
+          {
+            "rank": 6,
             "id": "cl9iekiec83o76ojak5e78ekl",
             "storyPublicId": "626738cb-3618-4bef-b34a-10b3da7f8798",
             "title": "面壁智能开源 MiniCPM-o 5.5 全模态智能体",
@@ -142,7 +166,7 @@
             "latestAt": "2026-12-30T12:58:27.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "f5s1dcs1ldjhm7q19oxh2k2yi",
             "storyPublicId": "90e52621-1bd6-4ff9-a773-860ba7201069",
             "title": "Meta AI负责人道歉并称贬低人类言论是思想实验",
@@ -164,29 +188,6 @@
               "The Verge · AI"
             ],
             "latestAt": "2026-12-31T01:32:55.000Z"
-          },
-          {
-            "rank": 7,
-            "id": "sh43ibyeevdvid4pdmanf78d5",
-            "storyPublicId": "ec14b39d-b78b-46ff-ae16-6236e4b9ee2d",
-            "title": "阿里发布 Qwen-Audio-4 系列语音模型",
-            "source": {
-              "name": "阿里云"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/sh43ibyeevdvid4pdmanf78d5",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzA4NjI4MzM4MQ==&mid=2660264483&idx=1&sn=d5dbe35f703d9d43d904abba84f764f6&chksm=855aced2ff350b78ca4789222c52f80234ea427d88755fa26cf870b1156514322eb334866c71&xtrack=1",
-              "story": "http://localhost:3000/story/ec14b39d-b78b-46ff-ae16-6236e4b9ee2d"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "阿里云",
-              "IT之家·人工智能",
-              "雷峰网"
-            ],
-            "latestAt": "2026-12-31T03:15:00.000Z"
           },
           {
             "rank": 8,
@@ -256,7 +257,7 @@
             "latestAt": "2026-12-31T00:36:08.000Z"
           }
         ],
-        "syncedAt": "2026-12-31T04:15:39.408Z"
+        "syncedAt": "2026-12-31T05:45:48.834Z"
       }
     },
     "selected": {
@@ -296,16 +297,16 @@
     }
   },
   "retained": [
-    "hot/data/v/e48ba0df/hot.json",
+    "hot/data/v/cb581e5c/hot.json",
     "hot/data/v/cee3ff09/selected.json",
     "hot/data/v/91dd793f/catalog.json",
+    "hot/data/v/e48ba0df/hot.json",
     "hot/data/v/0d842f49/selected.json",
     "data/v/e48ba0df/hot.json",
     "data/v/0d842f49/selected.json",
     "data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
     "data/v/f38fcb24/freeModels.json",
-    "data/v/43429fd8/hot.json",
     "data/v/96b498bd/freeModels.json",
     "data/v/93224db4/catalog.json"
   ]
