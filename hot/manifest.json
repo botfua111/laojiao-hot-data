@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "9cf012c3",
-  "updatedAt": "2026-12-31T08:15:06.358Z",
+  "version": "9af5959a",
+  "updatedAt": "2026-12-31T08:15:19.275Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-31T08:00:12.988Z",
-      "hash": "2a0abeea",
-      "file": "hot/data/v/2a0abeea/hot.json",
+      "syncedAt": "2026-12-31T08:15:19.275Z",
+      "hash": "781d2c0d",
+      "file": "hot/data/v/781d2c0d/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -44,9 +44,34 @@
           },
           {
             "rank": 2,
+            "id": "oqm6p5521zdw6n46n3c8g4h17",
+            "storyPublicId": "ea1a9ea5-dfb0-425a-81fb-264daba434ff",
+            "title": "Sand.ai 发布 MAGI-2.5：参考素材增至 70 个",
+            "source": {
+              "name": "苍何"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/oqm6p5521zdw6n46n3c8g4h17",
+              "original": "https://mp.weixin.qq.com/s/B0l1T1zspyqptlQtQd70HQ",
+              "story": "http://localhost:3000/story/ea1a9ea5-dfb0-425a-81fb-264daba434ff"
+            },
+            "sourceCount": 5,
+            "signalCount": 0,
+            "participantCount": 5,
+            "sourceNames": [
+              "爱范儿",
+              "APPSO",
+              "袋鼠帝",
+              "苍何",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-31T06:27:24.000Z"
+          },
+          {
+            "rank": 3,
             "id": "i3zfr276zgfgnizld0ljny72t",
             "storyPublicId": "be98442a-e731-40ab-9c11-884fb2633fc3",
-            "title": "阿里发布Qwen-Image-3.5图像模型，榜单名次说法不一",
+            "title": "阿里发布Qwen-Image-3.5，榜单名次说法不一",
             "source": {
               "name": "千问AI平台"
             },
@@ -67,30 +92,6 @@
               "阿里云"
             ],
             "latestAt": "2026-12-31T07:51:31.000Z"
-          },
-          {
-            "rank": 3,
-            "id": "oqm6p5521zdw6n46n3c8g4h17",
-            "storyPublicId": "ea1a9ea5-dfb0-425a-81fb-264daba434ff",
-            "title": "Sand.ai 发布 MAGI-2.5：参考素材增至 70 个",
-            "source": {
-              "name": "苍何"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/oqm6p5521zdw6n46n3c8g4h17",
-              "original": "https://mp.weixin.qq.com/s/B0l1T1zspyqptlQtQd70HQ",
-              "story": "http://localhost:3000/story/ea1a9ea5-dfb0-425a-81fb-264daba434ff"
-            },
-            "sourceCount": 4,
-            "signalCount": 0,
-            "participantCount": 4,
-            "sourceNames": [
-              "APPSO",
-              "袋鼠帝",
-              "苍何",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-31T06:25:55.000Z"
           },
           {
             "rank": 4,
@@ -260,7 +261,7 @@
             "latestAt": "2026-12-31T03:40:39.000Z"
           }
         ],
-        "syncedAt": "2026-12-31T08:00:12.988Z"
+        "syncedAt": "2026-12-31T08:15:19.275Z"
       }
     },
     "selected": {
@@ -300,12 +301,12 @@
     }
   },
   "retained": [
-    "hot/data/v/2a0abeea/hot.json",
+    "hot/data/v/781d2c0d/hot.json",
     "hot/data/v/3cda95a0/selected.json",
     "hot/data/v/91dd793f/catalog.json",
+    "hot/data/v/2a0abeea/hot.json",
     "hot/data/v/cb4eb290/selected.json",
     "hot/data/v/b9deff8a/hot.json",
-    "hot/data/v/0b0a0667/hot.json",
     "hot/data/v/7bd3abf9/selected.json",
     "data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
