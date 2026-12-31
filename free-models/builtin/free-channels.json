@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 18,
-  "updatedAt": "2026-12-31T12:07:46.699Z",
+  "version": 19,
+  "updatedAt": "2026-12-31T13:05:16.949Z",
   "channels": [
     {
       "key": "builtin:340c3ae118",
@@ -1324,7 +1324,47 @@
       "domain": "api.vmodel.ai",
       "grade": "other",
       "score": 73
+    },
+    {
+      "key": "builtin:nace-ai",
+      "name": "Nace AI (Drex)",
+      "baseUrl": "https://console.nace.ai",
+      "protocol": "openai",
+      "models": [
+        "drex-max-v2.5",
+        "drex-max-v2"
+      ],
+      "homepage": "https://www.nace.ai",
+      "registerUrl": "https://console.nace.ai",
+      "needAccount": true,
+      "sourceItemId": "ch:nace-ai",
+      "note": "",
+      "group": "api",
+      "domain": "console.nace.ai",
+      "grade": "other",
+      "score": 72
+    },
+    {
+      "key": "builtin:rime-ai",
+      "name": "Rime",
+      "baseUrl": "https://coda.api.rime.ai",
+      "protocol": "openai",
+      "models": [
+        "Prism",
+        "Mist v3",
+        "Coda v2",
+        "Rime STT"
+      ],
+      "homepage": "https://www.rime.ai",
+      "registerUrl": "https://app.rime.ai/signup/",
+      "needAccount": true,
+      "sourceItemId": "ch:rime-ai",
+      "note": "",
+      "group": "api",
+      "domain": "coda.api.rime.ai",
+      "grade": "normal",
+      "score": 79
     }
   ],
-  "syncedAt": "2026-12-31T12:08:16.049Z"
+  "syncedAt": "2026-12-31T13:05:51.342Z"
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 22,
-  "updatedAt": "2026-12-31T12:37:30.686Z",
+  "version": 23,
+  "updatedAt": "2026-12-31T13:05:16.949Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -938,6 +938,21 @@
       "omrChannelIds": []
     },
     {
+      "itemId": "ch:nace-ai",
+      "name": "Nace AI",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 72,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://console.nace.ai",
+      "homepage": "https://www.nace.ai",
+      "domain": "console.nace.ai",
+      "omrProviderIds": [],
+      "omrChannelIds": []
+    },
+    {
       "itemId": "ch:oai-endpoints-kepler-ai-cloud-ovh-net",
       "name": "OVHcloud AI",
       "group": "api",
@@ -1167,6 +1182,21 @@
       "omrProviderIds": [
         "builtin:respan-ai"
       ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:rime-ai",
+      "name": "Rime",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 78,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://coda.api.rime.ai/",
+      "homepage": "https://www.rime.ai",
+      "domain": "coda.api.rime.ai",
+      "omrProviderIds": [],
       "omrChannelIds": []
     },
     {
@@ -1987,22 +2017,6 @@
       "periodTag": "daily"
     },
     {
-      "itemId": "ch:nace-ai",
-      "name": "Nace AI",
-      "group": "product",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 71,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "https://console.nace.ai",
-      "homepage": "https://console.nace.ai/docs/drex/reference/pricing",
-      "domain": "console.nace.ai",
-      "omrProviderIds": [],
-      "omrChannelIds": [],
-      "periodTag": "monthly"
-    },
-    {
       "itemId": "ch:opencode-ai-product",
       "name": "OpenCode",
       "group": "product",
@@ -2116,22 +2130,6 @@
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "other"
-    },
-    {
-      "itemId": "ch:rime-ai",
-      "name": "Rime",
-      "group": "product",
-      "grade": "normal",
-      "gradeLabel": "一般",
-      "score": 79,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "",
-      "homepage": "https://www.rime.ai/pricing",
-      "domain": "rime.ai",
-      "omrProviderIds": [],
-      "omrChannelIds": [],
-      "periodTag": "monthly"
     },
     {
       "itemId": "ch:rusherai-com",
@@ -2280,5 +2278,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T12:38:10.509Z"
+  "syncedAt": "2026-12-31T13:05:51.347Z"
 }
