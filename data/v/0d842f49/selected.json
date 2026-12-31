@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 54,
+  "count": 56,
   "items": [
+    {
+      "id": "zl1csjev0xzpmjs049f82f7uq",
+      "title": "摩尔线程发布 MTT S180：96GB 显存，首款国产硬件光追显卡，支持千亿模型本地推理",
+      "originalTitle": "摩尔线程 MTT S180 发布：96GB 显存 + 首款国产硬件光追，支持千亿模型本地推理",
+      "summary": "摩尔线程在 MDC 2026 发布 MTT S180 消费级 GPU，提供 96GB 显存、920GB/s 带宽、57.6 TFLOPS FP32 渲染算力和 920 TFLOPS 稠密 AI 算力，支持千亿参数模型本地推理，并是首款支持硬件光线追踪的国产显卡。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/zl1csjev0xzpmjs049f82f7uq",
+        "original": "https://www.ithome.com/1/050/170.htm"
+      },
+      "publishedAt": "2026-12-31T03:06:04.000Z",
+      "discoveredAt": "2026-12-31T03:18:00.519Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "原文给出了 MTT S180 的显存、带宽、算力和本地推理支持，读者可据此判断其与现有消费级显卡的差异。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/zl1csjev0xzpmjs049f82f7uq"
+      }
+    },
+    {
+      "id": "f1ga8jvx31thjhz0gr5avcisy",
+      "title": "美国 NSA 与白宫网络办公室等机构警告 AI 进展可能削弱互联网加密",
+      "originalTitle": "AI advances could weaken internet encryption, US agencies warn",
+      "summary": "美国国家安全局、白宫网络办公室等联邦机构周三警告，人工智能进展可能威胁保护互联网用户的加密标准，呼吁各组织加强网络防御，这是联邦机构首次公开指出这类加密弱点。",
+      "source": {
+        "name": "CNN Business Tech"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/f1ga8jvx31thjhz0gr5avcisy",
+        "original": "https://www.cnn.com/2026/12/30/tech/us-government-ai-encryption-cryptography"
+      },
+      "publishedAt": "2026-12-31T00:40:47.252Z",
+      "discoveredAt": "2026-12-31T01:16:03.176Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "美国联邦机构公开提示 AI 进展可能削弱椭圆曲线加密，并解释了组织向更安全的后量子加密迁移为何更紧迫。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/f1ga8jvx31thjhz0gr5avcisy"
+      }
+    },
     {
       "id": "g3659w2e8tu9b2e2kxr0y26gu",
       "title": "15 个 Agent Harness 横向对比：同模型下 Codex CLI 每任务成本最低",
@@ -277,6 +323,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/g97s0a5hu1p5j2d57l5m0nnid"
+      }
+    },
+    {
+      "id": "sh43ibyeevdvid4pdmanf78d5",
+      "title": "阿里云发布Qwen-Audio-4系列，三款语音模型API上线千问AI平台",
+      "originalTitle": "Qwen-Audio-4上线千问AI平台，三款语音模型API同步开放",
+      "summary": "阿里云发布新一代语音模型Qwen-Audio-4，实时交互（Live）、语音识别（ASR）及语音合成（TTS）三款模型同步上线千问AI平台，面向开发者与企业提供API服务。",
+      "source": {
+        "name": "阿里云"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/sh43ibyeevdvid4pdmanf78d5",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA4NjI4MzM4MQ==&mid=2660264483&idx=1&sn=d5dbe35f703d9d43d904abba84f764f6&chksm=855aced2ff350b78ca4789222c52f80234ea427d88755fa26cf870b1156514322eb334866c71&xtrack=1"
+      },
+      "publishedAt": "2026-12-31T03:15:00.000Z",
+      "discoveredAt": "2026-12-31T03:23:49.000Z",
+      "category": "ai-models",
+      "score": 78,
+      "selected": true,
+      "reason": "原文给出三款语音模型的能力升级、评测成绩与开放入口，读者可据此判断其在实时交互、语音生成和识别场景中的可用性。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/sh43ibyeevdvid4pdmanf78d5"
       }
     },
     {
@@ -1200,29 +1269,6 @@
       }
     },
     {
-      "id": "ra9u0tt2qmcgoa8xyfyfiufyo",
-      "title": "《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会初次审议",
-      "originalTitle": "我国人工智能法草案今日提请审议",
-      "summary": "《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条。草案从人工智能发展、治理和国际合作等方面作出规定，包括建立分级分类治理机制、对关键人工智能作出特别规定，并明确不履行安全义务等行为的法律责任。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ra9u0tt2qmcgoa8xyfyfiufyo",
-        "original": "https://www.ithome.com/1/048/329.htm"
-      },
-      "publishedAt": "2026-12-28T02:34:46.000Z",
-      "discoveredAt": "2026-12-28T02:43:00.909Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "草案共 6 章 81 条，覆盖发展、分级分类治理、国际合作与法律责任，可据此了解我国人工智能基础性立法的框架。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ra9u0tt2qmcgoa8xyfyfiufyo"
-      }
-    },
-    {
       "id": "fpl09ace5xr9fpomsqv4l8z73",
       "title": "Fermion Research 开源 Neutrino-2：26.4B 循环推理模型压缩至 4.8GB，九项评测保留原版 98.8% 得分",
       "originalTitle": "Neutrino-2 开源： 26.4B 压缩至 4.8 GB，九项评测保留原版 98.8% 得分",
@@ -1246,5 +1292,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-31T00:45:27.578Z"
+  "syncedAt": "2026-12-31T03:30:31.422Z"
 }
