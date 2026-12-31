@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "ef857642",
-  "updatedAt": "2026-12-31T06:15:33.913Z",
+  "version": "b46e0fd9",
+  "updatedAt": "2026-12-31T06:30:42.304Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2026-12-31T05:45:48.834Z",
-      "hash": "cb581e5c",
-      "file": "hot/data/v/cb581e5c/hot.json",
+      "syncedAt": "2026-12-31T06:30:42.304Z",
+      "hash": "b46e5c75",
+      "file": "hot/data/v/b46e5c75/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -191,6 +191,29 @@
           },
           {
             "rank": 8,
+            "id": "oqm6p5521zdw6n46n3c8g4h17",
+            "storyPublicId": "ea1a9ea5-dfb0-425a-81fb-264daba434ff",
+            "title": "Sand.ai 发布 MAGI-2.5 视频模型",
+            "source": {
+              "name": "苍何"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/oqm6p5521zdw6n46n3c8g4h17",
+              "original": "https://mp.weixin.qq.com/s/B0l1T1zspyqptlQtQd70HQ",
+              "story": "http://localhost:3000/story/ea1a9ea5-dfb0-425a-81fb-264daba434ff"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "袋鼠帝",
+              "苍何",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-31T06:19:00.000Z"
+          },
+          {
+            "rank": 9,
             "id": "xablhoym02azs49gt3jzweden",
             "storyPublicId": "5539ee81-7983-4777-8e05-9c39306cb16e",
             "title": "WorkBuddy 三款 Flash 模型开启限时免费",
@@ -212,7 +235,7 @@
             "latestAt": "2026-12-31T03:40:39.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "euqhhls856q31xc70h48t2j1o",
             "storyPublicId": "9aee66bd-522b-47e9-a46e-6f5332894eb7",
             "title": "Meta 首席 AI 官汪滔争议言论与道歉",
@@ -233,31 +256,9 @@
               "TechCrunch · AI"
             ],
             "latestAt": "2026-12-30T23:46:04.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "l6z79vxodbnmf20z4ko2yldcu",
-            "storyPublicId": "0d64c2ce-d23b-4399-ac4b-f657cb9a6fc0",
-            "title": "杭州经韬2亿元认购马赫心科技新增注册资本",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/l6z79vxodbnmf20z4ko2yldcu",
-              "original": "https://www.ithome.com/1/050/072.htm",
-              "story": "http://localhost:3000/story/0d64c2ce-d23b-4399-ac4b-f657cb9a6fc0"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "车东西",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-31T00:36:08.000Z"
           }
         ],
-        "syncedAt": "2026-12-31T05:45:48.834Z"
+        "syncedAt": "2026-12-31T06:30:42.304Z"
       }
     },
     "selected": {
@@ -297,13 +298,13 @@
     }
   },
   "retained": [
-    "hot/data/v/cb581e5c/hot.json",
+    "hot/data/v/b46e5c75/hot.json",
     "hot/data/v/8f2d83a3/selected.json",
     "hot/data/v/91dd793f/catalog.json",
+    "hot/data/v/cb581e5c/hot.json",
     "hot/data/v/cee3ff09/selected.json",
     "hot/data/v/e48ba0df/hot.json",
     "hot/data/v/0d842f49/selected.json",
-    "data/v/e48ba0df/hot.json",
     "data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
     "data/v/f38fcb24/freeModels.json",
