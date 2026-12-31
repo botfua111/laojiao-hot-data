@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 30,
-  "updatedAt": "2026-12-31T20:05:55.967Z",
+  "version": 31,
+  "updatedAt": "2026-12-31T20:46:47.045Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -710,11 +710,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 76,
-      "display": "offline",
+      "score": 77,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.inferbase.ai/v1",
-      "homepage": "https://inferbase.ai/",
+      "homepage": "https://inferbase.ai",
       "domain": "api.inferbase.ai",
       "omrProviderIds": [
         "inferbase"
@@ -725,13 +725,13 @@
       "itemId": "ch:inferway-ai",
       "name": "Inferway",
       "group": "api",
-      "grade": "featured",
-      "gradeLabel": "精选",
-      "score": 79,
-      "display": "offline",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 83,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.inferway.ai/v1",
-      "homepage": "https://inferway.ai/",
+      "homepage": "https://inferway.ai",
       "domain": "api.inferway.ai",
       "omrProviderIds": [
         "builtin:inferway-ai"
@@ -742,13 +742,13 @@
       "itemId": "ch:integrate-api-nvidia-com",
       "name": "英伟达 NIM",
       "group": "api",
-      "grade": "good",
-      "gradeLabel": "良好",
-      "score": 71,
-      "display": "offline",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 82,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
-      "homepage": "https://build.nvidia.com/",
+      "homepage": "https://build.nvidia.com",
       "domain": "integrate.api.nvidia.com",
       "omrProviderIds": [
         "nvidia"
@@ -774,7 +774,7 @@
       "grade": "other",
       "gradeLabel": "其它",
       "score": 78,
-      "display": "offline",
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.kado.so/v1",
       "homepage": "https://kado.so",
@@ -790,8 +790,8 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 67,
-      "display": "offline",
+      "score": 76,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.kilo.ai/api/gateway",
       "homepage": "https://kilocode.ai",
@@ -824,11 +824,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 79,
-      "display": "offline",
+      "score": 77,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.logits.com/v1",
-      "homepage": "https://logits.com/",
+      "homepage": "https://logits.com",
       "domain": "api.logits.com",
       "omrProviderIds": [
         "builtin:logits-com"
@@ -842,7 +842,7 @@
       "grade": "other",
       "gradeLabel": "其它",
       "score": 76,
-      "display": "offline",
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.malibu.tech/v1",
       "homepage": "https://malibu.tech",
@@ -858,11 +858,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 53,
-      "display": "offline",
+      "score": 66,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.xiaomimimo.com/v1",
-      "homepage": "https://mimo.mi.com/",
+      "homepage": "https://mimo.mi.com",
       "domain": "api.xiaomimimo.com",
       "omrProviderIds": [
         "builtin:mimo-mi-com"
@@ -2273,5 +2273,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T20:06:23.468Z"
+  "syncedAt": "2026-12-31T20:47:17.917Z"
 }
