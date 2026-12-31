@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 31,
-  "updatedAt": "2026-12-31T20:46:47.045Z",
+  "version": 32,
+  "updatedAt": "2026-12-31T21:00:28.512Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -109,9 +109,9 @@
       "itemId": "ch:amd-com-cn",
       "name": "AMD Radeon 云",
       "group": "api",
-      "grade": "normal",
-      "gradeLabel": "一般",
-      "score": 58,
+      "grade": "good",
+      "gradeLabel": "良好",
+      "score": 69,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://developer.amd.com.cn/radeon/api/v1",
@@ -122,18 +122,17 @@
       ],
       "omrChannelIds": [],
       "usage": {
-        "attempts": 70,
-        "successes": 32,
-        "failures": 38,
-        "successRate": 0.4571,
+        "attempts": 88,
+        "successes": 64,
+        "failures": 24,
+        "successRate": 0.7273,
         "kinds": {
-          "quota": 26,
-          "failed": 11,
+          "quota": 23,
           "rate_limit": 1
         },
-        "evaluatedAt": "2026-12-30T21:00:26.667Z"
+        "evaluatedAt": "2026-12-31T21:00:28.110Z"
       },
-      "ratedAt": "2026-12-30T21:00:26.667Z"
+      "ratedAt": "2026-12-31T21:00:28.110Z"
     },
     {
       "itemId": "ch:ant-ling-com",
@@ -190,18 +189,30 @@
       "itemId": "ch:apihub-agnes-ai-com",
       "name": "Agnes AI",
       "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 73,
+      "grade": "normal",
+      "gradeLabel": "一般",
+      "score": 59,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://apihub.agnes-ai.com/v1",
-      "homepage": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+      "homepage": "https://agnes-ai.com",
       "domain": "apihub.agnes-ai.com",
       "omrProviderIds": [
         "agnes-com"
       ],
-      "omrChannelIds": []
+      "omrChannelIds": [],
+      "usage": {
+        "attempts": 15,
+        "successes": 4,
+        "failures": 11,
+        "successRate": 0.2667,
+        "kinds": {
+          "rate_limit": 10,
+          "failed": 1
+        },
+        "evaluatedAt": "2026-12-31T21:00:28.110Z"
+      },
+      "ratedAt": "2026-12-31T21:00:28.110Z"
     },
     {
       "itemId": "ch:apinex-bond",
@@ -286,7 +297,7 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 45,
+      "score": 38,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
@@ -297,16 +308,16 @@
       ],
       "omrChannelIds": [],
       "usage": {
-        "attempts": 3,
+        "attempts": 9,
         "successes": 0,
-        "failures": 3,
+        "failures": 9,
         "successRate": 0,
         "kinds": {
-          "quota": 3
+          "quota": 9
         },
-        "evaluatedAt": "2026-12-30T21:00:26.667Z"
+        "evaluatedAt": "2026-12-31T21:00:28.110Z"
       },
-      "ratedAt": "2026-12-30T21:00:26.667Z"
+      "ratedAt": "2026-12-31T21:00:28.110Z"
     },
     {
       "itemId": "ch:blockrun-ai",
@@ -474,9 +485,9 @@
       "itemId": "ch:dots-ai",
       "name": "Dots（小红书）",
       "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 77,
+      "grade": "good",
+      "gradeLabel": "良好",
+      "score": 75,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://note3-prev-api.askdiandian.com",
@@ -487,18 +498,17 @@
       ],
       "omrChannelIds": [],
       "usage": {
-        "attempts": 46,
-        "successes": 29,
-        "failures": 17,
-        "successRate": 0.6304,
+        "attempts": 44,
+        "successes": 30,
+        "failures": 14,
+        "successRate": 0.6818,
         "kinds": {
-          "timeout": 11,
-          "failed": 5,
-          "transport": 1
+          "timeout": 8,
+          "failed": 6
         },
-        "evaluatedAt": "2026-12-30T21:00:26.667Z"
+        "evaluatedAt": "2026-12-31T21:00:28.110Z"
       },
-      "ratedAt": "2026-12-30T21:00:26.667Z"
+      "ratedAt": "2026-12-31T21:00:28.110Z"
     },
     {
       "itemId": "ch:exaone-ai",
@@ -744,7 +754,7 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 82,
+      "score": 47,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
@@ -755,17 +765,17 @@
       ],
       "omrChannelIds": [],
       "usage": {
-        "attempts": 40,
-        "successes": 24,
-        "failures": 16,
-        "successRate": 0.6,
+        "attempts": 9,
+        "successes": 0,
+        "failures": 9,
+        "successRate": 0,
         "kinds": {
-          "timeout": 13,
-          "failed": 3
+          "timeout": 7,
+          "failed": 2
         },
-        "evaluatedAt": "2026-12-30T21:00:26.667Z"
+        "evaluatedAt": "2026-12-31T21:00:28.110Z"
       },
-      "ratedAt": "2026-12-30T21:00:26.667Z"
+      "ratedAt": "2026-12-31T21:00:28.110Z"
     },
     {
       "itemId": "ch:kado-so",
@@ -907,18 +917,29 @@
       "itemId": "ch:modelscope-cn",
       "name": "ModelScope 魔搭",
       "group": "api",
-      "grade": "featured",
-      "gradeLabel": "精选",
-      "score": 73,
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 46,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api-inference.modelscope.cn/v1",
-      "homepage": "https://www.modelscope.cn/",
+      "homepage": "https://modelscope.cn",
       "domain": "api-inference.modelscope.cn",
       "omrProviderIds": [
         "modelscope"
       ],
-      "omrChannelIds": []
+      "omrChannelIds": [],
+      "usage": {
+        "attempts": 6,
+        "successes": 0,
+        "failures": 6,
+        "successRate": 0,
+        "kinds": {
+          "quota": 6
+        },
+        "evaluatedAt": "2026-12-31T21:00:28.110Z"
+      },
+      "ratedAt": "2026-12-31T21:00:28.110Z"
     },
     {
       "itemId": "ch:modelverse-cn",
@@ -1039,16 +1060,16 @@
       ],
       "omrChannelIds": [],
       "usage": {
-        "attempts": 16,
+        "attempts": 8,
         "successes": 0,
-        "failures": 16,
+        "failures": 8,
         "successRate": 0,
         "kinds": {
-          "rate_limit": 16
+          "rate_limit": 8
         },
-        "evaluatedAt": "2026-12-30T21:00:26.667Z"
+        "evaluatedAt": "2026-12-31T21:00:28.110Z"
       },
-      "ratedAt": "2026-12-30T21:00:26.667Z"
+      "ratedAt": "2026-12-31T21:00:28.110Z"
     },
     {
       "itemId": "ch:optracloud-com",
@@ -1582,7 +1603,7 @@
       "group": "product",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 72,
+      "score": 74,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "",
@@ -1594,17 +1615,16 @@
       ],
       "periodTag": "daily",
       "usage": {
-        "attempts": 163,
-        "successes": 155,
-        "failures": 8,
-        "successRate": 0.9509,
+        "attempts": 199,
+        "successes": 178,
+        "failures": 21,
+        "successRate": 0.8945,
         "kinds": {
-          "timeout": 1,
-          "rate_limit": 7
+          "rate_limit": 21
         },
-        "evaluatedAt": "2026-12-30T21:00:26.667Z"
+        "evaluatedAt": "2026-12-31T21:00:28.110Z"
       },
-      "ratedAt": "2026-12-30T21:00:26.667Z"
+      "ratedAt": "2026-12-31T21:00:28.110Z"
     },
     {
       "itemId": "ch:agenta-ai",
@@ -2214,7 +2234,7 @@
       "group": "product",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 70,
+      "score": 41,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "",
@@ -2226,16 +2246,16 @@
       ],
       "periodTag": "daily",
       "usage": {
-        "attempts": 11,
+        "attempts": 12,
         "successes": 0,
-        "failures": 11,
+        "failures": 12,
         "successRate": 0,
         "kinds": {
-          "auth": 11
+          "auth": 12
         },
-        "evaluatedAt": "2026-12-30T21:00:26.667Z"
+        "evaluatedAt": "2026-12-31T21:00:28.110Z"
       },
-      "ratedAt": "2026-12-30T21:00:26.667Z"
+      "ratedAt": "2026-12-31T21:00:28.110Z"
     },
     {
       "itemId": "ch:zcode-z-ai",
@@ -2273,5 +2293,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T20:47:17.917Z"
+  "syncedAt": "2026-12-31T21:00:57.621Z"
 }
