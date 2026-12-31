@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 18,
-  "updatedAt": "2026-12-31T11:40:08.959Z",
+  "version": 19,
+  "updatedAt": "2026-12-31T11:55:41.191Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -83,7 +83,9 @@
       "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
       "homepage": "https://help.aliyun.com",
       "domain": "dashscope.aliyuncs.com",
-      "omrProviderIds": [],
+      "omrProviderIds": [
+        "builtin:aliyun-com"
+      ],
       "omrChannelIds": []
     },
     {
@@ -2244,5 +2246,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2026-12-31T11:40:38.463Z"
+  "syncedAt": "2026-12-31T11:56:10.052Z"
 }
