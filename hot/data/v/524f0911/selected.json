@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 59,
+  "count": 62,
   "items": [
+    {
+      "id": "jsmsblwtx3i2ugu8ogpjy5xqe",
+      "title": "两项汽车安全强制性国标今起实施，涉及车门把手机械释放与组合驾驶辅助",
+      "originalTitle": "为汽车安全划红线，车门把手、辅助驾驶国标今起实施",
+      "summary": "2027 年 1 月 1 日起，《汽车车门把手安全技术要求》和《智能网联汽车组合驾驶辅助系统安全要求》两项强制性国家标准正式实施。标准要求车门内外把手均具备机械释放能力，以便在断电、动力电池热扩散等极端情况下仍可开门逃生，并留出足够操作空间。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jsmsblwtx3i2ugu8ogpjy5xqe",
+        "original": "https://www.ithome.com/1/050/725.htm"
+      },
+      "publishedAt": "2027-01-01T03:38:16.000Z",
+      "discoveredAt": "2027-01-01T03:48:00.526Z",
+      "category": "industry",
+      "score": 87,
+      "selected": true,
+      "reason": "两项强制性国标的实施细节，涉及车门把手机械释放与辅助驾驶驾驶员监测，可作为判断相关车型安全配置的参照。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jsmsblwtx3i2ugu8ogpjy5xqe"
+      }
+    },
+    {
+      "id": "hxmgaagzd5yfqs0n6z1retjsz",
+      "title": "Agent 编程导致代码生产与认知分离，开发者面临采样失真风险",
+      "originalTitle": "【最多推荐】Agent 模式下，你和代码还有联系吗？(1/3/275)",
+      "summary": "作者通过优惠券发放超时重试的实例，论证 AI Agent 让代码生产速度远超人类认知采样频率，导致开发者对系统真实行为产生采样失真：测试全绿、Review 通过，却共同遗漏超时不等于失败的核心缺陷。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hxmgaagzd5yfqs0n6z1retjsz",
+        "original": "https://www.cnblogs.com/Zhang-Xiang/p/24130909"
+      },
+      "publishedAt": "2026-12-31T06:34:00.000Z",
+      "discoveredAt": "2027-01-01T03:39:00.794Z",
+      "category": "opinion",
+      "score": 81,
+      "selected": true,
+      "reason": "文章用采样失真隐喻揭示 Agent 编程让代码生产与认知建立分离，开发者正在失去对系统真实行为的把握。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hxmgaagzd5yfqs0n6z1retjsz"
+      }
+    },
+    {
+      "id": "nf4a7pzan5igwix30n6dad4a8",
+      "title": "Codex 被曝关闭隐私设置后仍上传本地代码，OpenAI 回应并删除数据",
+      "originalTitle": "回旋镖来了！Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用",
+      "summary": "AI 安全研究机构 Mooth 发布报告称，即便关闭模型训练和数据分析功能，ChatGPT 桌面端的 Codex 仍可能将本地代码变更及含 API 密钥、数据库密码的文件上传至 OpenAI 服务器。",
+      "source": {
+        "name": "APPSO"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/nf4a7pzan5igwix30n6dad4a8",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124552&idx=1&sn=16dbec516a0737bec35a5dec0cd6d59c&chksm=bc59015112f2c838a2a2dd0ce810d6270ac52e651aa82d647d4e96d9237c913f52d1ff5f34e9&xtrack=1"
+      },
+      "publishedAt": "2027-01-01T01:37:26.000Z",
+      "discoveredAt": "2027-01-01T01:43:35.000Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "材料还原了隐私开关失效的技术路径与 OpenAI 的回应，便于理解 AI 编程工具在本地代码访问上的信任边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/nf4a7pzan5igwix30n6dad4a8"
+      }
+    },
     {
       "id": "l5rtpfpxtdussxjfhzhkmj2bh",
       "title": "SpaceXSI 发布 Grok 5 Beta，AA 综合智能指数达 60 分",
@@ -1361,5 +1430,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-01T01:30:16.986Z"
+  "syncedAt": "2027-01-01T04:15:24.087Z"
 }
