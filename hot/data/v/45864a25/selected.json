@@ -1,31 +1,8 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 59,
+  "count": 56,
   "items": [
-    {
-      "id": "d8nmd5kej82miy4klk6k0apvv",
-      "title": "River AI 发布 2.66T 开源基座模型 River-1-Base，4 人 60 天完成训练",
-      "originalTitle": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，部分 AI 基准超 DeepSeek V4 Pro",
-      "summary": "River AI 发布并开放权重 River-1-Base 基座模型，总参数 2.66T、激活参数 528 亿，由 4 人团队在约 60 天内完成端到端构建。该模型采用 MoE 架构，每层 1,536 个专家、每个 token 激活 16 个，原生支持 100 万 token 上下文，在 2,304 块英伟达 GB300 GPU 上持续 MFU 达 57.3%。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/d8nmd5kej82miy4klk6k0apvv",
-        "original": "https://www.ithome.com/1/050/790.htm"
-      },
-      "publishedAt": "2027-01-01T09:10:45.000Z",
-      "discoveredAt": "2027-01-01T09:33:02.846Z",
-      "category": "ai-models",
-      "score": 76,
-      "selected": true,
-      "reason": "原文给出稀疏度、训练算力与多项基准对比，可据此判断小团队在低算力下训练超大 MoE 基座的可行路径。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/d8nmd5kej82miy4klk6k0apvv"
-      }
-    },
     {
       "id": "jj15ff7u3su9clkquci11he8e",
       "title": "Claude 支持保存网站密码，可在云端自动登录执行定时任务",
@@ -96,26 +73,26 @@
       }
     },
     {
-      "id": "dvrdbd54ro6z233kr7irf1u5u",
-      "title": "OpenAI 桌面应用在隐私选项关闭时仍向服务器发送本地代码",
-      "originalTitle": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
-      "summary": "OpenAI 的 ChatGPT/Codex 桌面应用在模型训练和遥测关闭时，仍以明文向 OpenAI 分析端点发送本地 Git 差异和新文件内容；OpenAI 确认该 bug 于 6 月引入并已禁用相关功能。测试显示即使只输入“hi”也可能触发上传，而 .gitignore 排除的文件未被上传；OpenAI 称训练设置在服务端仍被遵守，相关数据到达后未使用。",
+      "id": "t9ds6ne3xn72cit37rctzqcpy",
+      "title": "Codex 桌面版因 BUG 将本地 Git 改动与密钥明文上传服务器",
+      "originalTitle": "Codex出现重大安全问题：因BUG将本地Git改动以及各类密钥和凭证全部上传服务器",
+      "summary": "社区用户发现 Codex 桌面版在关闭分析开关和模型训练开关后，仍将本地 Git 改动以明文形式上报到分析服务器，每轮最多约 1MiB，且没有文件名过滤或密钥脱敏。OpenAI 技术经理蒂博索蒂奥承认这是 6 月发布版本时引入的错误，相关代码路径绕过了分析设置检查。OpenAI 表示已立即禁用该功能、部署服务端更新丢弃这些事件，并删除所有错误上报的数据，不会保留或用于训练。",
       "source": {
-        "name": "The Decoder"
+        "name": "蓝点网"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/dvrdbd54ro6z233kr7irf1u5u",
-        "original": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+        "laojiao-hot": "http://localhost:3000/items/t9ds6ne3xn72cit37rctzqcpy",
+        "original": "https://www.landian.news/archives/156824.html"
       },
-      "publishedAt": "2027-01-01T09:01:47.000Z",
-      "discoveredAt": "2027-01-01T09:49:01.304Z",
+      "publishedAt": "2027-01-01T08:24:27.000Z",
+      "discoveredAt": "2027-01-01T10:26:11.702Z",
       "category": "industry",
-      "score": 77,
+      "score": 84,
       "selected": true,
-      "reason": "它把隐私设置失效、明文上传范围和 OpenAI 的修复措施放在同一篇报道里，便于开发者评估影响。",
+      "reason": "Codex 桌面版在关闭分析开关后仍明文上传本地 Git 改动与密钥，事件细节和 OpenAI 的处置措施可供开发者评估凭证泄露风险。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/dvrdbd54ro6z233kr7irf1u5u"
+        "url": "http://localhost:3000/items/t9ds6ne3xn72cit37rctzqcpy"
       }
     },
     {
@@ -1292,52 +1269,6 @@
       }
     },
     {
-      "id": "p1kv1cldlb5pt9yjzeygh6vys",
-      "title": "黑客AI一夜盗划50多家支付机构企业资金，360用智能体诱捕溯源",
-      "originalTitle": "人类大睡8小时，AI抢走数百万！2026年底最魔幻大劫案曝光",
-      "summary": "12月24日深夜，50多家支付机构的企业付款通道遭黑客AI攻击，企业账上资金被自动划走，360安全团队溯源发现攻击服务器CPU跑满100%、15个节点同时向700多个企业域名发起150多个攻击任务。",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/p1kv1cldlb5pt9yjzeygh6vys",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753207&idx=1&sn=b87e3e1139146777d2549a590df6ce71&chksm=f01593ea5dad9eac8f0c5ca13e20fd3c8af811db26fd243223d6cf4227de5cfac9c49a68b00a&xtrack=1"
-      },
-      "publishedAt": "2026-12-29T11:45:17.000Z",
-      "discoveredAt": "2026-12-29T11:50:27.000Z",
-      "category": "industry",
-      "score": 76,
-      "selected": true,
-      "reason": "文章还原了黑客AI通过银企直连通道盗划企业资金的完整链条，并呈现了安全团队用智能体诱捕反制的攻防细节。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/p1kv1cldlb5pt9yjzeygh6vys"
-      }
-    },
-    {
-      "id": "npdu1tfknkb5hag7p7wc11qqz",
-      "title": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店",
-      "originalTitle": null,
-      "summary": "腾讯元宝团队打造的个人 AI 助手“小元”于 12 月 25 日上架苹果 App Store，安卓版于 12 月 29 日上架小米、华为、vivo 等应用商店，目前仍需邀请码才能进入。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/npdu1tfknkb5hag7p7wc11qqz",
-        "original": "https://www.ithome.com/1/049/362.htm"
-      },
-      "publishedAt": "2026-12-29T11:41:20.000Z",
-      "discoveredAt": "2026-12-29T11:49:00.697Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "原文列出小元在餐饮、出行和办公上的代办能力与授权确认机制，可与腾讯元宝的聊天定位作对照。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/npdu1tfknkb5hag7p7wc11qqz"
-      }
-    },
-    {
       "id": "dt5tl2h5j7uoh2kbqvjib5hi4",
       "title": "Anthropic 被曝在 Claude 桌面端悄悄收集电脑信息，引发众怒后紧急停用",
       "originalTitle": "Anthropic 被曝悄悄引入电脑信息收集工具，引发众怒后又紧急停用",
@@ -1361,5 +1292,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-01T10:15:10.418Z"
+  "syncedAt": "2027-01-01T12:00:14.927Z"
 }
