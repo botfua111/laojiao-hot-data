@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "0d53e1b0",
-  "updatedAt": "2027-01-01T22:30:15.751Z",
+  "version": "e4f295eb",
+  "updatedAt": "2027-01-01T23:00:17.429Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T22:30:15.751Z",
-      "hash": "5cf6009f",
-      "file": "hot/data/v/5cf6009f/hot.json",
+      "syncedAt": "2027-01-01T23:00:17.429Z",
+      "hash": "75f46719",
+      "file": "hot/data/v/75f46719/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -137,29 +137,6 @@
           },
           {
             "rank": 6,
-            "id": "dx8lcq19pv7eezl6qmyemdlh6",
-            "storyPublicId": "6e73da46-c635-427f-a527-e2ac15f4c98c",
-            "title": "美国五机构呼吁加速淘汰P-256等密码算法",
-            "source": {
-              "name": "Hacker News AI"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/dx8lcq19pv7eezl6qmyemdlh6",
-              "original": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
-              "story": "http://localhost:3000/story/6e73da46-c635-427f-a527-e2ac15f4c98c"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "Hacker News AI",
-              "CNET",
-              "9to5Mac"
-            ],
-            "latestAt": "2027-01-01T15:22:15.000Z"
-          },
-          {
-            "rank": 7,
             "id": "xablhoym02azs49gt3jzweden",
             "storyPublicId": "5539ee81-7983-4777-8e05-9c39306cb16e",
             "title": "WorkBuddy 三款 Flash 模型开启限时免费",
@@ -182,7 +159,7 @@
             "latestAt": "2027-01-01T12:57:51.000Z"
           },
           {
-            "rank": 8,
+            "rank": 7,
             "id": "u33o8c6e4ca7n8mitp3ro6yzd",
             "storyPublicId": "a2e179f9-7a3b-4b7d-a53c-b7c48bee640c",
             "title": "Anthropic承认误向Sift共享用户信息并致歉",
@@ -202,6 +179,28 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2027-01-01T07:21:22.000Z"
+          },
+          {
+            "rank": 8,
+            "id": "dx8lcq19pv7eezl6qmyemdlh6",
+            "storyPublicId": "6e73da46-c635-427f-a527-e2ac15f4c98c",
+            "title": "美国五机构呼吁加速淘汰P-256等密码算法",
+            "source": {
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/dx8lcq19pv7eezl6qmyemdlh6",
+              "original": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
+              "story": "http://localhost:3000/story/6e73da46-c635-427f-a527-e2ac15f4c98c"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "Hacker News AI",
+              "CNET"
+            ],
+            "latestAt": "2027-01-01T15:22:15.000Z"
           },
           {
             "rank": 9,
@@ -250,7 +249,7 @@
             "latestAt": "2026-12-31T08:32:43.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T22:30:15.751Z"
+        "syncedAt": "2027-01-01T23:00:17.429Z"
       }
     },
     "selected": {
@@ -293,11 +292,11 @@
     }
   },
   "retained": [
-    "hot/data/v/5cf6009f/hot.json",
+    "hot/data/v/75f46719/hot.json",
     "hot/data/v/8b18a40c/selected.json",
     "hot/data/v/0ff59248/catalog.json",
+    "hot/data/v/5cf6009f/hot.json",
     "hot/data/v/490a23da/hot.json",
-    "hot/data/v/920619fb/hot.json",
     "hot/data/v/23f634f4/selected.json",
     "hot/data/v/36493e50/selected.json",
     "hot/data/v/61645369/catalog.json",
