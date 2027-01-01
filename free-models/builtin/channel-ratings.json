@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 40,
-  "updatedAt": "2027-01-01T19:46:42.062Z",
+  "version": 41,
+  "updatedAt": "2027-01-01T20:56:27.054Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -174,11 +174,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 80,
-      "display": "offline",
+      "score": 76,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.anyapi.ai/v1",
-      "homepage": "https://anyapi.ai/",
+      "homepage": "https://anyapi.ai",
       "domain": "api.anyapi.ai",
       "omrProviderIds": [
         "anyapi"
@@ -221,10 +221,10 @@
       "grade": "other",
       "gradeLabel": "其它",
       "score": 75,
-      "display": "offline",
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.apinex.bond/v1",
-      "homepage": "https://apinex.bond/",
+      "homepage": "https://apinex.bond",
       "domain": "api.apinex.bond",
       "omrProviderIds": [],
       "omrChannelIds": []
@@ -253,10 +253,10 @@
       "grade": "other",
       "gradeLabel": "其它",
       "score": 71,
-      "display": "offline",
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://ark.cn-beijing.volces.com/api/v3",
-      "homepage": "https://www.volcengine.com/product/ark",
+      "homepage": "https://www.volcengine.com",
       "domain": "ark.cn-beijing.volces.com",
       "omrProviderIds": [
         "builtin:ark-cn-beijing-volces-com"
@@ -267,10 +267,10 @@
       "itemId": "ch:beatapi-io",
       "name": "BeatAPI",
       "group": "api",
-      "grade": "good",
-      "gradeLabel": "良好",
-      "score": 67,
-      "display": "offline",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 70,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.beatapi.io/v1",
       "homepage": "https://beatapi.io",
@@ -297,8 +297,8 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 38,
-      "display": "offline",
+      "score": 76,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
       "homepage": "https://bigmodel.cn",
@@ -323,11 +323,11 @@
       "itemId": "ch:blockrun-ai",
       "name": "BlockRun",
       "group": "api",
-      "grade": "normal",
-      "gradeLabel": "一般",
-      "score": 68,
-      "display": "offline",
-      "routerStatus": "integrated",
+      "grade": "good",
+      "gradeLabel": "良好",
+      "score": 78,
+      "display": "active",
+      "routerStatus": "none",
       "baseUrl": "https://blockrun.ai/api/v1",
       "homepage": "https://blockrun.ai",
       "domain": "blockrun.ai",
@@ -2257,5 +2257,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2027-01-01T19:47:20.754Z"
+  "syncedAt": "2027-01-01T20:56:52.634Z"
 }
