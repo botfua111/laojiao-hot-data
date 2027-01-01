@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "84659558",
-  "updatedAt": "2027-01-01T16:15:29.012Z",
+  "version": "4eecbef7",
+  "updatedAt": "2027-01-01T17:15:31.349Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T16:15:29.012Z",
-      "hash": "fd7e4030",
-      "file": "hot/data/v/fd7e4030/hot.json",
+      "syncedAt": "2027-01-01T17:15:31.349Z",
+      "hash": "920619fb",
+      "file": "hot/data/v/920619fb/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -27,17 +27,18 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753691&idx=1&sn=6a5c7e8d7c065b12ad541003f4ab21ca&chksm=f0b8dbe4bbb09b898e7aad4c2b4d6168d8ecae0661e13a1e70510975abc5f0669d3c3fdd9ee1&xtrack=1",
               "story": "http://localhost:3000/story/66591e71-736d-4cbc-8f62-053f3078a07d"
             },
-            "sourceCount": 5,
+            "sourceCount": 6,
             "signalCount": 0,
-            "participantCount": 5,
+            "participantCount": 6,
             "sourceNames": [
+              "Datawhale",
               "The Decoder",
               "IT之家·人工智能",
               "新智元",
               "机器之心",
               "9to5Mac"
             ],
-            "latestAt": "2027-01-01T13:23:51.000Z"
+            "latestAt": "2027-01-01T16:16:39.000Z"
           },
           {
             "rank": 2,
@@ -249,7 +250,7 @@
             "latestAt": "2026-12-31T20:54:19.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T16:15:29.012Z"
+        "syncedAt": "2027-01-01T17:15:31.349Z"
       }
     },
     "selected": {
@@ -292,11 +293,11 @@
     }
   },
   "retained": [
-    "hot/data/v/fd7e4030/hot.json",
+    "hot/data/v/920619fb/hot.json",
     "hot/data/v/10a09618/selected.json",
     "hot/data/v/0ff59248/catalog.json",
+    "hot/data/v/fd7e4030/hot.json",
     "hot/data/v/4421b1fa/hot.json",
-    "hot/data/v/31f9a84e/hot.json",
     "hot/data/v/4e967a18/selected.json",
     "hot/data/v/acddfe54/selected.json",
     "hot/data/v/61645369/catalog.json",
