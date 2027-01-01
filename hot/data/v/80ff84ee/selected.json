@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 58,
+  "count": 61,
   "items": [
+    {
+      "id": "jsmsblwtx3i2ugu8ogpjy5xqe",
+      "title": "两项汽车安全强制性国标今起实施，涉及车门把手机械释放与组合驾驶辅助",
+      "originalTitle": "为汽车安全划红线，车门把手、辅助驾驶国标今起实施",
+      "summary": "2027 年 1 月 1 日起，《汽车车门把手安全技术要求》和《智能网联汽车组合驾驶辅助系统安全要求》两项强制性国家标准正式实施。标准要求车门内外把手均具备机械释放能力，以便在断电、动力电池热扩散等极端情况下仍可开门逃生，并留出足够操作空间。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jsmsblwtx3i2ugu8ogpjy5xqe",
+        "original": "https://www.ithome.com/1/050/725.htm"
+      },
+      "publishedAt": "2027-01-01T03:38:16.000Z",
+      "discoveredAt": "2027-01-01T03:48:00.526Z",
+      "category": "industry",
+      "score": 87,
+      "selected": true,
+      "reason": "两项强制性国标的实施细节，涉及车门把手机械释放与辅助驾驶驾驶员监测，可作为判断相关车型安全配置的参照。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jsmsblwtx3i2ugu8ogpjy5xqe"
+      }
+    },
+    {
+      "id": "nf4a7pzan5igwix30n6dad4a8",
+      "title": "Codex 被曝关闭隐私设置后仍上传本地代码，OpenAI 回应并删除数据",
+      "originalTitle": "回旋镖来了！Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用",
+      "summary": "AI 安全研究机构 Mooth 发布报告称，即便关闭模型训练和数据分析功能，ChatGPT 桌面端的 Codex 仍可能将本地代码变更及含 API 密钥、数据库密码的文件上传至 OpenAI 服务器。",
+      "source": {
+        "name": "APPSO"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/nf4a7pzan5igwix30n6dad4a8",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124552&idx=1&sn=16dbec516a0737bec35a5dec0cd6d59c&chksm=bc59015112f2c838a2a2dd0ce810d6270ac52e651aa82d647d4e96d9237c913f52d1ff5f34e9&xtrack=1"
+      },
+      "publishedAt": "2027-01-01T01:37:26.000Z",
+      "discoveredAt": "2027-01-01T01:43:35.000Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "材料还原了隐私开关失效的技术路径与 OpenAI 的回应，便于理解 AI 编程工具在本地代码访问上的信任边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/nf4a7pzan5igwix30n6dad4a8"
+      }
+    },
+    {
+      "id": "l5rtpfpxtdussxjfhzhkmj2bh",
+      "title": "SpaceXSI 发布 Grok 5 Beta，AA 综合智能指数达 60 分",
+      "originalTitle": "马斯克11天22万张GB300训出Grok 5！跨年夜终结硅谷御三家格局",
+      "summary": "SpaceXSI（原 xAI）正式发布 Grok 5 Beta，在 Artificial Analysis 综合智能指数上较前代提升 25 分至 60 分，追平 Gemini 4 Neon（xhigh），距 GPT-6.3 Astra 的 61 分仅差 1 分。",
+      "source": {
+        "name": "量子位"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/l5rtpfpxtdussxjfhzhkmj2bh",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975238&idx=1&sn=0a9ba533ccfadb19926ebc68c4e186fa&chksm=e9338aea337296bbf920d00d36deb6da4df741a6b7b10ba4248d2026a435ea8a37dbec73c5a7&xtrack=1"
+      },
+      "publishedAt": "2027-01-01T01:15:11.000Z",
+      "discoveredAt": "2027-01-01T01:23:42.000Z",
+      "category": "ai-models",
+      "score": 81,
+      "selected": true,
+      "reason": "Grok 5 Beta 的评测成绩、训练栈改造与 API 定价一并给出，可对照前代与竞品判断其能力与成本位置。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/l5rtpfpxtdussxjfhzhkmj2bh"
+      }
+    },
     {
       "id": "mx9cdgm87yix30ahc2t0cwe3t",
       "title": "Grok 5 Beta 正式发布，1.8 万亿参数、11 天完成预训练",
@@ -1338,5 +1407,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-01T00:30:15.311Z"
+  "syncedAt": "2027-01-01T04:00:20.070Z"
 }
