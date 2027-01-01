@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 60,
+  "count": 59,
   "items": [
     {
       "id": "d8nmd5kej82miy4klk6k0apvv",
@@ -93,6 +93,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/derg07hm0cfoozp9our6gorvv"
+      }
+    },
+    {
+      "id": "t9ds6ne3xn72cit37rctzqcpy",
+      "title": "Codex 桌面版因 BUG 将本地 Git 改动与密钥明文上传服务器",
+      "originalTitle": "Codex出现重大安全问题：因BUG将本地Git改动以及各类密钥和凭证全部上传服务器",
+      "summary": "社区用户发现 Codex 桌面版在关闭分析开关和模型训练开关后，仍将本地 Git 改动以明文形式上报到分析服务器，每轮最多约 1MiB，且没有文件名过滤或密钥脱敏。OpenAI 技术经理蒂博索蒂奥承认这是 6 月发布版本时引入的错误，相关代码路径绕过了分析设置检查。OpenAI 表示已立即禁用该功能、部署服务端更新丢弃这些事件，并删除所有错误上报的数据，不会保留或用于训练。",
+      "source": {
+        "name": "蓝点网"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/t9ds6ne3xn72cit37rctzqcpy",
+        "original": "https://www.landian.news/archives/156824.html"
+      },
+      "publishedAt": "2027-01-01T08:24:27.000Z",
+      "discoveredAt": "2027-01-01T10:26:11.702Z",
+      "category": "industry",
+      "score": 84,
+      "selected": true,
+      "reason": "Codex 桌面版在关闭分析开关后仍明文上传本地 Git 改动与密钥，事件细节和 OpenAI 的处置措施可供开发者评估凭证泄露风险。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/t9ds6ne3xn72cit37rctzqcpy"
       }
     },
     {
@@ -1315,52 +1338,6 @@
       }
     },
     {
-      "id": "k76a2w7a4po36jr22pf8l8w9j",
-      "title": "Qoder 工程实践：视频 AI 如何借鉴 Coding Agent 的路径",
-      "originalTitle": "Qoder 工程实践：视频 AI 正站在 Coding Agent 曾经的十字路口",
-      "summary": "Qoder 发布工程实践文章，认为视频 AI 正站在 Coding Agent 曾经的十字路口。",
-      "source": {
-        "name": "Qoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/k76a2w7a4po36jr22pf8l8w9j",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzE5ODI2NzI5Nw==&mid=2247496002&idx=1&sn=08a16b239e58698a5e51a9f295fd62a7&chksm=97716ee8a7751a9f2271e20ba28331745d0478887eba599ed32bfa489af557f6e30c9a9b275a&xtrack=1"
-      },
-      "publishedAt": "2026-12-29T10:05:08.000Z",
-      "discoveredAt": "2026-12-29T10:10:23.000Z",
-      "category": "tip",
-      "score": 62,
-      "selected": true,
-      "reason": "原文以Qoder Cloud Agents为例，展示了把专业剪辑工具交给Agent后，多模型分工与Code2Video如何解决视频生产的精度问题。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/k76a2w7a4po36jr22pf8l8w9j"
-      }
-    },
-    {
-      "id": "yhrmcnu5cbu6innbj29k04q4x",
-      "title": "花叔用嘉立创EDA CLI和Skill实现Vibe Coding硬件化",
-      "originalTitle": "是时候，用Vibe Coding改造物理世界了！",
-      "summary": "花叔分享用Vibe Coding改造物理世界的玩法：借助嘉立创EDA开放的CLI和两个Skill（easyeda-cli-skill与huashu-hardware），让AI智能体在嘉立创EDA专业版里选元件、画原理图、布线并导出制板文件。",
-      "source": {
-        "name": "花叔"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/yhrmcnu5cbu6innbj29k04q4x",
-        "original": "https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA==&mid=2247493284&idx=1&sn=400c7d1451dbc9cbd86ec270c5c3a9fa&chksm=cfa99380ba6c8cb82a2a8ebab7c8cbd0be3e5de76482d47cd186a5b99ad52b2e3226a0156751&xtrack=1"
-      },
-      "publishedAt": "2026-12-29T10:00:00.000Z",
-      "discoveredAt": "2026-12-29T10:09:53.000Z",
-      "category": "tip",
-      "score": 78,
-      "selected": true,
-      "reason": "作者用嘉立创EDA CLI和两个Skill，把Vibe Coding从软件延伸到硬件，给出了从描述需求到下单的完整流程和成本参考。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/yhrmcnu5cbu6innbj29k04q4x"
-      }
-    },
-    {
       "id": "dt5tl2h5j7uoh2kbqvjib5hi4",
       "title": "Anthropic 被曝在 Claude 桌面端悄悄收集电脑信息，引发众怒后紧急停用",
       "originalTitle": "Anthropic 被曝悄悄引入电脑信息收集工具，引发众怒后又紧急停用",
@@ -1384,5 +1361,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-01T09:45:15.612Z"
+  "syncedAt": "2027-01-01T10:30:23.354Z"
 }
