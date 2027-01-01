@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 61,
+  "count": 62,
   "items": [
+    {
+      "id": "jj15ff7u3su9clkquci11he8e",
+      "title": "Claude 支持保存网站密码，可在云端自动登录执行定时任务",
+      "originalTitle": "人类大睡，AI上班！Claude学会自动登录了",
+      "summary": "Claude 现在可以保存用户为网站设置的登录密码，并在云端自动登录、执行事先授权的定时任务，该功能正陆续向美国的 Pro、Max 和 Ultra 订阅用户开放测试，支持网页版、Mac 和 iOS 版。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/jj15ff7u3su9clkquci11he8e",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753827&idx=2&sn=5c04e708ba3963c426d0d45eb90cddec&chksm=f04bdd170d6eb04a311a27954809ab48e17e01a2b8a14d372c3c54f23ae93cf39e4b3f26955b&xtrack=1"
+      },
+      "publishedAt": "2027-01-01T07:13:31.000Z",
+      "discoveredAt": "2027-01-01T07:19:58.000Z",
+      "category": "ai-products",
+      "score": 78,
+      "selected": true,
+      "reason": "原文讲清了开启「始终允许」后密码由谁解密、授权能管多久，读者可据此判断云端自动登录的风险边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/jj15ff7u3su9clkquci11he8e"
+      }
+    },
+    {
+      "id": "g08zxrpxbpd8ybdbc84re1927",
+      "title": "Anthropic 就聊天标题误传第三方道歉，OpenAI 承认 Codex 回传本地代码",
+      "originalTitle": "刚刚，Anthropic道歉了！",
+      "summary": "Anthropic 就两起隐私事故出面道歉，承认在 2024 年 6 月至 2026 年 12 月间把用户的聊天标题、项目标题和 Artifact 标题误传给第三方反欺诈公司 Sift，部分情况下还包括手机定位数据，覆盖 Claude 网页端、桌面端及 Claude Code 等产品的多个档位。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/g08zxrpxbpd8ybdbc84re1927",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753827&idx=1&sn=d8f7c0bc7a1be39f355f983c8b865ef9&chksm=f067a2cc5a0d39b366a8753a93f24e56f591b696e36adc1b046f4d5eb6cae47ab466833e98a4&xtrack=1"
+      },
+      "publishedAt": "2027-01-01T07:13:31.000Z",
+      "discoveredAt": "2027-01-01T07:19:32.000Z",
+      "category": "industry",
+      "score": 87,
+      "selected": true,
+      "reason": "两家公司同期承认把用户聊天标题与本地代码传向未明确告知的接收方，可对照自身订阅档位与隐私开关判断暴露范围。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/g08zxrpxbpd8ybdbc84re1927"
+      }
+    },
+    {
+      "id": "derg07hm0cfoozp9our6gorvv",
+      "title": "Claude桌面客户端被曝向第三方发送聊天标题等数据，Anthropic道歉",
+      "originalTitle": "越扒越有！停用Claude后隐私聊天被往外发，哈佛教授揪出隐藏追踪器",
+      "summary": "哈佛研究员David Bellamy称，停用Claude后仍在Mac本地缓存中发现Claude桌面客户端向Sift Science发送聊天标题、账号ID和约75项设备指纹等数据，其中包含健康咨询标题；后续审计显示Windows版和企业版也受影响，Anthropic工程负责人Rahul Patil道歉并承诺审查第三方供应商与数据收集。",
+      "source": {
+        "name": "量子位"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/derg07hm0cfoozp9our6gorvv",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975331&idx=2&sn=11919502cd297cdfe3dad100d9b02229&chksm=e98a3f604e71dd01a713658524b1f0b5b3ec5e1e1b29973b728ecc793c118457ddd7da189463&xtrack=1"
+      },
+      "publishedAt": "2027-01-01T07:10:00.000Z",
+      "discoveredAt": "2027-01-01T07:14:35.000Z",
+      "category": "industry",
+      "score": 83,
+      "selected": true,
+      "reason": "文章梳理了追踪器证据、受影响范围与Anthropic道歉，读者可据此评估隐私风险。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/derg07hm0cfoozp9our6gorvv"
+      }
+    },
     {
       "id": "cvl1c6dvjjwaovtxskubv8n0p",
       "title": "asyncio.gather 异常不取消兄弟任务致 LLM 后台持续生成计费",
@@ -1338,52 +1407,6 @@
       }
     },
     {
-      "id": "ptkh5bmdg1cz2qgb3jrzobuon",
-      "title": "sand.ai 开源 MAGI-2：480B 参数视频生成模型，单次生成 30 秒 1080p 有声视频",
-      "originalTitle": "sand.ai 开源 MAGI-2：480B 视频生成模型，单次生成 30 秒 1080p 有声视频",
-      "summary": "sand.ai 开源新一代视频生成模型 MAGI-2，总参数量 480B、激活参数量 28B，单次可生成最长 30 秒的 1080p 视频并同步生成原生音频。模型支持混合输入图片、视频和音频作为参考，单次最多 20 份素材，并支持对生成后的视频做局部编辑；官方还观察到模型可自主安排镜头、补充情节，以及根据数独题图逐步填入数字并给出符合规则的答案。",
-      "source": {
-        "name": "魔搭ModelScope社区"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ptkh5bmdg1cz2qgb3jrzobuon",
-        "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517406&idx=1&sn=bf54cf7d8609b64a9f8d342a90e8144c&chksm=c5ba792fae54dd4de6b11811abd6e5f2576eb1aff7e2d103ce02df3d1ce2236366ee631e130b&xtrack=1"
-      },
-      "publishedAt": "2026-12-29T09:00:00.000Z",
-      "discoveredAt": "2026-12-29T09:09:49.000Z",
-      "category": "ai-models",
-      "score": 78,
-      "selected": true,
-      "reason": "原文给出480B参数规模、30秒1080p有声视频能力与开源地址，读者可据此判断其与现有视频生成模型的差异。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ptkh5bmdg1cz2qgb3jrzobuon"
-      }
-    },
-    {
-      "id": "agpag0pv0ln9gh0t2ycheiwjg",
-      "title": "TRAE Agent Team 支持本地运行，可直接读写本地代码",
-      "originalTitle": "TRAE Agent Team 已支持本地开工！",
-      "summary": "TRAE 的 Agent Team 新增本地运行支持，无需将项目上传至 GitHub，即可直接读写本地代码、文档，并使用本机已有的开发环境和工具。该功能支持同时连接多台电脑，可按任务需要灵活选择本地或云端，设备访问权限由用户自主控制；更新 TRAE 至最新版本后进入 Agent Team 即可体验。",
-      "source": {
-        "name": "TRAE.ai"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/agpag0pv0ln9gh0t2ycheiwjg",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzkxMTY4NTAyNQ==&mid=2247525137&idx=1&sn=97b4e5ca13cf58fc3c85ffd917cb7eb6&chksm=c11a47dff66dcec9371355d3d177a3e4abc91f991dc6e381b8ce18f61cecd751febf443f3f5f&is_red_dot=1&req_id=1798531124420188"
-      },
-      "publishedAt": "2026-12-29T07:45:00.000Z",
-      "discoveredAt": "2026-12-29T07:59:56.000Z",
-      "category": "ai-products",
-      "score": 68,
-      "selected": true,
-      "reason": "原文给出 Agent Team 本地运行的能力变化和入口，读者可据此判断它如何改变现有远程开发工作流。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/agpag0pv0ln9gh0t2ycheiwjg"
-      }
-    },
-    {
       "id": "dt5tl2h5j7uoh2kbqvjib5hi4",
       "title": "Anthropic 被曝在 Claude 桌面端悄悄收集电脑信息，引发众怒后紧急停用",
       "originalTitle": "Anthropic 被曝悄悄引入电脑信息收集工具，引发众怒后又紧急停用",
@@ -1407,5 +1430,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-01T07:15:34.908Z"
+  "syncedAt": "2027-01-01T09:15:13.540Z"
 }
