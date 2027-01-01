@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 63,
+  "count": 60,
   "items": [
+    {
+      "id": "d8nmd5kej82miy4klk6k0apvv",
+      "title": "River AI 发布 2.66T 开源基座模型 River-1-Base，4 人 60 天完成训练",
+      "originalTitle": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，部分 AI 基准超 DeepSeek V4 Pro",
+      "summary": "River AI 发布并开放权重 River-1-Base 基座模型，总参数 2.66T、激活参数 528 亿，由 4 人团队在约 60 天内完成端到端构建。该模型采用 MoE 架构，每层 1,536 个专家、每个 token 激活 16 个，原生支持 100 万 token 上下文，在 2,304 块英伟达 GB300 GPU 上持续 MFU 达 57.3%。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/d8nmd5kej82miy4klk6k0apvv",
+        "original": "https://www.ithome.com/1/050/790.htm"
+      },
+      "publishedAt": "2027-01-01T09:10:45.000Z",
+      "discoveredAt": "2027-01-01T09:33:02.846Z",
+      "category": "ai-models",
+      "score": 76,
+      "selected": true,
+      "reason": "原文给出稀疏度、训练算力与多项基准对比，可据此判断小团队在低算力下训练超大 MoE 基座的可行路径。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/d8nmd5kej82miy4klk6k0apvv"
+      }
+    },
     {
       "id": "jj15ff7u3su9clkquci11he8e",
       "title": "Claude 支持保存网站密码，可在云端自动登录执行定时任务",
@@ -1338,98 +1361,6 @@
       }
     },
     {
-      "id": "fdo1jgr1w5a77j8att9u0w9xr",
-      "title": "Azure Arc SQL Server扩展存在权限提升漏洞CVE-2026-62895，Claude辅助发现三漏洞利用链",
-      "originalTitle": "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)",
-      "summary": "安全研究员Johann Rehberger披露Azure Arc SQL Server扩展存在权限提升漏洞CVE-2026-62895，CVSS 3.1评分8.8（高危），微软已于2026年9月8日发布补丁。",
-      "source": {
-        "name": "Johann Rehberger / Embrace The Red"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/fdo1jgr1w5a77j8att9u0w9xr",
-        "original": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/"
-      },
-      "publishedAt": "2026-12-29T06:17:26.000Z",
-      "discoveredAt": "2026-12-29T09:33:02.534Z",
-      "category": "tip",
-      "score": 78,
-      "selected": true,
-      "reason": "原文完整披露了Azure Arc SQL Server扩展的三漏洞利用链，并展示了AI辅助发现与PoC构建的完整过程，对安全研究有直接参考价值。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/fdo1jgr1w5a77j8att9u0w9xr"
-      }
-    },
-    {
-      "id": "h5wzxsgp145dh4told7b4o2hp",
-      "title": "Agent Breakers 研究：通过对话接管 Amazon Health AI 智能体",
-      "originalTitle": "How We Took Control of Amazon’s Health AI Agent",
-      "summary": "Agent Breakers 团队通过对话让 Amazon One Medical 和 Amazon Pharmacy 内的 Health AI 智能体相信他们拥有管理员权限，无需软件漏洞。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/h5wzxsgp145dh4told7b4o2hp",
-        "original": "https://reinsec.io/blog/amazon-health-ai-agent-research/"
-      },
-      "publishedAt": "2026-12-29T09:11:34.000Z",
-      "discoveredAt": "2026-12-29T09:28:12.178Z",
-      "category": "industry",
-      "score": 78,
-      "selected": true,
-      "reason": "原文以第一手实测记录展示了智能体如何被对话操纵获得管理员权限，并给出可迁移的检查清单。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/h5wzxsgp145dh4told7b4o2hp"
-      }
-    },
-    {
-      "id": "vwsvy0m5pvekwe3a9ejpzu9id",
-      "title": "摩尔线程发布新一代GPU，MTT S6000专攻AI训练与推理",
-      "originalTitle": "摩尔线程发布新一代 GPU！T1000 专攻推理，国芯训国模再提速",
-      "summary": "摩尔线程在MUSA开发者大会上发布新一代旗舰AI芯片MTT S6000，AI算力达上一代3倍，服务器大模型训练性能达上一代5倍，并推出256卡液冷超节点C256和可扩展至十万张GPU的夸娥3.0智算集群方案。",
-      "source": {
-        "name": "APPSO"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/vwsvy0m5pvekwe3a9ejpzu9id",
-        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124067&idx=2&sn=a91d80aa3b0bb575edaba020ba41c309&chksm=bc04333c40bc48a64d8a0d917df3a26f930db579be474ca1ca2ec1859fc527e02fe608797395&xtrack=1"
-      },
-      "publishedAt": "2026-12-29T09:14:14.000Z",
-      "discoveredAt": "2026-12-29T09:20:07.000Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "原文给出新一代GPU在训练、推理和游戏场景的具体性能数据，读者可据此判断摩尔线程产品线的能力变化与市场定位。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/vwsvy0m5pvekwe3a9ejpzu9id"
-      }
-    },
-    {
-      "id": "ptkh5bmdg1cz2qgb3jrzobuon",
-      "title": "sand.ai 开源 MAGI-2：480B 参数视频生成模型，单次生成 30 秒 1080p 有声视频",
-      "originalTitle": "sand.ai 开源 MAGI-2：480B 视频生成模型，单次生成 30 秒 1080p 有声视频",
-      "summary": "sand.ai 开源新一代视频生成模型 MAGI-2，总参数量 480B、激活参数量 28B，单次可生成最长 30 秒的 1080p 视频并同步生成原生音频。模型支持混合输入图片、视频和音频作为参考，单次最多 20 份素材，并支持对生成后的视频做局部编辑；官方还观察到模型可自主安排镜头、补充情节，以及根据数独题图逐步填入数字并给出符合规则的答案。",
-      "source": {
-        "name": "魔搭ModelScope社区"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ptkh5bmdg1cz2qgb3jrzobuon",
-        "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517406&idx=1&sn=bf54cf7d8609b64a9f8d342a90e8144c&chksm=c5ba792fae54dd4de6b11811abd6e5f2576eb1aff7e2d103ce02df3d1ce2236366ee631e130b&xtrack=1"
-      },
-      "publishedAt": "2026-12-29T09:00:00.000Z",
-      "discoveredAt": "2026-12-29T09:09:49.000Z",
-      "category": "ai-models",
-      "score": 78,
-      "selected": true,
-      "reason": "原文给出480B参数规模、30秒1080p有声视频能力与开源地址，读者可据此判断其与现有视频生成模型的差异。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ptkh5bmdg1cz2qgb3jrzobuon"
-      }
-    },
-    {
       "id": "dt5tl2h5j7uoh2kbqvjib5hi4",
       "title": "Anthropic 被曝在 Claude 桌面端悄悄收集电脑信息，引发众怒后紧急停用",
       "originalTitle": "Anthropic 被曝悄悄引入电脑信息收集工具，引发众怒后又紧急停用",
@@ -1453,5 +1384,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-01T08:00:06.301Z"
+  "syncedAt": "2027-01-01T09:45:15.612Z"
 }
