@@ -13,7 +13,7 @@
       "perk": 53
     },
     "merged": 23,
-    "integrated": 5,
+    "integrated": 7,
     "offline": 41,
     "featured": 17,
     "excellent": 1,
@@ -38,15 +38,11 @@
     }
   ],
   "today": {
-    "date": "2026-12-31",
-    "comparedDate": "2026-12-30",
+    "date": "2027-01-01",
+    "comparedDate": "2026-12-31",
     "hasYesterday": true,
-    "count": 3,
-    "newIds": [
-      "ch:06f18dfb6b",
-      "ch:bypassed-sh",
-      "ch:modelverse-cn"
-    ]
+    "count": 0,
+    "newIds": []
   },
   "items": [
     {
@@ -48111,7 +48107,8 @@
             "stability": 70
           },
           "periodTag": "other",
-          "routerStatus": "none",
+          "routerStatus": "integrated",
+          "routerChannelKey": "builtin:workbuddy-ai",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -48154,14 +48151,14 @@
                   "vendor": "腾讯 混元",
                   "mainstream": true,
                   "contextWindow": null,
-                  "callable": false
+                  "callable": true
                 },
                 {
                   "id": "Hy3",
                   "vendor": "腾讯 混元",
                   "mainstream": true,
                   "contextWindow": null,
-                  "callable": false
+                  "callable": true
                 }
               ],
               "expiresAt": "2026-12-31"
@@ -48276,7 +48273,8 @@
         "stability": 70
       },
       "periodTag": "other",
-      "routerStatus": "none",
+      "routerStatus": "integrated",
+      "routerChannelKey": "builtin:workbuddy-ai",
       "verification": {
         "method": "agent",
         "evidence": [
@@ -48319,14 +48317,14 @@
               "vendor": "腾讯 混元",
               "mainstream": true,
               "contextWindow": null,
-              "callable": false
+              "callable": true
             },
             {
               "id": "Hy3",
               "vendor": "腾讯 混元",
               "mainstream": true,
               "contextWindow": null,
-              "callable": false
+              "callable": true
             }
           ],
           "expiresAt": "2026-12-31"
@@ -50944,7 +50942,8 @@
             "stability": 70
           },
           "periodTag": "other",
-          "routerStatus": "none",
+          "routerStatus": "integrated",
+          "routerChannelKey": "builtin:qwenwork-cn",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -50997,7 +50996,8 @@
         "stability": 70
       },
       "periodTag": "other",
-      "routerStatus": "none",
+      "routerStatus": "integrated",
+      "routerChannelKey": "builtin:qwenwork-cn",
       "verification": {
         "method": "agent",
         "evidence": [
@@ -55437,6 +55437,6 @@
     }
   ],
   "contractVersion": 5,
-  "verdictsUpdatedAt": "2026-12-31T21:06:52.812Z",
-  "syncedAt": "2026-12-31T21:07:30.627Z"
+  "verdictsUpdatedAt": "2027-01-01T01:50:23.878Z",
+  "syncedAt": "2027-01-01T01:51:22.188Z"
 }
