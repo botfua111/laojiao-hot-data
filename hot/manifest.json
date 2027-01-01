@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "09043e3d",
-  "updatedAt": "2027-01-01T23:30:12.670Z",
+  "version": "bbc2ffef",
+  "updatedAt": "2027-01-01T23:30:29.420Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T23:00:17.429Z",
-      "hash": "75f46719",
-      "file": "hot/data/v/75f46719/hot.json",
+      "syncedAt": "2027-01-01T23:30:29.420Z",
+      "hash": "7964e4c1",
+      "file": "hot/data/v/7964e4c1/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -42,25 +42,26 @@
           },
           {
             "rank": 2,
-            "id": "t9ds6ne3xn72cit37rctzqcpy",
+            "id": "f1af8te52wuyw3gmudh8hnely",
             "storyPublicId": "a9c71762-7df9-4752-b7df-ff23ce97f093",
             "title": "OpenAI承认Codex关闭隐私开关仍上传代码并称已修复",
             "source": {
-              "name": "蓝点网"
+              "name": "爱范儿"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/t9ds6ne3xn72cit37rctzqcpy",
-              "original": "https://www.landian.news/archives/156824.html",
+              "laojiao-hot": "http://localhost:3000/items/f1af8te52wuyw3gmudh8hnely",
+              "original": "https://www.ifanr.com/1706107?utm_source=rss&utm_medium=rss&utm_campaign",
               "story": "http://localhost:3000/story/a9c71762-7df9-4752-b7df-ff23ce97f093"
             },
-            "sourceCount": 4,
+            "sourceCount": 5,
             "signalCount": 0,
-            "participantCount": 4,
+            "participantCount": 5,
             "sourceNames": [
               "IT之家·人工智能",
               "The Decoder",
               "蓝点网",
-              "量子位"
+              "量子位",
+              "爱范儿"
             ],
             "latestAt": "2027-01-01T09:04:14.000Z"
           },
@@ -249,7 +250,7 @@
             "latestAt": "2026-12-31T08:32:43.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T23:00:17.429Z"
+        "syncedAt": "2027-01-01T23:30:29.420Z"
       }
     },
     "selected": {
@@ -292,12 +293,12 @@
     }
   },
   "retained": [
-    "hot/data/v/75f46719/hot.json",
+    "hot/data/v/7964e4c1/hot.json",
     "hot/data/v/2f0bf665/selected.json",
     "hot/data/v/0ff59248/catalog.json",
+    "hot/data/v/75f46719/hot.json",
     "hot/data/v/8b18a40c/selected.json",
     "hot/data/v/5cf6009f/hot.json",
-    "hot/data/v/490a23da/hot.json",
     "hot/data/v/23f634f4/selected.json",
     "hot/data/v/61645369/catalog.json",
     "hot/data/v/91dd793f/catalog.json",
