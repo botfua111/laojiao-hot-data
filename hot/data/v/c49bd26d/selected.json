@@ -4,6 +4,29 @@
   "count": 61,
   "items": [
     {
+      "id": "u33o8c6e4ca7n8mitp3ro6yzd",
+      "title": "Anthropic 承认错误向 Sift 共享聊天标题、位置等用户信息，持续约两年半",
+      "originalTitle": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
+      "summary": "Anthropic 表示近期发现错误向欺诈防控服务提供商 Sift 共享了本无必要提供的用户信息，包括聊天标题、网页地址和位置，最早可追溯到 2024 年 6 月，距今约两年半。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/u33o8c6e4ca7n8mitp3ro6yzd",
+        "original": "https://www.ithome.com/1/050/742.htm"
+      },
+      "publishedAt": "2027-01-01T05:17:07.000Z",
+      "discoveredAt": "2027-01-01T05:33:00.959Z",
+      "category": "industry",
+      "score": 79,
+      "selected": true,
+      "reason": "原文交代了共享数据的具体范围、持续时段与用户端修复步骤，可据此对照自身 Claude 使用方式排查。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/u33o8c6e4ca7n8mitp3ro6yzd"
+      }
+    },
+    {
       "id": "jsmsblwtx3i2ugu8ogpjy5xqe",
       "title": "两项汽车安全强制性国标今起实施，涉及车门把手机械释放与组合驾驶辅助",
       "originalTitle": "为汽车安全划红线，车门把手、辅助驾驶国标今起实施",
@@ -645,6 +668,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/r2vadlnl8bgo4ce77rdptmmb0"
+      }
+    },
+    {
+      "id": "fubzg5jkklallmnmq9irh03q6",
+      "title": "蚂蚁开源全双工语音模型 LLaDA3.0-Live，扩散与自回归双轨并行",
+      "originalTitle": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+      "summary": "蚂蚁开源全双工语音模型 LLaDA3.0-Live，支持中英双语与9种方言，可在说话时持续听取用户意图并随时被打断。模型总参数7.9B、每Token激活1.3B，在AAIndex全双工对话动态评测中得94.3分，正常接话、打断暂停、插话续聊三项平均延迟分别为0.73秒、0.60秒和0.99秒。团队还把它与多模态智能体Agent-Venus连接，演示了语音操控电脑的流程。",
+      "source": {
+        "name": "量子位"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/fubzg5jkklallmnmq9irh03q6",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975313&idx=1&sn=dfdfc81ef09c1760e8567c1fbbaec036&chksm=e905b4c13d6f959d3a9a6626f6ad6c3da6f26c6e79c90aebc2f4ad5fb995a18ee3d641f14e9b&xtrack=1"
+      },
+      "publishedAt": "2027-01-01T05:01:30.000Z",
+      "discoveredAt": "2027-01-01T05:04:06.000Z",
+      "category": "ai-models",
+      "score": 79,
+      "selected": true,
+      "reason": "原文给出全双工语音模型的架构思路与延迟数据，可对照现有语音助手的回合制交互理解其变化。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/fubzg5jkklallmnmq9irh03q6"
       }
     },
     {
@@ -1315,29 +1361,6 @@
       }
     },
     {
-      "id": "jj8w9q3r5d6b4nk54hojisisd",
-      "title": "7 名 AI 研究员宣誓作证：指控 OpenAI、Anthropic 为推进发布放宽安全审查",
-      "originalTitle": "“最不对齐模型”：7 名 AI 研究员宣誓作证曝光 OpenAI、Anthropic 安全问题",
-      "summary": "路透社 12 月 28 日报道，7 名在 OpenAI、Anthropic 和 Meta 等公司任职或已离职的研究人员通过法庭宣誓声明，指控 OpenAI、Anthropic 为推进产品发布简化安全审查、放宽内部标准，两家公司大体予以否认。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/jj8w9q3r5d6b4nk54hojisisd",
-        "original": "https://www.ithome.com/1/049/045.htm"
-      },
-      "publishedAt": "2026-12-29T06:14:01.000Z",
-      "discoveredAt": "2026-12-29T06:29:05.250Z",
-      "category": "industry",
-      "score": 76,
-      "selected": true,
-      "reason": "7 名研究人员的宣誓声明与两家公司的否认并列呈现，读者可对照双方具体说法理解诉讼中的安全审查争议。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/jj8w9q3r5d6b4nk54hojisisd"
-      }
-    },
-    {
       "id": "agpag0pv0ln9gh0t2ycheiwjg",
       "title": "TRAE Agent Team 支持本地运行，可直接读写本地代码",
       "originalTitle": "TRAE Agent Team 已支持本地开工！",
@@ -1382,30 +1405,7 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/dt5tl2h5j7uoh2kbqvjib5hi4"
       }
-    },
-    {
-      "id": "csl2cm1pk19z0lgaaahm9xl5q",
-      "title": "Anthropic 就 Claude Desktop 设备检查模块致歉，承认超范围收集 136 项设备信息",
-      "originalTitle": "Anthropic就Claude桌面版「间谍软件」事件致歉 承认超范围收集信息",
-      "summary": "Anthropic 发布说明确认 Claude Desktop 中加密设备检查模块为 12 月 15 日至 27 日的反欺诈测试，覆盖不到 10% 的免费和付费用户，收集了高达 136 项设备与环境信息。桌面版已删除该模块，iOS 和安卓版将后续移除，服务器端已收集数据也将清除；Anthropic 承认实际运行代码比测试所需收集范围更宽，承诺未来以透明方式告知用户。",
-      "source": {
-        "name": "蓝点网"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/csl2cm1pk19z0lgaaahm9xl5q",
-        "original": "https://www.landian.news/archives/156730.html"
-      },
-      "publishedAt": "2026-12-29T05:30:00.000Z",
-      "discoveredAt": "2026-12-29T06:03:01.361Z",
-      "category": "industry",
-      "score": 76,
-      "selected": true,
-      "reason": "原文说明了测试覆盖不到 10% 用户、收集 136 项设备信息的事实，以及模块已删除和服务器数据将清除的处理措施。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/csl2cm1pk19z0lgaaahm9xl5q"
-      }
     }
   ],
-  "syncedAt": "2027-01-01T04:45:28.222Z"
+  "syncedAt": "2027-01-01T06:30:35.985Z"
 }
