@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 43,
-  "updatedAt": "2027-01-01T21:14:47.245Z",
+  "version": 44,
+  "updatedAt": "2027-01-01T21:25:06.840Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -816,9 +816,9 @@
       "group": "api",
       "grade": "normal",
       "gradeLabel": "一般",
-      "score": 69,
-      "display": "offline",
-      "routerStatus": "integrated",
+      "score": 76,
+      "display": "active",
+      "routerStatus": "none",
       "baseUrl": "https://api.llm7.io/v1",
       "homepage": "https://llm7.io",
       "domain": "api.llm7.io",
@@ -918,11 +918,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 44,
+      "score": 75,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api-inference.modelscope.cn/v1",
-      "homepage": "https://www.modelscope.cn/",
+      "homepage": "https://modelscope.cn",
       "domain": "api-inference.modelscope.cn",
       "omrProviderIds": [
         "modelscope"
@@ -936,9 +936,9 @@
         "kinds": {
           "quota": 6
         },
-        "evaluatedAt": "2027-01-01T21:00:37.870Z"
+        "evaluatedAt": "2026-12-31T21:00:28.110Z"
       },
-      "ratedAt": "2027-01-01T21:00:37.870Z"
+      "ratedAt": "2026-12-31T21:00:28.110Z"
     },
     {
       "itemId": "ch:modelverse-cn",
@@ -963,11 +963,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 71,
-      "display": "offline",
+      "score": 76,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.munito.ai/inference/v1",
-      "homepage": "https://munito.ai/",
+      "homepage": "https://munito.ai",
       "domain": "api.munito.ai",
       "omrProviderIds": [
         "munito"
@@ -995,13 +995,13 @@
       "itemId": "ch:oai-endpoints-kepler-ai-cloud-ovh-net",
       "name": "OVHcloud AI",
       "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 70,
-      "display": "offline",
+      "grade": "normal",
+      "gradeLabel": "一般",
+      "score": 77,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
-      "homepage": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+      "homepage": "https://www.ovhcloud.com",
       "domain": "oai.endpoints.kepler.ai.cloud.ovh.net",
       "omrProviderIds": [
         "ovh-ai-endpoints"
@@ -1014,8 +1014,8 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 81,
-      "display": "offline",
+      "score": 78,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://opencode.ai/zen/v1",
       "homepage": "https://opencode.ai",
@@ -1048,8 +1048,8 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 52,
-      "display": "offline",
+      "score": 80,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://openrouter.ai/api/v1",
       "homepage": "https://openrouter.ai",
@@ -1076,10 +1076,10 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 65,
-      "display": "offline",
+      "score": 72,
+      "display": "active",
       "routerStatus": "none",
-      "baseUrl": "https://<用户名>.optracloud.com/v1（注册后分配子域名，未直接探测）",
+      "baseUrl": "",
       "homepage": "https://optracloud.com",
       "domain": "optracloud.com",
       "omrProviderIds": [
@@ -2258,5 +2258,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2027-01-01T21:15:22.432Z"
+  "syncedAt": "2027-01-01T21:25:32.957Z"
 }
