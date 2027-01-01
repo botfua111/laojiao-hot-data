@@ -14,13 +14,13 @@
     },
     "merged": 23,
     "integrated": 7,
-    "offline": 39,
+    "offline": 86,
     "featured": 17,
     "excellent": 1,
     "good": 5,
-    "normal": 5,
+    "normal": 4,
     "poor": 0,
-    "other": 100,
+    "other": 101,
     "none": 26
   },
   "groups": [
@@ -847,7 +847,7 @@
           "updatedAt": "2026-12-30T06:48:06.146Z",
           "modelsCount": 1,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 70,
           "scoreBreakdown": {
@@ -895,7 +895,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 70,
       "scoreBreakdown": {
@@ -944,7 +944,7 @@
       "domain": "api.prod.adaptionlabs.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.prod.adaptionlabs.ai.png?v=95f42d09",
+          "logo": "",
           "name": "Adaption Labs",
           "intro": "官方平台新年活动，邀请链接注册。API 为 OpenAI 兼容格式（/chat/completio…"
         },
@@ -1749,7 +1749,7 @@
           "hot": false,
           "createdAt": "",
           "updatedAt": "",
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 62,
           "scoreBreakdown": {
@@ -1878,7 +1878,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 80,
       "scoreBreakdown": {
@@ -2409,7 +2409,7 @@
           "updatedAt": "2026-12-23T02:28:28.849Z",
           "modelsCount": 1,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 66,
           "scoreBreakdown": {
@@ -2458,7 +2458,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 66,
       "scoreBreakdown": {
@@ -2508,7 +2508,7 @@
       "domain": "api.quotum.org",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.quotum.org.png?v=6c8c77ca",
+          "logo": "",
           "name": "Quotum",
           "intro": "中转站/第三方自建 GPU 服务，去审查模型，有跑路、数据与规则变动风险"
         },
@@ -3301,7 +3301,7 @@
           "updatedAt": "2026-12-19T08:13:37.516Z",
           "modelsCount": 4,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 84,
           "scoreBreakdown": {
@@ -3374,7 +3374,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 84,
       "scoreBreakdown": {
@@ -3448,7 +3448,7 @@
       "domain": "api.silvrai.net",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.silvrai.net.png?v=8bef61fe",
+          "logo": "",
           "name": "SilvR AI",
           "intro": "中转站，有跑路与稳定性风险，额度为官网自述未实测"
         },
@@ -3628,7 +3628,7 @@
           "updatedAt": "2026-12-19T08:13:33.339Z",
           "modelsCount": 4,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 71,
           "scoreBreakdown": {
@@ -3684,7 +3684,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 71,
       "scoreBreakdown": {
@@ -3741,7 +3741,7 @@
       "domain": "api.munito.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.munito.ai.png?v=d8149a83",
+          "logo": "",
           "name": "Munito AI",
           "intro": "中转站/第三方推理平台，有稳定性与模型轮换风险。OpenAI 与 Anthropic 双协议兼容"
         },
@@ -3915,7 +3915,7 @@
           "updatedAt": "2026-12-18T09:57:26.271Z",
           "modelsCount": 6,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 79,
           "scoreBreakdown": {
@@ -4370,7 +4370,7 @@
           "updatedAt": "2026-12-16T14:21:39.975Z",
           "modelsCount": 2,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 76,
           "scoreBreakdown": {
@@ -4427,7 +4427,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 76,
       "scoreBreakdown": {
@@ -5988,7 +5988,7 @@
           "updatedAt": "2026-12-11T12:55:11.613Z",
           "modelsCount": 3,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 71,
           "scoreBreakdown": {
@@ -6038,7 +6038,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 71,
       "scoreBreakdown": {
@@ -7219,7 +7219,7 @@
           "updatedAt": "2026-12-04T14:20:19.570Z",
           "modelsCount": 1,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 71,
           "scoreBreakdown": {
@@ -7268,7 +7268,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 71,
       "scoreBreakdown": {
@@ -7318,7 +7318,7 @@
       "domain": "api.vikasit.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.vikasit.ai.png?v=fb386629",
+          "logo": "",
           "name": "Vikasit AI",
           "intro": "官方渠道。免费档为厂商自家 Vikasit Nova 模型"
         },
@@ -7871,7 +7871,7 @@
           "updatedAt": "2026-12-03T14:45:06.864Z",
           "modelsCount": 1,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 69,
           "scoreBreakdown": {
@@ -7920,7 +7920,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 69,
       "scoreBreakdown": {
@@ -10178,7 +10178,7 @@
           "updatedAt": "2026-11-24T01:46:33.725Z",
           "modelsCount": 3,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "good",
           "score": 67,
           "scoreBreakdown": {
@@ -10269,7 +10269,7 @@
           "ratedAt": "2026-12-30T12:16:59.529Z"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "good",
       "score": 67,
       "scoreBreakdown": {
@@ -10361,7 +10361,7 @@
       "domain": "api.beatapi.io",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.beatapi.io.png?v=1a025f82",
+          "logo": "",
           "name": "BeatAPI",
           "intro": "中转站，高级模型免费（DeepSeek V4.1 Flash、GLM-5.3-Flash 均为最新…"
         },
@@ -10543,7 +10543,7 @@
           "updatedAt": "2026-11-24T01:46:25.608Z",
           "modelsCount": 9,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "normal",
           "score": 68,
           "scoreBreakdown": {
@@ -10602,7 +10602,7 @@
           "scoreCapped": false
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "normal",
       "score": 68,
       "scoreBreakdown": {
@@ -10662,7 +10662,7 @@
       "domain": "blockrun.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/blockrun.ai.png?v=3783695e",
+          "logo": "",
           "name": "BlockRun",
           "intro": "中转站。免费模型 $0 但容量有限、偶尔耗尽；付费模型需 USDC 钱包支付，稳定性有风险"
         },
@@ -10843,7 +10843,7 @@
           "updatedAt": "2026-11-24T01:46:12.986Z",
           "modelsCount": 6,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 72,
           "scoreBreakdown": {
@@ -10932,7 +10932,7 @@
           "scoreCapped": false
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 72,
       "scoreBreakdown": {
@@ -11890,7 +11890,7 @@
           "updatedAt": "2026-11-20T02:53:03.445Z",
           "modelsCount": 4,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 64,
           "scoreBreakdown": {
@@ -11963,7 +11963,7 @@
           "scoreCapped": false
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 64,
       "scoreBreakdown": {
@@ -12037,7 +12037,7 @@
       "domain": "api.braintrust.dev",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.braintrust.dev.png?v=e6b95f53",
+          "logo": "",
           "name": "Braintrust",
           "intro": "官方渠道：Braintrust 官方 AI 网关/代理，OpenAI 兼容，支持 100+ 模型，…"
         },
@@ -12241,7 +12241,7 @@
           "updatedAt": "2026-11-19T15:26:39.810Z",
           "modelsCount": 15,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 80,
           "scoreBreakdown": {
@@ -12402,7 +12402,7 @@
           "scoreCapped": false
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 80,
       "scoreBreakdown": {
@@ -12564,7 +12564,7 @@
       "domain": "api.anyapi.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.anyapi.ai.png?v=15e2547c",
+          "logo": "",
           "name": "AnyAPI.ai",
           "intro": "中转站：第三方 API 聚合网关，非官方厂商渠道，请求经其服务器转发，存在跑路与稳定性风险，不要传…"
         },
@@ -13716,7 +13716,7 @@
           "updatedAt": "2026-11-15T15:00:53.049Z",
           "modelsCount": 1,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 78,
           "scoreBreakdown": {
@@ -13764,7 +13764,7 @@
           "scoreCapped": false
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 78,
       "scoreBreakdown": {
@@ -13981,7 +13981,7 @@
           "updatedAt": "2026-11-14T15:53:59.402Z",
           "modelsCount": 1,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 71,
           "scoreBreakdown": {
@@ -14258,7 +14258,7 @@
           "updatedAt": "2026-11-14T15:53:37.805Z",
           "modelsCount": 11,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 73,
           "scoreBreakdown": {
@@ -14346,7 +14346,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 73,
       "scoreBreakdown": {
@@ -14744,7 +14744,7 @@
           "hot": false,
           "createdAt": "",
           "updatedAt": "",
-          "display": "active",
+          "display": "offline",
           "grade": "normal",
           "score": 76,
           "scoreBreakdown": {
@@ -14868,7 +14868,7 @@
           "hot": false,
           "createdAt": "",
           "updatedAt": "",
-          "display": "active",
+          "display": "offline",
           "grade": "normal",
           "score": 64,
           "scoreBreakdown": {
@@ -14923,132 +14923,148 @@
         }
       ],
       "display": "active",
-      "grade": "normal",
-      "score": 76,
+      "grade": "other",
+      "score": 62,
       "scoreBreakdown": {
-        "quotaValue": 80,
-        "availability": 85,
-        "modelCapability": 75,
+        "quotaValue": 55,
+        "availability": 80,
+        "modelCapability": 55,
         "entryBarrier": 45,
-        "stability": 85
+        "stability": 80
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://maas.unisound.com/docs/token-plan/overview",
           "https://maas.unisound.com/token-plan",
-          "https://maas.unisound.com/models/u2-flash",
-          "https://maas.unisound.com/docs/api/text/openai-compatible"
+          "https://maas.unisound.com/docs/token-plan/overview",
+          "https://maas.unisound.com/docs/guide/quickstart",
+          "https://maas-api.unisound.com/v1/models"
         ],
         "facts": {
-          "name": "云知声 Unisound Token Hub",
+          "name": "云知声 Token Hub",
           "itemId": "ch:unisound-com",
           "homepage": "https://maas.unisound.com",
           "baseUrl": "https://maas-api.unisound.com/v1",
-          "registerUrl": "https://maas.unisound.com/token-plan",
+          "registerUrl": "https://maas.unisound.com",
           "needsAccount": true,
           "anonymous": false,
-          "apiCompatible": true,
-          "callable": true,
-          "quota": "U Plan Free 档：每周 2500 积分（每 7 天从订阅时点刷新，不跨周期累计）+ 赠送额度（U2-ASR 8 小时、U2-TTS 4 万字、U2-OCR / U2-OCR-Med 各 737.5 万 tokens、U2-RadiMed 47.5 万 tokens）",
-          "howTo": "官网领取 Free 档后在控制台拿 API Key，走 OpenAI 兼容接口调用",
-          "limits": [
-            "注册需完成身份验证（实名）",
-            "积分与赠送额度不跨周期累计",
-            "免费档仅覆盖 U 系列模型（U2-Flash / U2-Med / U2-RadiMed 及语音、OCR 模型）"
-          ],
+          "callable": false,
+          "quota": "U Plan 免费档：每周 2500 积分 + 5 小时窗口 500 积分，可调用 U2-Flash 等模型",
+          "register": "手机号登录即注册，需完成实名认证后领取",
           "models": [
-            "u2-flash",
-            "u2-med",
-            "u2-radimed",
-            "u2-asr",
-            "u2-tts",
-            "u2-ocr",
-            "u2-ocr-med"
+            "u2-flash"
           ],
           "modelDetails": [
             {
               "id": "u2-flash",
-              "vendor": "云知声 Unisound",
+              "vendor": "云知声",
               "mainstream": false,
               "contextWindow": 1000000,
-              "callable": true
-            },
-            {
-              "id": "u2-med",
-              "vendor": "云知声 Unisound",
-              "mainstream": false,
-              "contextWindow": null,
-              "callable": true
-            },
-            {
-              "id": "u2-radimed",
-              "vendor": "云知声 Unisound",
-              "mainstream": false,
-              "contextWindow": null,
-              "callable": true
+              "callable": false
             }
           ],
-          "expiresAt": ""
+          "expiresAt": "",
+          "intro": "云知声 Token Hub，U Plan 免费档提供周积分与多模型调用额度",
+          "logoSource": "https://maas.unisound.com/icons.png",
+          "quotaGrants": [
+            {
+              "period": "weekly",
+              "label": "周积分",
+              "amount": "U Plan 免费档每周刷新 2500 积分，另有 5 小时窗口 500 积分，可调用 U2-Flash",
+              "startAt": "",
+              "endAt": ""
+            }
+          ],
+          "access": {
+            "baseUrl": "https://maas-api.unisound.com/v1",
+            "registerUrl": "https://maas.unisound.com",
+            "homepage": "https://maas.unisound.com",
+            "docsUrl": "https://maas.unisound.com/docs/token-plan/overview",
+            "claimUrl": ""
+          },
+          "signup": {
+            "email": "unknown",
+            "phone": "yes",
+            "card": "none",
+            "oauth": null
+          },
+          "notes": [
+            "手机号注册并完成实名认证后才能使用",
+            "免费档积分每周刷新，未用完不结转到下周期",
+            "U2-Flash 调用按输入输出积分系数扣减"
+          ],
+          "tags": [
+            "official",
+            "realname"
+          ]
         },
-        "verifiedAt": "2026-12-30T00:07:06.395Z"
+        "verifiedAt": "2026-12-31T21:06:52.812Z"
       },
-      "lastCheckedAt": "2026-12-30T00:07:06.395Z",
-      "gradeReason": "可调用免费模型上下文 1M ≥ 100K",
+      "lastCheckedAt": "2026-12-31T21:06:52.812Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "domain": "maas-api.unisound.com",
       "profile": {
         "basic": {
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/maas-api.unisound.com.png?v=91b32d2f",
-          "name": "云知声 Unisound Token Hub",
-          "intro": "官方厂商 MaaS 平台"
+          "name": "云知声 Token Hub",
+          "intro": "云知声 Token Hub，U Plan 免费档提供周积分与多模型调用额度"
         },
-        "tags": [],
+        "tags": [
+          {
+            "code": "official",
+            "label": "官方直营",
+            "tone": "good"
+          },
+          {
+            "code": "realname",
+            "label": "需实名",
+            "tone": "warn"
+          },
+          {
+            "code": "no-card",
+            "label": "免绑卡",
+            "tone": "good"
+          }
+        ],
         "quota": {
           "grants": [
             {
               "period": "weekly",
-              "label": "",
-              "amount": "U Plan Free 档：每周 2500 积分（每 7 天从订阅时点刷新，不跨周期累计）+ 赠送额度（U2-ASR 8 小时、U2-TTS 4 万字、U2-OCR / U2-OCR-Med 各 737.5 万 tokens、U2-RadiMed 47.5 万 tokens）",
+              "label": "周积分",
+              "amount": "U Plan 免费档每周刷新 2500 积分，另有 5 小时窗口 500 积分，可调用 U2-Flash",
               "startAt": "",
               "endAt": ""
             }
           ]
         },
         "models": {
-          "total": 3,
+          "total": 1,
           "filtered": false,
           "items": [
             {
               "name": "u2-flash",
               "context": 1000000
-            },
-            {
-              "name": "u2-med",
-              "context": null
-            },
-            {
-              "name": "u2-radimed",
-              "context": null
             }
           ]
         },
         "access": {
           "baseUrl": "https://maas-api.unisound.com/v1",
-          "registerUrl": "https://maas.unisound.com/token-plan",
+          "registerUrl": "https://maas.unisound.com",
           "homepage": "https://maas.unisound.com",
-          "docsUrl": "https://maas.unisound.com",
+          "docsUrl": "https://maas.unisound.com/docs/token-plan/overview",
           "claimUrl": ""
         },
         "signup": {
           "email": "unknown",
-          "phone": "unknown",
-          "card": "unknown",
+          "phone": "yes",
+          "card": "none",
           "oauth": null
         },
         "notes": [
-          "官方厂商 MaaS 平台",
-          "手机号注册，需实名认证，免绑卡"
+          "手机号注册并完成实名认证后才能使用",
+          "免费档积分每周刷新，未用完不结转到下周期",
+          "U2-Flash 调用按输入输出积分系数扣减"
         ]
       }
     },
@@ -16017,7 +16033,7 @@
           "updatedAt": "2026-11-12T02:34:25.088Z",
           "modelsCount": 8,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 77,
           "scoreBreakdown": {
@@ -16082,7 +16098,7 @@
           "scoreCapped": false
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 77,
       "scoreBreakdown": {
@@ -16606,7 +16622,7 @@
           "updatedAt": "2026-11-12T02:34:20.860Z",
           "modelsCount": 10,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 67,
           "scoreBreakdown": {
@@ -16671,7 +16687,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 67,
       "scoreBreakdown": {
@@ -16737,7 +16753,7 @@
       "domain": "gateway.respan.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/gateway.respan.ai.png?v=c3145e4b",
+          "logo": "",
           "name": "RespanAI",
           "intro": "中转站：第三方聚合网关（运营方 Keywords AI, Inc.），开源网关；提供 Gemini…"
         },
@@ -17280,7 +17296,7 @@
           "updatedAt": "2026-11-10T03:01:47.407Z",
           "modelsCount": 8,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 72,
           "scoreBreakdown": {
@@ -17372,7 +17388,7 @@
           "scoreCapped": false
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 72,
       "scoreBreakdown": {
@@ -17465,7 +17481,7 @@
       "domain": "api.cantrustai.xyz",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.cantrustai.xyz.png?v=f8586ac8",
+          "logo": "",
           "name": "CanTrustAI",
           "intro": "中转站；第三方 AI 聚合网关，提供高级模型（GPT-6 Luna、DeepSeek V4.1 F…"
         },
@@ -17933,7 +17949,7 @@
           "updatedAt": "2026-11-09T04:51:59.437Z",
           "modelsCount": 17,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 76,
           "scoreBreakdown": {
@@ -18019,7 +18035,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 76,
       "scoreBreakdown": {
@@ -18284,7 +18300,7 @@
           "updatedAt": "2026-10-31T03:06:29.188Z",
           "modelsCount": 1,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 81,
           "scoreBreakdown": {
@@ -18333,7 +18349,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 81,
       "scoreBreakdown": {
@@ -18549,7 +18565,7 @@
           "updatedAt": "2026-10-24T11:55:56.343Z",
           "modelsCount": 1,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 71,
           "scoreBreakdown": {
@@ -18598,7 +18614,7 @@
           "scoreCapped": false
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 71,
       "scoreBreakdown": {
@@ -18648,7 +18664,7 @@
       "domain": "ark.cn-beijing.volces.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/ark.cn-beijing.volces.com.png?v=187b8561",
+          "logo": "",
           "name": "火山方舟（火山引擎）",
           "intro": "官方厂商免费层（非中转站）；其余官方文档：https://docs.volcengine.com/…"
         },
@@ -18818,7 +18834,7 @@
           "updatedAt": "2026-10-22T09:43:17.368Z",
           "modelsCount": 2,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 71,
           "scoreBreakdown": {
@@ -19518,7 +19534,7 @@
           "updatedAt": "2026-10-18T08:53:35.854Z",
           "modelsCount": 10,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 75,
           "scoreBreakdown": {
@@ -19635,7 +19651,7 @@
           "scoreCapped": false
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 75,
       "scoreBreakdown": {
@@ -19753,7 +19769,7 @@
       "domain": "api.apinex.bond",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.apinex.bond.png?v=f497be86",
+          "logo": "",
           "name": "APInex",
           "intro": "第三方 API 中转站，非官方厂商渠道，有跑路/稳定性风险；免费模型含高级模型名单内的 GPT-6…"
         },
@@ -19931,7 +19947,7 @@
           "updatedAt": "2026-10-17T09:37:42.991Z",
           "modelsCount": 1,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 65,
           "scoreBreakdown": {
@@ -19979,7 +19995,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 65,
       "scoreBreakdown": {
@@ -20028,7 +20044,7 @@
       "domain": "optracloud.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/optracloud.com.png?v=b11860ef",
+          "logo": "",
           "name": "OptraCloud",
           "intro": "中转站：第三方推理服务（印度 Globussoft Technologies，2012 年成立，I…"
         },
@@ -20198,7 +20214,7 @@
           "updatedAt": "2026-10-15T09:20:14.456Z",
           "modelsCount": 6,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 63,
           "scoreBreakdown": {
@@ -20287,7 +20303,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 63,
       "scoreBreakdown": {
@@ -20377,7 +20393,7 @@
       "domain": "tokenharbor.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/tokenharbor.ai.png?v=1862bc65",
+          "logo": "",
           "name": "TokenHarbor",
           "intro": "中转站（第三方 API 聚合网关），注意跑路/稳定性风险；用户指定提交——免费额度金额官网未公开，…"
         },
@@ -20557,7 +20573,7 @@
           "updatedAt": "2026-10-14T02:31:57.104Z",
           "modelsCount": 5,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 67,
           "scoreBreakdown": {
@@ -20637,7 +20653,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 67,
       "scoreBreakdown": {
@@ -20718,7 +20734,7 @@
       "domain": "api.river.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.river.ai.png?v=beea5a5b",
+          "logo": "",
           "name": "River AI",
           "intro": "中转站；第三方推理 API，存在跑路/稳定性风险；模型均为高级模型窗口内（DeepSeek-V4.…"
         },
@@ -20894,7 +20910,7 @@
           "updatedAt": "2026-10-13T03:54:00.041Z",
           "modelsCount": 1,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 61,
           "scoreBreakdown": {
@@ -20970,7 +20986,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 61,
       "scoreBreakdown": {
@@ -21047,7 +21063,7 @@
       "domain": "api.upstage.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.upstage.ai.png?v=76c1c6b2",
+          "logo": "",
           "name": "Upstage（Solar API）",
           "intro": "韩国官方模型厂商（Upstage Solar LLM 系列，非第三方中转站）；官方条款声明用户输入…"
         },
@@ -21223,7 +21239,7 @@
           "updatedAt": "2026-10-08T03:38:39.398Z",
           "modelsCount": 4,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 64,
           "scoreBreakdown": {
@@ -21296,7 +21312,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 64,
       "scoreBreakdown": {
@@ -21370,7 +21386,7 @@
       "domain": "api.publicai.co",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.publicai.co.png?v=45b5c39a",
+          "logo": "",
           "name": "Public AI（Public AI Inference Utility）",
           "intro": "非营利公共推理平台（非商业第三方中转站），主打公共/主权开放模型推理；瑞士 AI Initiati…"
         },
@@ -21801,7 +21817,7 @@
           "updatedAt": "2026-10-05T12:00:08.471Z",
           "modelsCount": 2,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "normal",
           "score": 59,
           "scoreBreakdown": {
@@ -21935,7 +21951,7 @@
           "hot": false,
           "createdAt": "",
           "updatedAt": "",
-          "display": "active",
+          "display": "offline",
           "grade": "normal",
           "score": 55,
           "scoreBreakdown": {
@@ -22039,7 +22055,7 @@
           "ratedAt": "2026-12-31T21:00:28.110Z"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "normal",
       "score": 59,
       "scoreBreakdown": {
@@ -22125,7 +22141,7 @@
       "domain": "apihub.agnes-ai.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/apihub.agnes-ai.com.png?v=9705a905",
+          "logo": "",
           "name": "Agnes AI",
           "intro": "有效期：阶段性优惠，结束时间以 Agnes AI 平台公告和账户账单为准（待核实）。自研全模态基础…"
         },
@@ -22296,7 +22312,7 @@
           "updatedAt": "2026-10-05T07:27:38.722Z",
           "modelsCount": 3,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 75,
           "scoreBreakdown": {
@@ -22354,7 +22370,7 @@
           "scoreCapped": false
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 75,
       "scoreBreakdown": {
@@ -22861,7 +22877,7 @@
           "updatedAt": "2026-10-02T14:46:41.489Z",
           "modelsCount": 13,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 78,
           "scoreBreakdown": {
@@ -22941,7 +22957,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 78,
       "scoreBreakdown": {
@@ -23022,7 +23038,7 @@
       "domain": "tokenpapa.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/tokenpapa.ai.png?v=f6d3bcf5",
+          "logo": "",
           "name": "TokenPAPA",
           "intro": "60+ 模型，额度全模型通用"
         },
@@ -23221,7 +23237,7 @@
           "updatedAt": "2026-09-15T13:10:00.444Z",
           "modelsCount": 6,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 74,
           "scoreBreakdown": {
@@ -23295,7 +23311,7 @@
           "scoreCapped": false
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 74,
       "scoreBreakdown": {
@@ -23370,7 +23386,7 @@
       "domain": "dashscope-intl.aliyuncs.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/dashscope-intl.aliyuncs.com.png?v=9e20727f",
+          "logo": "",
           "name": "阿里 Model Studio（国际版百炼）",
           "intro": "源自官方的 Qwen 模型，支持 1M 上下文，提供免费额度起步。"
         },
@@ -24674,7 +24690,7 @@
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 4,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 38,
           "scoreBreakdown": {
@@ -24771,7 +24787,7 @@
           "ratedAt": "2026-12-31T21:00:28.110Z"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 38,
       "scoreBreakdown": {
@@ -24869,7 +24885,7 @@
       "domain": "open.bigmodel.cn",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/open.bigmodel.cn.png?v=94ff9c00",
+          "logo": "",
           "name": "智谱 Z.ai",
           "intro": "智谱 GLM,Flash 系列永久免费。"
         },
@@ -25049,7 +25065,7 @@
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 3,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 65,
           "scoreBreakdown": {
@@ -25107,7 +25123,7 @@
           "scoreCapped": false
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 65,
       "scoreBreakdown": {
@@ -25166,7 +25182,7 @@
       "domain": "api.ai21.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.ai21.com.webp?v=b303d3bf",
+          "logo": "",
           "name": "AI21 Labs",
           "intro": "3 个月内 $10 额度。"
         },
@@ -25356,7 +25372,7 @@
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 5,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "good",
           "score": 69,
           "scoreBreakdown": {
@@ -25485,7 +25501,7 @@
           "ratedAt": "2026-12-31T21:00:28.110Z"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "good",
       "score": 69,
       "scoreBreakdown": {
@@ -25803,7 +25819,7 @@
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 2,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 53,
           "scoreBreakdown": {
@@ -25868,7 +25884,7 @@
           "scoreCapped": false
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 53,
       "scoreBreakdown": {
@@ -25934,7 +25950,7 @@
       "domain": "api.cerebras.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.cerebras.ai.png?v=407bfb63",
+          "logo": "",
           "name": "Cerebras",
           "intro": "晶圆级推理,每秒上千 token。"
         },
@@ -26191,7 +26207,7 @@
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 39,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 79,
           "scoreBreakdown": {
@@ -26426,156 +26442,165 @@
       ],
       "display": "active",
       "grade": "other",
-      "score": 79,
+      "score": 76,
       "scoreBreakdown": {
-        "quotaValue": 65,
+        "quotaValue": 70,
         "availability": 85,
-        "modelCapability": 80,
-        "entryBarrier": 85,
-        "stability": 90
+        "modelCapability": 75,
+        "entryBarrier": 65,
+        "stability": 85
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://developers.cloudflare.com/workers-ai/platform/pricing/"
+          "https://api.cloudflare.com",
+          "https://developers.cloudflare.com",
+          "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+          "https://developers.cloudflare.com/workers-ai/models/"
         ],
         "facts": {
           "name": "Cloudflare Workers AI",
-          "itemId": "ch:cloudflare-workers-ai",
-          "homepage": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+          "itemId": "ch:cloudflare-com",
+          "homepage": "https://developers.cloudflare.com",
           "baseUrl": "https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1",
-          "registerUrl": "https://dash.cloudflare.com/sign-up",
+          "registerUrl": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
           "needsAccount": true,
           "anonymous": false,
           "callable": false,
-          "quota": "Workers Free 每天 10,000 Neurons 免费（与 Paid 同额度），每日 00:00 UTC 重置，超出按 $0.011/1,000 Neurons；部分旗舰模型（GLM-5.x、DeepSeek-V4 系列、Kimi K2.6+）需 Paid 计划或 AI Gateway 预付费",
-          "register": "邮箱注册 Cloudflare 账号，免绑卡；在 Dashboard 取 API Token",
+          "quota": "每天免费 1 万 Neurons，每日 00:00 UTC 重置，超出 $0.011/1000 Neurons，部分模型需付费方式",
           "models": [
-            "GPT-OSS 120B",
-            "GPT-OSS 20B",
-            "Llama 3.3 70B",
-            "Llama 4 Scout",
-            "Qwen 3.8 27B",
-            "Qwen 3 30B-A3B",
-            "DeepSeek R1 Distill 32B",
-            "Mistral Small 3.1",
-            "Gemma 3 12B",
-            "Gemma 4 26B",
-            "FLUX.1 Schnell",
-            "Whisper Large V3 Turbo"
+            "Llama 3.1 8B",
+            "Qwen 2.5 Coder 32B",
+            "DeepSeek R1 Distill 32B"
           ],
           "modelDetails": [
             {
-              "id": "@cf/openai/gpt-oss-120b",
-              "vendor": "OpenAI",
-              "mainstream": true,
-              "contextWindow": 131072,
-              "callable": false
-            },
-            {
-              "id": "@cf/openai/gpt-oss-20b",
-              "vendor": "OpenAI",
-              "mainstream": true,
-              "contextWindow": 131072,
-              "callable": false
-            },
-            {
-              "id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+              "id": "Llama 3.1 8B",
               "vendor": "Meta",
               "mainstream": true,
-              "contextWindow": null,
+              "contextWindow": 131072,
               "callable": false
             },
             {
-              "id": "@cf/qwen/qwen3.8-27b",
+              "id": "Qwen 2.5 Coder 32B",
               "vendor": "阿里 Qwen",
               "mainstream": true,
-              "contextWindow": null,
+              "contextWindow": 131072,
               "callable": false
             },
             {
-              "id": "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b",
+              "id": "DeepSeek R1 Distill 32B",
               "vendor": "DeepSeek",
               "mainstream": true,
               "contextWindow": null,
               "callable": false
             }
           ],
-          "expiresAt": ""
+          "expiresAt": "",
+          "intro": "Cloudflare 官方 Workers AI 平台，提供免费模型推理",
+          "logoSource": "https://developers.cloudflare.com/favicon.ico",
+          "quotaGrants": [
+            {
+              "period": "daily",
+              "label": "每日免费",
+              "amount": "每天 1 万 Neurons，每日 00:00 UTC 重置",
+              "startAt": "",
+              "endAt": ""
+            }
+          ],
+          "access": {
+            "baseUrl": "https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1",
+            "registerUrl": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+            "homepage": "https://developers.cloudflare.com",
+            "docsUrl": "https://developers.cloudflare.com/workers-ai/",
+            "claimUrl": ""
+          },
+          "signup": {
+            "email": "yes",
+            "phone": "unknown",
+            "card": "unknown",
+            "oauth": null
+          },
+          "notes": [
+            "需 Cloudflare 账号才能调用",
+            "根路径返回 404 正常，需 account_id",
+            "部分模型需绑定付费方式"
+          ],
+          "tags": [
+            "official",
+            "realname"
+          ]
         },
-        "verifiedAt": "2026-12-30T05:10:12.388Z"
+        "verifiedAt": "2026-12-31T11:39:16.964Z"
       },
-      "lastCheckedAt": "2026-12-30T05:10:12.388Z",
+      "lastCheckedAt": "2026-12-31T11:39:16.964Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
-      "scoreCapped": false,
       "domain": "api.cloudflare.com",
       "profile": {
         "basic": {
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.cloudflare.com.png?v=5414bc6e",
           "name": "Cloudflare Workers AI",
-          "intro": "在边缘跑模型,免费 10,000 neuron/天。"
+          "intro": "Cloudflare 官方 Workers AI 平台，提供免费模型推理"
         },
         "tags": [
           {
-            "code": "no-card",
-            "label": "免绑卡",
+            "code": "official",
+            "label": "官方直营",
             "tone": "good"
+          },
+          {
+            "code": "realname",
+            "label": "需实名",
+            "tone": "warn"
           }
         ],
         "quota": {
           "grants": [
             {
               "period": "daily",
-              "label": "",
-              "amount": "Workers Free 每天 10,000 Neurons 免费（与 Paid 同额度），每日 00:00 UTC 重置，超出按 $0.011/1,000 Neurons；部分旗舰模型（GLM-5.x、DeepSeek-V4 系列、Kimi K2.6+）需 Paid 计划或 AI Gateway 预付费",
+              "label": "每日免费",
+              "amount": "每天 1 万 Neurons，每日 00:00 UTC 重置",
               "startAt": "",
               "endAt": ""
             }
           ]
         },
         "models": {
-          "total": 5,
+          "total": 3,
           "filtered": false,
           "items": [
             {
-              "name": "@cf/openai/gpt-oss-120b",
+              "name": "Llama 3.1 8B",
               "context": 131072
             },
             {
-              "name": "@cf/openai/gpt-oss-20b",
+              "name": "Qwen 2.5 Coder 32B",
               "context": 131072
             },
             {
-              "name": "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b",
-              "context": null
-            },
-            {
-              "name": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-              "context": null
-            },
-            {
-              "name": "@cf/qwen/qwen3.8-27b",
+              "name": "DeepSeek R1 Distill 32B",
               "context": null
             }
           ]
         },
         "access": {
           "baseUrl": "https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1",
-          "registerUrl": "https://dash.cloudflare.com/sign-up",
-          "homepage": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+          "registerUrl": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+          "homepage": "https://developers.cloudflare.com",
           "docsUrl": "https://developers.cloudflare.com/workers-ai/",
           "claimUrl": ""
         },
         "signup": {
           "email": "yes",
           "phone": "unknown",
-          "card": "none",
+          "card": "unknown",
           "oauth": null
         },
         "notes": [
-          "262K 上下文",
-          "40 模型"
+          "需 Cloudflare 账号才能调用",
+          "根路径返回 404 正常，需 account_id",
+          "部分模型需绑定付费方式"
         ]
       }
     },
@@ -26723,7 +26748,7 @@
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 12,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 77,
           "scoreBreakdown": {
@@ -26799,7 +26824,7 @@
           "scoreCapped": false
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 77,
       "scoreBreakdown": {
@@ -26876,7 +26901,7 @@
       "domain": "api.cohere.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.cohere.com.png?v=d768745e",
+          "logo": "",
           "name": "Cohere",
           "intro": "适合 RAG:嵌入、重排与长文档,试用 key 不过期。"
         },
@@ -27058,7 +27083,7 @@
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 3,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 71,
           "scoreBreakdown": {
@@ -27116,7 +27141,7 @@
           "scoreCapped": false
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 71,
       "scoreBreakdown": {
@@ -28746,7 +28771,7 @@
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 5,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "normal",
           "score": 69,
           "scoreBreakdown": {
@@ -28803,7 +28828,7 @@
           "gradeReason": "可调用免费模型上下文 128K ≥ 100K"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "normal",
       "score": 69,
       "scoreBreakdown": {
@@ -28861,7 +28886,7 @@
       "domain": "api.llm7.io",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.llm7.io.png?v=ce60d5b6",
+          "logo": "",
           "name": "LLM7",
           "intro": "免注册,直接拿 Base URL 调用。"
         },
@@ -29407,7 +29432,7 @@
           "updatedAt": "2026-10-21T01:00:23.402Z",
           "modelsCount": 49,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 46,
           "scoreBreakdown": {
@@ -29649,73 +29674,71 @@
       ],
       "display": "active",
       "grade": "other",
-      "score": 46,
+      "score": 44,
       "scoreBreakdown": {
-        "quotaValue": 75,
-        "availability": 90,
-        "modelCapability": 70,
-        "entryBarrier": 65,
-        "stability": 85
+        "quotaValue": 70,
+        "availability": 85,
+        "modelCapability": 80,
+        "entryBarrier": 45,
+        "stability": 80
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://api-inference.modelscope.cn/v1/models（实测返回完整模型列表）",
-          "https://modelscope.cn（官网在线，活动仍在）"
+          "https://www.modelscope.cn/docs/model-service/API-Inference/limits",
+          "https://modelscope.cn/magicube/usage"
         ],
         "facts": {
-          "name": "ModelScope 魔搭",
+          "name": "魔积（ModelScope）",
           "itemId": "ch:modelscope-cn",
-          "homepage": "https://modelscope.cn",
+          "homepage": "https://www.modelscope.cn/",
           "baseUrl": "https://api-inference.modelscope.cn/v1",
-          "registerUrl": "https://modelscope.cn",
+          "registerUrl": "https://modelscope.cn/magicube/usage",
           "needsAccount": true,
           "anonymous": false,
-          "callable": false,
-          "quota": "每个注册用户每天 2000 次免费调用（API-Inference，每日刷新，所有模型合计）",
-          "register": "手机号注册账号，在 API Key 管理页创建 SDK Token（ms- 开头）",
+          "apiCompatible": true,
+          "callable": true,
+          "quota": "每日登录送 200 魔积；新用户注册送 50，合计每日约 250 魔积；魔积 24 小时有效，过期作废；API-Inference 调用按模型档位扣魔积：轻量 0.5/次、主流 1/次、旗舰 2 魔粒/次",
+          "howTo": "魔积签到领取、完成认证、绑定阿里云账号，通过 API-Inference 调用（OpenAI 兼容）",
+          "limits": [
+            "API-Inference 要求绑定阿里云账号且通过实名认证",
+            "API-Inference 无 SLA 保障，非商业化用途",
+            "魔积过期作废，新模型上架后旧模型可能下架"
+          ],
           "models": [
-            "deepseek-ai/DeepSeek-V4-Flash",
-            "Qwen/Qwen3.5-397B-A17B",
-            "ZhipuAI/GLM-5.2",
-            "MiniMax/MiniMax-M3"
+            "Qwen/Qwen4-35B-A3B",
+            "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+            "Qwen/Qwen3.8-Flash-Next"
           ],
           "modelDetails": [
             {
-              "id": "deepseek-ai/DeepSeek-V4-Flash",
+              "id": "Qwen/Qwen4-35B-A3B",
+              "vendor": "阿里 Qwen",
+              "mainstream": true,
+              "contextWindow": 1048576,
+              "callable": true
+            },
+            {
+              "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
               "vendor": "DeepSeek",
               "mainstream": true,
               "contextWindow": null,
-              "callable": false
+              "callable": true
             },
             {
-              "id": "Qwen/Qwen3.5-397B-A17B",
+              "id": "Qwen/Qwen3.8-Flash-Next",
               "vendor": "阿里 Qwen",
               "mainstream": true,
               "contextWindow": null,
-              "callable": false
-            },
-            {
-              "id": "ZhipuAI/GLM-5.2",
-              "vendor": "智谱 GLM",
-              "mainstream": true,
-              "contextWindow": null,
-              "callable": false
-            },
-            {
-              "id": "MiniMax/MiniMax-M3",
-              "vendor": "MiniMax",
-              "mainstream": true,
-              "contextWindow": null,
-              "callable": false
+              "callable": true
             }
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-29T19:37:56.981Z"
+        "verifiedAt": "2026-12-31T10:42:42.287Z"
       },
-      "lastCheckedAt": "2026-12-29T19:37:56.981Z",
+      "lastCheckedAt": "2026-12-31T10:42:42.287Z",
       "gradeReason": "一模路通实测 6 次均失败（quota），暂无法确认可用",
       "runtimeUsage": {
         "source": "omr",
@@ -29736,7 +29759,7 @@
           ],
           "channelIds": []
         },
-        "baseScore": 77,
+        "baseScore": 73,
         "usageScore": 0,
         "weight": 0.4
       },
@@ -29745,7 +29768,7 @@
       "profile": {
         "basic": {
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api-inference.modelscope.cn.png?v=540284f1",
-          "name": "ModelScope 魔搭",
+          "name": "魔积（ModelScope）",
           "intro": "阿里魔搭:50 个免费模型,多为国产旗舰。"
         },
         "tags": [],
@@ -29754,38 +29777,34 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "每个注册用户每天 2000 次免费调用（API-Inference，每日刷新，所有模型合计）",
+              "amount": "每日登录送 200 魔积；新用户注册送 50，合计每日约 250 魔积；魔积 24 小时有效，过期作废；API-Inference 调用按模型档位扣魔积：轻量 0.5/次、主流 1/次、旗舰 2 魔粒/次",
               "startAt": "",
               "endAt": ""
             }
           ]
         },
         "models": {
-          "total": 4,
+          "total": 3,
           "filtered": false,
           "items": [
             {
-              "name": "deepseek-ai/DeepSeek-V4-Flash",
+              "name": "Qwen/Qwen4-35B-A3B",
+              "context": 1048576
+            },
+            {
+              "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
               "context": null
             },
             {
-              "name": "MiniMax/MiniMax-M3",
-              "context": null
-            },
-            {
-              "name": "Qwen/Qwen3.5-397B-A17B",
-              "context": null
-            },
-            {
-              "name": "ZhipuAI/GLM-5.2",
+              "name": "Qwen/Qwen3.8-Flash-Next",
               "context": null
             }
           ]
         },
         "access": {
           "baseUrl": "https://api-inference.modelscope.cn/v1",
-          "registerUrl": "https://modelscope.cn",
-          "homepage": "https://modelscope.cn",
+          "registerUrl": "https://modelscope.cn/magicube/usage",
+          "homepage": "https://www.modelscope.cn/",
           "docsUrl": "",
           "claimUrl": ""
         },
@@ -30746,7 +30765,7 @@
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 6,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 81,
           "scoreBreakdown": {
@@ -30818,7 +30837,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 81,
       "scoreBreakdown": {
@@ -30891,7 +30910,7 @@
       "domain": "opencode.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/opencode.ai.png?v=2f2d5687",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/opencode.ai.png?v=c76c2913",
           "name": "OpenCode Zen",
           "intro": "6 个免费模型,主打编码。"
         },
@@ -31120,7 +31139,7 @@
           "updatedAt": "2026-09-15T13:22:32.547Z",
           "modelsCount": 20,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 52,
           "scoreBreakdown": {
@@ -31216,7 +31235,7 @@
           "ratedAt": "2026-12-31T21:00:28.110Z"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 52,
       "scoreBreakdown": {
@@ -31313,7 +31332,7 @@
       "domain": "openrouter.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/openrouter.ai.png?v=ec915bd3",
+          "logo": "",
           "name": "OpenRouter",
           "intro": "一个端点用上百个模型,免费模型 $0 进 $0 出。"
         },
@@ -31515,7 +31534,7 @@
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 9,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 70,
           "scoreBreakdown": {
@@ -31571,7 +31590,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 70,
       "scoreBreakdown": {
@@ -31628,7 +31647,7 @@
       "domain": "oai.endpoints.kepler.ai.cloud.ovh.net",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/oai.endpoints.kepler.ai.cloud.ovh.net.png?v=3f1e74ea",
+          "logo": "",
           "name": "OVHcloud AI",
           "intro": "7 个模型 €0,无需 key 每分钟 2 次。"
         },
@@ -31843,7 +31862,7 @@
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 15,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 75,
           "scoreBreakdown": {
@@ -31916,7 +31935,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 75,
       "scoreBreakdown": {
@@ -31990,7 +32009,7 @@
       "domain": "router.requesty.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/router.requesty.ai.png?v=6621a2f7",
+          "logo": "",
           "name": "Requesty",
           "intro": "LLM 网关,12 个免费模型,每天 200 次,免信用卡。"
         },
@@ -32188,7 +32207,7 @@
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 7,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 71,
           "scoreBreakdown": {
@@ -32244,7 +32263,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 71,
       "scoreBreakdown": {
@@ -32301,7 +32320,7 @@
       "domain": "api.sambanova.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.sambanova.ai.png?v=89f6a5c6",
+          "logo": "",
           "name": "SambaNova",
           "intro": "SambaNova 推理服务,每天 20 次。"
         },
@@ -32481,7 +32500,7 @@
           "updatedAt": "2026-10-18T10:30:06.740Z",
           "modelsCount": 3,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 64,
           "scoreBreakdown": {
@@ -33004,7 +33023,7 @@
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 14,
           "tags": [],
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 77,
           "scoreBreakdown": {
@@ -33093,7 +33112,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 77,
       "scoreBreakdown": {
@@ -33183,7 +33202,7 @@
       "domain": "ai-gateway.vercel.sh",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/ai-gateway.vercel.sh.png?v=004f0e08",
+          "logo": "",
           "name": "Vercel AI Gateway",
           "intro": "一个 key 用几百个模型,每月 $5 免费额度。"
         },
@@ -33924,7 +33943,7 @@
             },
             "verifiedAt": "2026-12-31T10:42:42.287Z"
           },
-          "lastCheckedAt": "2026-12-31T10:42:42.287Z",
+          "lastCheckedAt": "2027-01-01T19:20:14.221Z",
           "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         }
       ],
@@ -33980,7 +33999,7 @@
         },
         "verifiedAt": "2026-12-31T10:42:42.287Z"
       },
-      "lastCheckedAt": "2026-12-31T10:42:42.287Z",
+      "lastCheckedAt": "2027-01-01T19:20:14.221Z",
       "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
       "domain": "index-translate.bilibili.com",
       "profile": {
@@ -34146,7 +34165,7 @@
           "hot": false,
           "createdAt": "",
           "updatedAt": "",
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 68,
           "scoreBreakdown": {
@@ -34221,7 +34240,7 @@
           "scoreCapped": false
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 68,
       "scoreBreakdown": {
@@ -34297,7 +34316,7 @@
       "domain": "api.ant-ling.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.ant-ling.com.png?v=399e059a",
+          "logo": "",
           "name": "蚂蚁百灵（Ant Ling）",
           "intro": "¥10（每月 · 面值）"
         },
@@ -36370,7 +36389,7 @@
       "domain": "landing.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/landing.ai.png?v=f923e2b4",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/landing.ai.png?v=786568d2",
           "name": "LandingAI",
           "intro": "LandingAI 官方文档提取 API 平台，新用户送 1000 积分"
         },
@@ -37834,7 +37853,7 @@
           "hot": false,
           "createdAt": "",
           "updatedAt": "",
-          "display": "active",
+          "display": "offline",
           "grade": "other",
           "score": 70,
           "scoreBreakdown": {
@@ -37887,7 +37906,7 @@
           "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 70,
       "scoreBreakdown": {
@@ -37941,7 +37960,7 @@
       "domain": "free-oxr.somark.cn",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/free-oxr.somark.cn.jpg?v=6e57aa33",
+          "logo": "",
           "name": "SoMark OXR",
           "intro": "免费（免费文档解析，次数以官方为准）"
         },
@@ -49889,7 +49908,7 @@
       "domain": "opencode.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/opencode.ai.png?v=2f2d5687",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/opencode.ai.png?v=c76c2913",
           "name": "OpenCode",
           "intro": "终端编码智能体,可指向任意免费 API。"
         },
@@ -51450,7 +51469,7 @@
       "domain": "docs.meoo.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/docs.meoo.com.png?v=f309c171",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/docs.meoo.com.png?v=864d115a",
           "name": "秒悟 Meoo",
           "intro": "AI 应用开发平台，免费版每日登录送 500 积分"
         },
@@ -54262,7 +54281,7 @@
       "domain": "acemusic.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/acemusic.ai.png?v=b7b86079",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/acemusic.ai.jpg?v=8b965ea4",
           "name": "ACE Music",
           "intro": "AI 音乐生成产品，免费套餐每天 4 首歌"
         },
@@ -54869,6 +54888,6 @@
     }
   ],
   "contractVersion": 5,
-  "verdictsUpdatedAt": "2027-01-01T15:03:13.140Z",
-  "syncedAt": "2027-01-01T15:03:51.664Z"
+  "verdictsUpdatedAt": "2027-01-01T19:42:21.056Z",
+  "syncedAt": "2027-01-01T19:42:47.765Z"
 }
