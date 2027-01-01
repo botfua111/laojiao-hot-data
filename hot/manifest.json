@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "3013a940",
-  "updatedAt": "2027-01-01T22:15:17.967Z",
+  "version": "0d53e1b0",
+  "updatedAt": "2027-01-01T22:30:15.751Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T22:15:17.967Z",
-      "hash": "490a23da",
-      "file": "hot/data/v/490a23da/hot.json",
+      "syncedAt": "2027-01-01T22:30:15.751Z",
+      "hash": "5cf6009f",
+      "file": "hot/data/v/5cf6009f/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -92,7 +92,7 @@
             "rank": 4,
             "id": "rc85zqe9hvye4iotedo0q3lzh",
             "storyPublicId": "d3389aea-7b1e-4e3e-86f3-830729a8ae13",
-            "title": "Plaud 披露 AWS 云存储数据泄露事件",
+            "title": "Plaud 披露部分用户录音等数据泄露",
             "source": {
               "name": "9to5Mac"
             },
@@ -250,7 +250,7 @@
             "latestAt": "2026-12-31T08:32:43.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T22:15:17.967Z"
+        "syncedAt": "2027-01-01T22:30:15.751Z"
       }
     },
     "selected": {
@@ -293,13 +293,13 @@
     }
   },
   "retained": [
-    "hot/data/v/490a23da/hot.json",
+    "hot/data/v/5cf6009f/hot.json",
     "hot/data/v/8b18a40c/selected.json",
     "hot/data/v/0ff59248/catalog.json",
+    "hot/data/v/490a23da/hot.json",
     "hot/data/v/920619fb/hot.json",
     "hot/data/v/23f634f4/selected.json",
     "hot/data/v/36493e50/selected.json",
-    "hot/data/v/fd7e4030/hot.json",
     "hot/data/v/61645369/catalog.json",
     "hot/data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
