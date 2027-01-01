@@ -14,14 +14,14 @@
     },
     "merged": 23,
     "integrated": 7,
-    "offline": 39,
-    "featured": 16,
+    "offline": 41,
+    "featured": 17,
     "excellent": 1,
     "good": 5,
     "normal": 5,
     "poor": 0,
     "other": 100,
-    "none": 27
+    "none": 26
   },
   "groups": [
     {
@@ -1878,7 +1878,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 80,
       "scoreBreakdown": {
@@ -2458,7 +2458,7 @@
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "active",
+      "display": "offline",
       "grade": "other",
       "score": 66,
       "scoreBreakdown": {
@@ -2508,7 +2508,7 @@
       "domain": "api.quotum.org",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.quotum.org.png?v=6c8c77ca",
+          "logo": "",
           "name": "Quotum",
           "intro": "中转站/第三方自建 GPU 服务，去审查模型，有跑路、数据与规则变动风险"
         },
@@ -36017,7 +36017,7 @@
       "domain": "elevenlabs.io",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/elevenlabs.io.png?v=6517faf7",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/elevenlabs.io.png?v=7936b8ae",
           "name": "ElevenLabs",
           "intro": "ElevenLabs 官方 AI 音频平台，免费档每月 1 万积分"
         },
@@ -36370,7 +36370,7 @@
       "domain": "landing.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/landing.ai.png?v=786568d2",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/landing.ai.png?v=f923e2b4",
           "name": "LandingAI",
           "intro": "LandingAI 官方文档提取 API 平台，新用户送 1000 积分"
         },
@@ -36724,7 +36724,7 @@
       "domain": "livekit.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/livekit.com.jpg?v=2480d644",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/livekit.com.png?v=84303057",
           "name": "LiveKit",
           "intro": "LiveKit 官方云平台，Build 档每月送 $2.50 推理额度"
         },
@@ -37656,7 +37656,7 @@
       "domain": "coda.api.rime.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/coda.api.rime.ai.png?v=2c706ea3",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/coda.api.rime.ai.png?v=6ab17bc0",
           "name": "Rime",
           "intro": "Rime 语音模型 API：每月 50 美元免费额度，无需绑卡，支持 TTS/语音转语音"
         },
@@ -51450,7 +51450,7 @@
       "domain": "docs.meoo.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/docs.meoo.com.png?v=864d115a",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/docs.meoo.com.png?v=f309c171",
           "name": "秒悟 Meoo",
           "intro": "AI 应用开发平台，免费版每日登录送 500 积分"
         },
@@ -52150,7 +52150,98 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "other",
+          "score": 72,
+          "scoreBreakdown": {
+            "quotaValue": 85,
+            "availability": 80,
+            "modelCapability": 60,
+            "entryBarrier": 50,
+            "stability": 70
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://docs.cloudbase.net/ai/ai-inspire-plan",
+              "https://docs.cloudbase.net/img/favicon.png",
+              "https://mp.weixin.qq.com"
+            ],
+            "facts": {
+              "name": "腾讯云开发",
+              "itemId": "ch:cloudbase-net",
+              "homepage": "https://docs.cloudbase.net",
+              "baseUrl": "",
+              "registerUrl": "https://mp.weixin.qq.com",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "三期视频生成额度 14 亿 Token，需在成长计划页面单独领取（6 个月有效）",
+              "howTo": "报名成长计划三期后，在小程序成长计划页面单独领取视频额度",
+              "limits": [
+                "仅限小程序基础库、小程序调用云函数/云托管、云开发控制台三类来源调用",
+                "视频额度需在成长计划页面单独领取，不随资源包自动发放",
+                "一个小程序账号仅可参与一次，不支持换账号或环境"
+              ],
+              "models": [
+                "pixverse-video-v7"
+              ],
+              "modelDetails": [
+                {
+                  "id": "pixverse-video-v7",
+                  "vendor": "",
+                  "mainstream": false,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": "2027-06-30",
+              "intro": "微信小程序成长计划三期视频生成福利，报名后在计划页单独领取",
+              "logoSource": "https://docs.cloudbase.net/img/favicon.png",
+              "quotaGrants": [
+                {
+                  "period": "other",
+                  "label": "视频额度",
+                  "amount": "报名三期后在小程序成长计划页面单独领取 14 亿视频生成 Token（自申请成功起 6 个月有效）",
+                  "startAt": "2027-01-01",
+                  "endAt": "2027-06-30"
+                }
+              ],
+              "access": {
+                "baseUrl": "",
+                "registerUrl": "https://mp.weixin.qq.com",
+                "homepage": "https://docs.cloudbase.net",
+                "docsUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+                "claimUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan"
+              },
+              "signup": {
+                "email": "no",
+                "phone": "yes",
+                "card": "none",
+                "oauth": [
+                  "wechat"
+                ]
+              },
+              "notes": [
+                "视频额度需在成长计划页面单独领取，不随资源包自动发放",
+                "触发微信风控会提前到期，需在公众平台查看站内信",
+                "需先有微信小程序/小游戏账号，经公众平台报名参与",
+                "一个小程序账号只能参与一次，不可换账号或环境",
+                "仅限小程序基础库、云函数/云托管、云开发控制台来源调用"
+              ],
+              "tags": [
+                "official",
+                "limited"
+              ]
+            },
+            "verifiedAt": "2027-01-01T15:03:13.140Z"
+          },
+          "lastCheckedAt": "2027-01-01T15:03:13.140Z",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -52203,51 +52294,338 @@
           "modelsCount": 0,
           "hot": false,
           "createdAt": "",
-          "updatedAt": ""
+          "updatedAt": "",
+          "display": "active",
+          "grade": "featured",
+          "score": 76,
+          "scoreBreakdown": {
+            "quotaValue": 85,
+            "availability": 85,
+            "modelCapability": 75,
+            "entryBarrier": 50,
+            "stability": 70
+          },
+          "periodTag": "other",
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://docs.cloudbase.net/ai/ai-inspire-plan",
+              "https://docs.cloudbase.net/img/favicon.png",
+              "https://mp.weixin.qq.com"
+            ],
+            "facts": {
+              "name": "腾讯云开发",
+              "itemId": "ch:cloudbase-net",
+              "homepage": "https://docs.cloudbase.net",
+              "baseUrl": "",
+              "registerUrl": "https://mp.weixin.qq.com",
+              "needsAccount": true,
+              "anonymous": false,
+              "apiCompatible": false,
+              "callable": true,
+              "quota": "报名三期赠 10 亿生文 Token + 10 万张生图额度（AI 资源包 6 个月有效）",
+              "howTo": "微信公众平台→行业能力→小程序成长计划报名，报名后自动发放 AI 资源包",
+              "limits": [
+                "仅限小程序基础库、小程序调用云函数/云托管、云开发控制台三类来源调用",
+                "生文模型单次输入不超 5 万 Token，超限触发风控暂停",
+                "一个小程序账号仅可参与一次，不支持换账号或环境"
+              ],
+              "models": [
+                "hy4-flash",
+                "hy4",
+                "deepseek-v4.1-flash-1214",
+                "hy-image-v3.5-preview"
+              ],
+              "modelDetails": [
+                {
+                  "id": "hy4-flash",
+                  "vendor": "腾讯 混元",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "hy4",
+                  "vendor": "腾讯 混元",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "deepseek-v4.1-flash-1214",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                },
+                {
+                  "id": "hy-image-v3.5-preview",
+                  "vendor": "腾讯 混元",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": true
+                }
+              ],
+              "expiresAt": "2027-06-30",
+              "intro": "腾讯云开发微信小程序成长计划三期，报名送生文 Token 与生图额度",
+              "logoSource": "https://docs.cloudbase.net/img/favicon.png",
+              "quotaGrants": [
+                {
+                  "period": "other",
+                  "label": "三期资源包",
+                  "amount": "报名小程序成长计划三期，一次性赠 10 亿生文 Token + 10 万张生图额度（AI 资源包，自申请成功起 6 个月有效）",
+                  "startAt": "2027-01-01",
+                  "endAt": "2027-06-30"
+                },
+                {
+                  "period": "other",
+                  "label": "代金券",
+                  "amount": "报名时选择非开发阶段免费体验环境的用户，一次性领 120 元云开发代金券（6 个月有效，仅限云开发产品）",
+                  "startAt": "2027-01-01",
+                  "endAt": "2027-06-30"
+                }
+              ],
+              "access": {
+                "baseUrl": "",
+                "registerUrl": "https://mp.weixin.qq.com",
+                "homepage": "https://docs.cloudbase.net",
+                "docsUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+                "claimUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan"
+              },
+              "signup": {
+                "email": "no",
+                "phone": "yes",
+                "card": "none",
+                "oauth": [
+                  "wechat"
+                ]
+              },
+              "notes": [
+                "触发微信风控会提前到期，需在公众平台查看站内信",
+                "需先有微信小程序/小游戏账号，经公众平台报名参与",
+                "一个小程序账号只能参与一次，不可换账号或环境",
+                "仅限小程序基础库、云函数/云托管、云开发控制台来源调用",
+                "生文单次输入不超 5 万 Token，超限触发风控暂停使用"
+              ],
+              "tags": [
+                "official",
+                "limited"
+              ]
+            },
+            "verifiedAt": "2027-01-01T15:03:13.140Z"
+          },
+          "lastCheckedAt": "2027-01-01T15:03:13.140Z",
+          "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用"
         }
       ],
       "display": "active",
-      "routerStatus": "none",
-      "domain": "docs.cloudbase.net",
+      "grade": "featured",
+      "score": 76,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 85,
+        "modelCapability": 75,
+        "entryBarrier": 50,
+        "stability": 70
+      },
       "periodTag": "other",
+      "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://docs.cloudbase.net/ai/ai-inspire-plan",
+          "https://docs.cloudbase.net/img/favicon.png",
+          "https://mp.weixin.qq.com"
+        ],
+        "facts": {
+          "name": "腾讯云开发",
+          "itemId": "ch:cloudbase-net",
+          "homepage": "https://docs.cloudbase.net",
+          "baseUrl": "",
+          "registerUrl": "https://mp.weixin.qq.com",
+          "needsAccount": true,
+          "anonymous": false,
+          "apiCompatible": false,
+          "callable": true,
+          "quota": "报名三期赠 10 亿生文 Token + 10 万张生图额度（AI 资源包 6 个月有效）",
+          "howTo": "微信公众平台→行业能力→小程序成长计划报名，报名后自动发放 AI 资源包",
+          "limits": [
+            "仅限小程序基础库、小程序调用云函数/云托管、云开发控制台三类来源调用",
+            "生文模型单次输入不超 5 万 Token，超限触发风控暂停",
+            "一个小程序账号仅可参与一次，不支持换账号或环境"
+          ],
+          "models": [
+            "hy4-flash",
+            "hy4",
+            "deepseek-v4.1-flash-1214",
+            "hy-image-v3.5-preview"
+          ],
+          "modelDetails": [
+            {
+              "id": "hy4-flash",
+              "vendor": "腾讯 混元",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "hy4",
+              "vendor": "腾讯 混元",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "deepseek-v4.1-flash-1214",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            },
+            {
+              "id": "hy-image-v3.5-preview",
+              "vendor": "腾讯 混元",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": true
+            }
+          ],
+          "expiresAt": "2027-06-30",
+          "intro": "腾讯云开发微信小程序成长计划三期，报名送生文 Token 与生图额度",
+          "logoSource": "https://docs.cloudbase.net/img/favicon.png",
+          "quotaGrants": [
+            {
+              "period": "other",
+              "label": "三期资源包",
+              "amount": "报名小程序成长计划三期，一次性赠 10 亿生文 Token + 10 万张生图额度（AI 资源包，自申请成功起 6 个月有效）",
+              "startAt": "2027-01-01",
+              "endAt": "2027-06-30"
+            },
+            {
+              "period": "other",
+              "label": "代金券",
+              "amount": "报名时选择非开发阶段免费体验环境的用户，一次性领 120 元云开发代金券（6 个月有效，仅限云开发产品）",
+              "startAt": "2027-01-01",
+              "endAt": "2027-06-30"
+            }
+          ],
+          "access": {
+            "baseUrl": "",
+            "registerUrl": "https://mp.weixin.qq.com",
+            "homepage": "https://docs.cloudbase.net",
+            "docsUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+            "claimUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan"
+          },
+          "signup": {
+            "email": "no",
+            "phone": "yes",
+            "card": "none",
+            "oauth": [
+              "wechat"
+            ]
+          },
+          "notes": [
+            "触发微信风控会提前到期，需在公众平台查看站内信",
+            "需先有微信小程序/小游戏账号，经公众平台报名参与",
+            "一个小程序账号只能参与一次，不可换账号或环境",
+            "仅限小程序基础库、云函数/云托管、云开发控制台来源调用",
+            "生文单次输入不超 5 万 Token，超限触发风控暂停使用"
+          ],
+          "tags": [
+            "official",
+            "limited"
+          ]
+        },
+        "verifiedAt": "2027-01-01T15:03:13.140Z"
+      },
+      "lastCheckedAt": "2027-01-01T15:03:13.140Z",
+      "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用",
+      "domain": "docs.cloudbase.net",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/docs.cloudbase.net.png?v=c89ee58d",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/docs.cloudbase.net.png?v=873d688c",
           "name": "腾讯云开发",
-          "intro": "14 亿 Token（仅限产品内使用，不按 API 官方价折价）"
+          "intro": "腾讯云开发微信小程序成长计划三期，报名送生文 Token 与生图额度"
         },
-        "tags": [],
+        "tags": [
+          {
+            "code": "limited",
+            "label": "限时活动",
+            "tone": "warn"
+          },
+          {
+            "code": "official",
+            "label": "官方直营",
+            "tone": "good"
+          },
+          {
+            "code": "no-card",
+            "label": "免绑卡",
+            "tone": "good"
+          }
+        ],
         "quota": {
           "grants": [
             {
               "period": "other",
-              "label": "",
-              "amount": "14 亿 Token（仅限产品内使用，不按 API 官方价折价）",
-              "startAt": "",
+              "label": "三期资源包",
+              "amount": "报名小程序成长计划三期，一次性赠 10 亿生文 Token + 10 万张生图额度（AI 资源包，自申请成功起 6 个月有效）",
+              "startAt": "2027-01-01",
+              "endAt": "2027-06-30"
+            },
+            {
+              "period": "other",
+              "label": "代金券",
+              "amount": "报名时选择非开发阶段免费体验环境的用户，一次性领 120 元云开发代金券（6 个月有效，仅限云开发产品）",
+              "startAt": "2027-01-01",
               "endAt": "2027-06-30"
             }
           ]
         },
         "models": {
-          "total": 0,
+          "total": 4,
           "filtered": false,
-          "items": []
+          "items": [
+            {
+              "name": "deepseek-v4.1-flash-1214",
+              "context": null
+            },
+            {
+              "name": "hy-image-v3.5-preview",
+              "context": null
+            },
+            {
+              "name": "hy4",
+              "context": null
+            },
+            {
+              "name": "hy4-flash",
+              "context": null
+            }
+          ]
         },
         "access": {
           "baseUrl": "",
-          "registerUrl": "",
-          "homepage": "https://docs.cloudbase.net/ai/ai-inspire-plan",
-          "docsUrl": "",
+          "registerUrl": "https://mp.weixin.qq.com",
+          "homepage": "https://docs.cloudbase.net",
+          "docsUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan",
           "claimUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan"
         },
         "signup": {
-          "email": "unknown",
-          "phone": "unknown",
-          "card": "unknown",
-          "oauth": null
+          "email": "no",
+          "phone": "yes",
+          "card": "none",
+          "oauth": [
+            "wechat"
+          ]
         },
         "notes": [
-          "仅限产品内使用，不按 API 官方价折价"
+          "触发微信风控会提前到期，需在公众平台查看站内信",
+          "需先有微信小程序/小游戏账号，经公众平台报名参与",
+          "一个小程序账号只能参与一次，不可换账号或环境",
+          "仅限小程序基础库、云函数/云托管、云开发控制台来源调用",
+          "生文单次输入不超 5 万 Token，超限触发风控暂停使用"
         ]
       }
     },
@@ -53884,7 +54262,7 @@
       "domain": "acemusic.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/acemusic.ai.jpg?v=8b965ea4",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/acemusic.ai.png?v=b7b86079",
           "name": "ACE Music",
           "intro": "AI 音乐生成产品，免费套餐每天 4 首歌"
         },
@@ -54491,6 +54869,6 @@
     }
   ],
   "contractVersion": 5,
-  "verdictsUpdatedAt": "2027-01-01T14:54:42.196Z",
-  "syncedAt": "2027-01-01T14:56:57.707Z"
+  "verdictsUpdatedAt": "2027-01-01T16:04:13.949Z",
+  "syncedAt": "2027-01-01T16:05:11.670Z"
 }

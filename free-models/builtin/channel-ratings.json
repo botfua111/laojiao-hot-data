@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 37,
-  "updatedAt": "2027-01-01T15:03:20.397Z",
+  "version": 38,
+  "updatedAt": "2027-01-01T16:04:38.997Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -670,7 +670,7 @@
       "grade": "other",
       "gradeLabel": "其它",
       "score": 80,
-      "display": "active",
+      "display": "offline",
       "routerStatus": "none",
       "baseUrl": "https://api.hub.sybil.com/v1",
       "homepage": "https://sybil.com",
@@ -1180,7 +1180,7 @@
       "grade": "other",
       "gradeLabel": "其它",
       "score": 66,
-      "display": "active",
+      "display": "offline",
       "routerStatus": "none",
       "baseUrl": "https://api.quotum.org/v1",
       "homepage": "https://quotum.org/",
@@ -2259,5 +2259,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2027-01-01T15:03:51.720Z"
+  "syncedAt": "2027-01-01T16:05:11.728Z"
 }
