@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "129a6b4a",
-  "updatedAt": "2027-01-01T06:45:43.788Z",
+  "version": "b0587c9f",
+  "updatedAt": "2027-01-01T07:00:37.846Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T06:45:43.788Z",
-      "hash": "d23cf2c7",
-      "file": "hot/data/v/d23cf2c7/hot.json",
+      "syncedAt": "2027-01-01T07:00:37.846Z",
+      "hash": "e59684e6",
+      "file": "hot/data/v/e59684e6/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -55,12 +55,12 @@
             "signalCount": 0,
             "participantCount": 4,
             "sourceNames": [
-              "新智元",
               "IT之家·人工智能",
+              "新智元",
               "机器之心",
               "9to5Mac"
             ],
-            "latestAt": "2027-01-01T00:04:16.000Z"
+            "latestAt": "2027-01-01T06:32:41.000Z"
           },
           {
             "rank": 3,
@@ -258,7 +258,7 @@
             "latestAt": "2026-12-31T00:48:22.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T06:45:43.788Z"
+        "syncedAt": "2027-01-01T07:00:37.846Z"
       }
     },
     "selected": {
@@ -301,13 +301,13 @@
     }
   },
   "retained": [
-    "hot/data/v/d23cf2c7/hot.json",
+    "hot/data/v/e59684e6/hot.json",
     "hot/data/v/aa1b5afc/selected.json",
     "hot/data/v/0ff59248/catalog.json",
+    "hot/data/v/d23cf2c7/hot.json",
     "hot/data/v/798c6d9b/hot.json",
     "hot/data/v/c49bd26d/selected.json",
     "hot/data/v/24e34ca9/selected.json",
-    "hot/data/v/f0a5a1f9/hot.json",
     "hot/data/v/61645369/catalog.json",
     "hot/data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
