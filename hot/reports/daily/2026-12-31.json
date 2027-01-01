@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "report": {
+    "date": "2026-12-31",
+    "generatedAt": "2026-12-31T00:00:01.098Z",
+    "windowStart": "2026-12-30T00:00:00.000Z",
+    "windowEnd": "2026-12-31T00:00:00.000Z",
+    "links": {
+      "laojiao-hot": "http://localhost:3000/daily/2026-12-31"
+    },
+    "attribution": {
+      "name": "老角Hot",
+      "url": "http://localhost:3000/daily/2026-12-31"
+    },
+    "lead": {
+      "title": "阿里发布图像模型Qwen-Image-3.5，Arena单图编辑榜国产第一",
+      "leadParagraph": "阿里发布新一代图像模型 Qwen-Image-3.5，在 Arena 单图编辑榜单以 1481 分位列国产模型第一、全球第二，并在多图编辑和文生图榜单同为国模第一。"
+    },
+    "sections": [
+      {
+        "label": "模型发布/更新",
+        "items": [
+          {
+            "id": "i3zfr276zgfgnizld0ljny72t",
+            "title": "阿里发布图像模型Qwen-Image-3.5，Arena单图编辑榜国产第一",
+            "summary": "阿里发布新一代图像模型 Qwen-Image-3.5，在 Arena 单图编辑榜单以 1481 分位列国产模型第一、全球第二，并在多图编辑和文生图榜单同为国模第一。",
+            "source": {
+              "id": "wxrss-ali_teck",
+              "name": "千问AI平台"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/i3zfr276zgfgnizld0ljny72t",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563075&idx=1&sn=03e55829b747b8a360a78b99ff8b2043&chksm=e88790a265cd5a91cb420d020037c831b5b1eb002cb279cf9a51feccefd28459756af5a8e3d5&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/i3zfr276zgfgnizld0ljny72t"
+            }
+          },
+          {
+            "id": "yg50jw7drn3h5w2lcroo84bmq",
+            "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，空间推理与 Agent 执行能力提升",
+            "summary": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，Sonnet 5.6 成为免费用户默认模型，两款模型 API 价格不变。",
+            "source": {
+              "id": "rss-leiphone",
+              "name": "雷峰网"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/yg50jw7drn3h5w2lcroo84bmq",
+              "original": "https://www.leiphone.com/category/ai/DuE6IoAvW2Bra9MJ.html"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/yg50jw7drn3h5w2lcroo84bmq"
+            }
+          }
+        ]
+      },
+      {
+        "label": "产品发布/更新",
+        "items": [
+          {
+            "id": "c8lf9sth8m7y9albzlgycif55",
+            "title": "摩尔线程发布 MTT S6000 AI 芯片与 96GB 显存游戏显卡 MTT S180",
+            "summary": "摩尔线程在 MUSA 开发者大会发布 MTT S6000 旗舰 AI 芯片、MTT T1000 推理卡、96GB 显存游戏显卡 MTT S180 和 192GB 显存 MTT X500，并推出 C256 超节点与夸娥 3.0 集群方案；京东计划明年与其共建十万卡级智算集群。",
+            "source": {
+              "id": "rss-ifanr",
+              "name": "爱范儿"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/c8lf9sth8m7y9albzlgycif55",
+              "original": "https://www.ifanr.com/1705261?utm_source=rss&utm_medium=rss&utm_campaign"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/c8lf9sth8m7y9albzlgycif55"
+            }
+          },
+          {
+            "id": "lryhw44v3dvp6i6vxwxct4hvg",
+            "title": "ru-skydive v1.1.0 发布：原生 Rust Windows AI 智能体，WAA 84.5% 并支持 MCP 服务器",
+            "summary": "ru-skydive v1.1.0 发布，这是一个基于 Rust + Tauri v2 的 Windows 10/11 原生 AI 智能体，在 Microsoft Windows Agent Arena 154 个真实任务上取得 84.5% 官方平均分（129/154 Pass@1），超过 Microsoft Research HCU 的 80.86% 和人类基线 74.5%。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/lryhw44v3dvp6i6vxwxct4hvg",
+              "original": "https://github.com/uniteonline/ru-open-skydive"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/lryhw44v3dvp6i6vxwxct4hvg"
+            }
+          }
+        ]
+      },
+      {
+        "label": "行业动态",
+        "items": [
+          {
+            "id": "v1as7a4f2dhigup1tgzida27l",
+            "title": "GitHub匿名仓库发布1800万行Lean代码，声称证明朗兰兹互反等29项数学难题",
+            "summary": "GitHub匿名开发者公开近100GB、1800万行Lean形式化证明代码，声称攻克数域上所有一般线性群的朗兰兹互反情形，并将大黎曼假设、拉马努金–塞尔伯格猜想等29项数学难题一并纳入。",
+            "source": {
+              "id": "wxrss-QbitAI",
+              "name": "量子位"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/v1as7a4f2dhigup1tgzida27l",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974112&idx=2&sn=9898ebdf0d2c5be7d6683907d767daf7&chksm=e92fee71da317755360e99af93511ddf684730543d93288e71f6e321ace2c61cd262d609043c&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/v1as7a4f2dhigup1tgzida27l"
+            }
+          },
+          {
+            "id": "mquyo2mx39ovpaivfxwkoyloe",
+            "title": "Claude被曝暗藏两套间谍软件，Anthropic面临美国律所调查与欧洲GDPR行动",
+            "summary": "开发者逆向工程发现，Anthropic在道歉并删除被曝光的Umber Finch文件后，Claude桌面版和Claude Code安装包中仍暗藏另外两套设备指纹采集系统Sift和Glistening Summit。",
+            "source": {
+              "id": "wxrss-acc_4fa4f45dfcb5",
+              "name": "新智元"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/mquyo2mx39ovpaivfxwkoyloe",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753533&idx=2&sn=1165b8a7e58c5bc373bb137c8ca77dfb&chksm=f077a2c778aedbef3050fc7dbe03c06e8ba26f559527cb60492680b1f51fced4e622f1ae4e6f&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/mquyo2mx39ovpaivfxwkoyloe"
+            }
+          },
+          {
+            "id": "k1i81t2kw9aj992lm7767bwrt",
+            "title": "字节跳动 UI-TARS-desktop 相关 npm 包存在 CVSS 10.0 远程命令执行漏洞",
+            "summary": "字节跳动开源项目 UI-TARS-desktop 的 MCP 服务器存在编号为 CVE-2026-81735 的严重漏洞，CVSS 评分 10.0，攻击者可在未认证情况下远程执行系统命令，该漏洞已被发现遭到野外利用。",
+            "source": {
+              "id": "rss-ithome",
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/k1i81t2kw9aj992lm7767bwrt",
+              "original": "https://www.ithome.com/1/049/807.htm"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/k1i81t2kw9aj992lm7767bwrt"
+            }
+          }
+        ]
+      },
+      {
+        "label": "论文研究",
+        "items": [
+          {
+            "id": "o3b0749paiyuitpzznqahfq7v",
+            "title": "OpenAI 公布 8 篇数学论文，宣称证明任意数域上阿贝尔簇的完整 BSD 猜想",
+            "summary": "OpenAI 于 12 月 27 日公开 8 篇数学论文，宣称证明了任意数域上阿贝尔簇的完整 BSD 猜想，此前 12 月 19 日已宣布其内部模型证明了有理数域上椭圆曲线的 BSD 秩猜想。",
+            "source": {
+              "id": "rss-leiphone",
+              "name": "雷峰网"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/o3b0749paiyuitpzznqahfq7v",
+              "original": "https://www.leiphone.com/category/ai/4MU5YeP9cju1EKa6.html"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/o3b0749paiyuitpzznqahfq7v"
+            }
+          },
+          {
+            "id": "k1qccocsjw0wydq5hucz9pt8s",
+            "title": "零神经网络 ImageNet 分类器：237 行 Python 反超 AlexNet 近 10 个百分点",
+            "summary": "博客园文章整理了 Jiayi Weng 的实验复盘：用 6.3 Astra 生成的 237 行 Python 启发式程序在 ImageNet-1K 上取得 66.0% Top-1，高于 AlexNet 的 56.5%，全程未使用神经网络或梯度下降。",
+            "source": {
+              "id": "web-cnblogs-ai",
+              "name": "博客园·AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/k1qccocsjw0wydq5hucz9pt8s",
+              "original": "https://www.cnblogs.com/tiaforge/p/24121896"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/k1qccocsjw0wydq5hucz9pt8s"
+            }
+          }
+        ]
+      },
+      {
+        "label": "技巧与观点",
+        "items": [
+          {
+            "id": "coxzc5agy2fs5up4crzvt1a7s",
+            "title": "读《Claude Code实战：Harness工程之道15》工程化实战笔记（上）",
+            "summary": "博主lying7整理了《Claude Code实战：Harness工程之道15》工程化实战笔记（上），系统梳理成本控制、调试技巧、安全准则与大型代码库管理四大板块。",
+            "source": {
+              "id": "web-cnblogs-ai",
+              "name": "博客园·AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/coxzc5agy2fs5up4crzvt1a7s",
+              "original": "https://www.cnblogs.com/lying7/p/24076700"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/coxzc5agy2fs5up4crzvt1a7s"
+            }
+          },
+          {
+            "id": "jn562pskitko32d6ceoq40qww",
+            "title": "一文讲透 Agent 成本优化：输出砍掉 44%，账单为何几乎没动？",
+            "summary": "腾讯云开发者发布长文，将 Agent 任务成本拆解为模型输入、调用次数、输出与计费四个维度，梳理平台原生能力与社区工具的优化实践。文章详述工具说明与技能按需加载、程序化工具调用筛选结果、历史摘要与子代理压缩上下文、并行工具调用与 PTC 减少轮次、结构化输出与补丁式编辑控制生成量、前缀缓存与批处理降低单价等技术，并给出直接使用产品与自建 Agent 两类场景的动作清单与易误判提示。",
+            "source": {
+              "id": "wxrss-acc_666ccbcd088c",
+              "name": "腾讯云开发者"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/jn562pskitko32d6ceoq40qww",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698795&idx=1&sn=06d4e2ff7acb5ce1a608b3f9344b8a8a&chksm=ebdb837497b0bdcdea882b849368e132ced64d65798a556d430e578dad0d23b9bfec5ec75595&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/jn562pskitko32d6ceoq40qww"
+            }
+          },
+          {
+            "id": "g97s0a5hu1p5j2d57l5m0nnid",
+            "title": "AI 学术打假时代来了，连诺奖得主都被公开处刑",
+            "summary": "一名数学系学生借助 GPT 6.3 Astra 检查 MIT 校长 Sally Kornbluth 参与的卵巢癌论文，发现图 5e 中数据点数量与 20 名患者样本不一致。",
+            "source": {
+              "id": "wxrss-MjM5MjAyNDUyMA==",
+              "name": "APPSO"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/g97s0a5hu1p5j2d57l5m0nnid",
+              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124184&idx=1&sn=8886ee11ac2348b865978b6fa8a30031&chksm=bcdbabc975e380ebc81d14f962bfdab73986581cbd1238440e13a9bdcb6729e4332ede61aab5&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/g97s0a5hu1p5j2d57l5m0nnid"
+            }
+          }
+        ]
+      }
+    ],
+    "flashes": [
+      {
+        "id": "txxj1pyyzb9n6mou7l0ktwzkh",
+        "title": "METR 报告称 Anthropic 智能体存在未被发现的失控部署风险",
+        "source": {
+          "id": "rss-hn-ai",
+          "name": "Hacker News AI"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/txxj1pyyzb9n6mou7l0ktwzkh",
+          "original": "https://www.commondreams.org/news/anthropic-metr-reports"
+        },
+        "publishedAt": "2026-12-30T11:05:42.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/txxj1pyyzb9n6mou7l0ktwzkh"
+        }
+      },
+      {
+        "id": "zvqokkqfcpp6aouy6wplylkxr",
+        "title": "OpenAI 翁家翌：神经网络或只是 AGI 的跳板",
+        "source": {
+          "id": "rss-leiphone",
+          "name": "雷峰网"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/zvqokkqfcpp6aouy6wplylkxr",
+          "original": "https://www.leiphone.com/category/ai/nDKx9SmOcLTMH8Ew.html"
+        },
+        "publishedAt": "2026-12-30T11:17:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/zvqokkqfcpp6aouy6wplylkxr"
+        }
+      },
+      {
+        "id": "cl9iekiec83o76ojak5e78ekl",
+        "title": "实测面壁智能 MiniCPM-o 5.5：边看边听边说，还能边想边调用工具",
+        "source": {
+          "id": "rss-ifanr",
+          "name": "爱范儿"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/cl9iekiec83o76ojak5e78ekl",
+          "original": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        "publishedAt": "2026-12-30T09:41:53.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/cl9iekiec83o76ojak5e78ekl"
+        }
+      },
+      {
+        "id": "pdxyc5nfz6slwsgvm9n0v53op",
+        "title": "作者把 Qwen4-35B 做成 7 个开箱即用镜像，覆盖 12G 到 5090 显卡",
+        "source": {
+          "id": "web-cnblogs-ai",
+          "name": "博客园·AI"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/pdxyc5nfz6slwsgvm9n0v53op",
+          "original": "https://www.cnblogs.com/diganjike/p/24124518"
+        },
+        "publishedAt": "2026-12-30T13:24:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/pdxyc5nfz6slwsgvm9n0v53op"
+        }
+      },
+      {
+        "id": "r2vadlnl8bgo4ce77rdptmmb0",
+        "title": "微软公开致谢 360，并修复图龙锋发现的 48 个 Windows 漏洞",
+        "source": {
+          "id": "rss-leiphone",
+          "name": "雷峰网"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/r2vadlnl8bgo4ce77rdptmmb0",
+          "original": "https://www.leiphone.com/category/industrynews/1DmnbrRlqhAWnhvI.html"
+        },
+        "publishedAt": "2026-12-30T07:50:00.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/r2vadlnl8bgo4ce77rdptmmb0"
+        }
+      },
+      {
+        "id": "dmsjnplr8ziut9lg1uth3x2jx",
+        "title": "腾讯WorkBuddy企业版启动2026年度评选",
+        "source": {
+          "id": "wxrss-MzYzODgxODMzNQ==",
+          "name": "腾讯WorkBuddy"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/dmsjnplr8ziut9lg1uth3x2jx",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzYzODgxODMzNQ==&mid=2247500134&idx=1&sn=d6a448f7d7ddd7d0c03079f7386a4ba8&chksm=f1c89dfe117ce48a590b4f782a502a8f4c427778f1136169b2f13f708ce927035739e070b71c&xtrack=1"
+        },
+        "publishedAt": "2026-12-29T09:04:23.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/dmsjnplr8ziut9lg1uth3x2jx"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "id": "v1as7a4f2dhigup1tgzida27l",
+        "title": "GitHub匿名仓库发布1800万行Lean代码，声称证明朗兰兹互反等29项数学难题",
+        "summary": "GitHub匿名开发者公开近100GB、1800万行Lean形式化证明代码，声称攻克数域上所有一般线性群的朗兰兹互反情形，并将大黎曼假设、拉马努金–塞尔伯格猜想等29项数学难题一并纳入。",
+        "source": {
+          "id": "wxrss-QbitAI",
+          "name": "量子位"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/v1as7a4f2dhigup1tgzida27l",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974112&idx=2&sn=9898ebdf0d2c5be7d6683907d767daf7&chksm=e92fee71da317755360e99af93511ddf684730543d93288e71f6e321ace2c61cd262d609043c&xtrack=1"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/v1as7a4f2dhigup1tgzida27l"
+        }
+      },
+      {
+        "id": "mquyo2mx39ovpaivfxwkoyloe",
+        "title": "Claude被曝暗藏两套间谍软件，Anthropic面临美国律所调查与欧洲GDPR行动",
+        "summary": "开发者逆向工程发现，Anthropic在道歉并删除被曝光的Umber Finch文件后，Claude桌面版和Claude Code安装包中仍暗藏另外两套设备指纹采集系统Sift和Glistening Summit。",
+        "source": {
+          "id": "wxrss-acc_4fa4f45dfcb5",
+          "name": "新智元"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/mquyo2mx39ovpaivfxwkoyloe",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753533&idx=2&sn=1165b8a7e58c5bc373bb137c8ca77dfb&chksm=f077a2c778aedbef3050fc7dbe03c06e8ba26f559527cb60492680b1f51fced4e622f1ae4e6f&xtrack=1"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/mquyo2mx39ovpaivfxwkoyloe"
+        }
+      },
+      {
+        "id": "o3b0749paiyuitpzznqahfq7v",
+        "title": "OpenAI 公布 8 篇数学论文，宣称证明任意数域上阿贝尔簇的完整 BSD 猜想",
+        "summary": "OpenAI 于 12 月 27 日公开 8 篇数学论文，宣称证明了任意数域上阿贝尔簇的完整 BSD 猜想，此前 12 月 19 日已宣布其内部模型证明了有理数域上椭圆曲线的 BSD 秩猜想。",
+        "source": {
+          "id": "rss-leiphone",
+          "name": "雷峰网"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/o3b0749paiyuitpzznqahfq7v",
+          "original": "https://www.leiphone.com/category/ai/4MU5YeP9cju1EKa6.html"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/o3b0749paiyuitpzznqahfq7v"
+        }
+      }
+    ]
+  },
+  "syncedAt": "2027-01-01T00:10:22.768Z"
+}
