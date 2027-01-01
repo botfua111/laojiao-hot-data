@@ -1,31 +1,8 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 59,
+  "count": 54,
   "items": [
-    {
-      "id": "d8nmd5kej82miy4klk6k0apvv",
-      "title": "River AI 发布 2.66T 开源基座模型 River-1-Base，4 人 60 天完成训练",
-      "originalTitle": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，部分 AI 基准超 DeepSeek V4 Pro",
-      "summary": "River AI 发布并开放权重 River-1-Base 基座模型，总参数 2.66T、激活参数 528 亿，由 4 人团队在约 60 天内完成端到端构建。该模型采用 MoE 架构，每层 1,536 个专家、每个 token 激活 16 个，原生支持 100 万 token 上下文，在 2,304 块英伟达 GB300 GPU 上持续 MFU 达 57.3%。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/d8nmd5kej82miy4klk6k0apvv",
-        "original": "https://www.ithome.com/1/050/790.htm"
-      },
-      "publishedAt": "2027-01-01T09:10:45.000Z",
-      "discoveredAt": "2027-01-01T09:33:02.846Z",
-      "category": "ai-models",
-      "score": 76,
-      "selected": true,
-      "reason": "原文给出稀疏度、训练算力与多项基准对比，可据此判断小团队在低算力下训练超大 MoE 基座的可行路径。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/d8nmd5kej82miy4klk6k0apvv"
-      }
-    },
     {
       "id": "jj15ff7u3su9clkquci11he8e",
       "title": "Claude 支持保存网站密码，可在云端自动登录执行定时任务",
@@ -1246,98 +1223,6 @@
       }
     },
     {
-      "id": "zorza5qoi8jpivt5g2c5zapni",
-      "title": "Anthropic 承认在 Claude Desktop 中植入 Umber Finch 测试模块，并提供受影响检查方法",
-      "originalTitle": "Anthropic hatte Trojaner in Claude versteckt: So siehst du, ob du betroffen warst",
-      "summary": "Anthropic 承认在 Claude Desktop 中植入名为 Umber Finch 的测试模块，用于识别账号农场和转售访问；该模块已停用并移除，受影响账户不到 10%。",
-      "source": {
-        "name": "t3n"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/zorza5qoi8jpivt5g2c5zapni",
-        "original": "https://t3n.de/news/anthropic-hatte-trojaner-in-claude-versteckt-so-siehst-du-ob-du-betroffen-warst-1780173/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-      },
-      "publishedAt": "2026-12-29T11:00:16.000Z",
-      "discoveredAt": "2026-12-29T12:30:00.940Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "文章说明了 Umber Finch 的收集范围、受影响账户比例和官方移除与数据删除措施，读者可据此判断自身风险。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/zorza5qoi8jpivt5g2c5zapni"
-      }
-    },
-    {
-      "id": "fi3uyoc02ivhdaqwi4kn3ewte",
-      "title": "GenDB-V：AI生成且经形式化验证的数据库系统",
-      "originalTitle": "Towards AI-Generated and Formally Verified Database Systems",
-      "summary": "GenDB-V 是一个用 AI 智能体合成、并用 Verus 形式化验证的数据库引擎项目，作者为 Jiale Lao 和 Immanuel Trummer，论文见 arXiv:2611.02779。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/fi3uyoc02ivhdaqwi4kn3ewte",
-        "original": "https://github.com/GenLang-V/GenDB-V"
-      },
-      "publishedAt": "2026-12-29T12:06:41.000Z",
-      "discoveredAt": "2026-12-29T12:23:07.369Z",
-      "category": "paper",
-      "score": 78,
-      "selected": true,
-      "reason": "论文展示了用AI智能体合成并形式化验证数据库引擎的完整流程，给出了TPC-H和SEC-EDGAR上的性能数据，可帮助读者评估验证代码在数据库场景的可行性。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/fi3uyoc02ivhdaqwi4kn3ewte"
-      }
-    },
-    {
-      "id": "p1kv1cldlb5pt9yjzeygh6vys",
-      "title": "黑客AI一夜盗划50多家支付机构企业资金，360用智能体诱捕溯源",
-      "originalTitle": "人类大睡8小时，AI抢走数百万！2026年底最魔幻大劫案曝光",
-      "summary": "12月24日深夜，50多家支付机构的企业付款通道遭黑客AI攻击，企业账上资金被自动划走，360安全团队溯源发现攻击服务器CPU跑满100%、15个节点同时向700多个企业域名发起150多个攻击任务。",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/p1kv1cldlb5pt9yjzeygh6vys",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753207&idx=1&sn=b87e3e1139146777d2549a590df6ce71&chksm=f01593ea5dad9eac8f0c5ca13e20fd3c8af811db26fd243223d6cf4227de5cfac9c49a68b00a&xtrack=1"
-      },
-      "publishedAt": "2026-12-29T11:45:17.000Z",
-      "discoveredAt": "2026-12-29T11:50:27.000Z",
-      "category": "industry",
-      "score": 76,
-      "selected": true,
-      "reason": "文章还原了黑客AI通过银企直连通道盗划企业资金的完整链条，并呈现了安全团队用智能体诱捕反制的攻防细节。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/p1kv1cldlb5pt9yjzeygh6vys"
-      }
-    },
-    {
-      "id": "npdu1tfknkb5hag7p7wc11qqz",
-      "title": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店",
-      "originalTitle": null,
-      "summary": "腾讯元宝团队打造的个人 AI 助手“小元”于 12 月 25 日上架苹果 App Store，安卓版于 12 月 29 日上架小米、华为、vivo 等应用商店，目前仍需邀请码才能进入。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/npdu1tfknkb5hag7p7wc11qqz",
-        "original": "https://www.ithome.com/1/049/362.htm"
-      },
-      "publishedAt": "2026-12-29T11:41:20.000Z",
-      "discoveredAt": "2026-12-29T11:49:00.697Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "原文列出小元在餐饮、出行和办公上的代办能力与授权确认机制，可与腾讯元宝的聊天定位作对照。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/npdu1tfknkb5hag7p7wc11qqz"
-      }
-    },
-    {
       "id": "dt5tl2h5j7uoh2kbqvjib5hi4",
       "title": "Anthropic 被曝在 Claude 桌面端悄悄收集电脑信息，引发众怒后紧急停用",
       "originalTitle": "Anthropic 被曝悄悄引入电脑信息收集工具，引发众怒后又紧急停用",
@@ -1361,5 +1246,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-01T10:30:23.354Z"
+  "syncedAt": "2027-01-01T12:30:14.546Z"
 }
