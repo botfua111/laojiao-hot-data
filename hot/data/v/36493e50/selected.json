@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 55,
+  "count": 54,
   "items": [
+    {
+      "id": "we2rfmf012cm1mawc4kbgv3wq",
+      "title": "研究者向 OpenAI Codex 输入 hi，七组私人凭证随之离开本机",
+      "originalTitle": "A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer",
+      "summary": "OpenAI 正在删除 Codex 桌面应用因分析漏洞自六月起误传的本地 Git diff，称数据未经处理且从未被使用。研究者 jimmykane 展示即使分析功能关闭，未跟踪文件中的七组假凭证仍随请求上传；本地快照仅保留七天，受影响用户无法追溯哪些内容曾离开机器。",
+      "source": {
+        "name": "The New Stack"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/we2rfmf012cm1mawc4kbgv3wq",
+        "original": "https://thenewstack.io/openai-codex-analytics-bug/"
+      },
+      "publishedAt": "2027-01-01T18:18:05.000Z",
+      "discoveredAt": "2027-01-01T19:03:01.880Z",
+      "category": "industry",
+      "score": 85,
+      "selected": true,
+      "reason": "研究者用七组假凭证展示 Codex 桌面端在分析功能关闭时仍上传未跟踪文件的原始 diff，本地快照仅保留七天。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/we2rfmf012cm1mawc4kbgv3wq"
+      }
+    },
     {
       "id": "d8nmd5kej82miy4klk6k0apvv",
       "title": "River AI 发布 2.66T 开源基座模型 River-1-Base，4 人团队约 60 天完成训练",
@@ -1177,29 +1200,6 @@
       }
     },
     {
-      "id": "ewioqal96rq42jkxd1fp2qbxu",
-      "title": "Rupert 发布开源个人 AI 智能体群框架",
-      "originalTitle": "Show HN: Rupert. Proactive AI agents for my work, health, family, and home",
-      "summary": "Rupert 是一个开源框架，用于构建个人 AI 智能体群，可监控连接、识别变化并主动提醒。它包含 Life、PM、Home、Otto 和 Exchange 等智能体，支持 Anthropic、OpenAI、Google 或 xAI 模型，并可通过演示在本地运行。作者称其个人实例在 30 天内花费约 $27 的模型调用费用。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ewioqal96rq42jkxd1fp2qbxu",
-        "original": "https://github.com/inspectorSlap/Rupert"
-      },
-      "publishedAt": "2026-12-29T14:52:25.000Z",
-      "discoveredAt": "2026-12-29T15:02:05.101Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "原文给出了一个可自建的个人AI智能体群框架，读者可以据此判断它如何改变个人工作与家庭自动化工作流。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ewioqal96rq42jkxd1fp2qbxu"
-      }
-    },
-    {
       "id": "hp97clk8f4eqotjryk745lqt6",
       "title": "谷歌确认Gemini 4 Carbon与Hydrogen代码遭黑客窃取，权重去向成谜",
       "originalTitle": "突发！谷歌两款Gemini 4模型代码遭黑客窃取，权重去向成谜",
@@ -1220,29 +1220,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/hp97clk8f4eqotjryk745lqt6"
-      }
-    },
-    {
-      "id": "qjhbbnxzl1acvszgbguwjer1u",
-      "title": "morluto/rea 架构拆解：170 项本地逆向 MCP 工具桥与三栏证据防幻觉机制",
-      "originalTitle": "morluto/rea 架构拆解：170 项本地逆向 MCP 工具桥、分层下钻与三栏证据防幻觉机制",
-      "summary": "开源项目 morluto/rea（Reverse Engineer Anything）通过纯本地 MCP Server 与 CLI，将 Ghidra、IDA Pro、JADX、Binwalk、pwntools 等 170 项工具统一编排为结构化 MCP 工具，覆盖 36 类分析目标，并支持对接 Claude Code、Cursor、Codex 和 Gemini CLI。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/qjhbbnxzl1acvszgbguwjer1u",
-        "original": "https://www.cnblogs.com/Sereneoned/p/24113704/morluto-rea-mcp-bridge-audit"
-      },
-      "publishedAt": "2026-12-29T13:04:00.000Z",
-      "discoveredAt": "2026-12-29T13:49:04.225Z",
-      "category": "tip",
-      "score": 78,
-      "selected": true,
-      "reason": "原文拆解了 morluto/rea 的架构与两道抗幻觉纪律，可迁移到其他 AI 工程团队的代理工具链设计。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/qjhbbnxzl1acvszgbguwjer1u"
       }
     },
     {
@@ -1269,5 +1246,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-01T12:45:15.352Z"
+  "syncedAt": "2027-01-01T19:15:30.496Z"
 }
