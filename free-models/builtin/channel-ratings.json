@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 41,
-  "updatedAt": "2027-01-01T20:56:27.054Z",
+  "version": 42,
+  "updatedAt": "2027-01-01T21:00:38.231Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -109,9 +109,9 @@
       "itemId": "ch:amd-com-cn",
       "name": "AMD Radeon 云",
       "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 77,
+      "grade": "good",
+      "gradeLabel": "良好",
+      "score": 60,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://developer.amd.com.cn/radeon/api/v1",
@@ -122,17 +122,17 @@
       ],
       "omrChannelIds": [],
       "usage": {
-        "attempts": 88,
-        "successes": 64,
-        "failures": 24,
-        "successRate": 0.7273,
+        "attempts": 58,
+        "successes": 30,
+        "failures": 28,
+        "successRate": 0.5172,
         "kinds": {
-          "quota": 23,
-          "rate_limit": 1
+          "quota": 27,
+          "failed": 1
         },
-        "evaluatedAt": "2026-12-31T21:00:28.110Z"
+        "evaluatedAt": "2027-01-01T21:00:37.870Z"
       },
-      "ratedAt": "2026-12-31T21:00:28.110Z"
+      "ratedAt": "2027-01-01T21:00:37.870Z"
     },
     {
       "itemId": "ch:ant-ling-com",
@@ -297,7 +297,7 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 76,
+      "score": 38,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
@@ -315,9 +315,9 @@
         "kinds": {
           "quota": 9
         },
-        "evaluatedAt": "2026-12-31T21:00:28.110Z"
+        "evaluatedAt": "2027-01-01T21:00:37.870Z"
       },
-      "ratedAt": "2026-12-31T21:00:28.110Z"
+      "ratedAt": "2027-01-01T21:00:37.870Z"
     },
     {
       "itemId": "ch:blockrun-ai",
@@ -485,7 +485,7 @@
       "group": "api",
       "grade": "good",
       "gradeLabel": "良好",
-      "score": 75,
+      "score": 55,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://note3-prev-api.askdiandian.com",
@@ -496,17 +496,16 @@
       ],
       "omrChannelIds": [],
       "usage": {
-        "attempts": 44,
-        "successes": 30,
-        "failures": 14,
-        "successRate": 0.6818,
+        "attempts": 2,
+        "successes": 0,
+        "failures": 2,
+        "successRate": 0,
         "kinds": {
-          "timeout": 8,
-          "failed": 6
+          "timeout": 2
         },
-        "evaluatedAt": "2026-12-31T21:00:28.110Z"
+        "evaluatedAt": "2027-01-01T21:00:37.870Z"
       },
-      "ratedAt": "2026-12-31T21:00:28.110Z"
+      "ratedAt": "2027-01-01T21:00:37.870Z"
     },
     {
       "itemId": "ch:exaone-ai",
@@ -750,9 +749,9 @@
       "itemId": "ch:integrate-api-nvidia-com",
       "name": "英伟达 NIM",
       "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 47,
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 79,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
@@ -763,17 +762,17 @@
       ],
       "omrChannelIds": [],
       "usage": {
-        "attempts": 9,
-        "successes": 0,
-        "failures": 9,
-        "successRate": 0,
+        "attempts": 80,
+        "successes": 65,
+        "failures": 15,
+        "successRate": 0.8125,
         "kinds": {
-          "timeout": 7,
-          "failed": 2
+          "timeout": 11,
+          "failed": 4
         },
-        "evaluatedAt": "2026-12-31T21:00:28.110Z"
+        "evaluatedAt": "2027-01-01T21:00:37.870Z"
       },
-      "ratedAt": "2026-12-31T21:00:28.110Z"
+      "ratedAt": "2027-01-01T21:00:37.870Z"
     },
     {
       "itemId": "ch:kado-so",
@@ -935,9 +934,9 @@
         "kinds": {
           "quota": 6
         },
-        "evaluatedAt": "2026-12-31T21:00:28.110Z"
+        "evaluatedAt": "2027-01-01T21:00:37.870Z"
       },
-      "ratedAt": "2026-12-31T21:00:28.110Z"
+      "ratedAt": "2027-01-01T21:00:37.870Z"
     },
     {
       "itemId": "ch:modelverse-cn",
@@ -1567,7 +1566,7 @@
       "group": "product",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 74,
+      "score": 75,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "",
@@ -1579,16 +1578,16 @@
       ],
       "periodTag": "daily",
       "usage": {
-        "attempts": 199,
-        "successes": 178,
-        "failures": 21,
-        "successRate": 0.8945,
+        "attempts": 277,
+        "successes": 255,
+        "failures": 22,
+        "successRate": 0.9206,
         "kinds": {
-          "rate_limit": 21
+          "rate_limit": 22
         },
-        "evaluatedAt": "2026-12-31T21:00:28.110Z"
+        "evaluatedAt": "2027-01-01T21:00:37.870Z"
       },
-      "ratedAt": "2026-12-31T21:00:28.110Z"
+      "ratedAt": "2027-01-01T21:00:37.870Z"
     },
     {
       "itemId": "ch:agenta-ai",
@@ -2217,9 +2216,9 @@
         "kinds": {
           "auth": 12
         },
-        "evaluatedAt": "2026-12-31T21:00:28.110Z"
+        "evaluatedAt": "2027-01-01T21:00:37.870Z"
       },
-      "ratedAt": "2026-12-31T21:00:28.110Z"
+      "ratedAt": "2027-01-01T21:00:37.870Z"
     },
     {
       "itemId": "ch:zcode-z-ai",
@@ -2257,5 +2256,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2027-01-01T20:56:52.634Z"
+  "syncedAt": "2027-01-01T21:01:03.279Z"
 }
