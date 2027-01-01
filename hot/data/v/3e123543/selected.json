@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 62,
+  "count": 61,
   "items": [
+    {
+      "id": "cvl1c6dvjjwaovtxskubv8n0p",
+      "title": "asyncio.gather 异常不取消兄弟任务致 LLM 后台持续生成计费",
+      "originalTitle": "asyncio.gather 抛错，另外两路模型还在后台计费",
+      "summary": "作者实测发现 asyncio.gather 在一路 LLM 调用抛错后不会取消其余并发任务，导致客户端收到 502 后服务端仍生成 72 个无效 token（占 86%），仅在账单上增加成本。",
+      "source": {
+        "name": "掘金 AI 分类"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/cvl1c6dvjjwaovtxskubv8n0p",
+        "original": "https://juejin.cn/post/7725162622581161993"
+      },
+      "publishedAt": "2026-12-31T07:11:47.000Z",
+      "discoveredAt": "2027-01-01T06:02:00.914Z",
+      "category": "tip",
+      "score": 76,
+      "selected": true,
+      "reason": "揭示 asyncio.gather 异常不取消兄弟任务导致的隐形计费损耗，给出 TaskGroup 迁移模式与三层防御建议。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/cvl1c6dvjjwaovtxskubv8n0p"
+      }
+    },
     {
       "id": "u33o8c6e4ca7n8mitp3ro6yzd",
       "title": "Anthropic 承认错误向 Sift 共享聊天标题、位置等用户信息，持续约两年半",
@@ -1338,52 +1361,6 @@
       }
     },
     {
-      "id": "k2w8m5blfbcaiw1v1o5pcr59k",
-      "title": "田渊栋知乎四连发：被裁后联合创办Recursive，不到4个月训出约400亿参数Flint",
-      "originalTitle": "田渊栋知乎刷屏：被Meta裁掉后，团队不到4个月训出400亿模型",
-      "summary": "田渊栋在知乎发布《2026年，所思即所得》四篇年终长文，回顾去年从Meta被裁后联合创办Recursive Superintelligence的经历。该公司5月获6.72亿美元A轮融资、投后估值46.7亿美元，团队靠自动化AI研究系统Eureka Machine在不到4个月内从零训出并开源约400亿参数的本地编程模型Flint。",
-      "source": {
-        "name": "新智元"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/k2w8m5blfbcaiw1v1o5pcr59k",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753159&idx=3&sn=aac8f2c36bf8c9e9795a60c1e62e8d18&chksm=f0aaf469bb835d47041382e139712bf3bff1226617413ef94db00e9046f17945a3fe15836291&xtrack=1"
-      },
-      "publishedAt": "2026-12-29T07:05:00.000Z",
-      "discoveredAt": "2026-12-29T07:10:30.000Z",
-      "category": "opinion",
-      "score": 78,
-      "selected": true,
-      "reason": "田渊栋在知乎四连发中复盘了被裁后联合创办Recursive并训出Flint的经历，并给出对AI行业竞争格局与技术人处境的判断。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/k2w8m5blfbcaiw1v1o5pcr59k"
-      }
-    },
-    {
-      "id": "jj8w9q3r5d6b4nk54hojisisd",
-      "title": "7 名 AI 研究员宣誓作证：指控 OpenAI、Anthropic 为推进发布放宽安全审查",
-      "originalTitle": "“最不对齐模型”：7 名 AI 研究员宣誓作证曝光 OpenAI、Anthropic 安全问题",
-      "summary": "路透社 12 月 28 日报道，7 名在 OpenAI、Anthropic 和 Meta 等公司任职或已离职的研究人员通过法庭宣誓声明，指控 OpenAI、Anthropic 为推进产品发布简化安全审查、放宽内部标准，两家公司大体予以否认。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/jj8w9q3r5d6b4nk54hojisisd",
-        "original": "https://www.ithome.com/1/049/045.htm"
-      },
-      "publishedAt": "2026-12-29T06:14:01.000Z",
-      "discoveredAt": "2026-12-29T06:29:05.250Z",
-      "category": "industry",
-      "score": 76,
-      "selected": true,
-      "reason": "7 名研究人员的宣誓声明与两家公司的否认并列呈现，读者可对照双方具体说法理解诉讼中的安全审查争议。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/jj8w9q3r5d6b4nk54hojisisd"
-      }
-    },
-    {
       "id": "agpag0pv0ln9gh0t2ycheiwjg",
       "title": "TRAE Agent Team 支持本地运行，可直接读写本地代码",
       "originalTitle": "TRAE Agent Team 已支持本地开工！",
@@ -1430,5 +1407,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-01T06:15:37.398Z"
+  "syncedAt": "2027-01-01T07:15:34.908Z"
 }
