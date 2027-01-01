@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "487e1aab",
-  "updatedAt": "2027-01-01T00:45:21.375Z",
+  "version": "362d4ef2",
+  "updatedAt": "2027-01-01T01:00:23.725Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T00:45:21.375Z",
-      "hash": "dfb5691b",
-      "file": "hot/data/v/dfb5691b/hot.json",
+      "syncedAt": "2027-01-01T01:00:23.725Z",
+      "hash": "e76491f4",
+      "file": "hot/data/v/e76491f4/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -78,9 +78,9 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083984&idx=1&sn=44e596ba942f1cbaab18b52092018dff&chksm=8556f5d89c6c3fe83e6d5a4bc52c0991ba0bc21fc28abf8663280d1d54175edba9af1c70b3ab&xtrack=1",
               "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
             },
-            "sourceCount": 10,
+            "sourceCount": 9,
             "signalCount": 0,
-            "participantCount": 10,
+            "participantCount": 9,
             "sourceNames": [
               "t3n",
               "CNBC Technology",
@@ -263,7 +263,7 @@
             "latestAt": "2026-12-30T12:58:27.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T00:45:21.375Z"
+        "syncedAt": "2027-01-01T01:00:23.725Z"
       }
     },
     "selected": {
@@ -303,11 +303,11 @@
     }
   },
   "retained": [
-    "hot/data/v/dfb5691b/hot.json",
+    "hot/data/v/e76491f4/hot.json",
     "hot/data/v/1c472384/selected.json",
     "hot/data/v/61645369/catalog.json",
+    "hot/data/v/dfb5691b/hot.json",
     "hot/data/v/d2218e0a/hot.json",
-    "hot/data/v/6060f260/hot.json",
     "hot/data/v/ee002d78/selected.json",
     "hot/data/v/3b6cca9a/selected.json",
     "hot/data/v/91dd793f/catalog.json",
