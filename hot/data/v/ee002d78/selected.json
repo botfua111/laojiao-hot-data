@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 55,
+  "count": 58,
   "items": [
+    {
+      "id": "hoi002q81koi937sudix7dxui",
+      "title": "Grok 5 Beta 发布，特斯拉展示第三代 Optimus 演示",
+      "originalTitle": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+      "summary": "Grok 5 Beta 正式发布，官方称其拥有 1.8 万亿参数、使用 100 万亿 Token 训练，并在 SpaceX 与特斯拉工程评测中取得高分；同一天特斯拉展示了第三代 Optimus 的自主踢足球与协作搬运演示。",
+      "source": {
+        "name": "APPSO"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hoi002q81koi937sudix7dxui",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124520&idx=1&sn=d5ebd17859ac9f6c77982b62bcb1cbe5&chksm=bceef58a79df51117a28c2bb8d7d3cd341b103e6a95758aefa7fe11cfd95ae771faecec79b23&xtrack=1"
+      },
+      "publishedAt": "2026-12-31T23:48:00.000Z",
+      "discoveredAt": "2026-12-31T23:53:25.000Z",
+      "category": "ai-models",
+      "score": 77,
+      "selected": true,
+      "reason": "Grok 5 Beta 公布了参数、训练规模、评测与 API 成本数据，读者可据此比较其工程任务表现与使用成本。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hoi002q81koi937sudix7dxui"
+      }
+    },
+    {
+      "id": "onqkoptswzon0yaw023jynwhr",
+      "title": "SpaceX SI发布Grok 5 Beta：1.8万亿参数登顶RSI榜首，2.9万Agent单次会话重建曼哈顿",
+      "originalTitle": "马斯克新年第一炸，Grok 5震撼发布！RSI登顶全球第一",
+      "summary": "SpaceX Super Intelligence发布Grok 5 Beta模型，采用1.8万亿参数循环Transformer架构，在22万张NVIDIA GB300 GPU上用11天训练100万亿Token，登顶FrontierRSI基准榜首。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/onqkoptswzon0yaw023jynwhr",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753691&idx=1&sn=6a5c7e8d7c065b12ad541003f4ab21ca&chksm=f0b8dbe4bbb09b898e7aad4c2b4d6168d8ecae0661e13a1e70510975abc5f0669d3c3fdd9ee1&xtrack=1"
+      },
+      "publishedAt": "2027-01-01T00:04:16.000Z",
+      "discoveredAt": "2027-01-01T00:08:24.000Z",
+      "category": "ai-models",
+      "score": 81,
+      "selected": true,
+      "reason": "Grok 5 Beta以1.8万亿参数和22万张GPU训练登顶RSI榜首，展示2.9万Agent单次会话写450万行代码重建曼哈顿，推理效率较上代提升5倍且API五折开放测试。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/onqkoptswzon0yaw023jynwhr"
+      }
+    },
+    {
+      "id": "h3dz1yzwhcc33nqkoh8fgedco",
+      "title": "AI 智能体提出数学新方法，专家称其思路难以理解",
+      "originalTitle": "AI is coming up with math that even experts find strange",
+      "summary": "TechCrunch 转述《纽约时报》报道称，OpenAI 今年秋天让 AI 智能体寻找数学与计算机科学突破，用被称为 tensor geometry 的方法处理了黎曼猜想，该方法源自 AI 对芯片逻辑电路问题的研究。",
+      "source": {
+        "name": "TechCrunch · AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/h3dz1yzwhcc33nqkoh8fgedco",
+        "original": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+      },
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "discoveredAt": "2026-12-31T20:03:01.469Z",
+      "category": "opinion",
+      "score": 76,
+      "selected": true,
+      "reason": "文章转述《纽约时报》报道，呈现 AI 智能体在数学与计算机科学中提出新方法后，专家对理解难度与创新定义的讨论。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/h3dz1yzwhcc33nqkoh8fgedco"
+      }
+    },
     {
       "id": "ga6113d70ryeaoyrgrkpwsd2h",
       "title": "OpenAI 工程师 Brendan Gregg 分享用 AI 智能体修复性能问题的提示词",
@@ -369,6 +438,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/zvqokkqfcpp6aouy6wplylkxr"
+      }
+    },
+    {
+      "id": "pbt3apjkm64dvszfwcuuwlds9",
+      "title": "《空间智能手册》发布：662页全景综述免费开放，38位专家合写覆盖全领域",
+      "originalTitle": "李飞飞押注的空间智能，有全景手册了！19家合写，662页免费读",
+      "summary": "38位来自牛津、斯坦福、MIT等19家机构的学者联合发布《空间智能手册》，662页全文免费托管于arXiv。手册分五部分17章，系统梳理从1948年认知地图到2026年世界模型的发展史，详解二维到四维空间表示、感知推理生成核心技术、机器人自动驾驶医疗等应用场景及五大未解难题。配套网站提供3031篇参考文献、574个数据集基准、124个开源工具、104项里程碑工作及163张插图可按章节检索。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/pbt3apjkm64dvszfwcuuwlds9",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753691&idx=3&sn=fef8c374a8f3e52d57c18eae876d516d&chksm=f0f181cf306e03979520c0032278d7c058847b3e228b0ae419990a108aafd4ab840a80faff65&xtrack=1"
+      },
+      "publishedAt": "2027-01-01T00:04:16.000Z",
+      "discoveredAt": "2027-01-01T00:09:43.000Z",
+      "category": "paper",
+      "score": 87,
+      "selected": true,
+      "reason": "38位顶尖学者合写的662页空间智能全景手册免费开放，配套网站提供3000+参考文献、574个数据集和124个工具可检索。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/pbt3apjkm64dvszfwcuuwlds9"
       }
     },
     {
@@ -1244,30 +1336,7 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/s2u1vho0ccufwlfdjbzk3qz2i"
       }
-    },
-    {
-      "id": "rcbbgmb5l4ncl3112z02nu4oz",
-      "title": "Claude 桌面客户端被曝内置隐藏扫描模块，Anthropic 称用于识别账号贩子",
-      "originalTitle": "全网炸锅！Claude客户端内置木马被发现，A社远程激活，全盘扫描",
-      "summary": "X 用户 @WildVariable 在 Windows 版 Claude Desktop 20.3155.1 中发现名为 Umber Finch 的加密 WebAssembly 模块，离线测试中执行 153 次系统查询并生成含 136 个字段的报告。",
-      "source": {
-        "name": "量子位"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/rcbbgmb5l4ncl3112z02nu4oz",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973868&idx=1&sn=e3d38c9aade4f6e2126bfefdb30fb2dc&chksm=e98097f80c0f9b3bdab1d13e0b73827207c5ae6918ea474feb603a6f957ca9969adb18dcb062&xtrack=1"
-      },
-      "publishedAt": "2026-12-29T00:03:59.000Z",
-      "discoveredAt": "2026-12-29T00:11:09.000Z",
-      "category": "industry",
-      "score": 80,
-      "selected": true,
-      "reason": "报道还原了隐藏扫描模块的远程激活机制与采集范围，并交代 Anthropic 的回应和最新版移除情况。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/rcbbgmb5l4ncl3112z02nu4oz"
-      }
     }
   ],
-  "syncedAt": "2026-12-31T19:15:32.127Z"
+  "syncedAt": "2027-01-01T00:15:15.140Z"
 }
