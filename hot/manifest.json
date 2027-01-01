@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "f2fe85b0",
-  "updatedAt": "2027-01-01T04:45:40.269Z",
+  "version": "bfc80312",
+  "updatedAt": "2027-01-01T05:30:35.217Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T04:45:40.269Z",
-      "hash": "f0a5a1f9",
-      "file": "hot/data/v/f0a5a1f9/hot.json",
+      "syncedAt": "2027-01-01T05:30:35.217Z",
+      "hash": "798c6d9b",
+      "file": "hot/data/v/798c6d9b/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -16,6 +16,30 @@
         "items": [
           {
             "rank": 1,
+            "id": "mjgtvdy0qum02kroj9goaf1bq",
+            "storyPublicId": "6e6aba2e-39a1-4177-b741-28afb4751a61",
+            "title": "OpenAI 公布 55 篇 AI 生成数学手稿，宣称挑战多项猜想",
+            "source": {
+              "name": "APPSO"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/mjgtvdy0qum02kroj9goaf1bq",
+              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124586&idx=1&sn=5185ca90a724baae33b9a970af91ec94&chksm=bd5cc1cd8a2b48dbd8236b996aae8662257663c1e45f84c424cf2c10fcb374ff7979e1daab8c&is_red_dot=1&req_id=1798777258174408",
+              "story": "http://localhost:3000/story/6e6aba2e-39a1-4177-b741-28afb4751a61"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "新智元",
+              "机器之心",
+              "IT之家·人工智能",
+              "APPSO"
+            ],
+            "latestAt": "2027-01-01T05:08:13.000Z"
+          },
+          {
+            "rank": 2,
             "id": "onqkoptswzon0yaw023jynwhr",
             "storyPublicId": "66591e71-736d-4cbc-8f62-053f3078a07d",
             "title": "SpaceXSI 推出 Grok 5 测试版，Ultra 用户先行",
@@ -39,7 +63,7 @@
             "latestAt": "2027-01-01T00:04:16.000Z"
           },
           {
-            "rank": 2,
+            "rank": 3,
             "id": "oqm6p5521zdw6n46n3c8g4h17",
             "storyPublicId": "ea1a9ea5-dfb0-425a-81fb-264daba434ff",
             "title": "Sand.ai 发布 MAGI-2.5：参考素材增至 70 个",
@@ -64,29 +88,6 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-31T10:34:56.000Z"
-          },
-          {
-            "rank": 3,
-            "id": "mjgtvdy0qum02kroj9goaf1bq",
-            "storyPublicId": "6e6aba2e-39a1-4177-b741-28afb4751a61",
-            "title": "OpenAI 公布 55 篇 AI 生成数学手稿",
-            "source": {
-              "name": "APPSO"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/mjgtvdy0qum02kroj9goaf1bq",
-              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124586&idx=1&sn=5185ca90a724baae33b9a970af91ec94&chksm=bd5cc1cd8a2b48dbd8236b996aae8662257663c1e45f84c424cf2c10fcb374ff7979e1daab8c&is_red_dot=1&req_id=1798777258174408",
-              "story": "http://localhost:3000/story/6e6aba2e-39a1-4177-b741-28afb4751a61"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "机器之心",
-              "IT之家·人工智能",
-              "APPSO"
-            ],
-            "latestAt": "2027-01-01T04:22:25.000Z"
           },
           {
             "rank": 4,
@@ -258,7 +259,7 @@
             "latestAt": "2026-12-31T00:48:22.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T04:45:40.269Z"
+        "syncedAt": "2027-01-01T05:30:35.217Z"
       }
     },
     "selected": {
@@ -301,12 +302,12 @@
     }
   },
   "retained": [
-    "hot/data/v/f0a5a1f9/hot.json",
+    "hot/data/v/798c6d9b/hot.json",
     "hot/data/v/36864aa5/selected.json",
     "hot/data/v/0ff59248/catalog.json",
+    "hot/data/v/f0a5a1f9/hot.json",
     "hot/data/v/f3622470/hot.json",
     "hot/data/v/524f0911/selected.json",
-    "hot/data/v/f5409cfd/hot.json",
     "hot/data/v/80ff84ee/selected.json",
     "hot/data/v/61645369/catalog.json",
     "hot/data/v/91dd793f/catalog.json",
