@@ -14,13 +14,13 @@
     },
     "merged": 23,
     "integrated": 5,
-    "offline": 43,
-    "featured": 18,
+    "offline": 41,
+    "featured": 17,
     "excellent": 1,
-    "good": 3,
+    "good": 5,
     "normal": 6,
     "poor": 0,
-    "other": 102,
+    "other": 101,
     "none": 26
   },
   "groups": [
@@ -38,15 +38,11 @@
     }
   ],
   "today": {
-    "date": "2026-12-31",
-    "comparedDate": "2026-12-30",
+    "date": "2027-01-01",
+    "comparedDate": "2026-12-31",
     "hasYesterday": true,
-    "count": 3,
-    "newIds": [
-      "ch:06f18dfb6b",
-      "ch:bypassed-sh",
-      "ch:modelverse-cn"
-    ]
+    "count": 0,
+    "newIds": []
   },
   "items": [
     {
@@ -6329,35 +6325,34 @@
           "updatedAt": "2026-12-05T14:13:30.537Z",
           "modelsCount": 1,
           "tags": [],
-          "display": "offline",
+          "display": "active",
           "grade": "other",
-          "score": 76,
+          "score": 70,
           "scoreBreakdown": {
-            "quotaValue": 70,
-            "availability": 85,
-            "modelCapability": 75,
+            "quotaValue": 65,
+            "availability": 80,
+            "modelCapability": 60,
             "entryBarrier": 85,
-            "stability": 60
+            "stability": 55
           },
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://www.mixlayer.com/",
-              "https://mixlayer.ai/_openrouter/v2/models",
+              "https://www.mixlayer.com/pricing",
               "https://models.mixlayer.ai/v1/models"
             ],
             "facts": {
               "name": "Mixlayer",
               "itemId": "ch:models-mixlayer-ai",
-              "homepage": "https://www.mixlayer.com/",
+              "homepage": "https://www.mixlayer.com",
               "baseUrl": "https://models.mixlayer.ai/v1",
-              "registerUrl": "https://console.mixlayer.com/app/api-keys",
+              "registerUrl": "https://console.mixlayer.com/sign-up",
               "needsAccount": true,
               "anonymous": false,
               "callable": false,
-              "quota": "qwen/qwen3.5-4b-free 输入输出均 $0/百万 tokens，免费模型无需预付额度、无需绑卡；月价值粗估 $9–15",
-              "register": "注册 Mixlayer 账号，控制台创建 API Key，不要求绑卡或预付",
+              "quota": "Qwen3.5-4B 免费模型，输入输出均 $0/百万 tokens，无需预付额度、无需绑卡，262K 上下文",
+              "register": "注册 Mixlayer 账号，控制台创建 API Key",
               "models": [
                 "qwen/qwen3.5-4b-free"
               ],
@@ -6370,43 +6365,75 @@
                   "callable": false
                 }
               ],
-              "expiresAt": ""
+              "expiresAt": "",
+              "intro": "Mixlayer 无服务器模型 API 网关，Qwen3.5-4B 免费模型输入输出零价格",
+              "logoSource": "https://www.mixlayer.com/icons.png",
+              "quotaGrants": [
+                {
+                  "period": "other",
+                  "label": "免费模型",
+                  "amount": "Qwen3.5-4B 免费模型输入输出 $0/百万 tokens，262K 上下文，无需预付额度",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://models.mixlayer.ai/v1",
+                "registerUrl": "https://console.mixlayer.com/sign-up",
+                "homepage": "https://www.mixlayer.com",
+                "docsUrl": "https://www.mixlayer.com/pricing",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "unknown",
+                "phone": "unknown",
+                "card": "none",
+                "oauth": null
+              },
+              "notes": [
+                "第三方中转网关，非模型厂商官方渠道",
+                "免费模型限速按组织动态调整，超限返回 429",
+                "仅 Qwen3.5-4B 一款免费，其余模型均付费"
+              ],
+              "tags": [
+                "relay",
+                "risk-stability"
+              ]
             },
-            "verifiedAt": "2026-12-29T19:09:36.225Z"
+            "verifiedAt": "2026-12-31T21:06:52.812Z"
           },
-          "lastCheckedAt": "2026-12-29T19:09:36.225Z",
+          "lastCheckedAt": "2026-12-31T21:06:52.812Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "offline",
+      "display": "active",
       "grade": "other",
-      "score": 76,
+      "score": 70,
       "scoreBreakdown": {
-        "quotaValue": 70,
-        "availability": 85,
-        "modelCapability": 75,
+        "quotaValue": 65,
+        "availability": 80,
+        "modelCapability": 60,
         "entryBarrier": 85,
-        "stability": 60
+        "stability": 55
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://www.mixlayer.com/",
-          "https://mixlayer.ai/_openrouter/v2/models",
+          "https://www.mixlayer.com/pricing",
           "https://models.mixlayer.ai/v1/models"
         ],
         "facts": {
           "name": "Mixlayer",
           "itemId": "ch:models-mixlayer-ai",
-          "homepage": "https://www.mixlayer.com/",
+          "homepage": "https://www.mixlayer.com",
           "baseUrl": "https://models.mixlayer.ai/v1",
-          "registerUrl": "https://console.mixlayer.com/app/api-keys",
+          "registerUrl": "https://console.mixlayer.com/sign-up",
           "needsAccount": true,
           "anonymous": false,
           "callable": false,
-          "quota": "qwen/qwen3.5-4b-free 输入输出均 $0/百万 tokens，免费模型无需预付额度、无需绑卡；月价值粗估 $9–15",
-          "register": "注册 Mixlayer 账号，控制台创建 API Key，不要求绑卡或预付",
+          "quota": "Qwen3.5-4B 免费模型，输入输出均 $0/百万 tokens，无需预付额度、无需绑卡，262K 上下文",
+          "register": "注册 Mixlayer 账号，控制台创建 API Key",
           "models": [
             "qwen/qwen3.5-4b-free"
           ],
@@ -6419,26 +6446,75 @@
               "callable": false
             }
           ],
-          "expiresAt": ""
+          "expiresAt": "",
+          "intro": "Mixlayer 无服务器模型 API 网关，Qwen3.5-4B 免费模型输入输出零价格",
+          "logoSource": "https://www.mixlayer.com/icons.png",
+          "quotaGrants": [
+            {
+              "period": "other",
+              "label": "免费模型",
+              "amount": "Qwen3.5-4B 免费模型输入输出 $0/百万 tokens，262K 上下文，无需预付额度",
+              "startAt": "",
+              "endAt": ""
+            }
+          ],
+          "access": {
+            "baseUrl": "https://models.mixlayer.ai/v1",
+            "registerUrl": "https://console.mixlayer.com/sign-up",
+            "homepage": "https://www.mixlayer.com",
+            "docsUrl": "https://www.mixlayer.com/pricing",
+            "claimUrl": ""
+          },
+          "signup": {
+            "email": "unknown",
+            "phone": "unknown",
+            "card": "none",
+            "oauth": null
+          },
+          "notes": [
+            "第三方中转网关，非模型厂商官方渠道",
+            "免费模型限速按组织动态调整，超限返回 429",
+            "仅 Qwen3.5-4B 一款免费，其余模型均付费"
+          ],
+          "tags": [
+            "relay",
+            "risk-stability"
+          ]
         },
-        "verifiedAt": "2026-12-29T19:09:36.225Z"
+        "verifiedAt": "2026-12-31T21:06:52.812Z"
       },
-      "lastCheckedAt": "2026-12-29T19:09:36.225Z",
+      "lastCheckedAt": "2026-12-31T21:06:52.812Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "domain": "models.mixlayer.ai",
       "profile": {
         "basic": {
           "logo": "",
           "name": "Mixlayer",
-          "intro": "中转站/第三方产品：无服务器开源模型 API 网关，非模型厂商官方渠道；仅 Qwen3.5-4B …"
+          "intro": "Mixlayer 无服务器模型 API 网关，Qwen3.5-4B 免费模型输入输出零价格"
         },
-        "tags": [],
+        "tags": [
+          {
+            "code": "risk-stability",
+            "label": "稳定性存疑",
+            "tone": "warn"
+          },
+          {
+            "code": "relay",
+            "label": "第三方中转",
+            "tone": "warn"
+          },
+          {
+            "code": "no-card",
+            "label": "免绑卡",
+            "tone": "good"
+          }
+        ],
         "quota": {
           "grants": [
             {
-              "period": "once",
-              "label": "",
-              "amount": "qwen/qwen3.5-4b-free 输入输出均 $0/百万 tokens，免费模型无需预付额度、无需绑卡；月价值粗估 $9–15",
+              "period": "other",
+              "label": "免费模型",
+              "amount": "Qwen3.5-4B 免费模型输入输出 $0/百万 tokens，262K 上下文，无需预付额度",
               "startAt": "",
               "endAt": ""
             }
@@ -6456,23 +6532,21 @@
         },
         "access": {
           "baseUrl": "https://models.mixlayer.ai/v1",
-          "registerUrl": "https://console.mixlayer.com/app/api-keys",
-          "homepage": "https://www.mixlayer.com/",
+          "registerUrl": "https://console.mixlayer.com/sign-up",
+          "homepage": "https://www.mixlayer.com",
           "docsUrl": "https://www.mixlayer.com/pricing",
           "claimUrl": ""
         },
         "signup": {
           "email": "unknown",
           "phone": "unknown",
-          "card": "required",
+          "card": "none",
           "oauth": null
         },
         "notes": [
-          "中转站/第三方产品：无服务器开源模型 API 网关，非模型厂商官方渠道",
-          "仅 Qwen3.5-4B 一款免费模型，其余付费",
-          "稳定性与持续性存在调整/下线风险。",
-          "注册 Mixlayer 账号，控制台创建 API Key。",
-          "免费模型无需预付额度，无需绑卡（绑卡仅用于付费充值）。"
+          "第三方中转网关，非模型厂商官方渠道",
+          "免费模型限速按组织动态调整，超限返回 429",
+          "仅 Qwen3.5-4B 一款免费，其余模型均付费"
         ]
       }
     },
@@ -8590,8 +8664,8 @@
           "modelsCount": 1,
           "tags": [],
           "display": "active",
-          "grade": "other",
-          "score": 77,
+          "grade": "good",
+          "score": 75,
           "scoreBreakdown": {
             "quotaValue": 75,
             "availability": 85,
@@ -8668,24 +8742,23 @@
             "verifiedAt": "2026-12-31T19:46:29.288Z"
           },
           "lastCheckedAt": "2026-12-31T19:46:29.288Z",
-          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+          "gradeReason": "主流厂商模型上下文 524K ≥ 500K 且可正常调用；一模路通实测 30/44 次成功（68%），运行态成功率不足按上限降至「良好」",
           "runtimeUsage": {
             "source": "omr",
-            "evaluatedAt": "2026-12-30T21:00:26.667Z",
-            "attempts": 46,
-            "successes": 29,
-            "failures": 17,
-            "successRate": 0.6304,
+            "evaluatedAt": "2026-12-31T21:00:28.110Z",
+            "attempts": 44,
+            "successes": 30,
+            "failures": 14,
+            "successRate": 0.6818,
             "kinds": {
-              "timeout": 11,
-              "failed": 5,
-              "transport": 1
+              "timeout": 8,
+              "failed": 6
             },
             "modelsOk": [
               "dots3-note-prev"
             ],
-            "firstAt": "2026-12-30T17:34:04.423Z",
-            "lastAt": "2026-12-30T20:47:03.255Z",
+            "firstAt": "2026-12-31T17:49:01.359Z",
+            "lastAt": "2026-12-31T20:40:25.342Z",
             "sources": {
               "providerIds": [
                 "dots-ai"
@@ -8693,10 +8766,10 @@
               "channelIds": []
             },
             "baseScore": 79,
-            "usageScore": 63,
+            "usageScore": 68,
             "weight": 0.4
           },
-          "ratedAt": "2026-12-30T21:00:26.667Z"
+          "ratedAt": "2026-12-31T21:00:28.110Z"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -8746,8 +8819,8 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "other",
-          "score": 77,
+          "grade": "good",
+          "score": 75,
           "scoreBreakdown": {
             "quotaValue": 75,
             "availability": 85,
@@ -8822,24 +8895,23 @@
             "verifiedAt": "2026-12-31T19:46:29.288Z"
           },
           "lastCheckedAt": "2026-12-31T19:46:29.288Z",
-          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+          "gradeReason": "主流厂商模型上下文 524K ≥ 500K 且可正常调用；一模路通实测 30/44 次成功（68%），运行态成功率不足按上限降至「良好」",
           "runtimeUsage": {
             "source": "omr",
-            "evaluatedAt": "2026-12-30T21:00:26.667Z",
-            "attempts": 46,
-            "successes": 29,
-            "failures": 17,
-            "successRate": 0.6304,
+            "evaluatedAt": "2026-12-31T21:00:28.110Z",
+            "attempts": 44,
+            "successes": 30,
+            "failures": 14,
+            "successRate": 0.6818,
             "kinds": {
-              "timeout": 11,
-              "failed": 5,
-              "transport": 1
+              "timeout": 8,
+              "failed": 6
             },
             "modelsOk": [
               "dots3-note-prev"
             ],
-            "firstAt": "2026-12-30T17:34:04.423Z",
-            "lastAt": "2026-12-30T20:47:03.255Z",
+            "firstAt": "2026-12-31T17:49:01.359Z",
+            "lastAt": "2026-12-31T20:40:25.342Z",
             "sources": {
               "providerIds": [
                 "dots-ai"
@@ -8847,15 +8919,15 @@
               "channelIds": []
             },
             "baseScore": 79,
-            "usageScore": 63,
+            "usageScore": 68,
             "weight": 0.4
           },
-          "ratedAt": "2026-12-30T21:00:26.667Z"
+          "ratedAt": "2026-12-31T21:00:28.110Z"
         }
       ],
       "display": "active",
-      "grade": "other",
-      "score": 77,
+      "grade": "good",
+      "score": 75,
       "scoreBreakdown": {
         "quotaValue": 75,
         "availability": 85,
@@ -8930,24 +9002,23 @@
         "verifiedAt": "2026-12-31T19:46:29.288Z"
       },
       "lastCheckedAt": "2026-12-31T19:46:29.288Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "gradeReason": "主流厂商模型上下文 524K ≥ 500K 且可正常调用；一模路通实测 30/44 次成功（68%），运行态成功率不足按上限降至「良好」",
       "runtimeUsage": {
         "source": "omr",
-        "evaluatedAt": "2026-12-30T21:00:26.667Z",
-        "attempts": 46,
-        "successes": 29,
-        "failures": 17,
-        "successRate": 0.6304,
+        "evaluatedAt": "2026-12-31T21:00:28.110Z",
+        "attempts": 44,
+        "successes": 30,
+        "failures": 14,
+        "successRate": 0.6818,
         "kinds": {
-          "timeout": 11,
-          "failed": 5,
-          "transport": 1
+          "timeout": 8,
+          "failed": 6
         },
         "modelsOk": [
           "dots3-note-prev"
         ],
-        "firstAt": "2026-12-30T17:34:04.423Z",
-        "lastAt": "2026-12-30T20:47:03.255Z",
+        "firstAt": "2026-12-31T17:49:01.359Z",
+        "lastAt": "2026-12-31T20:40:25.342Z",
         "sources": {
           "providerIds": [
             "dots-ai"
@@ -8955,10 +9026,10 @@
           "channelIds": []
         },
         "baseScore": 79,
-        "usageScore": 63,
+        "usageScore": 68,
         "weight": 0.4
       },
-      "ratedAt": "2026-12-30T21:00:26.667Z",
+      "ratedAt": "2026-12-31T21:00:28.110Z",
       "domain": "note3-prev-api.askdiandian.com",
       "profile": {
         "basic": {
@@ -14365,13 +14436,13 @@
           "updatedAt": "2026-11-13T08:23:10.036Z",
           "modelsCount": 1,
           "tags": [],
-          "display": "offline",
+          "display": "active",
           "grade": "other",
-          "score": 70,
+          "score": 62,
           "scoreBreakdown": {
-            "quotaValue": 70,
-            "availability": 85,
-            "modelCapability": 65,
+            "quotaValue": 55,
+            "availability": 80,
+            "modelCapability": 55,
             "entryBarrier": 45,
             "stability": 80
           },
@@ -14379,38 +14450,72 @@
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://maas.unisound.com",
               "https://maas.unisound.com/token-plan",
-              "https://maas.unisound.com/docs/token-plan/overview"
+              "https://maas.unisound.com/docs/token-plan/overview",
+              "https://maas.unisound.com/docs/guide/quickstart",
+              "https://maas-api.unisound.com/v1/models"
             ],
             "facts": {
               "name": "云知声 Token Hub",
               "itemId": "ch:unisound-com",
               "homepage": "https://maas.unisound.com",
               "baseUrl": "https://maas-api.unisound.com/v1",
-              "registerUrl": "https://maas.unisound.com/token-plan",
+              "registerUrl": "https://maas.unisound.com",
               "needsAccount": true,
               "anonymous": false,
               "callable": false,
-              "quota": "U Plan 免费档：每周 2500 积分 + 5 小时动态窗口 500 积分，可调用 U2-Flash；文档估算高缓存命中下每周约 6068 万 tokens、每月约 2.64 亿 tokens；另有 U2-ASR 8 小时、U2-TTS 4 万字符、U2-OCR 等赠送额度",
-              "register": "手机号注册，需实名认证，免绑卡",
+              "quota": "U Plan 免费档：每周 2500 积分 + 5 小时窗口 500 积分，可调用 U2-Flash 等模型",
+              "register": "手机号登录即注册，需完成实名认证后领取",
               "models": [
                 "u2-flash"
               ],
               "modelDetails": [
                 {
                   "id": "u2-flash",
-                  "vendor": "云知声 Unisound",
+                  "vendor": "云知声",
                   "mainstream": false,
                   "contextWindow": 1000000,
                   "callable": false
                 }
               ],
-              "expiresAt": ""
+              "expiresAt": "",
+              "intro": "云知声 Token Hub，U Plan 免费档提供周积分与多模型调用额度",
+              "logoSource": "https://maas.unisound.com/icons.png",
+              "quotaGrants": [
+                {
+                  "period": "weekly",
+                  "label": "周积分",
+                  "amount": "U Plan 免费档每周刷新 2500 积分，另有 5 小时窗口 500 积分，可调用 U2-Flash",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://maas-api.unisound.com/v1",
+                "registerUrl": "https://maas.unisound.com",
+                "homepage": "https://maas.unisound.com",
+                "docsUrl": "https://maas.unisound.com/docs/token-plan/overview",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "unknown",
+                "phone": "yes",
+                "card": "none",
+                "oauth": null
+              },
+              "notes": [
+                "手机号注册并完成实名认证后才能使用",
+                "免费档积分每周刷新，未用完不结转到下周期",
+                "U2-Flash 调用按输入输出积分系数扣减"
+              ],
+              "tags": [
+                "official",
+                "realname"
+              ]
             },
-            "verifiedAt": "2026-12-29T18:42:26.683Z"
+            "verifiedAt": "2026-12-31T21:06:52.812Z"
           },
-          "lastCheckedAt": "2026-12-29T18:42:26.683Z",
+          "lastCheckedAt": "2026-12-31T21:06:52.812Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         },
         {
@@ -21521,8 +21626,8 @@
           "modelsCount": 2,
           "tags": [],
           "display": "active",
-          "grade": "other",
-          "score": 48,
+          "grade": "normal",
+          "score": 59,
           "scoreBreakdown": {
             "quotaValue": 85,
             "availability": 80,
@@ -21574,32 +21679,35 @@
             "verifiedAt": "2026-12-30T05:10:12.388Z"
           },
           "lastCheckedAt": "2026-12-30T05:10:12.388Z",
-          "gradeReason": "一模路通实测 5 次均失败（transport），暂无法确认可用",
+          "gradeReason": "可调用免费模型上下文 512K ≥ 100K；一模路通实测 4/15 次成功（27%）",
           "scoreCapped": false,
           "runtimeUsage": {
             "source": "omr",
-            "evaluatedAt": "2026-12-30T21:00:26.667Z",
-            "attempts": 5,
-            "successes": 0,
-            "failures": 5,
-            "successRate": 0,
+            "evaluatedAt": "2026-12-31T21:00:28.110Z",
+            "attempts": 15,
+            "successes": 4,
+            "failures": 11,
+            "successRate": 0.2667,
             "kinds": {
-              "transport": 5
+              "rate_limit": 10,
+              "failed": 1
             },
-            "modelsOk": [],
-            "firstAt": "2026-12-30T17:25:07.720Z",
-            "lastAt": "2026-12-30T20:20:02.199Z",
+            "modelsOk": [
+              "agnes-3.0-flash"
+            ],
+            "firstAt": "2026-12-31T18:02:17.291Z",
+            "lastAt": "2026-12-31T19:05:20.056Z",
             "sources": {
               "providerIds": [
-                "agnes-com"
+                "agnes-cn"
               ],
               "channelIds": []
             },
             "baseScore": 80,
-            "usageScore": 0,
+            "usageScore": 27,
             "weight": 0.4
           },
-          "ratedAt": "2026-12-30T21:00:26.667Z"
+          "ratedAt": "2026-12-31T21:00:28.110Z"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -21652,8 +21760,8 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "other",
-          "score": 73,
+          "grade": "normal",
+          "score": 55,
           "scoreBreakdown": {
             "quotaValue": 70,
             "availability": 85,
@@ -21725,72 +21833,79 @@
             "verifiedAt": "2026-12-30T00:40:23.699Z"
           },
           "lastCheckedAt": "2026-12-30T00:40:23.699Z",
-          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
+          "gradeReason": "可调用免费模型上下文 512K ≥ 100K；一模路通实测 4/15 次成功（27%）",
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-31T21:00:28.110Z",
+            "attempts": 15,
+            "successes": 4,
+            "failures": 11,
+            "successRate": 0.2667,
+            "kinds": {
+              "rate_limit": 10,
+              "failed": 1
+            },
+            "modelsOk": [
+              "agnes-3.0-flash"
+            ],
+            "firstAt": "2026-12-31T18:02:17.291Z",
+            "lastAt": "2026-12-31T19:05:20.056Z",
+            "sources": {
+              "providerIds": [
+                "agnes-cn"
+              ],
+              "channelIds": []
+            },
+            "baseScore": 73,
+            "usageScore": 27,
+            "weight": 0.4
+          },
+          "ratedAt": "2026-12-31T21:00:28.110Z"
         }
       ],
       "display": "active",
-      "grade": "other",
-      "score": 73,
+      "grade": "normal",
+      "score": 59,
       "scoreBreakdown": {
-        "quotaValue": 70,
-        "availability": 85,
-        "modelCapability": 60,
+        "quotaValue": 85,
+        "availability": 80,
+        "modelCapability": 70,
         "entryBarrier": 85,
-        "stability": 55
+        "stability": 75
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
-          "https://wiki.agnes-ai.cn/zh-Hans/docs/agnes-30-flash.md",
-          "https://wiki.agnes-ai.cn/zh-Hans/docs/faqs.md",
-          "https://api.agnes-ai.cn/v1/models"
+          "https://wiki.agnes-ai.com/zh-Hans/docs/overview",
+          "https://agnes-ai.com/zh-Hans/docs/faqs",
+          "https://github.com/AgnesAI-Labs/AgnesAI-Models"
         ],
         "facts": {
           "name": "Agnes AI",
           "itemId": "ch:apihub-agnes-ai-com",
-          "homepage": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
-          "baseUrl": "https://api.agnes-ai.cn/v1",
-          "registerUrl": "https://platform.agnes-ai.cn",
+          "homepage": "https://agnes-ai.com",
+          "baseUrl": "https://apihub.agnes-ai.com/v1",
+          "registerUrl": "https://platform.agnes-ai.com/",
           "needsAccount": true,
           "anonymous": false,
-          "apiCompatible": true,
           "callable": false,
-          "quota": "指定 Flash 型号「天使用户体验价 ¥0」：agnes-3.0-flash 的输入 Token、输入缓存命中、输出 Token 三项现价均为 ¥0/百万（刊例价 ¥0.35 / ¥0.035 / ¥1.00）；agnes-image-2.0-flash、agnes-image-2.1-flash、agnes-image-2.5-flash 的 1K/2K/3K/4K 输出图片与第 4 张起的输入参考图现价全部 ¥0；agnes-video-2.5-flash 720P 输出视频现价 ¥0/秒；Agnes Harness 工具调用 ¥0.07/次当前限免。官方 FAQ 另称核心 AI 模型可无限期免费使用，只受 RPM 限制。",
-          "howTo": "注册 Agnes AI 中国站平台账号 → 开发者控制台 API Key 页创建密钥 → 用 Base URL https://api.agnes-ai.cn/v1 走 OpenAI 兼容 /chat/completions、/responses 或 Anthropic 兼容 /messages 调用；图片走 /images/generations、视频走 /videos",
-          "register": "平台注册账号并创建 API Key（免绑卡）",
-          "limits": [
-            "「天使用户体验价」与「限时免费」只适用于默认用户（default）的试用模型；Agent Plan 用户按刊例价折算 Credits，不参与限免",
-            "Token Plan 仅可调用 Flash 模型",
-            "限免结束时间官方未给书面日期，以平台公告与账户账单为准（agnes-3.0-pro 的闲时七折优惠明确写到 2026-12-31 23:59:59 结束，但那是折扣不是免费）",
-            "免费用户受 RPM 限制；创建多个同类 Key 不会叠加 RPM 或配额",
-            "工具调用限免不代表沙箱与模型调用免费：Agnes Harness 云端沙箱 ¥0.70/小时，用完需手动关闭沙箱",
-            "带图/带视频输入会合计计费时长，实际用量以账单为准",
-            "中国站与国际站为两套入口，本条为中国站（api.agnes-ai.cn）"
-          ],
+          "quota": "免费层核心模型无限期免费；输入/输出按量 $0/M（刊例价输入 $0.05/M、输出 $0.15/M）；免费层共享 RPM 限流（约 10 RPM）；Token Plan（Starter/Plus/Pro）另售订阅配额",
+          "register": "邮箱或 Google/GitHub 快捷注册，无需绑卡、无需手机号、无需实名；控制台生成 API Key",
           "models": [
-            "agnes-3.0-flash",
-            "agnes-image-2.5-flash",
-            "agnes-video-2.5-flash"
+            "agnes-2.5-flash",
+            "agnes-3.0-flash"
           ],
           "modelDetails": [
             {
-              "id": "agnes-3.0-flash",
-              "vendor": "Agnes AI",
-              "mainstream": false,
-              "contextWindow": 512000,
-              "callable": false
-            },
-            {
-              "id": "agnes-image-2.5-flash",
+              "id": "agnes-2.5-flash",
               "vendor": "Agnes AI",
               "mainstream": false,
               "contextWindow": null,
               "callable": false
             },
             {
-              "id": "agnes-video-2.5-flash",
+              "id": "agnes-3.0-flash",
               "vendor": "Agnes AI",
               "mainstream": false,
               "contextWindow": null,
@@ -21799,10 +21914,38 @@
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-30T00:40:23.699Z"
+        "verifiedAt": "2026-12-30T05:10:12.388Z"
       },
-      "lastCheckedAt": "2026-12-30T00:40:23.699Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "lastCheckedAt": "2026-12-30T05:10:12.388Z",
+      "gradeReason": "可调用免费模型上下文 512K ≥ 100K；一模路通实测 4/15 次成功（27%）",
+      "scoreCapped": false,
+      "runtimeUsage": {
+        "source": "omr",
+        "evaluatedAt": "2026-12-31T21:00:28.110Z",
+        "attempts": 15,
+        "successes": 4,
+        "failures": 11,
+        "successRate": 0.2667,
+        "kinds": {
+          "rate_limit": 10,
+          "failed": 1
+        },
+        "modelsOk": [
+          "agnes-3.0-flash"
+        ],
+        "firstAt": "2026-12-31T18:02:17.291Z",
+        "lastAt": "2026-12-31T19:05:20.056Z",
+        "sources": {
+          "providerIds": [
+            "agnes-cn"
+          ],
+          "channelIds": []
+        },
+        "baseScore": 80,
+        "usageScore": 27,
+        "weight": 0.4
+      },
+      "ratedAt": "2026-12-31T21:00:28.110Z",
       "domain": "apihub.agnes-ai.com",
       "profile": {
         "basic": {
@@ -21822,42 +21965,41 @@
             {
               "period": "once",
               "label": "",
-              "amount": "指定 Flash 型号「天使用户体验价 ¥0」：agnes-3.0-flash 的输入 Token、输入缓存命中、输出 Token 三项现价均为 ¥0/百万（刊例价 ¥0.35 / ¥0.035 / ¥1.00）；agnes-image-2.0-flash、agnes-image-2.1-flash、agnes-image-2.5-flash 的 1K/2K/3K/4K 输出图片与第 4 张起的输入参考图现价全部 ¥0；agnes-video-2.5-flash 720P 输出视频现价 ¥0/秒；Agnes Harness 工具调用 ¥0.07/次当前限免。官方 FAQ 另称核心 AI 模型可无限期免费使用，只受 RPM 限制。",
+              "amount": "免费层核心模型无限期免费；输入/输出按量 $0/M（刊例价输入 $0.05/M、输出 $0.15/M）；免费层共享 RPM 限流（约 10 RPM）；Token Plan（Starter/Plus/Pro）另售订阅配额",
               "startAt": "",
               "endAt": ""
             }
           ]
         },
         "models": {
-          "total": 3,
+          "total": 2,
           "filtered": false,
           "items": [
             {
-              "name": "agnes-3.0-flash",
-              "context": 512000
-            },
-            {
-              "name": "agnes-image-2.5-flash",
+              "name": "agnes-2.5-flash",
               "context": null
             },
             {
-              "name": "agnes-video-2.5-flash",
+              "name": "agnes-3.0-flash",
               "context": null
             }
           ]
         },
         "access": {
-          "baseUrl": "https://api.agnes-ai.cn/v1",
-          "registerUrl": "https://platform.agnes-ai.cn",
-          "homepage": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+          "baseUrl": "https://apihub.agnes-ai.com/v1",
+          "registerUrl": "https://platform.agnes-ai.com/",
+          "homepage": "https://agnes-ai.com",
           "docsUrl": "https://agnes-ai.com/zh-Hans/docs/pricing",
           "claimUrl": ""
         },
         "signup": {
-          "email": "unknown",
-          "phone": "unknown",
+          "email": "yes",
+          "phone": "yes",
           "card": "none",
-          "oauth": null
+          "oauth": [
+            "github",
+            "google"
+          ]
         },
         "notes": [
           "有效期：阶段性优惠，结束时间以 Agnes AI 平台公告和账户账单为准（待核实）。",
@@ -23924,7 +24066,7 @@
           "tags": [],
           "display": "active",
           "grade": "other",
-          "score": 82,
+          "score": 47,
           "scoreBreakdown": {
             "quotaValue": 75,
             "availability": 90,
@@ -24013,23 +24155,21 @@
             "verifiedAt": "2026-12-31T20:46:39.063Z"
           },
           "lastCheckedAt": "2026-12-31T20:46:39.063Z",
-          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+          "gradeReason": "一模路通实测 9 次均失败（timeout），暂无法确认可用",
           "runtimeUsage": {
             "source": "omr",
-            "evaluatedAt": "2026-12-30T21:00:26.667Z",
-            "attempts": 40,
-            "successes": 24,
-            "failures": 16,
-            "successRate": 0.6,
+            "evaluatedAt": "2026-12-31T21:00:28.110Z",
+            "attempts": 9,
+            "successes": 0,
+            "failures": 9,
+            "successRate": 0,
             "kinds": {
-              "timeout": 13,
-              "failed": 3
+              "timeout": 7,
+              "failed": 2
             },
-            "modelsOk": [
-              "z-ai/glm-5.3-flash"
-            ],
-            "firstAt": "2026-12-30T17:33:08.920Z",
-            "lastAt": "2026-12-30T20:39:12.068Z",
+            "modelsOk": [],
+            "firstAt": "2026-12-31T19:03:45.006Z",
+            "lastAt": "2026-12-31T19:05:20.056Z",
             "sources": {
               "providerIds": [
                 "nvidia"
@@ -24037,15 +24177,15 @@
               "channelIds": []
             },
             "baseScore": 78,
-            "usageScore": 60,
+            "usageScore": 0,
             "weight": 0.4
           },
-          "ratedAt": "2026-12-30T21:00:26.667Z"
+          "ratedAt": "2026-12-31T21:00:28.110Z"
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 82,
+      "score": 47,
       "scoreBreakdown": {
         "quotaValue": 75,
         "availability": 90,
@@ -24134,23 +24274,21 @@
         "verifiedAt": "2026-12-31T20:46:39.063Z"
       },
       "lastCheckedAt": "2026-12-31T20:46:39.063Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "gradeReason": "一模路通实测 9 次均失败（timeout），暂无法确认可用",
       "runtimeUsage": {
         "source": "omr",
-        "evaluatedAt": "2026-12-30T21:00:26.667Z",
-        "attempts": 40,
-        "successes": 24,
-        "failures": 16,
-        "successRate": 0.6,
+        "evaluatedAt": "2026-12-31T21:00:28.110Z",
+        "attempts": 9,
+        "successes": 0,
+        "failures": 9,
+        "successRate": 0,
         "kinds": {
-          "timeout": 13,
-          "failed": 3
+          "timeout": 7,
+          "failed": 2
         },
-        "modelsOk": [
-          "z-ai/glm-5.3-flash"
-        ],
-        "firstAt": "2026-12-30T17:33:08.920Z",
-        "lastAt": "2026-12-30T20:39:12.068Z",
+        "modelsOk": [],
+        "firstAt": "2026-12-31T19:03:45.006Z",
+        "lastAt": "2026-12-31T19:05:20.056Z",
         "sources": {
           "providerIds": [
             "nvidia"
@@ -24158,10 +24296,10 @@
           "channelIds": []
         },
         "baseScore": 78,
-        "usageScore": 60,
+        "usageScore": 0,
         "weight": 0.4
       },
-      "ratedAt": "2026-12-30T21:00:26.667Z",
+      "ratedAt": "2026-12-31T21:00:28.110Z",
       "domain": "integrate.api.nvidia.com",
       "profile": {
         "basic": {
@@ -24362,7 +24500,7 @@
           "tags": [],
           "display": "active",
           "grade": "other",
-          "score": 45,
+          "score": 38,
           "scoreBreakdown": {
             "quotaValue": 60,
             "availability": 75,
@@ -24429,21 +24567,21 @@
             "verifiedAt": "2026-12-30T04:06:41.771Z"
           },
           "lastCheckedAt": "2026-12-30T04:06:41.771Z",
-          "gradeReason": "一模路通实测 3 次均失败（quota），暂无法确认可用",
+          "gradeReason": "一模路通实测 9 次均失败（quota），暂无法确认可用",
           "scoreCapped": false,
           "runtimeUsage": {
             "source": "omr",
-            "evaluatedAt": "2026-12-30T21:00:26.667Z",
-            "attempts": 3,
+            "evaluatedAt": "2026-12-31T21:00:28.110Z",
+            "attempts": 9,
             "successes": 0,
-            "failures": 3,
+            "failures": 9,
             "successRate": 0,
             "kinds": {
-              "quota": 3
+              "quota": 9
             },
             "modelsOk": [],
-            "firstAt": "2026-12-30T18:38:07.755Z",
-            "lastAt": "2026-12-30T19:39:09.774Z",
+            "firstAt": "2026-12-31T19:42:04.055Z",
+            "lastAt": "2026-12-31T20:50:44.337Z",
             "sources": {
               "providerIds": [
                 "zhipu-bigmodel"
@@ -24452,14 +24590,14 @@
             },
             "baseScore": 64,
             "usageScore": 0,
-            "weight": 0.3
+            "weight": 0.4
           },
-          "ratedAt": "2026-12-30T21:00:26.667Z"
+          "ratedAt": "2026-12-31T21:00:28.110Z"
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 45,
+      "score": 38,
       "scoreBreakdown": {
         "quotaValue": 60,
         "availability": 75,
@@ -24526,21 +24664,21 @@
         "verifiedAt": "2026-12-30T04:06:41.771Z"
       },
       "lastCheckedAt": "2026-12-30T04:06:41.771Z",
-      "gradeReason": "一模路通实测 3 次均失败（quota），暂无法确认可用",
+      "gradeReason": "一模路通实测 9 次均失败（quota），暂无法确认可用",
       "scoreCapped": false,
       "runtimeUsage": {
         "source": "omr",
-        "evaluatedAt": "2026-12-30T21:00:26.667Z",
-        "attempts": 3,
+        "evaluatedAt": "2026-12-31T21:00:28.110Z",
+        "attempts": 9,
         "successes": 0,
-        "failures": 3,
+        "failures": 9,
         "successRate": 0,
         "kinds": {
-          "quota": 3
+          "quota": 9
         },
         "modelsOk": [],
-        "firstAt": "2026-12-30T18:38:07.755Z",
-        "lastAt": "2026-12-30T19:39:09.774Z",
+        "firstAt": "2026-12-31T19:42:04.055Z",
+        "lastAt": "2026-12-31T20:50:44.337Z",
         "sources": {
           "providerIds": [
             "zhipu-bigmodel"
@@ -24549,9 +24687,9 @@
         },
         "baseScore": 64,
         "usageScore": 0,
-        "weight": 0.3
+        "weight": 0.4
       },
-      "ratedAt": "2026-12-30T21:00:26.667Z",
+      "ratedAt": "2026-12-31T21:00:28.110Z",
       "domain": "open.bigmodel.cn",
       "profile": {
         "basic": {
@@ -25043,8 +25181,8 @@
           "modelsCount": 5,
           "tags": [],
           "display": "active",
-          "grade": "normal",
-          "score": 58,
+          "grade": "good",
+          "score": 69,
           "scoreBreakdown": {
             "quotaValue": 85,
             "availability": 80,
@@ -25138,18 +25276,17 @@
             "verifiedAt": "2026-12-30T02:38:34.243Z"
           },
           "lastCheckedAt": "2026-12-30T02:38:34.243Z",
-          "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用；一模路通实测 32/70 次成功（46%），运行态成功率不足按上限降至「一般」",
+          "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用；一模路通实测 64/88 次成功（73%），运行态成功率不足按上限降至「良好」",
           "scoreCapped": false,
           "runtimeUsage": {
             "source": "omr",
-            "evaluatedAt": "2026-12-30T21:00:26.667Z",
-            "attempts": 70,
-            "successes": 32,
-            "failures": 38,
-            "successRate": 0.4571,
+            "evaluatedAt": "2026-12-31T21:00:28.110Z",
+            "attempts": 88,
+            "successes": 64,
+            "failures": 24,
+            "successRate": 0.7273,
             "kinds": {
-              "quota": 26,
-              "failed": 11,
+              "quota": 23,
               "rate_limit": 1
             },
             "modelsOk": [
@@ -25157,8 +25294,8 @@
               "DeepSeek-V4-Flash",
               "GLM-5.3-Flash"
             ],
-            "firstAt": "2026-12-30T17:16:22.949Z",
-            "lastAt": "2026-12-30T20:16:59.300Z",
+            "firstAt": "2026-12-31T17:51:31.768Z",
+            "lastAt": "2026-12-31T20:43:39.159Z",
             "sources": {
               "providerIds": [
                 "amd"
@@ -25166,15 +25303,15 @@
               "channelIds": []
             },
             "baseScore": 79,
-            "usageScore": 26,
+            "usageScore": 53,
             "weight": 0.4
           },
-          "ratedAt": "2026-12-30T21:00:26.667Z"
+          "ratedAt": "2026-12-31T21:00:28.110Z"
         }
       ],
       "display": "active",
-      "grade": "normal",
-      "score": 58,
+      "grade": "good",
+      "score": 69,
       "scoreBreakdown": {
         "quotaValue": 85,
         "availability": 80,
@@ -25268,18 +25405,17 @@
         "verifiedAt": "2026-12-30T02:38:34.243Z"
       },
       "lastCheckedAt": "2026-12-30T02:38:34.243Z",
-      "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用；一模路通实测 32/70 次成功（46%），运行态成功率不足按上限降至「一般」",
+      "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用；一模路通实测 64/88 次成功（73%），运行态成功率不足按上限降至「良好」",
       "scoreCapped": false,
       "runtimeUsage": {
         "source": "omr",
-        "evaluatedAt": "2026-12-30T21:00:26.667Z",
-        "attempts": 70,
-        "successes": 32,
-        "failures": 38,
-        "successRate": 0.4571,
+        "evaluatedAt": "2026-12-31T21:00:28.110Z",
+        "attempts": 88,
+        "successes": 64,
+        "failures": 24,
+        "successRate": 0.7273,
         "kinds": {
-          "quota": 26,
-          "failed": 11,
+          "quota": 23,
           "rate_limit": 1
         },
         "modelsOk": [
@@ -25287,8 +25423,8 @@
           "DeepSeek-V4-Flash",
           "GLM-5.3-Flash"
         ],
-        "firstAt": "2026-12-30T17:16:22.949Z",
-        "lastAt": "2026-12-30T20:16:59.300Z",
+        "firstAt": "2026-12-31T17:51:31.768Z",
+        "lastAt": "2026-12-31T20:43:39.159Z",
         "sources": {
           "providerIds": [
             "amd"
@@ -25296,10 +25432,10 @@
           "channelIds": []
         },
         "baseScore": 79,
-        "usageScore": 26,
+        "usageScore": 53,
         "weight": 0.4
       },
-      "ratedAt": "2026-12-30T21:00:26.667Z",
+      "ratedAt": "2026-12-31T21:00:28.110Z",
       "domain": "developer.amd.com.cn",
       "profile": {
         "basic": {
@@ -29164,20 +29300,20 @@
             "verifiedAt": "2026-12-29T19:37:56.981Z"
           },
           "lastCheckedAt": "2026-12-29T19:37:56.981Z",
-          "gradeReason": "一模路通实测 5 次均失败（quota），暂无法确认可用",
+          "gradeReason": "一模路通实测 6 次均失败（quota），暂无法确认可用",
           "runtimeUsage": {
             "source": "omr",
-            "evaluatedAt": "2026-12-30T21:00:26.667Z",
-            "attempts": 5,
+            "evaluatedAt": "2026-12-31T21:00:28.110Z",
+            "attempts": 6,
             "successes": 0,
-            "failures": 5,
+            "failures": 6,
             "successRate": 0,
             "kinds": {
-              "quota": 5
+              "quota": 6
             },
             "modelsOk": [],
-            "firstAt": "2026-12-30T18:00:19.444Z",
-            "lastAt": "2026-12-30T20:00:37.230Z",
+            "firstAt": "2026-12-31T18:16:16.724Z",
+            "lastAt": "2026-12-31T20:16:28.441Z",
             "sources": {
               "providerIds": [
                 "modelscope"
@@ -29188,7 +29324,7 @@
             "usageScore": 0,
             "weight": 0.4
           },
-          "ratedAt": "2026-12-30T21:00:26.667Z"
+          "ratedAt": "2026-12-31T21:00:28.110Z"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -29242,8 +29378,8 @@
           "createdAt": "",
           "updatedAt": "",
           "display": "active",
-          "grade": "featured",
-          "score": 73,
+          "grade": "other",
+          "score": 44,
           "scoreBreakdown": {
             "quotaValue": 70,
             "availability": 85,
@@ -29308,82 +29444,132 @@
             "verifiedAt": "2026-12-31T10:42:42.287Z"
           },
           "lastCheckedAt": "2026-12-31T10:42:42.287Z",
-          "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用"
+          "gradeReason": "一模路通实测 6 次均失败（quota），暂无法确认可用",
+          "runtimeUsage": {
+            "source": "omr",
+            "evaluatedAt": "2026-12-31T21:00:28.110Z",
+            "attempts": 6,
+            "successes": 0,
+            "failures": 6,
+            "successRate": 0,
+            "kinds": {
+              "quota": 6
+            },
+            "modelsOk": [],
+            "firstAt": "2026-12-31T18:16:16.724Z",
+            "lastAt": "2026-12-31T20:16:28.441Z",
+            "sources": {
+              "providerIds": [
+                "modelscope"
+              ],
+              "channelIds": []
+            },
+            "baseScore": 73,
+            "usageScore": 0,
+            "weight": 0.4
+          },
+          "ratedAt": "2026-12-31T21:00:28.110Z"
         }
       ],
       "display": "active",
-      "grade": "featured",
-      "score": 73,
+      "grade": "other",
+      "score": 46,
       "scoreBreakdown": {
-        "quotaValue": 70,
-        "availability": 85,
-        "modelCapability": 80,
-        "entryBarrier": 45,
-        "stability": 80
+        "quotaValue": 75,
+        "availability": 90,
+        "modelCapability": 70,
+        "entryBarrier": 65,
+        "stability": 85
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://www.modelscope.cn/docs/model-service/API-Inference/limits",
-          "https://modelscope.cn/magicube/usage"
+          "https://api-inference.modelscope.cn/v1/models（实测返回完整模型列表）",
+          "https://modelscope.cn（官网在线，活动仍在）"
         ],
         "facts": {
-          "name": "魔积（ModelScope）",
+          "name": "ModelScope 魔搭",
           "itemId": "ch:modelscope-cn",
-          "homepage": "https://www.modelscope.cn/",
+          "homepage": "https://modelscope.cn",
           "baseUrl": "https://api-inference.modelscope.cn/v1",
-          "registerUrl": "https://modelscope.cn/magicube/usage",
+          "registerUrl": "https://modelscope.cn",
           "needsAccount": true,
           "anonymous": false,
-          "apiCompatible": true,
-          "callable": true,
-          "quota": "每日登录送 200 魔积；新用户注册送 50，合计每日约 250 魔积；魔积 24 小时有效，过期作废；API-Inference 调用按模型档位扣魔积：轻量 0.5/次、主流 1/次、旗舰 2 魔粒/次",
-          "howTo": "魔积签到领取、完成认证、绑定阿里云账号，通过 API-Inference 调用（OpenAI 兼容）",
-          "limits": [
-            "API-Inference 要求绑定阿里云账号且通过实名认证",
-            "API-Inference 无 SLA 保障，非商业化用途",
-            "魔积过期作废，新模型上架后旧模型可能下架"
-          ],
+          "callable": false,
+          "quota": "每个注册用户每天 2000 次免费调用（API-Inference，每日刷新，所有模型合计）",
+          "register": "手机号注册账号，在 API Key 管理页创建 SDK Token（ms- 开头）",
           "models": [
-            "Qwen/Qwen4-35B-A3B",
-            "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-            "Qwen/Qwen3.8-Flash-Next"
+            "deepseek-ai/DeepSeek-V4-Flash",
+            "Qwen/Qwen3.5-397B-A17B",
+            "ZhipuAI/GLM-5.2",
+            "MiniMax/MiniMax-M3"
           ],
           "modelDetails": [
             {
-              "id": "Qwen/Qwen4-35B-A3B",
-              "vendor": "阿里 Qwen",
-              "mainstream": true,
-              "contextWindow": 1048576,
-              "callable": true
-            },
-            {
-              "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+              "id": "deepseek-ai/DeepSeek-V4-Flash",
               "vendor": "DeepSeek",
               "mainstream": true,
               "contextWindow": null,
-              "callable": true
+              "callable": false
             },
             {
-              "id": "Qwen/Qwen3.8-Flash-Next",
+              "id": "Qwen/Qwen3.5-397B-A17B",
               "vendor": "阿里 Qwen",
               "mainstream": true,
               "contextWindow": null,
-              "callable": true
+              "callable": false
+            },
+            {
+              "id": "ZhipuAI/GLM-5.2",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "MiniMax/MiniMax-M3",
+              "vendor": "MiniMax",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
             }
           ],
           "expiresAt": ""
         },
-        "verifiedAt": "2026-12-31T10:42:42.287Z"
+        "verifiedAt": "2026-12-29T19:37:56.981Z"
       },
-      "lastCheckedAt": "2026-12-31T10:42:42.287Z",
-      "gradeReason": "主流厂商模型上下文 1.05M ≥ 1M 且可正常调用",
+      "lastCheckedAt": "2026-12-29T19:37:56.981Z",
+      "gradeReason": "一模路通实测 6 次均失败（quota），暂无法确认可用",
+      "runtimeUsage": {
+        "source": "omr",
+        "evaluatedAt": "2026-12-31T21:00:28.110Z",
+        "attempts": 6,
+        "successes": 0,
+        "failures": 6,
+        "successRate": 0,
+        "kinds": {
+          "quota": 6
+        },
+        "modelsOk": [],
+        "firstAt": "2026-12-31T18:16:16.724Z",
+        "lastAt": "2026-12-31T20:16:28.441Z",
+        "sources": {
+          "providerIds": [
+            "modelscope"
+          ],
+          "channelIds": []
+        },
+        "baseScore": 77,
+        "usageScore": 0,
+        "weight": 0.4
+      },
+      "ratedAt": "2026-12-31T21:00:28.110Z",
       "domain": "api-inference.modelscope.cn",
       "profile": {
         "basic": {
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api-inference.modelscope.cn.png?v=540284f1",
-          "name": "魔积（ModelScope）",
+          "name": "ModelScope 魔搭",
           "intro": "阿里魔搭:50 个免费模型,多为国产旗舰。"
         },
         "tags": [],
@@ -29392,34 +29578,38 @@
             {
               "period": "daily",
               "label": "",
-              "amount": "每日登录送 200 魔积；新用户注册送 50，合计每日约 250 魔积；魔积 24 小时有效，过期作废；API-Inference 调用按模型档位扣魔积：轻量 0.5/次、主流 1/次、旗舰 2 魔粒/次",
+              "amount": "每个注册用户每天 2000 次免费调用（API-Inference，每日刷新，所有模型合计）",
               "startAt": "",
               "endAt": ""
             }
           ]
         },
         "models": {
-          "total": 3,
+          "total": 4,
           "filtered": false,
           "items": [
             {
-              "name": "Qwen/Qwen4-35B-A3B",
-              "context": 1048576
-            },
-            {
-              "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+              "name": "deepseek-ai/DeepSeek-V4-Flash",
               "context": null
             },
             {
-              "name": "Qwen/Qwen3.8-Flash-Next",
+              "name": "MiniMax/MiniMax-M3",
+              "context": null
+            },
+            {
+              "name": "Qwen/Qwen3.5-397B-A17B",
+              "context": null
+            },
+            {
+              "name": "ZhipuAI/GLM-5.2",
               "context": null
             }
           ]
         },
         "access": {
           "baseUrl": "https://api-inference.modelscope.cn/v1",
-          "registerUrl": "https://modelscope.cn/magicube/usage",
-          "homepage": "https://www.modelscope.cn/",
+          "registerUrl": "https://modelscope.cn",
+          "homepage": "https://modelscope.cn",
           "docsUrl": "",
           "claimUrl": ""
         },
@@ -30823,20 +31013,20 @@
             "verifiedAt": "2026-12-29T20:12:53.482Z"
           },
           "lastCheckedAt": "2026-12-29T20:12:53.482Z",
-          "gradeReason": "一模路通实测 16 次均失败（rate_limit），暂无法确认可用",
+          "gradeReason": "一模路通实测 8 次均失败（rate_limit），暂无法确认可用",
           "runtimeUsage": {
             "source": "omr",
-            "evaluatedAt": "2026-12-30T21:00:26.667Z",
-            "attempts": 16,
+            "evaluatedAt": "2026-12-31T21:00:28.110Z",
+            "attempts": 8,
             "successes": 0,
-            "failures": 16,
+            "failures": 8,
             "successRate": 0,
             "kinds": {
-              "rate_limit": 16
+              "rate_limit": 8
             },
             "modelsOk": [],
-            "firstAt": "2026-12-30T17:33:08.920Z",
-            "lastAt": "2026-12-30T20:20:02.199Z",
+            "firstAt": "2026-12-31T19:04:23.792Z",
+            "lastAt": "2026-12-31T19:05:20.056Z",
             "sources": {
               "providerIds": [
                 "openrouter"
@@ -30847,7 +31037,7 @@
             "usageScore": 0,
             "weight": 0.4
           },
-          "ratedAt": "2026-12-30T21:00:26.667Z"
+          "ratedAt": "2026-12-31T21:00:28.110Z"
         }
       ],
       "display": "active",
@@ -30919,20 +31109,20 @@
         "verifiedAt": "2026-12-29T20:12:53.482Z"
       },
       "lastCheckedAt": "2026-12-29T20:12:53.482Z",
-      "gradeReason": "一模路通实测 16 次均失败（rate_limit），暂无法确认可用",
+      "gradeReason": "一模路通实测 8 次均失败（rate_limit），暂无法确认可用",
       "runtimeUsage": {
         "source": "omr",
-        "evaluatedAt": "2026-12-30T21:00:26.667Z",
-        "attempts": 16,
+        "evaluatedAt": "2026-12-31T21:00:28.110Z",
+        "attempts": 8,
         "successes": 0,
-        "failures": 16,
+        "failures": 8,
         "successRate": 0,
         "kinds": {
-          "rate_limit": 16
+          "rate_limit": 8
         },
         "modelsOk": [],
-        "firstAt": "2026-12-30T17:33:08.920Z",
-        "lastAt": "2026-12-30T20:20:02.199Z",
+        "firstAt": "2026-12-31T19:04:23.792Z",
+        "lastAt": "2026-12-31T19:05:20.056Z",
         "sources": {
           "providerIds": [
             "openrouter"
@@ -30943,7 +31133,7 @@
         "usageScore": 0,
         "weight": 0.4
       },
-      "ratedAt": "2026-12-30T21:00:26.667Z",
+      "ratedAt": "2026-12-31T21:00:28.110Z",
       "domain": "openrouter.ai",
       "profile": {
         "basic": {
@@ -33483,7 +33673,7 @@
       "domain": "dashscope.aliyuncs.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/dashscope.aliyuncs.com.png?v=7ce1513f",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/dashscope.aliyuncs.com.png?v=c686a80a",
           "name": "阿里云百炼",
           "intro": "阿里云百炼 Model Studio，新人每模型约 100 万 Token"
         },
@@ -34231,15 +34421,15 @@
           "hot": false,
           "createdAt": "",
           "updatedAt": "",
-          "display": "offline",
+          "display": "active",
           "grade": "other",
-          "score": 59,
+          "score": 68,
           "scoreBreakdown": {
-            "quotaValue": 35,
+            "quotaValue": 65,
             "availability": 80,
-            "modelCapability": 45,
-            "entryBarrier": 85,
-            "stability": 65
+            "modelCapability": 60,
+            "entryBarrier": 70,
+            "stability": 60
           },
           "routerStatus": "none",
           "verification": {
@@ -34251,39 +34441,70 @@
             "facts": {
               "name": "面壁智能 MiniCPM",
               "itemId": "ch:modelbest-cn",
-              "homepage": "https://platform.modelbest.cn/",
+              "homepage": "https://platform.modelbest.cn",
               "baseUrl": "https://api.modelbest.cn/v1",
-              "registerUrl": "https://platform.modelbest.cn/console/docs/models",
+              "registerUrl": "https://platform.modelbest.cn/console",
               "needsAccount": true,
               "anonymous": false,
               "callable": false,
-              "quota": "MiniCPM-OCR-1.0 与 MiniCPM-OCR-Jev 输入输出限时免费（积分/百万 Token，0 积分）；新账号另送 100 积分；官方未公布截止日期，价格与模型变动提前一周公告",
-              "register": "登录面壁开放平台，在控制台创建 API Key，OpenAI 兼容；官方原文未写明实名要求",
+              "quota": "MiniCPM-OCR-1.0、MiniCPM-OCR-Jev 两款文档模型输入输出限时免费，不扣积分，256K 上下文",
+              "register": "控制台注册后创建 API Key，OpenAI 兼容调用",
               "models": [
-                "minicpm-v-ocr-1.0",
-                "minicpm-v-ocr-jev"
+                "MiniCPM-OCR-1.0",
+                "MiniCPM-OCR-Jev"
               ],
               "modelDetails": [
                 {
-                  "id": "minicpm-v-ocr-1.0",
+                  "id": "MiniCPM-OCR-1.0",
                   "vendor": "面壁智能",
                   "mainstream": true,
-                  "contextWindow": null,
+                  "contextWindow": 262144,
                   "callable": false
                 },
                 {
-                  "id": "minicpm-v-ocr-jev",
+                  "id": "MiniCPM-OCR-Jev",
                   "vendor": "面壁智能",
                   "mainstream": true,
-                  "contextWindow": null,
+                  "contextWindow": 262144,
                   "callable": false
                 }
               ],
-              "expiresAt": ""
+              "expiresAt": "",
+              "intro": "面壁智能开放平台，MiniCPM-OCR 两款文档模型输入输出限时免费",
+              "logoSource": "https://platform.modelbest.cn/console/apple-touch-icon.png",
+              "quotaGrants": [
+                {
+                  "period": "other",
+                  "label": "限时免费",
+                  "amount": "MiniCPM-OCR 两款文档模型输入输出限时免费不扣积分，无明确截止日",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://api.modelbest.cn/v1",
+                "registerUrl": "https://platform.modelbest.cn/console",
+                "homepage": "https://platform.modelbest.cn",
+                "docsUrl": "https://platform.modelbest.cn/console/docs/models",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "unknown",
+                "phone": "unknown",
+                "card": "none",
+                "oauth": null
+              },
+              "notes": [
+                "需在平台控制台创建 API Key 后调用",
+                "限免未公布截止日，可能随时转收费"
+              ],
+              "tags": [
+                "limited"
+              ]
             },
-            "verifiedAt": "2026-12-29T19:09:36.225Z"
+            "verifiedAt": "2026-12-31T21:06:52.812Z"
           },
-          "lastCheckedAt": "2026-12-29T19:09:36.225Z",
+          "lastCheckedAt": "2026-12-31T21:06:52.812Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         },
         {
@@ -34333,15 +34554,15 @@
           "hot": false,
           "createdAt": "",
           "updatedAt": "",
-          "display": "offline",
+          "display": "active",
           "grade": "other",
-          "score": 64,
+          "score": 69,
           "scoreBreakdown": {
-            "quotaValue": 35,
+            "quotaValue": 65,
             "availability": 80,
-            "modelCapability": 70,
-            "entryBarrier": 85,
-            "stability": 65
+            "modelCapability": 65,
+            "entryBarrier": 70,
+            "stability": 60
           },
           "routerStatus": "none",
           "verification": {
@@ -34353,51 +34574,82 @@
             "facts": {
               "name": "面壁智能 MiniCPM",
               "itemId": "ch:modelbest-cn",
-              "homepage": "https://platform.modelbest.cn/",
+              "homepage": "https://platform.modelbest.cn",
               "baseUrl": "https://api.modelbest.cn/v1",
-              "registerUrl": "https://platform.modelbest.cn/console/docs/models",
+              "registerUrl": "https://platform.modelbest.cn/console",
               "needsAccount": true,
               "anonymous": false,
               "callable": false,
-              "quota": "MiniCPM-V-4.7-1B 与 MiniCPM-V-4.7-35B-A3B 输入输出限时免费（积分/百万 Token，0 积分）；支持文本、图像、视频输入，256K 上下文；官方未公布截止日期，价格与模型变动提前一周公告",
-              "register": "登录面壁开放平台，在控制台创建 API Key，OpenAI 兼容；官方原文未写明实名要求",
+              "quota": "MiniCPM-V-4.7-1B、MiniCPM-V-4.7-35B-A3B 两款视觉模型输入输出限时免费，256K 上下文",
+              "register": "控制台注册后创建 API Key，OpenAI 兼容调用",
               "models": [
-                "minicpm-v-4.7-1b",
-                "minicpm-v-4.7-35b-a3b"
+                "MiniCPM-V-4.7-1B",
+                "MiniCPM-V-4.7-35B-A3B"
               ],
               "modelDetails": [
                 {
-                  "id": "minicpm-v-4.7-1b",
+                  "id": "MiniCPM-V-4.7-1B",
                   "vendor": "面壁智能",
                   "mainstream": true,
-                  "contextWindow": 256000,
+                  "contextWindow": 262144,
                   "callable": false
                 },
                 {
-                  "id": "minicpm-v-4.7-35b-a3b",
+                  "id": "MiniCPM-V-4.7-35B-A3B",
                   "vendor": "面壁智能",
                   "mainstream": true,
-                  "contextWindow": 256000,
+                  "contextWindow": 262144,
                   "callable": false
                 }
               ],
-              "expiresAt": ""
+              "expiresAt": "",
+              "intro": "面壁智能开放平台，MiniCPM-V 4.7 两款视觉模型输入输出限时免费",
+              "logoSource": "https://platform.modelbest.cn/console/apple-touch-icon.png",
+              "quotaGrants": [
+                {
+                  "period": "other",
+                  "label": "限时免费",
+                  "amount": "MiniCPM-V 4.7 两款视觉模型输入输出限时免费不扣积分，256K 上下文，无明确截止日",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://api.modelbest.cn/v1",
+                "registerUrl": "https://platform.modelbest.cn/console",
+                "homepage": "https://platform.modelbest.cn",
+                "docsUrl": "https://platform.modelbest.cn/console/docs/models",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "unknown",
+                "phone": "unknown",
+                "card": "none",
+                "oauth": null
+              },
+              "notes": [
+                "需在平台控制台创建 API Key 后调用",
+                "限免未公布截止日，可能随时转收费"
+              ],
+              "tags": [
+                "limited"
+              ]
             },
-            "verifiedAt": "2026-12-29T19:09:36.225Z"
+            "verifiedAt": "2026-12-31T21:06:52.812Z"
           },
-          "lastCheckedAt": "2026-12-29T19:09:36.225Z",
+          "lastCheckedAt": "2026-12-31T21:06:52.812Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "offline",
+      "display": "active",
       "grade": "other",
-      "score": 59,
+      "score": 69,
       "scoreBreakdown": {
-        "quotaValue": 35,
+        "quotaValue": 65,
         "availability": 80,
-        "modelCapability": 45,
-        "entryBarrier": 85,
-        "stability": 65
+        "modelCapability": 65,
+        "entryBarrier": 70,
+        "stability": 60
       },
       "routerStatus": "none",
       "verification": {
@@ -34409,54 +34661,96 @@
         "facts": {
           "name": "面壁智能 MiniCPM",
           "itemId": "ch:modelbest-cn",
-          "homepage": "https://platform.modelbest.cn/",
+          "homepage": "https://platform.modelbest.cn",
           "baseUrl": "https://api.modelbest.cn/v1",
-          "registerUrl": "https://platform.modelbest.cn/console/docs/models",
+          "registerUrl": "https://platform.modelbest.cn/console",
           "needsAccount": true,
           "anonymous": false,
           "callable": false,
-          "quota": "MiniCPM-OCR-1.0 与 MiniCPM-OCR-Jev 输入输出限时免费（积分/百万 Token，0 积分）；新账号另送 100 积分；官方未公布截止日期，价格与模型变动提前一周公告",
-          "register": "登录面壁开放平台，在控制台创建 API Key，OpenAI 兼容；官方原文未写明实名要求",
+          "quota": "MiniCPM-V-4.7-1B、MiniCPM-V-4.7-35B-A3B 两款视觉模型输入输出限时免费，256K 上下文",
+          "register": "控制台注册后创建 API Key，OpenAI 兼容调用",
           "models": [
-            "minicpm-v-ocr-1.0",
-            "minicpm-v-ocr-jev"
+            "MiniCPM-V-4.7-1B",
+            "MiniCPM-V-4.7-35B-A3B"
           ],
           "modelDetails": [
             {
-              "id": "minicpm-v-ocr-1.0",
+              "id": "MiniCPM-V-4.7-1B",
               "vendor": "面壁智能",
               "mainstream": true,
-              "contextWindow": null,
+              "contextWindow": 262144,
               "callable": false
             },
             {
-              "id": "minicpm-v-ocr-jev",
+              "id": "MiniCPM-V-4.7-35B-A3B",
               "vendor": "面壁智能",
               "mainstream": true,
-              "contextWindow": null,
+              "contextWindow": 262144,
               "callable": false
             }
           ],
-          "expiresAt": ""
+          "expiresAt": "",
+          "intro": "面壁智能开放平台，MiniCPM-V 4.7 两款视觉模型输入输出限时免费",
+          "logoSource": "https://platform.modelbest.cn/console/apple-touch-icon.png",
+          "quotaGrants": [
+            {
+              "period": "other",
+              "label": "限时免费",
+              "amount": "MiniCPM-V 4.7 两款视觉模型输入输出限时免费不扣积分，256K 上下文，无明确截止日",
+              "startAt": "",
+              "endAt": ""
+            }
+          ],
+          "access": {
+            "baseUrl": "https://api.modelbest.cn/v1",
+            "registerUrl": "https://platform.modelbest.cn/console",
+            "homepage": "https://platform.modelbest.cn",
+            "docsUrl": "https://platform.modelbest.cn/console/docs/models",
+            "claimUrl": ""
+          },
+          "signup": {
+            "email": "unknown",
+            "phone": "unknown",
+            "card": "none",
+            "oauth": null
+          },
+          "notes": [
+            "需在平台控制台创建 API Key 后调用",
+            "限免未公布截止日，可能随时转收费"
+          ],
+          "tags": [
+            "limited"
+          ]
         },
-        "verifiedAt": "2026-12-29T19:09:36.225Z"
+        "verifiedAt": "2026-12-31T21:06:52.812Z"
       },
-      "lastCheckedAt": "2026-12-29T19:09:36.225Z",
+      "lastCheckedAt": "2026-12-31T21:06:52.812Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "domain": "api.modelbest.cn",
       "profile": {
         "basic": {
-          "logo": "",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.modelbest.cn.png?v=94264dbf",
           "name": "面壁智能 MiniCPM",
-          "intro": "免费（两款 OCR 模型输入和输出限时免费）"
+          "intro": "面壁智能开放平台，MiniCPM-V 4.7 两款视觉模型输入输出限时免费"
         },
-        "tags": [],
+        "tags": [
+          {
+            "code": "limited",
+            "label": "限时活动",
+            "tone": "warn"
+          },
+          {
+            "code": "no-card",
+            "label": "免绑卡",
+            "tone": "good"
+          }
+        ],
         "quota": {
           "grants": [
             {
-              "period": "once",
-              "label": "",
-              "amount": "MiniCPM-OCR-1.0 与 MiniCPM-OCR-Jev 输入输出限时免费（积分/百万 Token，0 积分）；新账号另送 100 积分；官方未公布截止日期，价格与模型变动提前一周公告",
+              "period": "other",
+              "label": "限时免费",
+              "amount": "MiniCPM-V 4.7 两款视觉模型输入输出限时免费不扣积分，256K 上下文，无明确截止日",
               "startAt": "",
               "endAt": ""
             }
@@ -34467,30 +34761,31 @@
           "filtered": false,
           "items": [
             {
-              "name": "minicpm-v-ocr-1.0",
-              "context": null
+              "name": "MiniCPM-V-4.7-1B",
+              "context": 262144
             },
             {
-              "name": "minicpm-v-ocr-jev",
-              "context": null
+              "name": "MiniCPM-V-4.7-35B-A3B",
+              "context": 262144
             }
           ]
         },
         "access": {
           "baseUrl": "https://api.modelbest.cn/v1",
-          "registerUrl": "https://platform.modelbest.cn/console/docs/models",
-          "homepage": "https://platform.modelbest.cn/",
-          "docsUrl": "",
+          "registerUrl": "https://platform.modelbest.cn/console",
+          "homepage": "https://platform.modelbest.cn",
+          "docsUrl": "https://platform.modelbest.cn/console/docs/models",
           "claimUrl": "https://platform.modelbest.cn/console/docs/models"
         },
         "signup": {
           "email": "unknown",
           "phone": "unknown",
-          "card": "unknown",
+          "card": "none",
           "oauth": null
         },
         "notes": [
-          "两款 OCR 模型输入和输出限时免费"
+          "需在平台控制台创建 API Key 后调用",
+          "限免未公布截止日，可能随时转收费"
         ]
       }
     },
@@ -36555,7 +36850,7 @@
       "domain": "landing.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/landing.ai.png?v=786568d2",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/landing.ai.png?v=f923e2b4",
           "name": "LandingAI",
           "intro": "LandingAI 官方文档提取 API 平台，新用户送 1000 积分"
         },
@@ -36909,7 +37204,7 @@
       "domain": "livekit.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/livekit.com.jpg?v=2480d644",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/livekit.com.png?v=84303057",
           "name": "LiveKit",
           "intro": "LiveKit 官方云平台，Build 档每月送 $2.50 推理额度"
         },
@@ -52197,7 +52492,7 @@
           "updatedAt": "",
           "display": "active",
           "grade": "other",
-          "score": 70,
+          "score": 41,
           "scoreBreakdown": {
             "quotaValue": 60,
             "availability": 80,
@@ -52279,20 +52574,20 @@
             "verifiedAt": "2026-12-31T19:43:47.852Z"
           },
           "lastCheckedAt": "2026-12-31T19:43:47.852Z",
-          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+          "gradeReason": "一模路通实测 12 次均失败（auth），暂无法确认可用",
           "runtimeUsage": {
             "source": "omr",
-            "evaluatedAt": "2026-12-30T21:00:26.667Z",
-            "attempts": 11,
+            "evaluatedAt": "2026-12-31T21:00:28.110Z",
+            "attempts": 12,
             "successes": 0,
-            "failures": 11,
+            "failures": 12,
             "successRate": 0,
             "kinds": {
-              "auth": 11
+              "auth": 12
             },
             "modelsOk": [],
-            "firstAt": "2026-12-30T18:00:19.444Z",
-            "lastAt": "2026-12-30T20:00:37.230Z",
+            "firstAt": "2026-12-31T18:16:16.724Z",
+            "lastAt": "2026-12-31T20:16:28.441Z",
             "sources": {
               "providerIds": [],
               "channelIds": [
@@ -52303,7 +52598,7 @@
             "usageScore": 0,
             "weight": 0.4
           },
-          "ratedAt": "2026-12-30T21:00:26.667Z"
+          "ratedAt": "2026-12-31T21:00:28.110Z"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -52413,20 +52708,20 @@
             "verifiedAt": "2026-12-30T00:40:23.699Z"
           },
           "lastCheckedAt": "2026-12-30T00:40:23.699Z",
-          "gradeReason": "一模路通实测 11 次均失败（auth），暂无法确认可用",
+          "gradeReason": "一模路通实测 12 次均失败（auth），暂无法确认可用",
           "runtimeUsage": {
             "source": "omr",
-            "evaluatedAt": "2026-12-30T21:00:26.667Z",
-            "attempts": 11,
+            "evaluatedAt": "2026-12-31T21:00:28.110Z",
+            "attempts": 12,
             "successes": 0,
-            "failures": 11,
+            "failures": 12,
             "successRate": 0,
             "kinds": {
-              "auth": 11
+              "auth": 12
             },
             "modelsOk": [],
-            "firstAt": "2026-12-30T18:00:19.444Z",
-            "lastAt": "2026-12-30T20:00:37.230Z",
+            "firstAt": "2026-12-31T18:16:16.724Z",
+            "lastAt": "2026-12-31T20:16:28.441Z",
             "sources": {
               "providerIds": [],
               "channelIds": [
@@ -52437,12 +52732,12 @@
             "usageScore": 0,
             "weight": 0.4
           },
-          "ratedAt": "2026-12-30T21:00:26.667Z"
+          "ratedAt": "2026-12-31T21:00:28.110Z"
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 70,
+      "score": 41,
       "scoreBreakdown": {
         "quotaValue": 60,
         "availability": 80,
@@ -52524,20 +52819,20 @@
         "verifiedAt": "2026-12-31T19:43:47.852Z"
       },
       "lastCheckedAt": "2026-12-31T19:43:47.852Z",
-      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
+      "gradeReason": "一模路通实测 12 次均失败（auth），暂无法确认可用",
       "runtimeUsage": {
         "source": "omr",
-        "evaluatedAt": "2026-12-30T21:00:26.667Z",
-        "attempts": 11,
+        "evaluatedAt": "2026-12-31T21:00:28.110Z",
+        "attempts": 12,
         "successes": 0,
-        "failures": 11,
+        "failures": 12,
         "successRate": 0,
         "kinds": {
-          "auth": 11
+          "auth": 12
         },
         "modelsOk": [],
-        "firstAt": "2026-12-30T18:00:19.444Z",
-        "lastAt": "2026-12-30T20:00:37.230Z",
+        "firstAt": "2026-12-31T18:16:16.724Z",
+        "lastAt": "2026-12-31T20:16:28.441Z",
         "sources": {
           "providerIds": [],
           "channelIds": [
@@ -52548,11 +52843,11 @@
         "usageScore": 0,
         "weight": 0.4
       },
-      "ratedAt": "2026-12-30T21:00:26.667Z",
+      "ratedAt": "2026-12-31T21:00:28.110Z",
       "domain": "xiaohuanxiong.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/xiaohuanxiong.com.png?v=04b905ed",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/xiaohuanxiong.com.png?v=11c8f9fd",
           "name": "商汤 小浣熊",
           "intro": "商汤 AI 工作助手，免费版每日赠送 300 积分"
         },
@@ -53008,7 +53303,7 @@
           "updatedAt": "",
           "display": "active",
           "grade": "other",
-          "score": 72,
+          "score": 74,
           "scoreBreakdown": {
             "quotaValue": 60,
             "availability": 85,
@@ -53096,25 +53391,25 @@
             "verifiedAt": "2026-12-31T19:43:47.852Z"
           },
           "lastCheckedAt": "2026-12-31T19:43:47.852Z",
-          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
+          "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）；一模路通实测 178/199 次成功（89%）",
           "scoreCapped": true,
           "runtimeUsage": {
             "source": "omr",
-            "evaluatedAt": "2026-12-30T21:00:26.667Z",
-            "attempts": 163,
-            "successes": 155,
-            "failures": 8,
-            "successRate": 0.9509,
+            "evaluatedAt": "2026-12-31T21:00:28.110Z",
+            "attempts": 199,
+            "successes": 178,
+            "failures": 21,
+            "successRate": 0.8945,
             "kinds": {
-              "timeout": 1,
-              "rate_limit": 7
+              "rate_limit": 21
             },
             "modelsOk": [
               "qwen3.8-flash",
-              "GLM-5.3-Flash"
+              "GLM-5.3-Flash",
+              "spark-x2.6"
             ],
-            "firstAt": "2026-12-30T17:15:12.964Z",
-            "lastAt": "2026-12-30T21:00:24.939Z",
+            "firstAt": "2026-12-31T18:16:07.965Z",
+            "lastAt": "2026-12-31T21:00:26.333Z",
             "sources": {
               "providerIds": [],
               "channelIds": [
@@ -53122,15 +53417,15 @@
               ]
             },
             "baseScore": 64,
-            "usageScore": 95,
+            "usageScore": 89,
             "weight": 0.4
           },
-          "ratedAt": "2026-12-30T21:00:26.667Z"
+          "ratedAt": "2026-12-31T21:00:28.110Z"
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 72,
+      "score": 74,
       "scoreBreakdown": {
         "quotaValue": 60,
         "availability": 85,
@@ -53218,25 +53513,25 @@
         "verifiedAt": "2026-12-31T19:43:47.852Z"
       },
       "lastCheckedAt": "2026-12-31T19:43:47.852Z",
-      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）",
+      "gradeReason": "上下文窗口未知（contextWindow 缺失且 models.dev 缓存无记录）；一模路通实测 178/199 次成功（89%）",
       "scoreCapped": true,
       "runtimeUsage": {
         "source": "omr",
-        "evaluatedAt": "2026-12-30T21:00:26.667Z",
-        "attempts": 163,
-        "successes": 155,
-        "failures": 8,
-        "successRate": 0.9509,
+        "evaluatedAt": "2026-12-31T21:00:28.110Z",
+        "attempts": 199,
+        "successes": 178,
+        "failures": 21,
+        "successRate": 0.8945,
         "kinds": {
-          "timeout": 1,
-          "rate_limit": 7
+          "rate_limit": 21
         },
         "modelsOk": [
           "qwen3.8-flash",
-          "GLM-5.3-Flash"
+          "GLM-5.3-Flash",
+          "spark-x2.6"
         ],
-        "firstAt": "2026-12-30T17:15:12.964Z",
-        "lastAt": "2026-12-30T21:00:24.939Z",
+        "firstAt": "2026-12-31T18:16:07.965Z",
+        "lastAt": "2026-12-31T21:00:26.333Z",
         "sources": {
           "providerIds": [],
           "channelIds": [
@@ -53244,10 +53539,10 @@
           ]
         },
         "baseScore": 64,
-        "usageScore": 95,
+        "usageScore": 89,
         "weight": 0.4
       },
-      "ratedAt": "2026-12-30T21:00:26.667Z",
+      "ratedAt": "2026-12-31T21:00:28.110Z",
       "domain": "agent.xfyun.cn",
       "profile": {
         "basic": {
@@ -54531,7 +54826,7 @@
       "domain": "acemusic.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/acemusic.ai.jpg?v=8b965ea4",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/acemusic.ai.png?v=b7b86079",
           "name": "ACE Music",
           "intro": "AI 音乐生成产品，免费套餐每天 4 首歌"
         },
@@ -55138,6 +55433,6 @@
     }
   ],
   "contractVersion": 5,
-  "verdictsUpdatedAt": "2026-12-31T20:46:39.063Z",
-  "syncedAt": "2026-12-31T20:47:17.849Z"
+  "verdictsUpdatedAt": "2027-01-01T00:26:10.418Z",
+  "syncedAt": "2027-01-01T00:26:47.304Z"
 }
