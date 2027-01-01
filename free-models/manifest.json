@@ -1,36 +1,36 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "07da2bdb",
-  "updatedAt": "2027-01-01T09:32:15.816Z",
+  "version": "8421b413",
+  "updatedAt": "2027-01-01T14:33:41.173Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "freeModels": {
-      "syncedAt": "2027-01-01T09:32:15.816Z",
-      "hash": "3199b140",
-      "file": "free-models/data/v/3199b140/freeModels.json",
-      "count": 156,
+      "syncedAt": "2027-01-01T14:33:41.115Z",
+      "hash": "72d0516b",
+      "file": "free-models/data/v/72d0516b/freeModels.json",
+      "count": 154,
       "stats": {
-        "channels": 156,
-        "offers": 190,
-        "api": 109,
+        "channels": 154,
+        "offers": 186,
+        "api": 107,
         "product": 47,
         "dropped": 0,
-        "rawOffers": 190,
+        "rawOffers": 186,
         "bySource": {
           "channel": 137,
-          "perk": 53
+          "perk": 49
         },
         "merged": 23,
         "integrated": 7,
-        "offline": 41,
-        "featured": 17,
+        "offline": 39,
+        "featured": 16,
         "excellent": 1,
         "good": 5,
-        "normal": 6,
+        "normal": 5,
         "poor": 0,
-        "other": 101,
-        "none": 26
+        "other": 100,
+        "none": 27
       }
     },
     "builtinChannels": {
@@ -40,16 +40,16 @@
       "count": 67
     },
     "channelRatings": {
-      "syncedAt": "2027-01-01T01:51:22.245Z",
+      "syncedAt": "2027-01-01T14:33:41.173Z",
       "file": "free-models/builtin/channel-ratings.json",
-      "version": 35,
-      "count": 130
+      "version": 36,
+      "count": 127
     }
   },
   "retained": [
+    "free-models/data/v/72d0516b/freeModels.json",
     "free-models/data/v/3199b140/freeModels.json",
     "free-models/data/v/0c11b26c/freeModels.json",
-    "free-models/data/v/06c8af90/freeModels.json",
     "data/v/e48ba0df/hot.json",
     "data/v/0d842f49/selected.json",
     "data/v/91dd793f/catalog.json",

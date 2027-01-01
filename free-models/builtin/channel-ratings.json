@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 35,
-  "updatedAt": "2027-01-01T01:50:47.175Z",
+  "version": 36,
+  "updatedAt": "2027-01-01T14:33:09.577Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -1276,23 +1276,6 @@
       "omrChannelIds": []
     },
     {
-      "itemId": "ch:scaledown-ai",
-      "name": "ScaleDown",
-      "group": "api",
-      "grade": "normal",
-      "gradeLabel": "一般",
-      "score": 68,
-      "display": "offline",
-      "routerStatus": "none",
-      "baseUrl": "https://api.scaledown.ai",
-      "homepage": "https://docs.scaledown.ai/introduction",
-      "domain": "api.scaledown.ai",
-      "omrProviderIds": [
-        "builtin:scaledown-ai"
-      ],
-      "omrChannelIds": []
-    },
-    {
       "itemId": "ch:siliconflow-cn",
       "name": "SiliconFlow",
       "group": "api",
@@ -1374,23 +1357,6 @@
       "domain": "api.telnyx.com",
       "omrProviderIds": [
         "builtin:telnyx-com"
-      ],
-      "omrChannelIds": []
-    },
-    {
-      "itemId": "ch:tencent-com",
-      "name": "腾讯云 TokenHub",
-      "group": "api",
-      "grade": "other",
-      "gradeLabel": "其它",
-      "score": 74,
-      "display": "offline",
-      "routerStatus": "none",
-      "baseUrl": "https://tokenhub.tencentmaas.com/v1",
-      "homepage": "https://cloud.tencent.com/document/product/1823/130053",
-      "domain": "tokenhub.tencentmaas.com",
-      "omrProviderIds": [
-        "builtin:tencent-com"
       ],
       "omrChannelIds": []
     },
@@ -1769,22 +1735,6 @@
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "daily"
-    },
-    {
-      "itemId": "ch:cloudbase-net",
-      "name": "腾讯云开发",
-      "group": "product",
-      "grade": "featured",
-      "gradeLabel": "精选",
-      "score": 73,
-      "display": "active",
-      "routerStatus": "none",
-      "baseUrl": "",
-      "homepage": "https://docs.cloudbase.net/ai/ai-inspire-plan",
-      "domain": "docs.cloudbase.net",
-      "omrProviderIds": [],
-      "omrChannelIds": [],
-      "periodTag": "other"
     },
     {
       "itemId": "ch:code-phanthy-com",
@@ -2293,5 +2243,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2027-01-01T01:51:22.245Z"
+  "syncedAt": "2027-01-01T14:33:41.173Z"
 }
