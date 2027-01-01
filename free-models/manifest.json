@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "4d7233f0",
-  "updatedAt": "2027-01-01T14:56:57.707Z",
+  "version": "638ee96c",
+  "updatedAt": "2027-01-01T15:03:51.720Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "freeModels": {
-      "syncedAt": "2027-01-01T14:56:57.707Z",
-      "hash": "dd7ec668",
-      "file": "free-models/data/v/dd7ec668/freeModels.json",
+      "syncedAt": "2027-01-01T15:03:51.664Z",
+      "hash": "4e0483fb",
+      "file": "free-models/data/v/4e0483fb/freeModels.json",
       "count": 154,
       "stats": {
         "channels": 154,
@@ -24,13 +24,13 @@
         "merged": 23,
         "integrated": 7,
         "offline": 39,
-        "featured": 16,
+        "featured": 17,
         "excellent": 1,
         "good": 5,
         "normal": 5,
         "poor": 0,
         "other": 100,
-        "none": 27
+        "none": 26
       }
     },
     "builtinChannels": {
@@ -40,16 +40,16 @@
       "count": 67
     },
     "channelRatings": {
-      "syncedAt": "2027-01-01T14:33:41.173Z",
+      "syncedAt": "2027-01-01T15:03:51.720Z",
       "file": "free-models/builtin/channel-ratings.json",
-      "version": 36,
-      "count": 127
+      "version": 37,
+      "count": 128
     }
   },
   "retained": [
+    "free-models/data/v/4e0483fb/freeModels.json",
     "free-models/data/v/dd7ec668/freeModels.json",
     "free-models/data/v/72d0516b/freeModels.json",
-    "free-models/data/v/3199b140/freeModels.json",
     "data/v/e48ba0df/hot.json",
     "data/v/0d842f49/selected.json",
     "data/v/91dd793f/catalog.json",
