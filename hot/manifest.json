@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "6d4c8ed1",
-  "updatedAt": "2027-01-01T10:15:10.418Z",
+  "version": "9c188219",
+  "updatedAt": "2027-01-01T10:15:24.580Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T10:00:22.189Z",
-      "hash": "e2d1342b",
-      "file": "hot/data/v/e2d1342b/hot.json",
+      "syncedAt": "2027-01-01T10:15:24.580Z",
+      "hash": "8223ba40",
+      "file": "hot/data/v/8223ba40/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -113,32 +113,6 @@
           },
           {
             "rank": 5,
-            "id": "hp97clk8f4eqotjryk745lqt6",
-            "storyPublicId": "4755eaa4-88a7-417a-b80c-be75f9309997",
-            "title": "谷歌确认Gemini 4两款模型代码被窃，FBI介入调查",
-            "source": {
-              "name": "机器之心"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/hp97clk8f4eqotjryk745lqt6",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083984&idx=1&sn=44e596ba942f1cbaab18b52092018dff&chksm=8556f5d89c6c3fe83e6d5a4bc52c0991ba0bc21fc28abf8663280d1d54175edba9af1c70b3ab&xtrack=1",
-              "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
-            },
-            "sourceCount": 6,
-            "signalCount": 0,
-            "participantCount": 6,
-            "sourceNames": [
-              "t3n",
-              "CNBC Technology",
-              "The Verge · AI",
-              "The New Stack",
-              "Hacker News AI",
-              "The Decoder"
-            ],
-            "latestAt": "2026-12-30T20:14:34.000Z"
-          },
-          {
-            "rank": 6,
             "id": "dx8lcq19pv7eezl6qmyemdlh6",
             "storyPublicId": "6e73da46-c635-427f-a527-e2ac15f4c98c",
             "title": "美国五机构呼吁加速淘汰P-256等密码算法",
@@ -159,6 +133,31 @@
               "9to5Mac"
             ],
             "latestAt": "2026-12-31T16:59:39.000Z"
+          },
+          {
+            "rank": 6,
+            "id": "hp97clk8f4eqotjryk745lqt6",
+            "storyPublicId": "4755eaa4-88a7-417a-b80c-be75f9309997",
+            "title": "谷歌确认Gemini 4两款模型代码被窃，FBI介入调查",
+            "source": {
+              "name": "机器之心"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/hp97clk8f4eqotjryk745lqt6",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083984&idx=1&sn=44e596ba942f1cbaab18b52092018dff&chksm=8556f5d89c6c3fe83e6d5a4bc52c0991ba0bc21fc28abf8663280d1d54175edba9af1c70b3ab&xtrack=1",
+              "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
+            },
+            "sourceCount": 5,
+            "signalCount": 0,
+            "participantCount": 5,
+            "sourceNames": [
+              "t3n",
+              "CNBC Technology",
+              "The Verge · AI",
+              "The New Stack",
+              "Hacker News AI"
+            ],
+            "latestAt": "2026-12-30T20:14:34.000Z"
           },
           {
             "rank": 7,
@@ -253,7 +252,7 @@
             "latestAt": "2026-12-31T20:54:19.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T10:00:22.189Z"
+        "syncedAt": "2027-01-01T10:15:24.580Z"
       }
     },
     "selected": {
@@ -296,13 +295,13 @@
     }
   },
   "retained": [
-    "hot/data/v/e2d1342b/hot.json",
+    "hot/data/v/8223ba40/hot.json",
     "hot/data/v/7bd87a61/selected.json",
     "hot/data/v/0ff59248/catalog.json",
+    "hot/data/v/e2d1342b/hot.json",
     "hot/data/v/fecf8bfb/selected.json",
     "hot/data/v/2cdb52cf/hot.json",
     "hot/data/v/850d8909/selected.json",
-    "hot/data/v/bea7cd28/hot.json",
     "hot/data/v/61645369/catalog.json",
     "hot/data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
