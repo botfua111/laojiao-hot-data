@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 39,
-  "updatedAt": "2027-01-01T19:42:29.487Z",
+  "version": 40,
+  "updatedAt": "2027-01-01T19:46:42.062Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -26,11 +26,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 78,
-      "display": "offline",
+      "score": 76,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://100milionseek.top/v1",
-      "homepage": "https://100milionseek.top/",
+      "homepage": "https://100milionseek.top",
       "domain": "100milionseek.top",
       "omrProviderIds": [
         "builtin:100milionseek-top"
@@ -43,11 +43,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 65,
-      "display": "offline",
+      "score": 63,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.ai21.com/studio/v1",
-      "homepage": "https://studio.ai21.com/account/api-key",
+      "homepage": "https://studio.ai21.com",
       "domain": "api.ai21.com",
       "omrProviderIds": [
         "builtin:ai21-com"
@@ -61,7 +61,7 @@
       "grade": "other",
       "gradeLabel": "其它",
       "score": 77,
-      "display": "offline",
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://aiplatform.googleapis.com/v1",
       "homepage": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview",
@@ -94,11 +94,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 74,
-      "display": "offline",
+      "score": 78,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
-      "homepage": "https://bailian.console.alibabacloud.com/",
+      "homepage": "https://bailian.console.alibabacloud.com",
       "domain": "dashscope-intl.aliyuncs.com",
       "omrProviderIds": [
         "builtin:aliyuncs-com"
@@ -109,10 +109,10 @@
       "itemId": "ch:amd-com-cn",
       "name": "AMD Radeon 云",
       "group": "api",
-      "grade": "good",
-      "gradeLabel": "良好",
-      "score": 69,
-      "display": "offline",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 77,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://developer.amd.com.cn/radeon/api/v1",
       "homepage": "https://developer.amd.com.cn/radeon/tokenfactory",
@@ -140,11 +140,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 68,
-      "display": "offline",
+      "score": 62,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.ant-ling.com/v1",
-      "homepage": "https://developer.ant-ling.com/",
+      "homepage": "https://developer.ant-ling.com",
       "domain": "api.ant-ling.com",
       "omrProviderIds": [
         "builtin:ant-ling-com"
@@ -157,7 +157,7 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 79,
+      "score": 69,
       "display": "offline",
       "routerStatus": "none",
       "baseUrl": "https://maas-api.antdigital.com/v1",
@@ -2257,5 +2257,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2027-01-01T19:42:47.846Z"
+  "syncedAt": "2027-01-01T19:47:20.754Z"
 }
