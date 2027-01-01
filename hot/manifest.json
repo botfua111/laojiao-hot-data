@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "b1a42ce9",
-  "updatedAt": "2027-01-01T06:45:31.652Z",
+  "version": "129a6b4a",
+  "updatedAt": "2027-01-01T06:45:43.788Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T05:30:35.217Z",
-      "hash": "798c6d9b",
-      "file": "hot/data/v/798c6d9b/hot.json",
+      "syncedAt": "2027-01-01T06:45:43.788Z",
+      "hash": "d23cf2c7",
+      "file": "hot/data/v/d23cf2c7/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -75,17 +75,16 @@
               "original": "https://mp.weixin.qq.com/s/B0l1T1zspyqptlQtQd70HQ",
               "story": "http://localhost:3000/story/ea1a9ea5-dfb0-425a-81fb-264daba434ff"
             },
-            "sourceCount": 7,
+            "sourceCount": 6,
             "signalCount": 0,
-            "participantCount": 7,
+            "participantCount": 6,
             "sourceNames": [
               "cxuanAI",
               "沃垠AI",
               "爱范儿",
               "APPSO",
               "袋鼠帝",
-              "苍何",
-              "IT之家·人工智能"
+              "苍何"
             ],
             "latestAt": "2026-12-31T10:34:56.000Z"
           },
@@ -259,7 +258,7 @@
             "latestAt": "2026-12-31T00:48:22.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T05:30:35.217Z"
+        "syncedAt": "2027-01-01T06:45:43.788Z"
       }
     },
     "selected": {
@@ -302,13 +301,13 @@
     }
   },
   "retained": [
-    "hot/data/v/798c6d9b/hot.json",
+    "hot/data/v/d23cf2c7/hot.json",
     "hot/data/v/aa1b5afc/selected.json",
     "hot/data/v/0ff59248/catalog.json",
+    "hot/data/v/798c6d9b/hot.json",
     "hot/data/v/c49bd26d/selected.json",
     "hot/data/v/24e34ca9/selected.json",
     "hot/data/v/f0a5a1f9/hot.json",
-    "hot/data/v/f3622470/hot.json",
     "hot/data/v/61645369/catalog.json",
     "hot/data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
