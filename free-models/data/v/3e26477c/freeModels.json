@@ -14,14 +14,14 @@
     },
     "merged": 23,
     "integrated": 5,
-    "offline": 54,
+    "offline": 52,
     "featured": 18,
     "excellent": 1,
     "good": 5,
     "normal": 4,
     "poor": 0,
-    "other": 100,
-    "none": 27
+    "other": 101,
+    "none": 26
   },
   "groups": [
     {
@@ -162,25 +162,279 @@
           "createdAt": "2027-01-01T16:22:40.768Z",
           "updatedAt": "2027-01-01T16:22:40.768Z",
           "modelsCount": 3,
-          "tags": []
+          "tags": [],
+          "display": "active",
+          "grade": "other",
+          "score": 69,
+          "scoreBreakdown": {
+            "quotaValue": 85,
+            "availability": 70,
+            "modelCapability": 50,
+            "entryBarrier": 80,
+            "stability": 40
+          },
+          "routerStatus": "none",
+          "verification": {
+            "method": "agent",
+            "evidence": [
+              "https://api.xevopay.ru/v1/models（401，需鉴权，接口可达）",
+              "https://xevopay.ru（官网首页：免费档 0₽ 10M tokens/日、新人 10 天 30M/日、Google 登录、资费说明、Дубиас 模型核验报告）",
+              "https://xevopay.ru/icon.png?v=xevo-1（200 image/png，logo 实测可访问）"
+            ],
+            "facts": {
+              "name": "Xevo",
+              "itemId": "ch:xevopay-ru",
+              "homepage": "https://xevopay.ru",
+              "baseUrl": "https://api.xevopay.ru/v1",
+              "registerUrl": "https://xevopay.ru/",
+              "needsAccount": true,
+              "anonymous": false,
+              "callable": false,
+              "quota": "免费档 0₽ 无订阅：每天 10M tokens（控制台手动激活、24 小时有效），新用户名额内注册后 10 天每天 30M；邀请好友各得 10M 奖励 tokens 不过期",
+              "register": "Google 账号登录（首页直接登录进控制台）",
+              "models": [
+                "GPT-6 Astra",
+                "GPT-6 Sol",
+                "GPT-6 Terra"
+              ],
+              "modelDetails": [
+                {
+                  "id": "GPT-6 Astra",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "GPT-6 Sol",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                },
+                {
+                  "id": "GPT-6 Terra",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": null,
+                  "callable": false
+                }
+              ],
+              "intro": "俄语第三方中转站，免费档每日大额 tokens，主打 GPT-6 系列，需 Google 登录",
+              "logoSource": "https://xevopay.ru/icon.png?v=xevo-1",
+              "quotaGrants": [
+                {
+                  "period": "newcomer",
+                  "label": "新人活动",
+                  "amount": "名额内新用户注册后 10 天，每天在控制台领 3000 万 Token（24 小时有效，未用部分次日最多 15M 转入奖励池）",
+                  "startAt": "",
+                  "endAt": ""
+                },
+                {
+                  "period": "daily",
+                  "label": "每日额度",
+                  "amount": "每天在控制台手动激活领 1000 万 Token，24 小时有效",
+                  "startAt": "",
+                  "endAt": ""
+                },
+                {
+                  "period": "other",
+                  "label": "邀请奖励",
+                  "amount": "每邀请 1 位好友完成首次调用，双方各得 1000 万奖励 Token，不过期",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://api.xevopay.ru/v1",
+                "registerUrl": "https://xevopay.ru/",
+                "homepage": "https://xevopay.ru",
+                "docsUrl": "https://xevopay.ru/",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "yes",
+                "phone": "no",
+                "card": "none",
+                "oauth": [
+                  "google"
+                ]
+              },
+              "notes": [
+                "第三方中转，免费档无质量保证，模型可能参水",
+                "站点自带 Дубиас 指纹核验提示：高分离不等于模型未被替换",
+                "每日额度需在控制台手动激活，24 小时有效",
+                "Google 登录；同一浏览器/网络注册数量受限",
+                "付费档需 Telegram @xicge 私聊定价，非自助计费"
+              ],
+              "tags": [
+                "relay",
+                "risk-stability"
+              ]
+            },
+            "verifiedAt": "2027-01-01T22:37:44.842Z"
+          },
+          "lastCheckedAt": "2027-01-01T22:37:44.842Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
+      "grade": "other",
+      "score": 69,
+      "scoreBreakdown": {
+        "quotaValue": 85,
+        "availability": 70,
+        "modelCapability": 50,
+        "entryBarrier": 80,
+        "stability": 40
+      },
       "routerStatus": "none",
+      "verification": {
+        "method": "agent",
+        "evidence": [
+          "https://api.xevopay.ru/v1/models（401，需鉴权，接口可达）",
+          "https://xevopay.ru（官网首页：免费档 0₽ 10M tokens/日、新人 10 天 30M/日、Google 登录、资费说明、Дубиас 模型核验报告）",
+          "https://xevopay.ru/icon.png?v=xevo-1（200 image/png，logo 实测可访问）"
+        ],
+        "facts": {
+          "name": "Xevo",
+          "itemId": "ch:xevopay-ru",
+          "homepage": "https://xevopay.ru",
+          "baseUrl": "https://api.xevopay.ru/v1",
+          "registerUrl": "https://xevopay.ru/",
+          "needsAccount": true,
+          "anonymous": false,
+          "callable": false,
+          "quota": "免费档 0₽ 无订阅：每天 10M tokens（控制台手动激活、24 小时有效），新用户名额内注册后 10 天每天 30M；邀请好友各得 10M 奖励 tokens 不过期",
+          "register": "Google 账号登录（首页直接登录进控制台）",
+          "models": [
+            "GPT-6 Astra",
+            "GPT-6 Sol",
+            "GPT-6 Terra"
+          ],
+          "modelDetails": [
+            {
+              "id": "GPT-6 Astra",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "GPT-6 Sol",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            },
+            {
+              "id": "GPT-6 Terra",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": null,
+              "callable": false
+            }
+          ],
+          "intro": "俄语第三方中转站，免费档每日大额 tokens，主打 GPT-6 系列，需 Google 登录",
+          "logoSource": "https://xevopay.ru/icon.png?v=xevo-1",
+          "quotaGrants": [
+            {
+              "period": "newcomer",
+              "label": "新人活动",
+              "amount": "名额内新用户注册后 10 天，每天在控制台领 3000 万 Token（24 小时有效，未用部分次日最多 15M 转入奖励池）",
+              "startAt": "",
+              "endAt": ""
+            },
+            {
+              "period": "daily",
+              "label": "每日额度",
+              "amount": "每天在控制台手动激活领 1000 万 Token，24 小时有效",
+              "startAt": "",
+              "endAt": ""
+            },
+            {
+              "period": "other",
+              "label": "邀请奖励",
+              "amount": "每邀请 1 位好友完成首次调用，双方各得 1000 万奖励 Token，不过期",
+              "startAt": "",
+              "endAt": ""
+            }
+          ],
+          "access": {
+            "baseUrl": "https://api.xevopay.ru/v1",
+            "registerUrl": "https://xevopay.ru/",
+            "homepage": "https://xevopay.ru",
+            "docsUrl": "https://xevopay.ru/",
+            "claimUrl": ""
+          },
+          "signup": {
+            "email": "yes",
+            "phone": "no",
+            "card": "none",
+            "oauth": [
+              "google"
+            ]
+          },
+          "notes": [
+            "第三方中转，免费档无质量保证，模型可能参水",
+            "站点自带 Дубиас 指纹核验提示：高分离不等于模型未被替换",
+            "每日额度需在控制台手动激活，24 小时有效",
+            "Google 登录；同一浏览器/网络注册数量受限",
+            "付费档需 Telegram @xicge 私聊定价，非自助计费"
+          ],
+          "tags": [
+            "relay",
+            "risk-stability"
+          ]
+        },
+        "verifiedAt": "2027-01-01T22:37:44.842Z"
+      },
+      "lastCheckedAt": "2027-01-01T22:37:44.842Z",
+      "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "domain": "api.xevopay.ru",
       "profile": {
         "basic": {
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.xevopay.ru.png?v=dfa8775d",
           "name": "Xevo",
-          "intro": "中转站，有跑路与模型参水风险，赠额先用、勿先充值"
+          "intro": "俄语第三方中转站，免费档每日大额 tokens，主打 GPT-6 系列，需 Google 登录"
         },
-        "tags": [],
+        "tags": [
+          {
+            "code": "risk-stability",
+            "label": "稳定性存疑",
+            "tone": "warn"
+          },
+          {
+            "code": "relay",
+            "label": "第三方中转",
+            "tone": "warn"
+          },
+          {
+            "code": "no-card",
+            "label": "免绑卡",
+            "tone": "good"
+          }
+        ],
         "quota": {
           "grants": [
             {
+              "period": "newcomer",
+              "label": "新人活动",
+              "amount": "名额内新用户注册后 10 天，每天在控制台领 3000 万 Token（24 小时有效，未用部分次日最多 15M 转入奖励池）",
+              "startAt": "",
+              "endAt": ""
+            },
+            {
               "period": "daily",
-              "label": "",
-              "amount": "免费档每天 1000 万 Token，在控制台手动激活、24 小时有效；新用户活动名额内前 10 天每天 3000 万 Token，之后每天 1000 万。免费档 0 元、无订阅。",
+              "label": "每日额度",
+              "amount": "每天在控制台手动激活领 1000 万 Token，24 小时有效",
+              "startAt": "",
+              "endAt": ""
+            },
+            {
+              "period": "other",
+              "label": "邀请奖励",
+              "amount": "每邀请 1 位好友完成首次调用，双方各得 1000 万奖励 Token，不过期",
               "startAt": "",
               "endAt": ""
             }
@@ -206,23 +460,25 @@
         },
         "access": {
           "baseUrl": "https://api.xevopay.ru/v1",
-          "registerUrl": "",
-          "homepage": "https://xevopay.ru/",
-          "docsUrl": "https://xevopay.ru/eng",
+          "registerUrl": "https://xevopay.ru/",
+          "homepage": "https://xevopay.ru",
+          "docsUrl": "https://xevopay.ru/",
           "claimUrl": ""
         },
         "signup": {
-          "email": "unknown",
-          "phone": "unknown",
-          "card": "unknown",
-          "oauth": null
+          "email": "yes",
+          "phone": "no",
+          "card": "none",
+          "oauth": [
+            "google"
+          ]
         },
         "notes": [
-          "中转站，有跑路与模型参水风险，赠额先用、勿先充值",
-          "Google 账号登录注册",
-          "每天需在控制台手动激活一次额度",
-          "免费档不保证回答质量，模型可能参水",
-          "同一浏览器或网络的新注册数量受限"
+          "第三方中转，免费档无质量保证，模型可能参水",
+          "站点自带 Дубиас 指纹核验提示：高分离不等于模型未被替换",
+          "每日额度需在控制台手动激活，24 小时有效",
+          "Google 登录；同一浏览器/网络注册数量受限",
+          "付费档需 Telegram @xicge 私聊定价，非自助计费"
         ]
       }
     },
@@ -7481,38 +7737,22 @@
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://vikasit.ai/",
-              "https://vikasit.ai/inference"
+              "https://api.vikasit.ai/v1/models（502，3 次复测均 502）",
+              "https://vikasit.ai（官网首页：OpenAI-compatible Inference API「Pay-as-you-go, 2M tokens/day free. Free tier: 2M tokens/day on Vikasit Nova」，示例 base_url=https://api.vikasit.ai/v1、model=vikasit-nova）",
+              "https://vikasit.ai/logo-64.webp（200 image/webp，logo 实测可访问）"
             ],
             "facts": {
               "name": "Vikasit AI",
               "itemId": "ch:vikasit-ai",
-              "homepage": "https://vikasit.ai/",
+              "homepage": "https://vikasit.ai",
               "baseUrl": "https://api.vikasit.ai/v1",
               "registerUrl": "https://vikasit.ai/auth",
-              "needsAccount": true,
-              "anonymous": false,
-              "callable": false,
-              "quota": "每天 200 万 tokens（仅 Vikasit Nova 模型），每日重置，官方推理页标注 free forever（公平使用限制适用，官方声明可随时调整或下线免费档）",
-              "register": "GitHub 账号登录即可拿 API Key，免信用卡",
-              "models": [
-                "vikasit-nova"
-              ],
-              "modelDetails": [
-                {
-                  "id": "vikasit-nova",
-                  "vendor": "Vikasit",
-                  "mainstream": false,
-                  "contextWindow": null,
-                  "callable": false
-                }
-              ],
-              "expiresAt": "",
-              "note": "核实当时 https://api.vikasit.ai/v1/models 与 /v1/chat/completions 均返回 502（nginx Bad Gateway），域名存活但 API 服务当时异常，本次未实测调用成功"
+              "quota": "官网宣称 Inference API 免费档每天 2M tokens（限 Vikasit Nova 模型），每日重置；但 API 端点本轮持续 502"
             },
-            "verifiedAt": "2026-12-30T00:07:05.688Z"
+            "verifiedAt": "2027-01-01T22:37:44.842Z"
           },
-          "lastCheckedAt": "2026-12-30T00:07:05.688Z",
+          "lastCheckedAt": "2027-01-01T22:37:44.842Z",
+          "reason": "官网正常且官方写明 Inference API 免费档每天 2M tokens（限 Vikasit Nova 模型），但 api.vikasit.ai 本轮 3 次探测均返回 502，无法确认免费接口当前可用，需人工复测",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
@@ -7530,38 +7770,22 @@
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://vikasit.ai/",
-          "https://vikasit.ai/inference"
+          "https://api.vikasit.ai/v1/models（502，3 次复测均 502）",
+          "https://vikasit.ai（官网首页：OpenAI-compatible Inference API「Pay-as-you-go, 2M tokens/day free. Free tier: 2M tokens/day on Vikasit Nova」，示例 base_url=https://api.vikasit.ai/v1、model=vikasit-nova）",
+          "https://vikasit.ai/logo-64.webp（200 image/webp，logo 实测可访问）"
         ],
         "facts": {
           "name": "Vikasit AI",
           "itemId": "ch:vikasit-ai",
-          "homepage": "https://vikasit.ai/",
+          "homepage": "https://vikasit.ai",
           "baseUrl": "https://api.vikasit.ai/v1",
           "registerUrl": "https://vikasit.ai/auth",
-          "needsAccount": true,
-          "anonymous": false,
-          "callable": false,
-          "quota": "每天 200 万 tokens（仅 Vikasit Nova 模型），每日重置，官方推理页标注 free forever（公平使用限制适用，官方声明可随时调整或下线免费档）",
-          "register": "GitHub 账号登录即可拿 API Key，免信用卡",
-          "models": [
-            "vikasit-nova"
-          ],
-          "modelDetails": [
-            {
-              "id": "vikasit-nova",
-              "vendor": "Vikasit",
-              "mainstream": false,
-              "contextWindow": null,
-              "callable": false
-            }
-          ],
-          "expiresAt": "",
-          "note": "核实当时 https://api.vikasit.ai/v1/models 与 /v1/chat/completions 均返回 502（nginx Bad Gateway），域名存活但 API 服务当时异常，本次未实测调用成功"
+          "quota": "官网宣称 Inference API 免费档每天 2M tokens（限 Vikasit Nova 模型），每日重置；但 API 端点本轮持续 502"
         },
-        "verifiedAt": "2026-12-30T00:07:05.688Z"
+        "verifiedAt": "2027-01-01T22:37:44.842Z"
       },
-      "lastCheckedAt": "2026-12-30T00:07:05.688Z",
+      "lastCheckedAt": "2027-01-01T22:37:44.842Z",
+      "reason": "官网正常且官方写明 Inference API 免费档每天 2M tokens（限 Vikasit Nova 模型），但 api.vikasit.ai 本轮 3 次探测均返回 502，无法确认免费接口当前可用，需人工复测",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "domain": "api.vikasit.ai",
       "profile": {
@@ -7570,19 +7794,13 @@
           "name": "Vikasit AI",
           "intro": "官方渠道。免费档为厂商自家 Vikasit Nova 模型"
         },
-        "tags": [
-          {
-            "code": "no-card",
-            "label": "免绑卡",
-            "tone": "good"
-          }
-        ],
+        "tags": [],
         "quota": {
           "grants": [
             {
               "period": "daily",
               "label": "",
-              "amount": "每天 200 万 tokens（仅 Vikasit Nova 模型），每日重置，官方推理页标注 free forever（公平使用限制适用，官方声明可随时调整或下线免费档）",
+              "amount": "官网宣称 Inference API 免费档每天 2M tokens（限 Vikasit Nova 模型），每日重置；但 API 端点本轮持续 502",
               "startAt": "",
               "endAt": ""
             }
@@ -7601,17 +7819,15 @@
         "access": {
           "baseUrl": "https://api.vikasit.ai/v1",
           "registerUrl": "https://vikasit.ai/auth",
-          "homepage": "https://vikasit.ai/",
+          "homepage": "https://vikasit.ai",
           "docsUrl": "https://vikasit.ai/inference",
           "claimUrl": ""
         },
         "signup": {
           "email": "unknown",
           "phone": "unknown",
-          "card": "none",
-          "oauth": [
-            "github"
-          ]
+          "card": "unknown",
+          "oauth": null
         },
         "notes": [
           "官方渠道。",
@@ -15405,50 +15621,40 @@
           "hot": false,
           "createdAt": "",
           "updatedAt": "",
-          "display": "offline",
-          "grade": "normal",
-          "score": 76,
+          "display": "active",
+          "grade": "other",
+          "score": 77,
           "scoreBreakdown": {
-            "quotaValue": 80,
+            "quotaValue": 75,
             "availability": 85,
-            "modelCapability": 75,
-            "entryBarrier": 45,
+            "modelCapability": 70,
+            "entryBarrier": 70,
             "stability": 85
           },
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://maas.unisound.com/docs/token-plan/overview",
-              "https://maas.unisound.com/token-plan",
-              "https://maas.unisound.com/models/u2-flash",
-              "https://maas.unisound.com/docs/api/text/openai-compatible"
+              "https://maas-api.unisound.com/v1/models（401，需鉴权，接口可达）",
+              "https://maas.unisound.com（云知声官方 Token Hub，备案齐全）",
+              "https://maas.unisound.com/token-plan（U Plan 免费档 Claim Free 入口与礼包额度表）",
+              "https://maas.unisound.com/docs/token-plan/overview（官方文档：免费档每周 2500 积分、每 7 天刷新、积分换算与扣减规则）"
             ],
             "facts": {
-              "name": "云知声 Unisound Token Hub",
+              "name": "云知声 Token Hub",
               "itemId": "ch:unisound-com",
               "homepage": "https://maas.unisound.com",
               "baseUrl": "https://maas-api.unisound.com/v1",
-              "registerUrl": "https://maas.unisound.com/token-plan",
+              "registerUrl": "https://maas.unisound.com/",
               "needsAccount": true,
               "anonymous": false,
               "apiCompatible": true,
-              "callable": true,
-              "quota": "U Plan Free 档：每周 2500 积分（每 7 天从订阅时点刷新，不跨周期累计）+ 赠送额度（U2-ASR 8 小时、U2-TTS 4 万字、U2-OCR / U2-OCR-Med 各 737.5 万 tokens、U2-RadiMed 47.5 万 tokens）",
-              "howTo": "官网领取 Free 档后在控制台拿 API Key，走 OpenAI 兼容接口调用",
-              "limits": [
-                "注册需完成身份验证（实名）",
-                "积分与赠送额度不跨周期累计",
-                "免费档仅覆盖 U 系列模型（U2-Flash / U2-Med / U2-RadiMed 及语音、OCR 模型）"
-              ],
+              "callable": false,
+              "quota": "U Plan 免费档（Claim Free）：每周 2500 积分、每 7 天从购买时点刷新、不结转；另含 ASR/TTS/OCR/RadiMed 一次性礼包额度；积分按（输入×系数+缓存×系数+输出×系数）/10000 扣减",
+              "register": "官网控制台注册后领取 U Plan 免费档",
               "models": [
                 "u2-flash",
-                "u2-med",
-                "u2-radimed",
-                "u2-asr",
-                "u2-tts",
-                "u2-ocr",
-                "u2-ocr-med"
+                "u2-med"
               ],
               "modelDetails": [
                 {
@@ -15456,29 +15662,61 @@
                   "vendor": "云知声 Unisound",
                   "mainstream": false,
                   "contextWindow": 1000000,
-                  "callable": true
+                  "callable": false
                 },
                 {
                   "id": "u2-med",
                   "vendor": "云知声 Unisound",
                   "mainstream": false,
-                  "contextWindow": null,
-                  "callable": true
-                },
-                {
-                  "id": "u2-radimed",
-                  "vendor": "云知声 Unisound",
-                  "mainstream": false,
-                  "contextWindow": null,
-                  "callable": true
+                  "contextWindow": 262000,
+                  "callable": false
                 }
               ],
-              "expiresAt": ""
+              "intro": "云知声官方模型开放平台，U Plan 免费档每周 2500 积分，含语音/文档/医疗模型",
+              "logoSource": "",
+              "quotaGrants": [
+                {
+                  "period": "weekly",
+                  "label": "每周积分",
+                  "amount": "U Plan 免费档每 7 天刷新 2500 积分，当期未用不结转",
+                  "startAt": "",
+                  "endAt": ""
+                },
+                {
+                  "period": "other",
+                  "label": "礼包额度",
+                  "amount": "免费档另含 TTS 4 万字符、ASR 8 小时、OCR/医疗 OCR 各 737.5 万 Token、RadiMed 47.5 万 Token 礼包",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://maas-api.unisound.com/v1",
+                "registerUrl": "https://maas.unisound.com/",
+                "homepage": "https://maas.unisound.com",
+                "docsUrl": "https://maas.unisound.com/docs/token-plan/overview",
+                "claimUrl": "https://maas.unisound.com/token-plan"
+              },
+              "signup": {
+                "email": "unknown",
+                "phone": "unknown",
+                "card": "none",
+                "oauth": null
+              },
+              "notes": [
+                "免费档需在官网领取 U Plan（Claim Free）后生效",
+                "积分按 token 用量与模型系数折算，峰值时段加倍暂免",
+                "兼容主流 Agent 工具（官方提供 OpenAI 兼容接入指引）",
+                "当期未用积分不结转到下个周期"
+              ],
+              "tags": [
+                "official"
+              ]
             },
-            "verifiedAt": "2026-12-30T00:07:06.395Z"
+            "verifiedAt": "2027-01-01T22:37:44.842Z"
           },
-          "lastCheckedAt": "2026-12-30T00:07:06.395Z",
-          "gradeReason": "可调用免费模型上下文 1M ≥ 100K"
+          "lastCheckedAt": "2027-01-01T22:37:44.842Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         },
         {
           "sourceId": "omr-free-tokens",
@@ -15529,40 +15767,36 @@
           "hot": false,
           "createdAt": "",
           "updatedAt": "",
-          "display": "offline",
-          "grade": "normal",
-          "score": 64,
+          "display": "active",
+          "grade": "other",
+          "score": 63,
           "scoreBreakdown": {
-            "quotaValue": 70,
-            "availability": 85,
+            "quotaValue": 55,
+            "availability": 80,
             "modelCapability": 45,
-            "entryBarrier": 45,
-            "stability": 60
+            "entryBarrier": 70,
+            "stability": 65
           },
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://maas.unisound.com/model-hub/u2-decision"
+              "https://maas.unisound.com/model-hub/u2-decision（官方模型页：Limited-time free，输入/缓存/输出均 ¥0，128K 上下文）",
+              "https://maas-api.unisound.com/v1/models（401，接口可达）",
+              "https://maas.unisound.com（官方平台确认）"
             ],
             "facts": {
-              "name": "云知声 Unisound Token Hub",
+              "name": "云知声 Token Hub",
               "itemId": "ch:unisound-com",
               "homepage": "https://maas.unisound.com",
-              "baseUrl": "",
-              "registerUrl": "https://maas.unisound.com/model-hub/u2-decision",
+              "baseUrl": "https://maas-api.unisound.com/v1",
+              "registerUrl": "https://maas.unisound.com/",
               "needsAccount": true,
               "anonymous": false,
-              "apiCompatible": false,
-              "callable": true,
-              "quota": "u2-decision 限时免费：输入、缓存命中和输出均 ¥0/M tokens（官网未写明截止日期）",
-              "howTo": "平台注册拿 API Key 后按 SystemOne 协议调用（https://maas-api.unisound.com/v1/systemone）",
-              "limits": [
-                "注册需完成身份验证（实名）",
-                "限速 RPM 100 / TPM 10,000,000",
-                "4B 参数决策专用模型，非通用对话模型",
-                "限免活动无明确截止日期"
-              ],
+              "apiCompatible": true,
+              "callable": false,
+              "quota": "U2-Decision 模型限时免费：输入、缓存命中、输出均 ¥0/M tokens；限速 RPM 100 / TPM 10,000,000",
+              "register": "官网控制台注册后获取 API Key",
               "models": [
                 "u2-decision"
               ],
@@ -15572,115 +15806,158 @@
                   "vendor": "云知声 Unisound",
                   "mainstream": false,
                   "contextWindow": 128000,
-                  "callable": true
+                  "callable": false
                 }
               ],
-              "expiresAt": ""
+              "intro": "云知声 U2-Decision 决策模型限时免费开放调用，128K 上下文",
+              "logoSource": "",
+              "quotaGrants": [
+                {
+                  "period": "other",
+                  "label": "限时免费",
+                  "amount": "U2-Decision 限时免费：输入/缓存命中/输出均 0 元（无公开截止日）",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://maas-api.unisound.com/v1",
+                "registerUrl": "https://maas.unisound.com/",
+                "homepage": "https://maas.unisound.com",
+                "docsUrl": "https://maas.unisound.com/model-hub/u2-decision",
+                "claimUrl": "https://maas.unisound.com/model-hub/u2-decision"
+              },
+              "signup": {
+                "email": "unknown",
+                "phone": "unknown",
+                "card": "none",
+                "oauth": null
+              },
+              "notes": [
+                "限时免费无公开截止日，随时可能恢复收费",
+                "限速 RPM 100、TPM 1000 万",
+                "4B 决策小模型，用于模型路由/安全/流程决策场景",
+                "SystemOne 协议端点：/v1/systemone"
+              ],
+              "tags": [
+                "official",
+                "limited"
+              ]
             },
-            "verifiedAt": "2026-12-30T00:07:06.395Z"
+            "verifiedAt": "2027-01-01T22:37:44.842Z"
           },
-          "lastCheckedAt": "2026-12-30T00:07:06.395Z",
-          "gradeReason": "可调用免费模型上下文 128K ≥ 100K"
+          "lastCheckedAt": "2027-01-01T22:37:44.842Z",
+          "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
       "display": "active",
       "grade": "other",
-      "score": 62,
+      "score": 77,
       "scoreBreakdown": {
-        "quotaValue": 55,
-        "availability": 80,
-        "modelCapability": 55,
-        "entryBarrier": 45,
-        "stability": 80
+        "quotaValue": 75,
+        "availability": 85,
+        "modelCapability": 70,
+        "entryBarrier": 70,
+        "stability": 85
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://maas.unisound.com/token-plan",
-          "https://maas.unisound.com/docs/token-plan/overview",
-          "https://maas.unisound.com/docs/guide/quickstart",
-          "https://maas-api.unisound.com/v1/models"
+          "https://maas-api.unisound.com/v1/models（401，需鉴权，接口可达）",
+          "https://maas.unisound.com（云知声官方 Token Hub，备案齐全）",
+          "https://maas.unisound.com/token-plan（U Plan 免费档 Claim Free 入口与礼包额度表）",
+          "https://maas.unisound.com/docs/token-plan/overview（官方文档：免费档每周 2500 积分、每 7 天刷新、积分换算与扣减规则）"
         ],
         "facts": {
           "name": "云知声 Token Hub",
           "itemId": "ch:unisound-com",
           "homepage": "https://maas.unisound.com",
           "baseUrl": "https://maas-api.unisound.com/v1",
-          "registerUrl": "https://maas.unisound.com",
+          "registerUrl": "https://maas.unisound.com/",
           "needsAccount": true,
           "anonymous": false,
+          "apiCompatible": true,
           "callable": false,
-          "quota": "U Plan 免费档：每周 2500 积分 + 5 小时窗口 500 积分，可调用 U2-Flash 等模型",
-          "register": "手机号登录即注册，需完成实名认证后领取",
+          "quota": "U Plan 免费档（Claim Free）：每周 2500 积分、每 7 天从购买时点刷新、不结转；另含 ASR/TTS/OCR/RadiMed 一次性礼包额度；积分按（输入×系数+缓存×系数+输出×系数）/10000 扣减",
+          "register": "官网控制台注册后领取 U Plan 免费档",
           "models": [
-            "u2-flash"
+            "u2-flash",
+            "u2-med"
           ],
           "modelDetails": [
             {
               "id": "u2-flash",
-              "vendor": "云知声",
+              "vendor": "云知声 Unisound",
               "mainstream": false,
               "contextWindow": 1000000,
               "callable": false
+            },
+            {
+              "id": "u2-med",
+              "vendor": "云知声 Unisound",
+              "mainstream": false,
+              "contextWindow": 262000,
+              "callable": false
             }
           ],
-          "expiresAt": "",
-          "intro": "云知声 Token Hub，U Plan 免费档提供周积分与多模型调用额度",
-          "logoSource": "https://maas.unisound.com/icons.png",
+          "intro": "云知声官方模型开放平台，U Plan 免费档每周 2500 积分，含语音/文档/医疗模型",
+          "logoSource": "",
           "quotaGrants": [
             {
               "period": "weekly",
-              "label": "周积分",
-              "amount": "U Plan 免费档每周刷新 2500 积分，另有 5 小时窗口 500 积分，可调用 U2-Flash",
+              "label": "每周积分",
+              "amount": "U Plan 免费档每 7 天刷新 2500 积分，当期未用不结转",
+              "startAt": "",
+              "endAt": ""
+            },
+            {
+              "period": "other",
+              "label": "礼包额度",
+              "amount": "免费档另含 TTS 4 万字符、ASR 8 小时、OCR/医疗 OCR 各 737.5 万 Token、RadiMed 47.5 万 Token 礼包",
               "startAt": "",
               "endAt": ""
             }
           ],
           "access": {
             "baseUrl": "https://maas-api.unisound.com/v1",
-            "registerUrl": "https://maas.unisound.com",
+            "registerUrl": "https://maas.unisound.com/",
             "homepage": "https://maas.unisound.com",
             "docsUrl": "https://maas.unisound.com/docs/token-plan/overview",
-            "claimUrl": ""
+            "claimUrl": "https://maas.unisound.com/token-plan"
           },
           "signup": {
             "email": "unknown",
-            "phone": "yes",
+            "phone": "unknown",
             "card": "none",
             "oauth": null
           },
           "notes": [
-            "手机号注册并完成实名认证后才能使用",
-            "免费档积分每周刷新，未用完不结转到下周期",
-            "U2-Flash 调用按输入输出积分系数扣减"
+            "免费档需在官网领取 U Plan（Claim Free）后生效",
+            "积分按 token 用量与模型系数折算，峰值时段加倍暂免",
+            "兼容主流 Agent 工具（官方提供 OpenAI 兼容接入指引）",
+            "当期未用积分不结转到下个周期"
           ],
           "tags": [
-            "official",
-            "realname"
+            "official"
           ]
         },
-        "verifiedAt": "2026-12-31T21:06:52.812Z"
+        "verifiedAt": "2027-01-01T22:37:44.842Z"
       },
-      "lastCheckedAt": "2026-12-31T21:06:52.812Z",
+      "lastCheckedAt": "2027-01-01T22:37:44.842Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "domain": "maas-api.unisound.com",
       "profile": {
         "basic": {
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/maas-api.unisound.com.png?v=91b32d2f",
           "name": "云知声 Token Hub",
-          "intro": "云知声 Token Hub，U Plan 免费档提供周积分与多模型调用额度"
+          "intro": "云知声官方模型开放平台，U Plan 免费档每周 2500 积分，含语音/文档/医疗模型"
         },
         "tags": [
           {
             "code": "official",
             "label": "官方直营",
             "tone": "good"
-          },
-          {
-            "code": "realname",
-            "label": "需实名",
-            "tone": "warn"
           },
           {
             "code": "no-card",
@@ -15692,40 +15969,52 @@
           "grants": [
             {
               "period": "weekly",
-              "label": "周积分",
-              "amount": "U Plan 免费档每周刷新 2500 积分，另有 5 小时窗口 500 积分，可调用 U2-Flash",
+              "label": "每周积分",
+              "amount": "U Plan 免费档每 7 天刷新 2500 积分，当期未用不结转",
+              "startAt": "",
+              "endAt": ""
+            },
+            {
+              "period": "other",
+              "label": "礼包额度",
+              "amount": "免费档另含 TTS 4 万字符、ASR 8 小时、OCR/医疗 OCR 各 737.5 万 Token、RadiMed 47.5 万 Token 礼包",
               "startAt": "",
               "endAt": ""
             }
           ]
         },
         "models": {
-          "total": 1,
+          "total": 2,
           "filtered": false,
           "items": [
             {
               "name": "u2-flash",
               "context": 1000000
+            },
+            {
+              "name": "u2-med",
+              "context": 262000
             }
           ]
         },
         "access": {
           "baseUrl": "https://maas-api.unisound.com/v1",
-          "registerUrl": "https://maas.unisound.com",
+          "registerUrl": "https://maas.unisound.com/",
           "homepage": "https://maas.unisound.com",
           "docsUrl": "https://maas.unisound.com/docs/token-plan/overview",
-          "claimUrl": ""
+          "claimUrl": "https://maas.unisound.com/token-plan"
         },
         "signup": {
           "email": "unknown",
-          "phone": "yes",
+          "phone": "unknown",
           "card": "none",
           "oauth": null
         },
         "notes": [
-          "手机号注册并完成实名认证后才能使用",
-          "免费档积分每周刷新，未用完不结转到下周期",
-          "U2-Flash 调用按输入输出积分系数扣减"
+          "免费档需在官网领取 U Plan（Claim Free）后生效",
+          "积分按 token 用量与模型系数折算，峰值时段加倍暂免",
+          "兼容主流 Agent 工具（官方提供 OpenAI 兼容接入指引）",
+          "当期未用积分不结转到下个周期"
         ]
       }
     },
@@ -19001,38 +19290,22 @@
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://tokenjuice.ai/",
-              "https://3520.net/free-cargo/18634.html",
-              "https://github.com/2951461586/Tokenjuice-Register-Tool"
+              "https://api.tokenjuice.ai/v1/models（传输层连接失败）",
+              "https://tokenjuice.ai / https://tokenjuice.ai/（两次传输层连接失败）",
+              "websearch 快照：官网首页原文「Free in research preview… Unlimited usage, with no per-account usage quota」及 3520.net 2026-10-26 实测文"
             ],
             "facts": {
               "name": "TokenJuice",
               "itemId": "ch:tokenjuice-ai",
-              "homepage": "https://tokenjuice.ai/",
+              "homepage": "https://tokenjuice.ai",
               "baseUrl": "https://api.tokenjuice.ai/v1",
-              "registerUrl": "https://tokenjuice.ai/",
-              "needsAccount": true,
-              "anonymous": false,
-              "callable": false,
-              "quota": "研究预览期免费，使用不限量，无单账号配额（共享容量，设有防滥用流量限制）",
-              "register": "邮箱注册，收一次性登录链接邮件即可使用，无需信用卡、无需手机号、无需绑卡",
-              "models": [
-                "deepseek-ai/DeepSeek-V4.1-Flash-1017"
-              ],
-              "modelDetails": [
-                {
-                  "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-                  "vendor": "DeepSeek",
-                  "mainstream": true,
-                  "contextWindow": 262144,
-                  "callable": false
-                }
-              ],
-              "expiresAt": ""
+              "registerUrl": "https://tokenjuice.ai",
+              "quota": "研究预览期免费、使用不限量、无单账号配额（共享容量，设防滥用流量限制）；官网宣称完整存储提示词与回复"
             },
-            "verifiedAt": "2026-12-30T01:48:48.249Z"
+            "verifiedAt": "2027-01-01T22:37:44.842Z"
           },
-          "lastCheckedAt": "2026-12-30T01:48:48.249Z",
+          "lastCheckedAt": "2027-01-01T22:37:44.842Z",
+          "reason": "官网与 API 域名从本机连续多轮连接失败（webfetch 与 curl 均无法连通），但搜索快照与 2026 年 10-12 月多篇第三方实测显示服务当时在线；需人工确认站点当前是否可访问",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
@@ -19050,38 +19323,22 @@
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://tokenjuice.ai/",
-          "https://3520.net/free-cargo/18634.html",
-          "https://github.com/2951461586/Tokenjuice-Register-Tool"
+          "https://api.tokenjuice.ai/v1/models（传输层连接失败）",
+          "https://tokenjuice.ai / https://tokenjuice.ai/（两次传输层连接失败）",
+          "websearch 快照：官网首页原文「Free in research preview… Unlimited usage, with no per-account usage quota」及 3520.net 2026-10-26 实测文"
         ],
         "facts": {
           "name": "TokenJuice",
           "itemId": "ch:tokenjuice-ai",
-          "homepage": "https://tokenjuice.ai/",
+          "homepage": "https://tokenjuice.ai",
           "baseUrl": "https://api.tokenjuice.ai/v1",
-          "registerUrl": "https://tokenjuice.ai/",
-          "needsAccount": true,
-          "anonymous": false,
-          "callable": false,
-          "quota": "研究预览期免费，使用不限量，无单账号配额（共享容量，设有防滥用流量限制）",
-          "register": "邮箱注册，收一次性登录链接邮件即可使用，无需信用卡、无需手机号、无需绑卡",
-          "models": [
-            "deepseek-ai/DeepSeek-V4.1-Flash-1017"
-          ],
-          "modelDetails": [
-            {
-              "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-              "vendor": "DeepSeek",
-              "mainstream": true,
-              "contextWindow": 262144,
-              "callable": false
-            }
-          ],
-          "expiresAt": ""
+          "registerUrl": "https://tokenjuice.ai",
+          "quota": "研究预览期免费、使用不限量、无单账号配额（共享容量，设防滥用流量限制）；官网宣称完整存储提示词与回复"
         },
-        "verifiedAt": "2026-12-30T01:48:48.249Z"
+        "verifiedAt": "2027-01-01T22:37:44.842Z"
       },
-      "lastCheckedAt": "2026-12-30T01:48:48.249Z",
+      "lastCheckedAt": "2027-01-01T22:37:44.842Z",
+      "reason": "官网与 API 域名从本机连续多轮连接失败（webfetch 与 curl 均无法连通），但搜索快照与 2026 年 10-12 月多篇第三方实测显示服务当时在线；需人工确认站点当前是否可访问",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "domain": "api.tokenjuice.ai",
       "profile": {
@@ -19090,19 +19347,13 @@
           "name": "TokenJuice",
           "intro": "免费 API 渠道。研究预览项目，无付费档。实测介绍见 https://www.3520.net/…"
         },
-        "tags": [
-          {
-            "code": "no-card",
-            "label": "免绑卡",
-            "tone": "good"
-          }
-        ],
+        "tags": [],
         "quota": {
           "grants": [
             {
               "period": "once",
               "label": "",
-              "amount": "研究预览期免费，使用不限量，无单账号配额（共享容量，设有防滥用流量限制）",
+              "amount": "研究预览期免费、使用不限量、无单账号配额（共享容量，设防滥用流量限制）；官网宣称完整存储提示词与回复",
               "startAt": "",
               "endAt": ""
             }
@@ -19113,22 +19364,22 @@
           "filtered": false,
           "items": [
             {
-              "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-              "context": 262144
+              "name": "DeepSeek-V4.1-Flash-1017",
+              "context": null
             }
           ]
         },
         "access": {
           "baseUrl": "https://api.tokenjuice.ai/v1",
-          "registerUrl": "https://tokenjuice.ai/",
-          "homepage": "https://tokenjuice.ai/",
+          "registerUrl": "https://tokenjuice.ai",
+          "homepage": "https://tokenjuice.ai",
           "docsUrl": "https://tokenjuice.ai/",
           "claimUrl": ""
         },
         "signup": {
-          "email": "yes",
-          "phone": "yes",
-          "card": "none",
+          "email": "unknown",
+          "phone": "unknown",
+          "card": "unknown",
           "oauth": null
         },
         "notes": [
@@ -19614,170 +19865,251 @@
           "updatedAt": "2026-10-22T09:43:17.368Z",
           "modelsCount": 2,
           "tags": [],
-          "display": "offline",
+          "display": "active",
           "grade": "other",
-          "score": 71,
+          "score": 79,
           "scoreBreakdown": {
-            "quotaValue": 80,
-            "availability": 65,
+            "quotaValue": 90,
+            "availability": 85,
             "modelCapability": 85,
             "entryBarrier": 45,
-            "stability": 65
+            "stability": 70
           },
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://maas.xfyun.cn",
-              "https://toutiao.com/article/7700759583615305000",
-              "https://bricksub.com/d/iflytek-spark-x26-1b-free-tokens"
+              "https://maas.xfyun.cn（官网为 JS 渲染 SPA，直接抓取无文本，身份经多来源交叉确认为科大讯飞星辰 MaaS 官方平台）",
+              "https://maas-api.cn-huabei-1.xf-yun.com/v2/chat/completions（实测 GET 返回 401，接口域名可达、未失效）",
+              "https://saibodan.com/deals/xfyun-free-quota（2027-01-01 复核：10 亿领取入口在，领取截止日官方页未标注；官方模型页条款：额度开通后 31 天内有效、每用户限领一次）",
+              "https://h.cba.li/posts/6（最后核验 2026-12-23：进行中，领取截止 2027-01-22，门槛手机号+实名）",
+              "https://ziliaoai.cn/6797.html（实测教程：OpenAI Chat 接口 https://maas-api.cn-huabei-1.xf-yun.com/v2/chat/completions、模型名 spark-x2.6、API Key ak- 开头、1M 上下文、兼容 OpenAI/Anthropic 协议）",
+              "https://toutiao.com/article/7700759583615305000（注册→实名→领取→建 Key→OpenAI 兼容调用全流程实录）",
+              "https://qwqqq.cn/tokens/xfyun（官方页与前端代码未公布活动截止日期）"
             ],
             "facts": {
               "name": "讯飞星辰（科大讯飞）",
               "itemId": "ch:xfyun-cn",
               "homepage": "https://maas.xfyun.cn",
-              "baseUrl": "https://maas.xfyun.cn/v2",
-              "registerUrl": "https://maas.xfyun.cn/modelSquare/base/2628905721051136",
+              "baseUrl": "https://maas-api.cn-huabei-1.xf-yun.com/v2",
+              "registerUrl": "https://maas.xfyun.cn",
               "needsAccount": true,
               "anonymous": false,
               "callable": false,
-              "quota": "新用户注册登录可领 10亿 tokens 免费体验额度（Spark-X2.6 系列），31 天有效，每账号限领一次",
-              "register": "需手机号注册 + 个人实名认证（含人脸识别），领取弹窗默认勾选自动续扣需手动取消",
+              "quota": "新用户注册并完成个人实名后限领一次 10 亿 tokens（仅限 Spark-X2.6），自领取日起 31 天内有效",
+              "register": "手机号或微信注册登录，领取前必须完成个人实名认证，免绑卡",
               "models": [
-                "Spark-X2.6",
-                "Spark-X2.6-4B"
+                "spark-x2.6"
               ],
               "modelDetails": [
                 {
-                  "id": "Spark-X2.6",
+                  "id": "spark-x2.6",
                   "vendor": "讯飞 星火",
                   "mainstream": true,
                   "contextWindow": 1000000,
                   "callable": false
-                },
-                {
-                  "id": "Spark-X2.6-4B",
-                  "vendor": "讯飞 星火",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": false
                 }
               ],
-              "expiresAt": "2026-12-31"
+              "expiresAt": "",
+              "intro": "科大讯飞星辰 MaaS 模型服务平台，新用户实名领 10 亿 tokens 免费调 Spark-X2.6",
+              "logoSource": "",
+              "quotaGrants": [
+                {
+                  "period": "newcomer",
+                  "label": "新人礼",
+                  "amount": "注册并完成个人实名认证后限领一次，赠 10 亿 tokens（仅限 Spark-X2.6 模型），自领取日起 31 天内有效",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://maas-api.cn-huabei-1.xf-yun.com/v2",
+                "registerUrl": "https://maas.xfyun.cn",
+                "homepage": "https://maas.xfyun.cn",
+                "docsUrl": "https://maas.xfyun.cn/modelSquare/base/2628905721051136",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "no",
+                "phone": "yes",
+                "card": "none",
+                "oauth": [
+                  "wechat"
+                ]
+              },
+              "notes": [
+                "领取弹窗默认勾选『额度用尽自动转按量计费』，务必取消，否则额度用完即扣费",
+                "领取前必须完成个人实名认证（中国大陆证件），免费额度仅限 Spark-X2.6 一个模型",
+                "额度自领取日起 31 天内有效，每账号限领一次，到期清零",
+                "第三方称领取截止 2027-01-22，官方页未公布截止日，以控制台到账页为准",
+                "兼容 OpenAI Chat/Responses 与 Anthropic 协议，Chat 路径为 /v2/chat/completions"
+              ],
+              "tags": [
+                "official",
+                "realname",
+                "limited"
+              ]
             },
-            "verifiedAt": "2026-12-30T01:48:48.249Z"
+            "verifiedAt": "2027-01-01T23:03:41.822Z"
           },
-          "lastCheckedAt": "2026-12-30T01:48:48.249Z",
+          "lastCheckedAt": "2027-01-01T23:03:41.822Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "offline",
+      "display": "active",
       "grade": "other",
-      "score": 71,
+      "score": 79,
       "scoreBreakdown": {
-        "quotaValue": 80,
-        "availability": 65,
+        "quotaValue": 90,
+        "availability": 85,
         "modelCapability": 85,
         "entryBarrier": 45,
-        "stability": 65
+        "stability": 70
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://maas.xfyun.cn",
-          "https://toutiao.com/article/7700759583615305000",
-          "https://bricksub.com/d/iflytek-spark-x26-1b-free-tokens"
+          "https://maas.xfyun.cn（官网为 JS 渲染 SPA，直接抓取无文本，身份经多来源交叉确认为科大讯飞星辰 MaaS 官方平台）",
+          "https://maas-api.cn-huabei-1.xf-yun.com/v2/chat/completions（实测 GET 返回 401，接口域名可达、未失效）",
+          "https://saibodan.com/deals/xfyun-free-quota（2027-01-01 复核：10 亿领取入口在，领取截止日官方页未标注；官方模型页条款：额度开通后 31 天内有效、每用户限领一次）",
+          "https://h.cba.li/posts/6（最后核验 2026-12-23：进行中，领取截止 2027-01-22，门槛手机号+实名）",
+          "https://ziliaoai.cn/6797.html（实测教程：OpenAI Chat 接口 https://maas-api.cn-huabei-1.xf-yun.com/v2/chat/completions、模型名 spark-x2.6、API Key ak- 开头、1M 上下文、兼容 OpenAI/Anthropic 协议）",
+          "https://toutiao.com/article/7700759583615305000（注册→实名→领取→建 Key→OpenAI 兼容调用全流程实录）",
+          "https://qwqqq.cn/tokens/xfyun（官方页与前端代码未公布活动截止日期）"
         ],
         "facts": {
           "name": "讯飞星辰（科大讯飞）",
           "itemId": "ch:xfyun-cn",
           "homepage": "https://maas.xfyun.cn",
-          "baseUrl": "https://maas.xfyun.cn/v2",
-          "registerUrl": "https://maas.xfyun.cn/modelSquare/base/2628905721051136",
+          "baseUrl": "https://maas-api.cn-huabei-1.xf-yun.com/v2",
+          "registerUrl": "https://maas.xfyun.cn",
           "needsAccount": true,
           "anonymous": false,
           "callable": false,
-          "quota": "新用户注册登录可领 10亿 tokens 免费体验额度（Spark-X2.6 系列），31 天有效，每账号限领一次",
-          "register": "需手机号注册 + 个人实名认证（含人脸识别），领取弹窗默认勾选自动续扣需手动取消",
+          "quota": "新用户注册并完成个人实名后限领一次 10 亿 tokens（仅限 Spark-X2.6），自领取日起 31 天内有效",
+          "register": "手机号或微信注册登录，领取前必须完成个人实名认证，免绑卡",
           "models": [
-            "Spark-X2.6",
-            "Spark-X2.6-4B"
+            "spark-x2.6"
           ],
           "modelDetails": [
             {
-              "id": "Spark-X2.6",
+              "id": "spark-x2.6",
               "vendor": "讯飞 星火",
               "mainstream": true,
               "contextWindow": 1000000,
               "callable": false
-            },
-            {
-              "id": "Spark-X2.6-4B",
-              "vendor": "讯飞 星火",
-              "mainstream": true,
-              "contextWindow": null,
-              "callable": false
             }
           ],
-          "expiresAt": "2026-12-31"
+          "expiresAt": "",
+          "intro": "科大讯飞星辰 MaaS 模型服务平台，新用户实名领 10 亿 tokens 免费调 Spark-X2.6",
+          "logoSource": "",
+          "quotaGrants": [
+            {
+              "period": "newcomer",
+              "label": "新人礼",
+              "amount": "注册并完成个人实名认证后限领一次，赠 10 亿 tokens（仅限 Spark-X2.6 模型），自领取日起 31 天内有效",
+              "startAt": "",
+              "endAt": ""
+            }
+          ],
+          "access": {
+            "baseUrl": "https://maas-api.cn-huabei-1.xf-yun.com/v2",
+            "registerUrl": "https://maas.xfyun.cn",
+            "homepage": "https://maas.xfyun.cn",
+            "docsUrl": "https://maas.xfyun.cn/modelSquare/base/2628905721051136",
+            "claimUrl": ""
+          },
+          "signup": {
+            "email": "no",
+            "phone": "yes",
+            "card": "none",
+            "oauth": [
+              "wechat"
+            ]
+          },
+          "notes": [
+            "领取弹窗默认勾选『额度用尽自动转按量计费』，务必取消，否则额度用完即扣费",
+            "领取前必须完成个人实名认证（中国大陆证件），免费额度仅限 Spark-X2.6 一个模型",
+            "额度自领取日起 31 天内有效，每账号限领一次，到期清零",
+            "第三方称领取截止 2027-01-22，官方页未公布截止日，以控制台到账页为准",
+            "兼容 OpenAI Chat/Responses 与 Anthropic 协议，Chat 路径为 /v2/chat/completions"
+          ],
+          "tags": [
+            "official",
+            "realname",
+            "limited"
+          ]
         },
-        "verifiedAt": "2026-12-30T01:48:48.249Z"
+        "verifiedAt": "2027-01-01T23:03:41.822Z"
       },
-      "lastCheckedAt": "2026-12-30T01:48:48.249Z",
+      "lastCheckedAt": "2027-01-01T23:03:41.822Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
-      "domain": "maas.xfyun.cn",
+      "domain": "maas-api.cn-huabei-1.xf-yun.com",
       "profile": {
         "basic": {
           "logo": "",
           "name": "讯飞星辰（科大讯飞）",
-          "intro": "官方厂商渠道（科大讯飞）。星火 X2.6 于 2026-10-22 1024 开发者节发布，端云一…"
+          "intro": "科大讯飞星辰 MaaS 模型服务平台，新用户实名领 10 亿 tokens 免费调 Spark-X…"
         },
-        "tags": [],
+        "tags": [
+          {
+            "code": "limited",
+            "label": "限时活动",
+            "tone": "warn"
+          },
+          {
+            "code": "official",
+            "label": "官方直营",
+            "tone": "good"
+          },
+          {
+            "code": "realname",
+            "label": "需实名",
+            "tone": "warn"
+          }
+        ],
         "quota": {
           "grants": [
             {
               "period": "newcomer",
-              "label": "",
-              "amount": "新用户注册登录可领 10亿 tokens 免费体验额度（Spark-X2.6 系列），31 天有效，每账号限领一次",
+              "label": "新人礼",
+              "amount": "注册并完成个人实名认证后限领一次，赠 10 亿 tokens（仅限 Spark-X2.6 模型），自领取日起 31 天内有效",
               "startAt": "",
-              "endAt": "2026-12-31"
+              "endAt": ""
             }
           ]
         },
         "models": {
-          "total": 2,
+          "total": 1,
           "filtered": false,
           "items": [
             {
-              "name": "Spark-X2.6",
+              "name": "spark-x2.6",
               "context": 1000000
-            },
-            {
-              "name": "Spark-X2.6-4B",
-              "context": null
             }
           ]
         },
         "access": {
-          "baseUrl": "https://maas.xfyun.cn/v2",
-          "registerUrl": "https://maas.xfyun.cn/modelSquare/base/2628905721051136",
+          "baseUrl": "https://maas-api.cn-huabei-1.xf-yun.com/v2",
+          "registerUrl": "https://maas.xfyun.cn",
           "homepage": "https://maas.xfyun.cn",
-          "docsUrl": "https://finance.sina.cn/stock/jdts/2026-10-22/detail-iniwarrp5970140.d.html",
+          "docsUrl": "https://maas.xfyun.cn/modelSquare/base/2628905721051136",
           "claimUrl": ""
         },
         "signup": {
-          "email": "unknown",
+          "email": "no",
           "phone": "yes",
-          "card": "unknown",
-          "oauth": null
+          "card": "none",
+          "oauth": [
+            "wechat"
+          ]
         },
         "notes": [
-          "官方厂商渠道（科大讯飞）。",
-          "星火 X2.6 于 2026-10-22 1024 开发者节发布，端云一体旗舰模型",
-          "10亿 tokens 为官方宣传的新用户体验额度，需注册登录领取",
-          "领取细则/期限/实名要求未在公开页明示，已按未知标注",
-          "需注册登录领取（讯飞账号）。"
+          "领取弹窗默认勾选『额度用尽自动转按量计费』，务必取消，否则额度用完即扣费",
+          "领取前必须完成个人实名认证（中国大陆证件），免费额度仅限 Spark-X2.6 一个模型",
+          "额度自领取日起 31 天内有效，每账号限领一次，到期清零",
+          "第三方称领取截止 2027-01-22，官方页未公布截止日，以控制台到账页为准"
         ]
       }
     },
@@ -21909,65 +22241,23 @@
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://console.upstage.ai/docs/resources/changelog.md",
-              "https://console.upstage.ai/docs/getting-started.md",
-              "https://api.upstage.ai/v1/models",
-              "https://console.upstage.ai/docs/resources/faq"
+              "https://console.upstage.ai/docs/resources/changelog.md（官方：November 12, 2026 Sign-up welcome credit ended — New accounts no longer receive the $10 welcome credit）",
+              "https://console.upstage.ai/llms.txt（官方文档索引，changelog 路径确认）",
+              "https://www.upstage.ai/pricing/api（定价页无注册赠金，Solar Pro 4 免费窗口 2026-08-05→08-11 已结束）",
+              "https://www.upstage.ai（官网正常，Solar Pro 4 / Solar Mini 4.5 为当前主力付费模型）"
             ],
             "facts": {
               "name": "Upstage（Solar API）",
               "itemId": "ch:upstage-ai",
-              "homepage": "https://console.upstage.ai",
+              "homepage": "https://www.upstage.ai",
               "baseUrl": "https://api.upstage.ai/v1",
               "registerUrl": "https://console.upstage.ai",
-              "needsAccount": true,
-              "anonymous": false,
-              "callable": false,
-              "quota": "注册自动发放的 $10 welcome credit 已被官方下线（Changelog 2026-11-12：New accounts no longer receive the $10 welcome credit；Credits already granted and the $10 welcome survey credit stay the same）。仍可领取的是 $10 问卷 credit（填公司名称/职位并同意营销信息后发放，第三方 2026-11-26 实测自提交起 90 天有效）；Playground 聊天与 Solar Open 2 演示免登录免费。API 本身无免费模型档，额度用尽后按量付费。",
-              "register": "邮箱或 Google 账号注册 Console，免绑卡；$10 额度需在 Billing › Credit 页提交问卷领取（含营销信息同意）",
-              "limits": [
-                "候选条目原记的「注册即得 $10 free credit」已失效：官方 Getting Started 页面（2026-12-30 实测）已不再出现 $10 字样，只写 Sign up → Get an API key → Continue with paid usage",
-                "$10 问卷 credit 有效期据第三方实测为 90 天，官方公开页未明示；credit 只能抵扣有效期内的用量，不能累积到下个账期",
-                "额度用尽后转按量付费（后付费需登记支付方式），新账号余额为 $0 时调用返回 403 insufficient credit",
-                "候选条目列的 solar-pro-3 与 solar-mini 已于 2026-10-30（KST）停止支持，现用别名 solar-pro4 / solar-mini-4-5",
-                "solar-pro4 免费试用窗口已于 2026-08-10（UTC）结束、solar-embedding2 免费期已于 2026-08-23（UTC）结束，此后均为付费；促销折扣还在收窄（solar-pro4 由 70% off 降为 50% off，solar-mini-4-5 由 90% off 降为 70% off）",
-                "2026-11-28 起限速按 Organization 维度合并计算，多 Key 分摊同一额度",
-                "官方条款：数据默认不存储、不用于训练（contributor mode 除外）"
-              ],
-              "models": [
-                "solar-pro4",
-                "solar-pro-4",
-                "solar-mini-4-5",
-                "solar-mini-4"
-              ],
-              "modelDetails": [
-                {
-                  "id": "solar-pro4",
-                  "vendor": "Upstage",
-                  "mainstream": false,
-                  "contextWindow": 512000,
-                  "callable": false
-                },
-                {
-                  "id": "solar-mini-4-5",
-                  "vendor": "Upstage",
-                  "mainstream": false,
-                  "contextWindow": 512000,
-                  "callable": false
-                },
-                {
-                  "id": "solar-decide-flash",
-                  "vendor": "Upstage",
-                  "mainstream": false,
-                  "contextWindow": 512000,
-                  "callable": false
-                }
-              ],
-              "expiresAt": ""
+              "quota": "已取消：2026-11-12 起新账号不再赠送 $10 welcome credit（官方更新日志）；仅 Playground 免登录试用"
             },
-            "verifiedAt": "2026-12-30T00:40:23.237Z"
+            "verifiedAt": "2027-01-01T22:37:44.842Z"
           },
-          "lastCheckedAt": "2026-12-30T00:40:23.237Z",
+          "lastCheckedAt": "2027-01-01T22:37:44.842Z",
+          "reason": "官网 2026-11-12 更新日志确认新账号已停发 $10 注册赠金；Solar Pro 4 免费窗口已于 2026-08-10 结束，现无注册即得免费额度",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
@@ -21985,65 +22275,23 @@
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://console.upstage.ai/docs/resources/changelog.md",
-          "https://console.upstage.ai/docs/getting-started.md",
-          "https://api.upstage.ai/v1/models",
-          "https://console.upstage.ai/docs/resources/faq"
+          "https://console.upstage.ai/docs/resources/changelog.md（官方：November 12, 2026 Sign-up welcome credit ended — New accounts no longer receive the $10 welcome credit）",
+          "https://console.upstage.ai/llms.txt（官方文档索引，changelog 路径确认）",
+          "https://www.upstage.ai/pricing/api（定价页无注册赠金，Solar Pro 4 免费窗口 2026-08-05→08-11 已结束）",
+          "https://www.upstage.ai（官网正常，Solar Pro 4 / Solar Mini 4.5 为当前主力付费模型）"
         ],
         "facts": {
           "name": "Upstage（Solar API）",
           "itemId": "ch:upstage-ai",
-          "homepage": "https://console.upstage.ai",
+          "homepage": "https://www.upstage.ai",
           "baseUrl": "https://api.upstage.ai/v1",
           "registerUrl": "https://console.upstage.ai",
-          "needsAccount": true,
-          "anonymous": false,
-          "callable": false,
-          "quota": "注册自动发放的 $10 welcome credit 已被官方下线（Changelog 2026-11-12：New accounts no longer receive the $10 welcome credit；Credits already granted and the $10 welcome survey credit stay the same）。仍可领取的是 $10 问卷 credit（填公司名称/职位并同意营销信息后发放，第三方 2026-11-26 实测自提交起 90 天有效）；Playground 聊天与 Solar Open 2 演示免登录免费。API 本身无免费模型档，额度用尽后按量付费。",
-          "register": "邮箱或 Google 账号注册 Console，免绑卡；$10 额度需在 Billing › Credit 页提交问卷领取（含营销信息同意）",
-          "limits": [
-            "候选条目原记的「注册即得 $10 free credit」已失效：官方 Getting Started 页面（2026-12-30 实测）已不再出现 $10 字样，只写 Sign up → Get an API key → Continue with paid usage",
-            "$10 问卷 credit 有效期据第三方实测为 90 天，官方公开页未明示；credit 只能抵扣有效期内的用量，不能累积到下个账期",
-            "额度用尽后转按量付费（后付费需登记支付方式），新账号余额为 $0 时调用返回 403 insufficient credit",
-            "候选条目列的 solar-pro-3 与 solar-mini 已于 2026-10-30（KST）停止支持，现用别名 solar-pro4 / solar-mini-4-5",
-            "solar-pro4 免费试用窗口已于 2026-08-10（UTC）结束、solar-embedding2 免费期已于 2026-08-23（UTC）结束，此后均为付费；促销折扣还在收窄（solar-pro4 由 70% off 降为 50% off，solar-mini-4-5 由 90% off 降为 70% off）",
-            "2026-11-28 起限速按 Organization 维度合并计算，多 Key 分摊同一额度",
-            "官方条款：数据默认不存储、不用于训练（contributor mode 除外）"
-          ],
-          "models": [
-            "solar-pro4",
-            "solar-pro-4",
-            "solar-mini-4-5",
-            "solar-mini-4"
-          ],
-          "modelDetails": [
-            {
-              "id": "solar-pro4",
-              "vendor": "Upstage",
-              "mainstream": false,
-              "contextWindow": 512000,
-              "callable": false
-            },
-            {
-              "id": "solar-mini-4-5",
-              "vendor": "Upstage",
-              "mainstream": false,
-              "contextWindow": 512000,
-              "callable": false
-            },
-            {
-              "id": "solar-decide-flash",
-              "vendor": "Upstage",
-              "mainstream": false,
-              "contextWindow": 512000,
-              "callable": false
-            }
-          ],
-          "expiresAt": ""
+          "quota": "已取消：2026-11-12 起新账号不再赠送 $10 welcome credit（官方更新日志）；仅 Playground 免登录试用"
         },
-        "verifiedAt": "2026-12-30T00:40:23.237Z"
+        "verifiedAt": "2027-01-01T22:37:44.842Z"
       },
-      "lastCheckedAt": "2026-12-30T00:40:23.237Z",
+      "lastCheckedAt": "2027-01-01T22:37:44.842Z",
+      "reason": "官网 2026-11-12 更新日志确认新账号已停发 $10 注册赠金；Solar Pro 4 免费窗口已于 2026-08-10 结束，现无注册即得免费额度",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "domain": "api.upstage.ai",
       "profile": {
@@ -22052,56 +22300,40 @@
           "name": "Upstage（Solar API）",
           "intro": "韩国官方模型厂商（Upstage Solar LLM 系列，非第三方中转站）；官方条款声明用户输入…"
         },
-        "tags": [
-          {
-            "code": "no-card",
-            "label": "免绑卡",
-            "tone": "good"
-          }
-        ],
+        "tags": [],
         "quota": {
           "grants": [
             {
               "period": "once",
               "label": "",
-              "amount": "注册自动发放的 $10 welcome credit 已被官方下线（Changelog 2026-11-12：New accounts no longer receive the $10 welcome credit；Credits already granted and the $10 welcome survey credit stay the same）。仍可领取的是 $10 问卷 credit（填公司名称/职位并同意营销信息后发放，第三方 2026-11-26 实测自提交起 90 天有效）；Playground 聊天与 Solar Open 2 演示免登录免费。API 本身无免费模型档，额度用尽后按量付费。",
+              "amount": "已取消：2026-11-12 起新账号不再赠送 $10 welcome credit（官方更新日志）；仅 Playground 免登录试用",
               "startAt": "",
               "endAt": ""
             }
           ]
         },
         "models": {
-          "total": 3,
+          "total": 1,
           "filtered": false,
           "items": [
             {
-              "name": "solar-decide-flash",
-              "context": 512000
-            },
-            {
-              "name": "solar-mini-4-5",
-              "context": 512000
-            },
-            {
-              "name": "solar-pro4",
-              "context": 512000
+              "name": "solar-pro-4 solar-pro-3 solar-mini-4 solar-mini",
+              "context": null
             }
           ]
         },
         "access": {
           "baseUrl": "https://api.upstage.ai/v1",
           "registerUrl": "https://console.upstage.ai",
-          "homepage": "https://console.upstage.ai",
+          "homepage": "https://www.upstage.ai",
           "docsUrl": "https://console.upstage.ai/docs/getting-started",
           "claimUrl": ""
         },
         "signup": {
-          "email": "yes",
+          "email": "unknown",
           "phone": "unknown",
-          "card": "none",
-          "oauth": [
-            "google"
-          ]
+          "card": "unknown",
+          "oauth": null
         },
         "notes": [
           "韩国官方模型厂商（Upstage Solar LLM 系列，非第三方中转站）",
@@ -23955,69 +24187,23 @@
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://tokenpapa.ai",
-              "https://tokenpapa.ai/v1/models"
+              "https://tokenpapa.ai/v1/models（401，需鉴权，接口可达）",
+              "https://tokenpapa.ai（官网首页：OpenAI 兼容网关、公开模型价目表、FAQ）",
+              "https://doc.tokenpapa.ai/en/docs/guide/feature-guide/user/auth（注册=用户名+密码+邮箱验证码；OAuth 有 GitHub/Discord/LinuxDO）",
+              "https://doc.tokenpapa.ai/en/docs/guide/feature-guide/user/topup（充值/邀请奖励，未见新人赠送额度说明）"
             ],
             "facts": {
               "name": "TokenPAPA",
               "itemId": "ch:tokenpapa-ai",
               "homepage": "https://tokenpapa.ai",
               "baseUrl": "https://tokenpapa.ai/v1",
-              "registerUrl": "https://tokenpapa.ai/keys",
-              "needsAccount": true,
-              "anonymous": false,
-              "callable": false,
-              "quota": "注册送 $2 额度，永不过期，免绑卡；邀请好友双方可得奖励",
-              "register": "Google/GitHub 一键登录，无需手机号、实名、绑卡，创建 API Key 即可使用",
-              "models": [
-                "gpt-5.5",
-                "claude-opus-4-6",
-                "deepseek-v4-flash",
-                "kimi-k3",
-                "qwen3.7-max"
-              ],
-              "modelDetails": [
-                {
-                  "id": "gpt-5.5",
-                  "vendor": "OpenAI",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": false
-                },
-                {
-                  "id": "claude-opus-4-6",
-                  "vendor": "Anthropic",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": false
-                },
-                {
-                  "id": "deepseek-v4-flash",
-                  "vendor": "DeepSeek",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": false
-                },
-                {
-                  "id": "kimi-k3",
-                  "vendor": "月之暗面 Kimi",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": false
-                },
-                {
-                  "id": "qwen3.7-max",
-                  "vendor": "阿里 Qwen",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": false
-                }
-              ],
-              "expiresAt": ""
+              "registerUrl": "https://tokenpapa.ai/register",
+              "quota": "hot 摘要称注册送 $2 额度（第三方文章口径），官网未公示；官方仅见充值与邀请奖励机制"
             },
-            "verifiedAt": "2026-12-29T23:35:19.600Z"
+            "verifiedAt": "2027-01-01T22:37:44.842Z"
           },
-          "lastCheckedAt": "2026-12-29T23:35:19.600Z",
+          "lastCheckedAt": "2027-01-01T22:37:44.842Z",
+          "reason": "官网与接口可达、注册流程已核实（邮箱验证码注册，OAuth 支持 GitHub/Discord/LinuxDO），但「注册送 $2 额度」仅见于第三方文章，官网首页/文档/充值页均未公示，需注册后人工确认新人额度",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
@@ -24035,69 +24221,23 @@
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://tokenpapa.ai",
-          "https://tokenpapa.ai/v1/models"
+          "https://tokenpapa.ai/v1/models（401，需鉴权，接口可达）",
+          "https://tokenpapa.ai（官网首页：OpenAI 兼容网关、公开模型价目表、FAQ）",
+          "https://doc.tokenpapa.ai/en/docs/guide/feature-guide/user/auth（注册=用户名+密码+邮箱验证码；OAuth 有 GitHub/Discord/LinuxDO）",
+          "https://doc.tokenpapa.ai/en/docs/guide/feature-guide/user/topup（充值/邀请奖励，未见新人赠送额度说明）"
         ],
         "facts": {
           "name": "TokenPAPA",
           "itemId": "ch:tokenpapa-ai",
           "homepage": "https://tokenpapa.ai",
           "baseUrl": "https://tokenpapa.ai/v1",
-          "registerUrl": "https://tokenpapa.ai/keys",
-          "needsAccount": true,
-          "anonymous": false,
-          "callable": false,
-          "quota": "注册送 $2 额度，永不过期，免绑卡；邀请好友双方可得奖励",
-          "register": "Google/GitHub 一键登录，无需手机号、实名、绑卡，创建 API Key 即可使用",
-          "models": [
-            "gpt-5.5",
-            "claude-opus-4-6",
-            "deepseek-v4-flash",
-            "kimi-k3",
-            "qwen3.7-max"
-          ],
-          "modelDetails": [
-            {
-              "id": "gpt-5.5",
-              "vendor": "OpenAI",
-              "mainstream": true,
-              "contextWindow": null,
-              "callable": false
-            },
-            {
-              "id": "claude-opus-4-6",
-              "vendor": "Anthropic",
-              "mainstream": true,
-              "contextWindow": null,
-              "callable": false
-            },
-            {
-              "id": "deepseek-v4-flash",
-              "vendor": "DeepSeek",
-              "mainstream": true,
-              "contextWindow": null,
-              "callable": false
-            },
-            {
-              "id": "kimi-k3",
-              "vendor": "月之暗面 Kimi",
-              "mainstream": true,
-              "contextWindow": null,
-              "callable": false
-            },
-            {
-              "id": "qwen3.7-max",
-              "vendor": "阿里 Qwen",
-              "mainstream": true,
-              "contextWindow": null,
-              "callable": false
-            }
-          ],
-          "expiresAt": ""
+          "registerUrl": "https://tokenpapa.ai/register",
+          "quota": "hot 摘要称注册送 $2 额度（第三方文章口径），官网未公示；官方仅见充值与邀请奖励机制"
         },
-        "verifiedAt": "2026-12-29T23:35:19.600Z"
+        "verifiedAt": "2027-01-01T22:37:44.842Z"
       },
-      "lastCheckedAt": "2026-12-29T23:35:19.600Z",
+      "lastCheckedAt": "2027-01-01T22:37:44.842Z",
+      "reason": "官网与接口可达、注册流程已核实（邮箱验证码注册，OAuth 支持 GitHub/Discord/LinuxDO），但「注册送 $2 额度」仅见于第三方文章，官网首页/文档/充值页均未公示，需注册后人工确认新人额度",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "domain": "tokenpapa.ai",
       "profile": {
@@ -24112,53 +24252,50 @@
             {
               "period": "newcomer",
               "label": "",
-              "amount": "注册送 $2 额度，永不过期，免绑卡；邀请好友双方可得奖励",
+              "amount": "hot 摘要称注册送 $2 额度（第三方文章口径），官网未公示；官方仅见充值与邀请奖励机制",
               "startAt": "",
               "endAt": ""
             }
           ]
         },
         "models": {
-          "total": 5,
-          "filtered": false,
+          "total": 13,
+          "filtered": true,
           "items": [
             {
-              "name": "claude-opus-4-6",
+              "name": "claude-opus-4.6",
               "context": null
             },
             {
-              "name": "deepseek-v4-flash",
+              "name": "claude-opus-4.7",
               "context": null
             },
             {
-              "name": "gpt-5.5",
+              "name": "claude-opus-4.8",
               "context": null
             },
             {
-              "name": "kimi-k3",
+              "name": "deepseek-v4",
               "context": null
             },
             {
-              "name": "qwen3.7-max",
+              "name": "gemini-3.x",
               "context": null
             }
           ]
         },
         "access": {
           "baseUrl": "https://tokenpapa.ai/v1",
-          "registerUrl": "https://tokenpapa.ai/keys",
+          "registerUrl": "https://tokenpapa.ai/register",
           "homepage": "https://tokenpapa.ai",
           "docsUrl": "https://medium.com/@kangqi.xia/get-free-api-credits-tokenpapa-referral-program-2-signup-7-total-adb9b0ae7fc7",
           "claimUrl": ""
         },
         "signup": {
           "email": "unknown",
-          "phone": "yes",
-          "card": "required",
-          "oauth": [
-            "github",
-            "google"
-          ]
+          "phone": "unknown",
+          "card": "unknown",
+          "oauth": null
         },
         "notes": [
           "60+ 模型，额度全模型通用",
@@ -34846,190 +34983,342 @@
           "updatedAt": "2026-09-15T11:36:33.097Z",
           "modelsCount": 14,
           "tags": [],
-          "display": "offline",
+          "display": "active",
           "grade": "other",
-          "score": 77,
+          "score": 80,
           "scoreBreakdown": {
-            "quotaValue": 70,
-            "availability": 85,
-            "modelCapability": 65,
+            "quotaValue": 65,
+            "availability": 90,
+            "modelCapability": 80,
             "entryBarrier": 85,
-            "stability": 85
+            "stability": 90
           },
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://vercel.com/ai-gateway",
-              "https://vercel.com/docs/ai-gateway/pricing",
-              "https://ai-gateway.vercel.sh/v1/models"
+              "https://ai-gateway.vercel.sh/v1/models（200，匿名拉到 572 个模型含上下文与价格）",
+              "https://vercel.com/ai-gateway（官方网关页：400+ 模型、促销/免费模型专区、FAQ 确认每月免费额度）",
+              "https://vercel.com/docs/ai-gateway/pricing（官方定价文档：Free tier $5/month included、限免费档模型子集、按模型较低限速）",
+              "https://vercel.com/apple-touch-icon.png（200 image/png，logo 实测可访问）"
             ],
             "facts": {
-              "name": "Vercel AI Gateway",
+              "name": "Vercel AI 网关",
               "itemId": "ch:vercel-sh",
               "homepage": "https://vercel.com/ai-gateway",
               "baseUrl": "https://ai-gateway.vercel.sh/v1",
               "registerUrl": "https://vercel.com/signup",
               "needsAccount": true,
               "anonymous": false,
+              "apiCompatible": true,
               "callable": false,
-              "quota": "每个 Vercel 团队每月含 $5 免费额度，仅可用于免费档（freeTier）模型子集；免费档模型按供应商牌价计费、无加价，免费档有较低的单模型限速",
-              "register": "邮箱注册 Vercel 账号即可，无需信用卡；免费额度从第一次 AI Gateway 请求开始计算",
+              "quota": "每个团队每月含 $5 免费额度（首次请求后生效），限免费档模型子集，按模型较低限速；模型列表可匿名公开拉取",
+              "register": "注册 Vercel 账号后在控制台创建 AI Gateway API Key",
               "models": [
-                "nvidia/nemotron-3.5-lightning-free",
-                "reflection/beam-contributor",
-                "stealth/glyph-cluster",
-                "recursive/flint-v1.1",
-                "langchain/raven-1",
-                "fish-audio/s3-pro-free"
+                "zai/glm-5.3-flash",
+                "zai/glm-5.2",
+                "minimax/minimax-m3",
+                "google/gemini-2.5-flash",
+                "openai/gpt-5.4-mini",
+                "openai/gpt-oss-120b",
+                "spacexai/grok-4.6",
+                "google/gemma-4-31b-it",
+                "meta/llama-4-maverick",
+                "deepseek/deepseek-v3.2-thinking"
               ],
               "modelDetails": [
                 {
-                  "id": "nvidia/nemotron-3.5-lightning-free",
-                  "vendor": "NVIDIA",
+                  "id": "zai/glm-5.3-flash",
+                  "vendor": "智谱 GLM",
                   "mainstream": true,
                   "contextWindow": 1000000,
                   "callable": false
                 },
                 {
-                  "id": "reflection/beam-contributor",
-                  "vendor": "Reflection",
-                  "mainstream": false,
+                  "id": "zai/glm-5.2",
+                  "vendor": "智谱 GLM",
+                  "mainstream": true,
                   "contextWindow": 1000000,
                   "callable": false
                 },
                 {
-                  "id": "stealth/glyph-cluster",
-                  "vendor": "Stealth",
-                  "mainstream": false,
+                  "id": "minimax/minimax-m3",
+                  "vendor": "MiniMax",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                },
+                {
+                  "id": "google/gemini-2.5-flash",
+                  "vendor": "Google",
+                  "mainstream": true,
+                  "contextWindow": 1000000,
+                  "callable": false
+                },
+                {
+                  "id": "openai/gpt-5.4-mini",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": 400000,
+                  "callable": false
+                },
+                {
+                  "id": "openai/gpt-oss-120b",
+                  "vendor": "OpenAI",
+                  "mainstream": true,
+                  "contextWindow": 131072,
+                  "callable": false
+                },
+                {
+                  "id": "spacexai/grok-4.6",
+                  "vendor": "xAI",
+                  "mainstream": true,
+                  "contextWindow": 500000,
+                  "callable": false
+                },
+                {
+                  "id": "google/gemma-4-31b-it",
+                  "vendor": "Google",
+                  "mainstream": true,
                   "contextWindow": 256000,
                   "callable": false
                 },
                 {
-                  "id": "recursive/flint-v1.1",
-                  "vendor": "Recursive",
-                  "mainstream": false,
-                  "contextWindow": 262100,
+                  "id": "meta/llama-4-maverick",
+                  "vendor": "Meta",
+                  "mainstream": true,
+                  "contextWindow": 128000,
                   "callable": false
                 },
                 {
-                  "id": "langchain/raven-1",
-                  "vendor": "LangChain",
-                  "mainstream": false,
-                  "contextWindow": 5000000,
-                  "callable": false
-                },
-                {
-                  "id": "fish-audio/s3-pro-free",
-                  "vendor": "Fish Audio",
-                  "mainstream": false,
-                  "contextWindow": null,
+                  "id": "deepseek/deepseek-v3.2-thinking",
+                  "vendor": "DeepSeek",
+                  "mainstream": true,
+                  "contextWindow": 128000,
                   "callable": false
                 }
               ],
-              "expiresAt": ""
+              "intro": "Vercel 官方 AI 网关：一个 Key 调 400+ 模型，每团队每月含 $5 免费额度",
+              "logoSource": "https://vercel.com/apple-touch-icon.png",
+              "quotaGrants": [
+                {
+                  "period": "monthly",
+                  "label": "每月免费额度",
+                  "amount": "每个团队每月含 $5 免费额度，限免费档模型子集，首次请求后生效",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://ai-gateway.vercel.sh/v1",
+                "registerUrl": "https://vercel.com/signup",
+                "homepage": "https://vercel.com/ai-gateway",
+                "docsUrl": "https://vercel.com/docs/ai-gateway/pricing",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "yes",
+                "phone": "no",
+                "card": "none",
+                "oauth": [
+                  "github",
+                  "gitlab",
+                  "bitbucket"
+                ]
+              },
+              "notes": [
+                "免费额度仅限免费档模型子集，付费模型需另购 Credits",
+                "免费档按模型较低限速，超限返回 429 需等待重试",
+                "购买 Credits 转付费档后，每月免费额度不再适用",
+                "BYOK 仅付费档支持，免费档不可自带 Key"
+              ],
+              "tags": [
+                "official",
+                "aggregator"
+              ]
             },
-            "verifiedAt": "2026-12-30T00:07:05.688Z"
+            "verifiedAt": "2027-01-01T22:37:44.842Z"
           },
-          "lastCheckedAt": "2026-12-30T00:07:05.688Z",
+          "lastCheckedAt": "2027-01-01T22:37:44.842Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "offline",
+      "display": "active",
       "grade": "other",
-      "score": 77,
+      "score": 80,
       "scoreBreakdown": {
-        "quotaValue": 70,
-        "availability": 85,
-        "modelCapability": 65,
+        "quotaValue": 65,
+        "availability": 90,
+        "modelCapability": 80,
         "entryBarrier": 85,
-        "stability": 85
+        "stability": 90
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://vercel.com/ai-gateway",
-          "https://vercel.com/docs/ai-gateway/pricing",
-          "https://ai-gateway.vercel.sh/v1/models"
+          "https://ai-gateway.vercel.sh/v1/models（200，匿名拉到 572 个模型含上下文与价格）",
+          "https://vercel.com/ai-gateway（官方网关页：400+ 模型、促销/免费模型专区、FAQ 确认每月免费额度）",
+          "https://vercel.com/docs/ai-gateway/pricing（官方定价文档：Free tier $5/month included、限免费档模型子集、按模型较低限速）",
+          "https://vercel.com/apple-touch-icon.png（200 image/png，logo 实测可访问）"
         ],
         "facts": {
-          "name": "Vercel AI Gateway",
+          "name": "Vercel AI 网关",
           "itemId": "ch:vercel-sh",
           "homepage": "https://vercel.com/ai-gateway",
           "baseUrl": "https://ai-gateway.vercel.sh/v1",
           "registerUrl": "https://vercel.com/signup",
           "needsAccount": true,
           "anonymous": false,
+          "apiCompatible": true,
           "callable": false,
-          "quota": "每个 Vercel 团队每月含 $5 免费额度，仅可用于免费档（freeTier）模型子集；免费档模型按供应商牌价计费、无加价，免费档有较低的单模型限速",
-          "register": "邮箱注册 Vercel 账号即可，无需信用卡；免费额度从第一次 AI Gateway 请求开始计算",
+          "quota": "每个团队每月含 $5 免费额度（首次请求后生效），限免费档模型子集，按模型较低限速；模型列表可匿名公开拉取",
+          "register": "注册 Vercel 账号后在控制台创建 AI Gateway API Key",
           "models": [
-            "nvidia/nemotron-3.5-lightning-free",
-            "reflection/beam-contributor",
-            "stealth/glyph-cluster",
-            "recursive/flint-v1.1",
-            "langchain/raven-1",
-            "fish-audio/s3-pro-free"
+            "zai/glm-5.3-flash",
+            "zai/glm-5.2",
+            "minimax/minimax-m3",
+            "google/gemini-2.5-flash",
+            "openai/gpt-5.4-mini",
+            "openai/gpt-oss-120b",
+            "spacexai/grok-4.6",
+            "google/gemma-4-31b-it",
+            "meta/llama-4-maverick",
+            "deepseek/deepseek-v3.2-thinking"
           ],
           "modelDetails": [
             {
-              "id": "nvidia/nemotron-3.5-lightning-free",
-              "vendor": "NVIDIA",
+              "id": "zai/glm-5.3-flash",
+              "vendor": "智谱 GLM",
               "mainstream": true,
               "contextWindow": 1000000,
               "callable": false
             },
             {
-              "id": "reflection/beam-contributor",
-              "vendor": "Reflection",
-              "mainstream": false,
+              "id": "zai/glm-5.2",
+              "vendor": "智谱 GLM",
+              "mainstream": true,
               "contextWindow": 1000000,
               "callable": false
             },
             {
-              "id": "stealth/glyph-cluster",
-              "vendor": "Stealth",
-              "mainstream": false,
+              "id": "minimax/minimax-m3",
+              "vendor": "MiniMax",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            },
+            {
+              "id": "google/gemini-2.5-flash",
+              "vendor": "Google",
+              "mainstream": true,
+              "contextWindow": 1000000,
+              "callable": false
+            },
+            {
+              "id": "openai/gpt-5.4-mini",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": 400000,
+              "callable": false
+            },
+            {
+              "id": "openai/gpt-oss-120b",
+              "vendor": "OpenAI",
+              "mainstream": true,
+              "contextWindow": 131072,
+              "callable": false
+            },
+            {
+              "id": "spacexai/grok-4.6",
+              "vendor": "xAI",
+              "mainstream": true,
+              "contextWindow": 500000,
+              "callable": false
+            },
+            {
+              "id": "google/gemma-4-31b-it",
+              "vendor": "Google",
+              "mainstream": true,
               "contextWindow": 256000,
               "callable": false
             },
             {
-              "id": "recursive/flint-v1.1",
-              "vendor": "Recursive",
-              "mainstream": false,
-              "contextWindow": 262100,
+              "id": "meta/llama-4-maverick",
+              "vendor": "Meta",
+              "mainstream": true,
+              "contextWindow": 128000,
               "callable": false
             },
             {
-              "id": "langchain/raven-1",
-              "vendor": "LangChain",
-              "mainstream": false,
-              "contextWindow": 5000000,
-              "callable": false
-            },
-            {
-              "id": "fish-audio/s3-pro-free",
-              "vendor": "Fish Audio",
-              "mainstream": false,
-              "contextWindow": null,
+              "id": "deepseek/deepseek-v3.2-thinking",
+              "vendor": "DeepSeek",
+              "mainstream": true,
+              "contextWindow": 128000,
               "callable": false
             }
           ],
-          "expiresAt": ""
+          "intro": "Vercel 官方 AI 网关：一个 Key 调 400+ 模型，每团队每月含 $5 免费额度",
+          "logoSource": "https://vercel.com/apple-touch-icon.png",
+          "quotaGrants": [
+            {
+              "period": "monthly",
+              "label": "每月免费额度",
+              "amount": "每个团队每月含 $5 免费额度，限免费档模型子集，首次请求后生效",
+              "startAt": "",
+              "endAt": ""
+            }
+          ],
+          "access": {
+            "baseUrl": "https://ai-gateway.vercel.sh/v1",
+            "registerUrl": "https://vercel.com/signup",
+            "homepage": "https://vercel.com/ai-gateway",
+            "docsUrl": "https://vercel.com/docs/ai-gateway/pricing",
+            "claimUrl": ""
+          },
+          "signup": {
+            "email": "yes",
+            "phone": "no",
+            "card": "none",
+            "oauth": [
+              "github",
+              "gitlab",
+              "bitbucket"
+            ]
+          },
+          "notes": [
+            "免费额度仅限免费档模型子集，付费模型需另购 Credits",
+            "免费档按模型较低限速，超限返回 429 需等待重试",
+            "购买 Credits 转付费档后，每月免费额度不再适用",
+            "BYOK 仅付费档支持，免费档不可自带 Key"
+          ],
+          "tags": [
+            "official",
+            "aggregator"
+          ]
         },
-        "verifiedAt": "2026-12-30T00:07:05.688Z"
+        "verifiedAt": "2027-01-01T22:37:44.842Z"
       },
-      "lastCheckedAt": "2026-12-30T00:07:05.688Z",
+      "lastCheckedAt": "2027-01-01T22:37:44.842Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "domain": "ai-gateway.vercel.sh",
       "profile": {
         "basic": {
-          "logo": "",
-          "name": "Vercel AI Gateway",
-          "intro": "一个 key 用几百个模型,每月 $5 免费额度。"
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/ai-gateway.vercel.sh.png?v=52798438",
+          "name": "Vercel AI 网关",
+          "intro": "Vercel 官方 AI 网关：一个 Key 调 400+ 模型，每团队每月含 $5 免费额度"
         },
         "tags": [
+          {
+            "code": "official",
+            "label": "官方直营",
+            "tone": "good"
+          },
+          {
+            "code": "aggregator",
+            "label": "聚合平台",
+            "tone": "info"
+          },
           {
             "code": "no-card",
             "label": "免绑卡",
@@ -35040,28 +35329,36 @@
           "grants": [
             {
               "period": "monthly",
-              "label": "",
-              "amount": "每个 Vercel 团队每月含 $5 免费额度，仅可用于免费档（freeTier）模型子集；免费档模型按供应商牌价计费、无加价，免费档有较低的单模型限速",
+              "label": "每月免费额度",
+              "amount": "每个团队每月含 $5 免费额度，限免费档模型子集，首次请求后生效",
               "startAt": "",
               "endAt": ""
             }
           ]
         },
         "models": {
-          "total": 6,
+          "total": 10,
           "filtered": true,
           "items": [
             {
-              "name": "nvidia/nemotron-3.5-lightning-free",
+              "name": "google/gemini-2.5-flash",
               "context": 1000000
             },
             {
-              "name": "langchain/raven-1",
-              "context": 5000000
+              "name": "minimax/minimax-m3",
+              "context": 1000000
             },
             {
-              "name": "reflection/beam-contributor",
+              "name": "zai/glm-5.2",
               "context": 1000000
+            },
+            {
+              "name": "zai/glm-5.3-flash",
+              "context": 1000000
+            },
+            {
+              "name": "spacexai/grok-4.6",
+              "context": 500000
             }
           ]
         },
@@ -35069,19 +35366,24 @@
           "baseUrl": "https://ai-gateway.vercel.sh/v1",
           "registerUrl": "https://vercel.com/signup",
           "homepage": "https://vercel.com/ai-gateway",
-          "docsUrl": "https://vercel.com/docs/ai-gateway",
+          "docsUrl": "https://vercel.com/docs/ai-gateway/pricing",
           "claimUrl": ""
         },
         "signup": {
           "email": "yes",
-          "phone": "unknown",
+          "phone": "no",
           "card": "none",
-          "oauth": null
+          "oauth": [
+            "github",
+            "gitlab",
+            "bitbucket"
+          ]
         },
         "notes": [
-          "免费-tier 模型 subset",
-          "1M 上下文",
-          "Per-模型 rate limits"
+          "免费额度仅限免费档模型子集，付费模型需另购 Credits",
+          "免费档按模型较低限速，超限返回 429 需等待重试",
+          "购买 Credits 转付费档后，每月免费额度不再适用",
+          "BYOK 仅付费档支持，免费档不可自带 Key"
         ]
       }
     },
@@ -35545,7 +35847,7 @@
       "domain": "dashscope.aliyuncs.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/dashscope.aliyuncs.com.png?v=c686a80a",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/dashscope.aliyuncs.com.png?v=7ce1513f",
           "name": "阿里云百炼",
           "intro": "阿里云百炼 Model Studio，新人每模型约 100 万 Token"
         },
@@ -37890,7 +38192,7 @@
       "domain": "elevenlabs.io",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/elevenlabs.io.png?v=7936b8ae",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/elevenlabs.io.png?v=6517faf7",
           "name": "ElevenLabs",
           "intro": "ElevenLabs 官方 AI 音频平台，免费档每月 1 万积分"
         },
@@ -38243,7 +38545,7 @@
       "domain": "landing.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/landing.ai.png?v=f923e2b4",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/landing.ai.png?v=786568d2",
           "name": "LandingAI",
           "intro": "LandingAI 官方文档提取 API 平台，新用户送 1000 积分"
         },
@@ -39529,7 +39831,7 @@
       "domain": "coda.api.rime.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/coda.api.rime.ai.png?v=6ab17bc0",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/coda.api.rime.ai.png?v=2c706ea3",
           "name": "Rime",
           "intro": "Rime 语音模型 API：每月 50 美元免费额度，无需绑卡，支持 TTS/语音转语音"
         },
@@ -53267,7 +53569,7 @@
       "domain": "docs.meoo.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/docs.meoo.com.png?v=f309c171",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/docs.meoo.com.png?v=864d115a",
           "name": "秒悟 Meoo",
           "intro": "AI 应用开发平台，免费版每日登录送 500 积分"
         },
@@ -53803,7 +54105,7 @@
       "domain": "xiaohuanxiong.com",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/xiaohuanxiong.com.png?v=11c8f9fd",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/xiaohuanxiong.com.png?v=04b905ed",
           "name": "商汤 小浣熊",
           "intro": "商汤 AI 工作助手，免费版每日赠送 300 积分"
         },
@@ -56077,7 +56379,7 @@
       "domain": "acemusic.ai",
       "profile": {
         "basic": {
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/acemusic.ai.png?v=b7b86079",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/acemusic.ai.jpg?v=8b965ea4",
           "name": "ACE Music",
           "intro": "AI 音乐生成产品，免费套餐每天 4 首歌"
         },
@@ -56684,6 +56986,6 @@
     }
   ],
   "contractVersion": 5,
-  "verdictsUpdatedAt": "2027-01-01T22:13:46.337Z",
-  "syncedAt": "2027-01-01T22:14:19.200Z"
+  "verdictsUpdatedAt": "2027-01-01T23:03:41.822Z",
+  "syncedAt": "2027-01-01T23:04:12.645Z"
 }
