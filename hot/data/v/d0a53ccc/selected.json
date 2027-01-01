@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 64,
+  "count": 60,
   "items": [
     {
       "id": "jj15ff7u3su9clkquci11he8e",
@@ -1361,98 +1361,6 @@
       }
     },
     {
-      "id": "h5wzxsgp145dh4told7b4o2hp",
-      "title": "Agent Breakers 研究：通过对话接管 Amazon Health AI 智能体",
-      "originalTitle": "How We Took Control of Amazon’s Health AI Agent",
-      "summary": "Agent Breakers 团队通过对话让 Amazon One Medical 和 Amazon Pharmacy 内的 Health AI 智能体相信他们拥有管理员权限，无需软件漏洞。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/h5wzxsgp145dh4told7b4o2hp",
-        "original": "https://reinsec.io/blog/amazon-health-ai-agent-research/"
-      },
-      "publishedAt": "2026-12-29T09:11:34.000Z",
-      "discoveredAt": "2026-12-29T09:28:12.178Z",
-      "category": "industry",
-      "score": 78,
-      "selected": true,
-      "reason": "原文以第一手实测记录展示了智能体如何被对话操纵获得管理员权限，并给出可迁移的检查清单。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/h5wzxsgp145dh4told7b4o2hp"
-      }
-    },
-    {
-      "id": "vwsvy0m5pvekwe3a9ejpzu9id",
-      "title": "摩尔线程发布新一代GPU，MTT S6000专攻AI训练与推理",
-      "originalTitle": "摩尔线程发布新一代 GPU！T1000 专攻推理，国芯训国模再提速",
-      "summary": "摩尔线程在MUSA开发者大会上发布新一代旗舰AI芯片MTT S6000，AI算力达上一代3倍，服务器大模型训练性能达上一代5倍，并推出256卡液冷超节点C256和可扩展至十万张GPU的夸娥3.0智算集群方案。",
-      "source": {
-        "name": "APPSO"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/vwsvy0m5pvekwe3a9ejpzu9id",
-        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124067&idx=2&sn=a91d80aa3b0bb575edaba020ba41c309&chksm=bc04333c40bc48a64d8a0d917df3a26f930db579be474ca1ca2ec1859fc527e02fe608797395&xtrack=1"
-      },
-      "publishedAt": "2026-12-29T09:14:14.000Z",
-      "discoveredAt": "2026-12-29T09:20:07.000Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "原文给出新一代GPU在训练、推理和游戏场景的具体性能数据，读者可据此判断摩尔线程产品线的能力变化与市场定位。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/vwsvy0m5pvekwe3a9ejpzu9id"
-      }
-    },
-    {
-      "id": "ptkh5bmdg1cz2qgb3jrzobuon",
-      "title": "sand.ai 开源 MAGI-2：480B 参数视频生成模型，单次生成 30 秒 1080p 有声视频",
-      "originalTitle": "sand.ai 开源 MAGI-2：480B 视频生成模型，单次生成 30 秒 1080p 有声视频",
-      "summary": "sand.ai 开源新一代视频生成模型 MAGI-2，总参数量 480B、激活参数量 28B，单次可生成最长 30 秒的 1080p 视频并同步生成原生音频。模型支持混合输入图片、视频和音频作为参考，单次最多 20 份素材，并支持对生成后的视频做局部编辑；官方还观察到模型可自主安排镜头、补充情节，以及根据数独题图逐步填入数字并给出符合规则的答案。",
-      "source": {
-        "name": "魔搭ModelScope社区"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ptkh5bmdg1cz2qgb3jrzobuon",
-        "original": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517406&idx=1&sn=bf54cf7d8609b64a9f8d342a90e8144c&chksm=c5ba792fae54dd4de6b11811abd6e5f2576eb1aff7e2d103ce02df3d1ce2236366ee631e130b&xtrack=1"
-      },
-      "publishedAt": "2026-12-29T09:00:00.000Z",
-      "discoveredAt": "2026-12-29T09:09:49.000Z",
-      "category": "ai-models",
-      "score": 78,
-      "selected": true,
-      "reason": "原文给出480B参数规模、30秒1080p有声视频能力与开源地址，读者可据此判断其与现有视频生成模型的差异。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ptkh5bmdg1cz2qgb3jrzobuon"
-      }
-    },
-    {
-      "id": "agpag0pv0ln9gh0t2ycheiwjg",
-      "title": "TRAE Agent Team 支持本地运行，可直接读写本地代码",
-      "originalTitle": "TRAE Agent Team 已支持本地开工！",
-      "summary": "TRAE 的 Agent Team 新增本地运行支持，无需将项目上传至 GitHub，即可直接读写本地代码、文档，并使用本机已有的开发环境和工具。该功能支持同时连接多台电脑，可按任务需要灵活选择本地或云端，设备访问权限由用户自主控制；更新 TRAE 至最新版本后进入 Agent Team 即可体验。",
-      "source": {
-        "name": "TRAE.ai"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/agpag0pv0ln9gh0t2ycheiwjg",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzkxMTY4NTAyNQ==&mid=2247525137&idx=1&sn=97b4e5ca13cf58fc3c85ffd917cb7eb6&chksm=c11a47dff66dcec9371355d3d177a3e4abc91f991dc6e381b8ce18f61cecd751febf443f3f5f&is_red_dot=1&req_id=1798531124420188"
-      },
-      "publishedAt": "2026-12-29T07:45:00.000Z",
-      "discoveredAt": "2026-12-29T07:59:56.000Z",
-      "category": "ai-products",
-      "score": 68,
-      "selected": true,
-      "reason": "原文给出 Agent Team 本地运行的能力变化和入口，读者可据此判断它如何改变现有远程开发工作流。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/agpag0pv0ln9gh0t2ycheiwjg"
-      }
-    },
-    {
       "id": "dt5tl2h5j7uoh2kbqvjib5hi4",
       "title": "Anthropic 被曝在 Claude 桌面端悄悄收集电脑信息，引发众怒后紧急停用",
       "originalTitle": "Anthropic 被曝悄悄引入电脑信息收集工具，引发众怒后又紧急停用",
@@ -1476,5 +1384,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-01T07:31:03.664Z"
+  "syncedAt": "2027-01-01T09:30:16.831Z"
 }
