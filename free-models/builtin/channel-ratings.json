@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 42,
-  "updatedAt": "2027-01-01T21:00:38.231Z",
+  "version": 43,
+  "updatedAt": "2027-01-01T21:14:47.245Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -342,11 +342,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 64,
-      "display": "offline",
+      "score": 77,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.braintrust.dev/v1/proxy",
-      "homepage": "https://www.braintrust.dev/",
+      "homepage": "https://www.braintrust.dev",
       "domain": "api.braintrust.dev",
       "omrProviderIds": [
         "builtin:braintrust-dev"
@@ -380,7 +380,7 @@
       "display": "offline",
       "routerStatus": "none",
       "baseUrl": "https://api.cantrustai.xyz/v1",
-      "homepage": "https://cantrustai.xyz/",
+      "homepage": "https://cantrustai.xyz",
       "domain": "api.cantrustai.xyz",
       "omrProviderIds": [],
       "omrChannelIds": []
@@ -391,8 +391,8 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 72,
-      "display": "offline",
+      "score": 75,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.ccode.si/v1",
       "homepage": "https://ccode.si",
@@ -408,11 +408,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 53,
-      "display": "offline",
+      "score": 51,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.cerebras.ai/v1",
-      "homepage": "https://cerebras.ai/inference",
+      "homepage": "https://cloud.cerebras.ai",
       "domain": "api.cerebras.ai",
       "omrProviderIds": [],
       "omrChannelIds": []
@@ -423,11 +423,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 76,
+      "score": 79,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1",
-      "homepage": "https://developers.cloudflare.com",
+      "homepage": "https://dash.cloudflare.com",
       "domain": "api.cloudflare.com",
       "omrProviderIds": [],
       "omrChannelIds": []
@@ -438,8 +438,8 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 75,
-      "display": "offline",
+      "score": 71,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.codiv.ai/v1",
       "homepage": "https://codiv.ai",
@@ -453,13 +453,15 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 77,
-      "display": "offline",
+      "score": 73,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.cohere.com/compatibility/v1",
-      "homepage": "https://cohere.com",
+      "homepage": "https://dashboard.cohere.com",
       "domain": "api.cohere.com",
-      "omrProviderIds": [],
+      "omrProviderIds": [
+        "cohere"
+      ],
       "omrChannelIds": []
     },
     {
@@ -472,7 +474,7 @@
       "display": "offline",
       "routerStatus": "none",
       "baseUrl": "https://api.deepseek.com/v1",
-      "homepage": "https://platform.deepseek.com/api_keys",
+      "homepage": "https://platform.deepseek.com",
       "domain": "api.deepseek.com",
       "omrProviderIds": [
         "builtin:deepseek-com"
@@ -2256,5 +2258,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2027-01-01T21:01:03.279Z"
+  "syncedAt": "2027-01-01T21:15:22.432Z"
 }
