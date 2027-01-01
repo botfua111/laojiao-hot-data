@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 46,
-  "updatedAt": "2027-01-01T22:13:52.367Z",
+  "version": 47,
+  "updatedAt": "2027-01-01T22:37:50.235Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -1386,7 +1386,7 @@
       "display": "offline",
       "routerStatus": "none",
       "baseUrl": "https://api.tokenjuice.ai/v1",
-      "homepage": "https://tokenjuice.ai/",
+      "homepage": "https://tokenjuice.ai",
       "domain": "api.tokenjuice.ai",
       "omrProviderIds": [
         "builtin:tokenjuice-ai"
@@ -1416,7 +1416,7 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 62,
+      "score": 77,
       "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://maas-api.unisound.com/v1",
@@ -1437,7 +1437,7 @@
       "display": "offline",
       "routerStatus": "none",
       "baseUrl": "https://api.upstage.ai/v1",
-      "homepage": "https://console.upstage.ai",
+      "homepage": "https://www.upstage.ai",
       "domain": "api.upstage.ai",
       "omrProviderIds": [
         "builtin:upstage-ai"
@@ -1450,8 +1450,8 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 77,
-      "display": "offline",
+      "score": 80,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://ai-gateway.vercel.sh/v1",
       "homepage": "https://vercel.com/ai-gateway",
@@ -1471,7 +1471,7 @@
       "display": "offline",
       "routerStatus": "none",
       "baseUrl": "https://api.vikasit.ai/v1",
-      "homepage": "https://vikasit.ai/",
+      "homepage": "https://vikasit.ai",
       "domain": "api.vikasit.ai",
       "omrProviderIds": [
         "builtin:vikasit-ai"
@@ -1527,6 +1527,21 @@
       "omrProviderIds": [
         "builtin:vmodel-ai"
       ],
+      "omrChannelIds": []
+    },
+    {
+      "itemId": "ch:xevopay-ru",
+      "name": "Xevo",
+      "group": "api",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 69,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "https://api.xevopay.ru/v1",
+      "homepage": "https://xevopay.ru",
+      "domain": "api.xevopay.ru",
+      "omrProviderIds": [],
       "omrChannelIds": []
     },
     {
@@ -2258,5 +2273,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2027-01-01T22:14:19.270Z"
+  "syncedAt": "2027-01-01T22:38:18.642Z"
 }

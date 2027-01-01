@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 30,
-  "updatedAt": "2027-01-01T22:13:52.367Z",
+  "version": 31,
+  "updatedAt": "2027-01-01T22:37:50.235Z",
   "channels": [
     {
       "key": "builtin:340c3ae118",
@@ -701,7 +701,7 @@
       "note": "",
       "group": "api",
       "grade": "other",
-      "score": 62,
+      "score": 77,
       "domain": "maas-api.unisound.com"
     },
     {
@@ -1385,7 +1385,27 @@
       "domain": "api.modelverse.cn",
       "grade": "other",
       "score": 68
+    },
+    {
+      "key": "builtin:xevopay-ru",
+      "name": "Xevo",
+      "baseUrl": "https://api.xevopay.ru/v1",
+      "protocol": "openai",
+      "models": [
+        "GPT-6 Astra",
+        "GPT-6 Sol",
+        "GPT-6 Terra"
+      ],
+      "homepage": "https://xevopay.ru",
+      "registerUrl": "https://xevopay.ru/",
+      "needAccount": true,
+      "sourceItemId": "ch:xevopay-ru",
+      "note": "",
+      "group": "api",
+      "domain": "api.xevopay.ru",
+      "grade": "other",
+      "score": 69
     }
   ],
-  "syncedAt": "2027-01-01T22:14:19.265Z"
+  "syncedAt": "2027-01-01T22:38:18.639Z"
 }
