@@ -13,8 +13,8 @@
       "perk": 53
     },
     "merged": 23,
-    "integrated": 5,
-    "offline": 43,
+    "integrated": 6,
+    "offline": 41,
     "featured": 17,
     "excellent": 1,
     "good": 5,
@@ -38,15 +38,11 @@
     }
   ],
   "today": {
-    "date": "2026-12-31",
-    "comparedDate": "2026-12-30",
+    "date": "2027-01-01",
+    "comparedDate": "2026-12-31",
     "hasYesterday": true,
-    "count": 3,
-    "newIds": [
-      "ch:06f18dfb6b",
-      "ch:bypassed-sh",
-      "ch:modelverse-cn"
-    ]
+    "count": 0,
+    "newIds": []
   },
   "items": [
     {
@@ -6329,35 +6325,34 @@
           "updatedAt": "2026-12-05T14:13:30.537Z",
           "modelsCount": 1,
           "tags": [],
-          "display": "offline",
+          "display": "active",
           "grade": "other",
-          "score": 76,
+          "score": 70,
           "scoreBreakdown": {
-            "quotaValue": 70,
-            "availability": 85,
-            "modelCapability": 75,
+            "quotaValue": 65,
+            "availability": 80,
+            "modelCapability": 60,
             "entryBarrier": 85,
-            "stability": 60
+            "stability": 55
           },
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://www.mixlayer.com/",
-              "https://mixlayer.ai/_openrouter/v2/models",
+              "https://www.mixlayer.com/pricing",
               "https://models.mixlayer.ai/v1/models"
             ],
             "facts": {
               "name": "Mixlayer",
               "itemId": "ch:models-mixlayer-ai",
-              "homepage": "https://www.mixlayer.com/",
+              "homepage": "https://www.mixlayer.com",
               "baseUrl": "https://models.mixlayer.ai/v1",
-              "registerUrl": "https://console.mixlayer.com/app/api-keys",
+              "registerUrl": "https://console.mixlayer.com/sign-up",
               "needsAccount": true,
               "anonymous": false,
               "callable": false,
-              "quota": "qwen/qwen3.5-4b-free 输入输出均 $0/百万 tokens，免费模型无需预付额度、无需绑卡；月价值粗估 $9–15",
-              "register": "注册 Mixlayer 账号，控制台创建 API Key，不要求绑卡或预付",
+              "quota": "Qwen3.5-4B 免费模型，输入输出均 $0/百万 tokens，无需预付额度、无需绑卡，262K 上下文",
+              "register": "注册 Mixlayer 账号，控制台创建 API Key",
               "models": [
                 "qwen/qwen3.5-4b-free"
               ],
@@ -6370,43 +6365,75 @@
                   "callable": false
                 }
               ],
-              "expiresAt": ""
+              "expiresAt": "",
+              "intro": "Mixlayer 无服务器模型 API 网关，Qwen3.5-4B 免费模型输入输出零价格",
+              "logoSource": "https://www.mixlayer.com/icons.png",
+              "quotaGrants": [
+                {
+                  "period": "other",
+                  "label": "免费模型",
+                  "amount": "Qwen3.5-4B 免费模型输入输出 $0/百万 tokens，262K 上下文，无需预付额度",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://models.mixlayer.ai/v1",
+                "registerUrl": "https://console.mixlayer.com/sign-up",
+                "homepage": "https://www.mixlayer.com",
+                "docsUrl": "https://www.mixlayer.com/pricing",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "unknown",
+                "phone": "unknown",
+                "card": "none",
+                "oauth": null
+              },
+              "notes": [
+                "第三方中转网关，非模型厂商官方渠道",
+                "免费模型限速按组织动态调整，超限返回 429",
+                "仅 Qwen3.5-4B 一款免费，其余模型均付费"
+              ],
+              "tags": [
+                "relay",
+                "risk-stability"
+              ]
             },
-            "verifiedAt": "2026-12-29T19:09:36.225Z"
+            "verifiedAt": "2026-12-31T21:06:52.812Z"
           },
-          "lastCheckedAt": "2026-12-29T19:09:36.225Z",
+          "lastCheckedAt": "2026-12-31T21:06:52.812Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "offline",
+      "display": "active",
       "grade": "other",
-      "score": 76,
+      "score": 70,
       "scoreBreakdown": {
-        "quotaValue": 70,
-        "availability": 85,
-        "modelCapability": 75,
+        "quotaValue": 65,
+        "availability": 80,
+        "modelCapability": 60,
         "entryBarrier": 85,
-        "stability": 60
+        "stability": 55
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://www.mixlayer.com/",
-          "https://mixlayer.ai/_openrouter/v2/models",
+          "https://www.mixlayer.com/pricing",
           "https://models.mixlayer.ai/v1/models"
         ],
         "facts": {
           "name": "Mixlayer",
           "itemId": "ch:models-mixlayer-ai",
-          "homepage": "https://www.mixlayer.com/",
+          "homepage": "https://www.mixlayer.com",
           "baseUrl": "https://models.mixlayer.ai/v1",
-          "registerUrl": "https://console.mixlayer.com/app/api-keys",
+          "registerUrl": "https://console.mixlayer.com/sign-up",
           "needsAccount": true,
           "anonymous": false,
           "callable": false,
-          "quota": "qwen/qwen3.5-4b-free 输入输出均 $0/百万 tokens，免费模型无需预付额度、无需绑卡；月价值粗估 $9–15",
-          "register": "注册 Mixlayer 账号，控制台创建 API Key，不要求绑卡或预付",
+          "quota": "Qwen3.5-4B 免费模型，输入输出均 $0/百万 tokens，无需预付额度、无需绑卡，262K 上下文",
+          "register": "注册 Mixlayer 账号，控制台创建 API Key",
           "models": [
             "qwen/qwen3.5-4b-free"
           ],
@@ -6419,26 +6446,75 @@
               "callable": false
             }
           ],
-          "expiresAt": ""
+          "expiresAt": "",
+          "intro": "Mixlayer 无服务器模型 API 网关，Qwen3.5-4B 免费模型输入输出零价格",
+          "logoSource": "https://www.mixlayer.com/icons.png",
+          "quotaGrants": [
+            {
+              "period": "other",
+              "label": "免费模型",
+              "amount": "Qwen3.5-4B 免费模型输入输出 $0/百万 tokens，262K 上下文，无需预付额度",
+              "startAt": "",
+              "endAt": ""
+            }
+          ],
+          "access": {
+            "baseUrl": "https://models.mixlayer.ai/v1",
+            "registerUrl": "https://console.mixlayer.com/sign-up",
+            "homepage": "https://www.mixlayer.com",
+            "docsUrl": "https://www.mixlayer.com/pricing",
+            "claimUrl": ""
+          },
+          "signup": {
+            "email": "unknown",
+            "phone": "unknown",
+            "card": "none",
+            "oauth": null
+          },
+          "notes": [
+            "第三方中转网关，非模型厂商官方渠道",
+            "免费模型限速按组织动态调整，超限返回 429",
+            "仅 Qwen3.5-4B 一款免费，其余模型均付费"
+          ],
+          "tags": [
+            "relay",
+            "risk-stability"
+          ]
         },
-        "verifiedAt": "2026-12-29T19:09:36.225Z"
+        "verifiedAt": "2026-12-31T21:06:52.812Z"
       },
-      "lastCheckedAt": "2026-12-29T19:09:36.225Z",
+      "lastCheckedAt": "2026-12-31T21:06:52.812Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "domain": "models.mixlayer.ai",
       "profile": {
         "basic": {
           "logo": "",
           "name": "Mixlayer",
-          "intro": "中转站/第三方产品：无服务器开源模型 API 网关，非模型厂商官方渠道；仅 Qwen3.5-4B …"
+          "intro": "Mixlayer 无服务器模型 API 网关，Qwen3.5-4B 免费模型输入输出零价格"
         },
-        "tags": [],
+        "tags": [
+          {
+            "code": "risk-stability",
+            "label": "稳定性存疑",
+            "tone": "warn"
+          },
+          {
+            "code": "relay",
+            "label": "第三方中转",
+            "tone": "warn"
+          },
+          {
+            "code": "no-card",
+            "label": "免绑卡",
+            "tone": "good"
+          }
+        ],
         "quota": {
           "grants": [
             {
-              "period": "once",
-              "label": "",
-              "amount": "qwen/qwen3.5-4b-free 输入输出均 $0/百万 tokens，免费模型无需预付额度、无需绑卡；月价值粗估 $9–15",
+              "period": "other",
+              "label": "免费模型",
+              "amount": "Qwen3.5-4B 免费模型输入输出 $0/百万 tokens，262K 上下文，无需预付额度",
               "startAt": "",
               "endAt": ""
             }
@@ -6456,23 +6532,21 @@
         },
         "access": {
           "baseUrl": "https://models.mixlayer.ai/v1",
-          "registerUrl": "https://console.mixlayer.com/app/api-keys",
-          "homepage": "https://www.mixlayer.com/",
+          "registerUrl": "https://console.mixlayer.com/sign-up",
+          "homepage": "https://www.mixlayer.com",
           "docsUrl": "https://www.mixlayer.com/pricing",
           "claimUrl": ""
         },
         "signup": {
           "email": "unknown",
           "phone": "unknown",
-          "card": "required",
+          "card": "none",
           "oauth": null
         },
         "notes": [
-          "中转站/第三方产品：无服务器开源模型 API 网关，非模型厂商官方渠道",
-          "仅 Qwen3.5-4B 一款免费模型，其余付费",
-          "稳定性与持续性存在调整/下线风险。",
-          "注册 Mixlayer 账号，控制台创建 API Key。",
-          "免费模型无需预付额度，无需绑卡（绑卡仅用于付费充值）。"
+          "第三方中转网关，非模型厂商官方渠道",
+          "免费模型限速按组织动态调整，超限返回 429",
+          "仅 Qwen3.5-4B 一款免费，其余模型均付费"
         ]
       }
     },
@@ -14362,13 +14436,13 @@
           "updatedAt": "2026-11-13T08:23:10.036Z",
           "modelsCount": 1,
           "tags": [],
-          "display": "offline",
+          "display": "active",
           "grade": "other",
-          "score": 70,
+          "score": 62,
           "scoreBreakdown": {
-            "quotaValue": 70,
-            "availability": 85,
-            "modelCapability": 65,
+            "quotaValue": 55,
+            "availability": 80,
+            "modelCapability": 55,
             "entryBarrier": 45,
             "stability": 80
           },
@@ -14376,38 +14450,72 @@
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://maas.unisound.com",
               "https://maas.unisound.com/token-plan",
-              "https://maas.unisound.com/docs/token-plan/overview"
+              "https://maas.unisound.com/docs/token-plan/overview",
+              "https://maas.unisound.com/docs/guide/quickstart",
+              "https://maas-api.unisound.com/v1/models"
             ],
             "facts": {
               "name": "云知声 Token Hub",
               "itemId": "ch:unisound-com",
               "homepage": "https://maas.unisound.com",
               "baseUrl": "https://maas-api.unisound.com/v1",
-              "registerUrl": "https://maas.unisound.com/token-plan",
+              "registerUrl": "https://maas.unisound.com",
               "needsAccount": true,
               "anonymous": false,
               "callable": false,
-              "quota": "U Plan 免费档：每周 2500 积分 + 5 小时动态窗口 500 积分，可调用 U2-Flash；文档估算高缓存命中下每周约 6068 万 tokens、每月约 2.64 亿 tokens；另有 U2-ASR 8 小时、U2-TTS 4 万字符、U2-OCR 等赠送额度",
-              "register": "手机号注册，需实名认证，免绑卡",
+              "quota": "U Plan 免费档：每周 2500 积分 + 5 小时窗口 500 积分，可调用 U2-Flash 等模型",
+              "register": "手机号登录即注册，需完成实名认证后领取",
               "models": [
                 "u2-flash"
               ],
               "modelDetails": [
                 {
                   "id": "u2-flash",
-                  "vendor": "云知声 Unisound",
+                  "vendor": "云知声",
                   "mainstream": false,
                   "contextWindow": 1000000,
                   "callable": false
                 }
               ],
-              "expiresAt": ""
+              "expiresAt": "",
+              "intro": "云知声 Token Hub，U Plan 免费档提供周积分与多模型调用额度",
+              "logoSource": "https://maas.unisound.com/icons.png",
+              "quotaGrants": [
+                {
+                  "period": "weekly",
+                  "label": "周积分",
+                  "amount": "U Plan 免费档每周刷新 2500 积分，另有 5 小时窗口 500 积分，可调用 U2-Flash",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://maas-api.unisound.com/v1",
+                "registerUrl": "https://maas.unisound.com",
+                "homepage": "https://maas.unisound.com",
+                "docsUrl": "https://maas.unisound.com/docs/token-plan/overview",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "unknown",
+                "phone": "yes",
+                "card": "none",
+                "oauth": null
+              },
+              "notes": [
+                "手机号注册并完成实名认证后才能使用",
+                "免费档积分每周刷新，未用完不结转到下周期",
+                "U2-Flash 调用按输入输出积分系数扣减"
+              ],
+              "tags": [
+                "official",
+                "realname"
+              ]
             },
-            "verifiedAt": "2026-12-29T18:42:26.683Z"
+            "verifiedAt": "2026-12-31T21:06:52.812Z"
           },
-          "lastCheckedAt": "2026-12-29T18:42:26.683Z",
+          "lastCheckedAt": "2026-12-31T21:06:52.812Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         },
         {
@@ -34313,15 +34421,15 @@
           "hot": false,
           "createdAt": "",
           "updatedAt": "",
-          "display": "offline",
+          "display": "active",
           "grade": "other",
-          "score": 59,
+          "score": 68,
           "scoreBreakdown": {
-            "quotaValue": 35,
+            "quotaValue": 65,
             "availability": 80,
-            "modelCapability": 45,
-            "entryBarrier": 85,
-            "stability": 65
+            "modelCapability": 60,
+            "entryBarrier": 70,
+            "stability": 60
           },
           "routerStatus": "none",
           "verification": {
@@ -34333,39 +34441,70 @@
             "facts": {
               "name": "面壁智能 MiniCPM",
               "itemId": "ch:modelbest-cn",
-              "homepage": "https://platform.modelbest.cn/",
+              "homepage": "https://platform.modelbest.cn",
               "baseUrl": "https://api.modelbest.cn/v1",
-              "registerUrl": "https://platform.modelbest.cn/console/docs/models",
+              "registerUrl": "https://platform.modelbest.cn/console",
               "needsAccount": true,
               "anonymous": false,
               "callable": false,
-              "quota": "MiniCPM-OCR-1.0 与 MiniCPM-OCR-Jev 输入输出限时免费（积分/百万 Token，0 积分）；新账号另送 100 积分；官方未公布截止日期，价格与模型变动提前一周公告",
-              "register": "登录面壁开放平台，在控制台创建 API Key，OpenAI 兼容；官方原文未写明实名要求",
+              "quota": "MiniCPM-OCR-1.0、MiniCPM-OCR-Jev 两款文档模型输入输出限时免费，不扣积分，256K 上下文",
+              "register": "控制台注册后创建 API Key，OpenAI 兼容调用",
               "models": [
-                "minicpm-v-ocr-1.0",
-                "minicpm-v-ocr-jev"
+                "MiniCPM-OCR-1.0",
+                "MiniCPM-OCR-Jev"
               ],
               "modelDetails": [
                 {
-                  "id": "minicpm-v-ocr-1.0",
+                  "id": "MiniCPM-OCR-1.0",
                   "vendor": "面壁智能",
                   "mainstream": true,
-                  "contextWindow": null,
+                  "contextWindow": 262144,
                   "callable": false
                 },
                 {
-                  "id": "minicpm-v-ocr-jev",
+                  "id": "MiniCPM-OCR-Jev",
                   "vendor": "面壁智能",
                   "mainstream": true,
-                  "contextWindow": null,
+                  "contextWindow": 262144,
                   "callable": false
                 }
               ],
-              "expiresAt": ""
+              "expiresAt": "",
+              "intro": "面壁智能开放平台，MiniCPM-OCR 两款文档模型输入输出限时免费",
+              "logoSource": "https://platform.modelbest.cn/console/apple-touch-icon.png",
+              "quotaGrants": [
+                {
+                  "period": "other",
+                  "label": "限时免费",
+                  "amount": "MiniCPM-OCR 两款文档模型输入输出限时免费不扣积分，无明确截止日",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://api.modelbest.cn/v1",
+                "registerUrl": "https://platform.modelbest.cn/console",
+                "homepage": "https://platform.modelbest.cn",
+                "docsUrl": "https://platform.modelbest.cn/console/docs/models",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "unknown",
+                "phone": "unknown",
+                "card": "none",
+                "oauth": null
+              },
+              "notes": [
+                "需在平台控制台创建 API Key 后调用",
+                "限免未公布截止日，可能随时转收费"
+              ],
+              "tags": [
+                "limited"
+              ]
             },
-            "verifiedAt": "2026-12-29T19:09:36.225Z"
+            "verifiedAt": "2026-12-31T21:06:52.812Z"
           },
-          "lastCheckedAt": "2026-12-29T19:09:36.225Z",
+          "lastCheckedAt": "2026-12-31T21:06:52.812Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         },
         {
@@ -34415,15 +34554,15 @@
           "hot": false,
           "createdAt": "",
           "updatedAt": "",
-          "display": "offline",
+          "display": "active",
           "grade": "other",
-          "score": 64,
+          "score": 69,
           "scoreBreakdown": {
-            "quotaValue": 35,
+            "quotaValue": 65,
             "availability": 80,
-            "modelCapability": 70,
-            "entryBarrier": 85,
-            "stability": 65
+            "modelCapability": 65,
+            "entryBarrier": 70,
+            "stability": 60
           },
           "routerStatus": "none",
           "verification": {
@@ -34435,51 +34574,82 @@
             "facts": {
               "name": "面壁智能 MiniCPM",
               "itemId": "ch:modelbest-cn",
-              "homepage": "https://platform.modelbest.cn/",
+              "homepage": "https://platform.modelbest.cn",
               "baseUrl": "https://api.modelbest.cn/v1",
-              "registerUrl": "https://platform.modelbest.cn/console/docs/models",
+              "registerUrl": "https://platform.modelbest.cn/console",
               "needsAccount": true,
               "anonymous": false,
               "callable": false,
-              "quota": "MiniCPM-V-4.7-1B 与 MiniCPM-V-4.7-35B-A3B 输入输出限时免费（积分/百万 Token，0 积分）；支持文本、图像、视频输入，256K 上下文；官方未公布截止日期，价格与模型变动提前一周公告",
-              "register": "登录面壁开放平台，在控制台创建 API Key，OpenAI 兼容；官方原文未写明实名要求",
+              "quota": "MiniCPM-V-4.7-1B、MiniCPM-V-4.7-35B-A3B 两款视觉模型输入输出限时免费，256K 上下文",
+              "register": "控制台注册后创建 API Key，OpenAI 兼容调用",
               "models": [
-                "minicpm-v-4.7-1b",
-                "minicpm-v-4.7-35b-a3b"
+                "MiniCPM-V-4.7-1B",
+                "MiniCPM-V-4.7-35B-A3B"
               ],
               "modelDetails": [
                 {
-                  "id": "minicpm-v-4.7-1b",
+                  "id": "MiniCPM-V-4.7-1B",
                   "vendor": "面壁智能",
                   "mainstream": true,
-                  "contextWindow": 256000,
+                  "contextWindow": 262144,
                   "callable": false
                 },
                 {
-                  "id": "minicpm-v-4.7-35b-a3b",
+                  "id": "MiniCPM-V-4.7-35B-A3B",
                   "vendor": "面壁智能",
                   "mainstream": true,
-                  "contextWindow": 256000,
+                  "contextWindow": 262144,
                   "callable": false
                 }
               ],
-              "expiresAt": ""
+              "expiresAt": "",
+              "intro": "面壁智能开放平台，MiniCPM-V 4.7 两款视觉模型输入输出限时免费",
+              "logoSource": "https://platform.modelbest.cn/console/apple-touch-icon.png",
+              "quotaGrants": [
+                {
+                  "period": "other",
+                  "label": "限时免费",
+                  "amount": "MiniCPM-V 4.7 两款视觉模型输入输出限时免费不扣积分，256K 上下文，无明确截止日",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://api.modelbest.cn/v1",
+                "registerUrl": "https://platform.modelbest.cn/console",
+                "homepage": "https://platform.modelbest.cn",
+                "docsUrl": "https://platform.modelbest.cn/console/docs/models",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "unknown",
+                "phone": "unknown",
+                "card": "none",
+                "oauth": null
+              },
+              "notes": [
+                "需在平台控制台创建 API Key 后调用",
+                "限免未公布截止日，可能随时转收费"
+              ],
+              "tags": [
+                "limited"
+              ]
             },
-            "verifiedAt": "2026-12-29T19:09:36.225Z"
+            "verifiedAt": "2026-12-31T21:06:52.812Z"
           },
-          "lastCheckedAt": "2026-12-29T19:09:36.225Z",
+          "lastCheckedAt": "2026-12-31T21:06:52.812Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "offline",
+      "display": "active",
       "grade": "other",
-      "score": 59,
+      "score": 69,
       "scoreBreakdown": {
-        "quotaValue": 35,
+        "quotaValue": 65,
         "availability": 80,
-        "modelCapability": 45,
-        "entryBarrier": 85,
-        "stability": 65
+        "modelCapability": 65,
+        "entryBarrier": 70,
+        "stability": 60
       },
       "routerStatus": "none",
       "verification": {
@@ -34491,54 +34661,96 @@
         "facts": {
           "name": "面壁智能 MiniCPM",
           "itemId": "ch:modelbest-cn",
-          "homepage": "https://platform.modelbest.cn/",
+          "homepage": "https://platform.modelbest.cn",
           "baseUrl": "https://api.modelbest.cn/v1",
-          "registerUrl": "https://platform.modelbest.cn/console/docs/models",
+          "registerUrl": "https://platform.modelbest.cn/console",
           "needsAccount": true,
           "anonymous": false,
           "callable": false,
-          "quota": "MiniCPM-OCR-1.0 与 MiniCPM-OCR-Jev 输入输出限时免费（积分/百万 Token，0 积分）；新账号另送 100 积分；官方未公布截止日期，价格与模型变动提前一周公告",
-          "register": "登录面壁开放平台，在控制台创建 API Key，OpenAI 兼容；官方原文未写明实名要求",
+          "quota": "MiniCPM-V-4.7-1B、MiniCPM-V-4.7-35B-A3B 两款视觉模型输入输出限时免费，256K 上下文",
+          "register": "控制台注册后创建 API Key，OpenAI 兼容调用",
           "models": [
-            "minicpm-v-ocr-1.0",
-            "minicpm-v-ocr-jev"
+            "MiniCPM-V-4.7-1B",
+            "MiniCPM-V-4.7-35B-A3B"
           ],
           "modelDetails": [
             {
-              "id": "minicpm-v-ocr-1.0",
+              "id": "MiniCPM-V-4.7-1B",
               "vendor": "面壁智能",
               "mainstream": true,
-              "contextWindow": null,
+              "contextWindow": 262144,
               "callable": false
             },
             {
-              "id": "minicpm-v-ocr-jev",
+              "id": "MiniCPM-V-4.7-35B-A3B",
               "vendor": "面壁智能",
               "mainstream": true,
-              "contextWindow": null,
+              "contextWindow": 262144,
               "callable": false
             }
           ],
-          "expiresAt": ""
+          "expiresAt": "",
+          "intro": "面壁智能开放平台，MiniCPM-V 4.7 两款视觉模型输入输出限时免费",
+          "logoSource": "https://platform.modelbest.cn/console/apple-touch-icon.png",
+          "quotaGrants": [
+            {
+              "period": "other",
+              "label": "限时免费",
+              "amount": "MiniCPM-V 4.7 两款视觉模型输入输出限时免费不扣积分，256K 上下文，无明确截止日",
+              "startAt": "",
+              "endAt": ""
+            }
+          ],
+          "access": {
+            "baseUrl": "https://api.modelbest.cn/v1",
+            "registerUrl": "https://platform.modelbest.cn/console",
+            "homepage": "https://platform.modelbest.cn",
+            "docsUrl": "https://platform.modelbest.cn/console/docs/models",
+            "claimUrl": ""
+          },
+          "signup": {
+            "email": "unknown",
+            "phone": "unknown",
+            "card": "none",
+            "oauth": null
+          },
+          "notes": [
+            "需在平台控制台创建 API Key 后调用",
+            "限免未公布截止日，可能随时转收费"
+          ],
+          "tags": [
+            "limited"
+          ]
         },
-        "verifiedAt": "2026-12-29T19:09:36.225Z"
+        "verifiedAt": "2026-12-31T21:06:52.812Z"
       },
-      "lastCheckedAt": "2026-12-29T19:09:36.225Z",
+      "lastCheckedAt": "2026-12-31T21:06:52.812Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
       "domain": "api.modelbest.cn",
       "profile": {
         "basic": {
-          "logo": "",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/free-models/logos/api.modelbest.cn.png?v=94264dbf",
           "name": "面壁智能 MiniCPM",
-          "intro": "免费（两款 OCR 模型输入和输出限时免费）"
+          "intro": "面壁智能开放平台，MiniCPM-V 4.7 两款视觉模型输入输出限时免费"
         },
-        "tags": [],
+        "tags": [
+          {
+            "code": "limited",
+            "label": "限时活动",
+            "tone": "warn"
+          },
+          {
+            "code": "no-card",
+            "label": "免绑卡",
+            "tone": "good"
+          }
+        ],
         "quota": {
           "grants": [
             {
-              "period": "once",
-              "label": "",
-              "amount": "MiniCPM-OCR-1.0 与 MiniCPM-OCR-Jev 输入输出限时免费（积分/百万 Token，0 积分）；新账号另送 100 积分；官方未公布截止日期，价格与模型变动提前一周公告",
+              "period": "other",
+              "label": "限时免费",
+              "amount": "MiniCPM-V 4.7 两款视觉模型输入输出限时免费不扣积分，256K 上下文，无明确截止日",
               "startAt": "",
               "endAt": ""
             }
@@ -34549,30 +34761,31 @@
           "filtered": false,
           "items": [
             {
-              "name": "minicpm-v-ocr-1.0",
-              "context": null
+              "name": "MiniCPM-V-4.7-1B",
+              "context": 262144
             },
             {
-              "name": "minicpm-v-ocr-jev",
-              "context": null
+              "name": "MiniCPM-V-4.7-35B-A3B",
+              "context": 262144
             }
           ]
         },
         "access": {
           "baseUrl": "https://api.modelbest.cn/v1",
-          "registerUrl": "https://platform.modelbest.cn/console/docs/models",
-          "homepage": "https://platform.modelbest.cn/",
-          "docsUrl": "",
+          "registerUrl": "https://platform.modelbest.cn/console",
+          "homepage": "https://platform.modelbest.cn",
+          "docsUrl": "https://platform.modelbest.cn/console/docs/models",
           "claimUrl": "https://platform.modelbest.cn/console/docs/models"
         },
         "signup": {
           "email": "unknown",
           "phone": "unknown",
-          "card": "unknown",
+          "card": "none",
           "oauth": null
         },
         "notes": [
-          "两款 OCR 模型输入和输出限时免费"
+          "需在平台控制台创建 API Key 后调用",
+          "限免未公布截止日，可能随时转收费"
         ]
       }
     },
@@ -47894,7 +48107,8 @@
             "stability": 70
           },
           "periodTag": "other",
-          "routerStatus": "none",
+          "routerStatus": "integrated",
+          "routerChannelKey": "builtin:workbuddy-ai",
           "verification": {
             "method": "agent",
             "evidence": [
@@ -47937,14 +48151,14 @@
                   "vendor": "腾讯 混元",
                   "mainstream": true,
                   "contextWindow": null,
-                  "callable": false
+                  "callable": true
                 },
                 {
                   "id": "Hy3",
                   "vendor": "腾讯 混元",
                   "mainstream": true,
                   "contextWindow": null,
-                  "callable": false
+                  "callable": true
                 }
               ],
               "expiresAt": "2026-12-31"
@@ -48059,7 +48273,8 @@
         "stability": 70
       },
       "periodTag": "other",
-      "routerStatus": "none",
+      "routerStatus": "integrated",
+      "routerChannelKey": "builtin:workbuddy-ai",
       "verification": {
         "method": "agent",
         "evidence": [
@@ -48102,14 +48317,14 @@
               "vendor": "腾讯 混元",
               "mainstream": true,
               "contextWindow": null,
-              "callable": false
+              "callable": true
             },
             {
               "id": "Hy3",
               "vendor": "腾讯 混元",
               "mainstream": true,
               "contextWindow": null,
-              "callable": false
+              "callable": true
             }
           ],
           "expiresAt": "2026-12-31"
@@ -55220,6 +55435,6 @@
     }
   ],
   "contractVersion": 5,
-  "verdictsUpdatedAt": "2026-12-31T21:00:28.110Z",
-  "syncedAt": "2026-12-31T21:00:57.561Z"
+  "verdictsUpdatedAt": "2027-01-01T01:25:57.042Z",
+  "syncedAt": "2027-01-01T01:27:18.001Z"
 }
