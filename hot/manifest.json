@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "c2952ca4",
-  "updatedAt": "2027-01-01T04:00:20.070Z",
+  "version": "f16a5d53",
+  "updatedAt": "2027-01-01T04:00:32.076Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T03:45:19.919Z",
-      "hash": "66fd91c1",
-      "file": "hot/data/v/66fd91c1/hot.json",
+      "syncedAt": "2027-01-01T04:00:32.076Z",
+      "hash": "f5409cfd",
+      "file": "hot/data/v/f5409cfd/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -78,9 +78,9 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083984&idx=1&sn=44e596ba942f1cbaab18b52092018dff&chksm=8556f5d89c6c3fe83e6d5a4bc52c0991ba0bc21fc28abf8663280d1d54175edba9af1c70b3ab&xtrack=1",
               "story": "http://localhost:3000/story/4755eaa4-88a7-417a-b80c-be75f9309997"
             },
-            "sourceCount": 8,
+            "sourceCount": 7,
             "signalCount": 0,
-            "participantCount": 8,
+            "participantCount": 7,
             "sourceNames": [
               "t3n",
               "CNBC Technology",
@@ -88,8 +88,7 @@
               "The New Stack",
               "Hacker News AI",
               "The Decoder",
-              "雷峰网",
-              "蓝点网"
+              "雷峰网"
             ],
             "latestAt": "2026-12-30T20:14:34.000Z"
           },
@@ -259,7 +258,7 @@
             "latestAt": "2026-12-31T20:54:19.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T03:45:19.919Z"
+        "syncedAt": "2027-01-01T04:00:32.076Z"
       }
     },
     "selected": {
@@ -302,12 +301,12 @@
     }
   },
   "retained": [
-    "hot/data/v/66fd91c1/hot.json",
+    "hot/data/v/f5409cfd/hot.json",
     "hot/data/v/80ff84ee/selected.json",
     "hot/data/v/0ff59248/catalog.json",
+    "hot/data/v/66fd91c1/hot.json",
     "hot/data/v/24424120/selected.json",
     "hot/data/v/35ae9992/hot.json",
-    "hot/data/v/2a16d8f6/hot.json",
     "hot/data/v/61645369/catalog.json",
     "hot/data/v/0a2629a4/selected.json",
     "hot/data/v/91dd793f/catalog.json",
