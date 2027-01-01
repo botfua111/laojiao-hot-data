@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "940910a3",
-  "updatedAt": "2027-01-01T00:30:15.311Z",
+  "version": "755b2fe8",
+  "updatedAt": "2027-01-01T00:30:27.419Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T00:15:29.471Z",
-      "hash": "6060f260",
-      "file": "hot/data/v/6060f260/hot.json",
+      "syncedAt": "2027-01-01T00:30:27.419Z",
+      "hash": "d2218e0a",
+      "file": "hot/data/v/d2218e0a/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -16,6 +16,30 @@
         "items": [
           {
             "rank": 1,
+            "id": "onqkoptswzon0yaw023jynwhr",
+            "storyPublicId": "66591e71-736d-4cbc-8f62-053f3078a07d",
+            "title": "SpaceXSI 推出 Grok 5 测试版，Ultra 用户先行",
+            "source": {
+              "name": "新智元"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/onqkoptswzon0yaw023jynwhr",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753691&idx=1&sn=6a5c7e8d7c065b12ad541003f4ab21ca&chksm=f0b8dbe4bbb09b898e7aad4c2b4d6168d8ecae0661e13a1e70510975abc5f0669d3c3fdd9ee1&xtrack=1",
+              "story": "http://localhost:3000/story/66591e71-736d-4cbc-8f62-053f3078a07d"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "新智元",
+              "IT之家·人工智能",
+              "机器之心",
+              "9to5Mac"
+            ],
+            "latestAt": "2027-01-01T00:04:16.000Z"
+          },
+          {
+            "rank": 2,
             "id": "oqm6p5521zdw6n46n3c8g4h17",
             "storyPublicId": "ea1a9ea5-dfb0-425a-81fb-264daba434ff",
             "title": "Sand.ai 发布 MAGI-2.5：参考素材增至 70 个",
@@ -42,7 +66,7 @@
             "latestAt": "2026-12-31T10:34:56.000Z"
           },
           {
-            "rank": 2,
+            "rank": 3,
             "id": "hp97clk8f4eqotjryk745lqt6",
             "storyPublicId": "4755eaa4-88a7-417a-b80c-be75f9309997",
             "title": "谷歌确认Gemini 4两款模型代码被窃，FBI介入调查",
@@ -68,30 +92,6 @@
               "蓝点网"
             ],
             "latestAt": "2026-12-30T20:14:34.000Z"
-          },
-          {
-            "rank": 3,
-            "id": "onqkoptswzon0yaw023jynwhr",
-            "storyPublicId": "66591e71-736d-4cbc-8f62-053f3078a07d",
-            "title": "马斯克推出Grok5超越模型并开放",
-            "source": {
-              "name": "新智元"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/onqkoptswzon0yaw023jynwhr",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753691&idx=1&sn=6a5c7e8d7c065b12ad541003f4ab21ca&chksm=f0b8dbe4bbb09b898e7aad4c2b4d6168d8ecae0661e13a1e70510975abc5f0669d3c3fdd9ee1&xtrack=1",
-              "story": "http://localhost:3000/story/66591e71-736d-4cbc-8f62-053f3078a07d"
-            },
-            "sourceCount": 4,
-            "signalCount": 0,
-            "participantCount": 4,
-            "sourceNames": [
-              "新智元",
-              "机器之心",
-              "9to5Mac",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2027-01-01T00:04:16.000Z"
           },
           {
             "rank": 4,
@@ -171,7 +171,7 @@
             "rank": 7,
             "id": "nr4tew7ssjrx5uez8ox4alr2w",
             "storyPublicId": "9aee66bd-522b-47e9-a46e-6f5332894eb7",
-            "title": "Meta 首席 AI 官汪滔争议言论与道歉",
+            "title": "Meta首席AI官汪滔闭门言论引争议并道歉",
             "source": {
               "name": "新智元"
             },
@@ -263,7 +263,7 @@
             "latestAt": "2026-12-30T12:58:27.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T00:15:29.471Z"
+        "syncedAt": "2027-01-01T00:30:27.419Z"
       }
     },
     "selected": {
@@ -303,14 +303,14 @@
     }
   },
   "retained": [
-    "hot/data/v/6060f260/hot.json",
+    "hot/data/v/d2218e0a/hot.json",
     "hot/data/v/1c472384/selected.json",
     "hot/data/v/61645369/catalog.json",
+    "hot/data/v/6060f260/hot.json",
     "hot/data/v/ee002d78/selected.json",
     "hot/data/v/17e439ce/hot.json",
     "hot/data/v/3b6cca9a/selected.json",
     "hot/data/v/91dd793f/catalog.json",
-    "hot/data/v/643732d3/hot.json",
     "data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
     "data/v/f38fcb24/freeModels.json",
