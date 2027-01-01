@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "e4d5cb6f",
-  "updatedAt": "2027-01-01T03:30:28.227Z",
+  "version": "289d896c",
+  "updatedAt": "2027-01-01T03:45:19.919Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T03:30:28.227Z",
-      "hash": "35ae9992",
-      "file": "hot/data/v/35ae9992/hot.json",
+      "syncedAt": "2027-01-01T03:45:19.919Z",
+      "hash": "66fd91c1",
+      "file": "hot/data/v/66fd91c1/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -238,31 +238,28 @@
           },
           {
             "rank": 10,
-            "id": "cl9iekiec83o76ojak5e78ekl",
-            "storyPublicId": "626738cb-3618-4bef-b34a-10b3da7f8798",
-            "title": "面壁智能开源 MiniCPM-o 5.5 全模态智能体",
+            "id": "vhndmoc2tlfa8nipkxu7ucu1e",
+            "storyPublicId": "a2ebbbf2-1410-4398-9ddb-56e6088fd92b",
+            "title": "谷歌 Gemini 3.8 Flash、3.6 Flash API 价格翻倍",
             "source": {
-              "name": "爱范儿"
+              "name": "IT之家·人工智能"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/cl9iekiec83o76ojak5e78ekl",
-              "original": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
-              "story": "http://localhost:3000/story/626738cb-3618-4bef-b34a-10b3da7f8798"
+              "laojiao-hot": "http://localhost:3000/items/vhndmoc2tlfa8nipkxu7ucu1e",
+              "original": "https://www.ithome.com/1/050/618.htm",
+              "story": "http://localhost:3000/story/a2ebbbf2-1410-4398-9ddb-56e6088fd92b"
             },
-            "sourceCount": 5,
+            "sourceCount": 2,
             "signalCount": 0,
-            "participantCount": 5,
+            "participantCount": 2,
             "sourceNames": [
-              "新智元",
-              "爱范儿",
-              "APPSO",
-              "IT之家·人工智能",
-              "魔搭ModelScope社区"
+              "The New Stack",
+              "IT之家·人工智能"
             ],
-            "latestAt": "2026-12-30T12:58:27.000Z"
+            "latestAt": "2026-12-31T20:54:19.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T03:30:28.227Z"
+        "syncedAt": "2027-01-01T03:45:19.919Z"
       }
     },
     "selected": {
@@ -305,14 +302,14 @@
     }
   },
   "retained": [
-    "hot/data/v/35ae9992/hot.json",
+    "hot/data/v/66fd91c1/hot.json",
     "hot/data/v/24424120/selected.json",
     "hot/data/v/0ff59248/catalog.json",
+    "hot/data/v/35ae9992/hot.json",
     "hot/data/v/2a16d8f6/hot.json",
     "hot/data/v/61645369/catalog.json",
     "hot/data/v/0a2629a4/selected.json",
     "hot/data/v/1c472384/selected.json",
-    "hot/data/v/e76491f4/hot.json",
     "hot/data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
     "data/v/f38fcb24/freeModels.json",
