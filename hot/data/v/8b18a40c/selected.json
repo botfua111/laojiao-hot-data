@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 53,
+  "count": 52,
   "items": [
+    {
+      "id": "we2rfmf012cm1mawc4kbgv3wq",
+      "title": "OpenAI Codex 桌面版 Bug 导致原始 Git diff 与本地凭据被传至服务器",
+      "originalTitle": "A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer",
+      "summary": "OpenAI 正在删除 Codex 桌面版自 6 月起因 Bug 误收集的本地代码变更，包括在分析功能关闭时仍被传走的原始 Git diff。开发者 jimmykane 的测试显示，七个虚构凭据出现在 analytics 请求的 session_start_diff 字段；Clark Holton 用“hi”复现了该行为。",
+      "source": {
+        "name": "The New Stack"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/we2rfmf012cm1mawc4kbgv3wq",
+        "original": "https://thenewstack.io/openai-codex-analytics-bug/"
+      },
+      "publishedAt": "2027-01-01T18:18:05.000Z",
+      "discoveredAt": "2027-01-01T19:03:01.880Z",
+      "category": "industry",
+      "score": 79,
+      "selected": true,
+      "reason": "文章梳理了 Codex 桌面版误传原始 Git diff 的范围、复现细节与 OpenAI 的删除进度，读者可据此评估本地凭据暴露风险。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/we2rfmf012cm1mawc4kbgv3wq"
+      }
+    },
     {
       "id": "d8nmd5kej82miy4klk6k0apvv",
       "title": "River AI 发布 2.66T 开源基座模型 River-1-Base，4 人团队约 60 天完成训练",
@@ -1131,52 +1154,6 @@
       }
     },
     {
-      "id": "i903p0l88zanqjr6zm61ctyin",
-      "title": "医学论文AI审计浪潮：已公开质疑13750篇论文，医学领域占5194篇",
-      "originalTitle": "The great AI audit of medicine",
-      "summary": "AI审计工具在过去30天公开质疑了13750篇已发表论文，其中医学领域占5194篇，成为暴露最严重的领域。审计发现包括论文使用计算机生成随机数却未披露、图像重复使用等问题，涉及Nature等期刊。作者指出，许多医学期刊仍以“数据可合理获取”为由隐藏原始数据，导致当前发现可能只是冰山一角。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/i903p0l88zanqjr6zm61ctyin",
-        "original": "https://thedigger.co/p/inside-the-great-ai-audit-of-medicine"
-      },
-      "publishedAt": "2026-12-29T18:59:06.000Z",
-      "discoveredAt": "2026-12-29T19:30:08.356Z",
-      "category": "opinion",
-      "score": 78,
-      "selected": true,
-      "reason": "原文梳理了AI审计工具在医学论文中发现的系统性数据问题，并指出期刊数据不透明是问题扩大的结构性原因。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/i903p0l88zanqjr6zm61ctyin"
-      }
-    },
-    {
-      "id": "ads0v7hiawfaa150puzqplraf",
-      "title": "匿名作者用AI证明Langlands纲领部分内容，MIT数学家正独立验证",
-      "originalTitle": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-      "summary": "一位匿名作者在GitHub发布了用AI辅助证明Langlands纲领部分内容的提案，仓库包含1800万行代码和近100GB数据。MIT数学家Andrew Sutherland正用AI独立检查该证明，目前未发现错误，审查仍在进行；社交媒体上有猜测认为Anthropic数学家Levent Alpöge是作者，但尚无定论。",
-      "source": {
-        "name": "The Decoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/ads0v7hiawfaa150puzqplraf",
-        "original": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
-      },
-      "publishedAt": "2026-12-29T19:06:07.000Z",
-      "discoveredAt": "2026-12-29T19:28:01.059Z",
-      "category": "paper",
-      "score": 78,
-      "selected": true,
-      "reason": "原文呈现了匿名AI辅助证明的规模、验证进展与作者猜测，读者可据此了解这一数学成果的现状与争议。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/ads0v7hiawfaa150puzqplraf"
-      }
-    },
-    {
       "id": "hp97clk8f4eqotjryk745lqt6",
       "title": "谷歌确认Gemini 4 Carbon与Hydrogen代码遭黑客窃取，权重去向成谜",
       "originalTitle": "突发！谷歌两款Gemini 4模型代码遭黑客窃取，权重去向成谜",
@@ -1223,5 +1200,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-01T15:15:21.760Z"
+  "syncedAt": "2027-01-01T21:15:07.118Z"
 }
