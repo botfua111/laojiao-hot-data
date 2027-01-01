@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "b187ba14",
-  "updatedAt": "2027-01-01T10:00:10.256Z",
+  "version": "1e13c0be",
+  "updatedAt": "2027-01-01T10:00:22.189Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T09:30:35.993Z",
-      "hash": "2cdb52cf",
-      "file": "hot/data/v/2cdb52cf/hot.json",
+      "syncedAt": "2027-01-01T10:00:22.189Z",
+      "hash": "e2d1342b",
+      "file": "hot/data/v/e2d1342b/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -64,6 +64,29 @@
           },
           {
             "rank": 3,
+            "id": "dvrdbd54ro6z233kr7irf1u5u",
+            "storyPublicId": "a9c71762-7df9-4752-b7df-ff23ce97f093",
+            "title": "OpenAI回应Codex关闭隐私开关后仍上传代码",
+            "source": {
+              "name": "The Decoder"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/dvrdbd54ro6z233kr7irf1u5u",
+              "original": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+              "story": "http://localhost:3000/story/a9c71762-7df9-4752-b7df-ff23ce97f093"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "The Decoder",
+              "量子位"
+            ],
+            "latestAt": "2027-01-01T09:04:14.000Z"
+          },
+          {
+            "rank": 4,
             "id": "oqm6p5521zdw6n46n3c8g4h17",
             "storyPublicId": "ea1a9ea5-dfb0-425a-81fb-264daba434ff",
             "title": "Sand.ai 发布 MAGI-2.5：参考素材增至 70 个",
@@ -87,28 +110,6 @@
               "苍何"
             ],
             "latestAt": "2026-12-31T10:34:56.000Z"
-          },
-          {
-            "rank": 4,
-            "id": "hzawauyq8mjb7i6nhcmggeci5",
-            "storyPublicId": "a9c71762-7df9-4752-b7df-ff23ce97f093",
-            "title": "OpenAI回应Codex关闭隐私开关后仍上传代码",
-            "source": {
-              "name": "量子位"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/hzawauyq8mjb7i6nhcmggeci5",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975331&idx=1&sn=df5185034261698fbc302fb42564acae&chksm=e9825d40e0455cb169f6cd99407c16ed72d8d8aaaf3bc270d540ea55667a4ee6c22818539a4c&xtrack=1",
-              "story": "http://localhost:3000/story/a9c71762-7df9-4752-b7df-ff23ce97f093"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "量子位"
-            ],
-            "latestAt": "2027-01-01T09:04:14.000Z"
           },
           {
             "rank": 5,
@@ -252,7 +253,7 @@
             "latestAt": "2026-12-31T20:54:19.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T09:30:35.993Z"
+        "syncedAt": "2027-01-01T10:00:22.189Z"
       }
     },
     "selected": {
@@ -295,13 +296,13 @@
     }
   },
   "retained": [
-    "hot/data/v/2cdb52cf/hot.json",
+    "hot/data/v/e2d1342b/hot.json",
     "hot/data/v/fecf8bfb/selected.json",
     "hot/data/v/0ff59248/catalog.json",
+    "hot/data/v/2cdb52cf/hot.json",
     "hot/data/v/850d8909/selected.json",
     "hot/data/v/d0a53ccc/selected.json",
     "hot/data/v/bea7cd28/hot.json",
-    "hot/data/v/0f6468a8/hot.json",
     "hot/data/v/61645369/catalog.json",
     "hot/data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
