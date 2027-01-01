@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 56,
+  "count": 54,
   "items": [
+    {
+      "id": "d8nmd5kej82miy4klk6k0apvv",
+      "title": "River AI 发布 2.66T 开源基座模型 River-1-Base，4 人团队约 60 天完成训练",
+      "originalTitle": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，性能超 10 倍算力训练的 AI",
+      "summary": "River AI 发布并开放权重 River-1-Base 基座模型，由 4 人团队在约 60 天内完成端到端构建，总参数 2.66T、激活参数 528 亿，稀疏度 50.4 倍。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/d8nmd5kej82miy4klk6k0apvv",
+        "original": "https://www.ithome.com/1/050/790.htm"
+      },
+      "publishedAt": "2027-01-01T09:10:45.000Z",
+      "discoveredAt": "2027-01-01T09:33:02.846Z",
+      "category": "ai-models",
+      "score": 85,
+      "selected": true,
+      "reason": "4 人团队约 60 天在 GB300 上训出 2.66T 稀疏 MoE 基座并开放权重，可与 DeepSeek-V4-Pro-Base 的算力与数据量对照。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/d8nmd5kej82miy4klk6k0apvv"
+      }
+    },
     {
       "id": "jj15ff7u3su9clkquci11he8e",
       "title": "Claude 支持保存网站密码，可在云端自动登录执行定时任务",
@@ -1200,75 +1223,6 @@
       }
     },
     {
-      "id": "qjhbbnxzl1acvszgbguwjer1u",
-      "title": "morluto/rea 架构拆解：170 项本地逆向 MCP 工具桥与三栏证据防幻觉机制",
-      "originalTitle": "morluto/rea 架构拆解：170 项本地逆向 MCP 工具桥、分层下钻与三栏证据防幻觉机制",
-      "summary": "开源项目 morluto/rea（Reverse Engineer Anything）通过纯本地 MCP Server 与 CLI，将 Ghidra、IDA Pro、JADX、Binwalk、pwntools 等 170 项工具统一编排为结构化 MCP 工具，覆盖 36 类分析目标，并支持对接 Claude Code、Cursor、Codex 和 Gemini CLI。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/qjhbbnxzl1acvszgbguwjer1u",
-        "original": "https://www.cnblogs.com/Sereneoned/p/24113704/morluto-rea-mcp-bridge-audit"
-      },
-      "publishedAt": "2026-12-29T13:04:00.000Z",
-      "discoveredAt": "2026-12-29T13:49:04.225Z",
-      "category": "tip",
-      "score": 78,
-      "selected": true,
-      "reason": "原文拆解了 morluto/rea 的架构与两道抗幻觉纪律，可迁移到其他 AI 工程团队的代理工具链设计。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/qjhbbnxzl1acvszgbguwjer1u"
-      }
-    },
-    {
-      "id": "zorza5qoi8jpivt5g2c5zapni",
-      "title": "Anthropic 承认在 Claude Desktop 中植入 Umber Finch 测试模块，并提供受影响检查方法",
-      "originalTitle": "Anthropic hatte Trojaner in Claude versteckt: So siehst du, ob du betroffen warst",
-      "summary": "Anthropic 承认在 Claude Desktop 中植入名为 Umber Finch 的测试模块，用于识别账号农场和转售访问；该模块已停用并移除，受影响账户不到 10%。",
-      "source": {
-        "name": "t3n"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/zorza5qoi8jpivt5g2c5zapni",
-        "original": "https://t3n.de/news/anthropic-hatte-trojaner-in-claude-versteckt-so-siehst-du-ob-du-betroffen-warst-1780173/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-      },
-      "publishedAt": "2026-12-29T11:00:16.000Z",
-      "discoveredAt": "2026-12-29T12:30:00.940Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "文章说明了 Umber Finch 的收集范围、受影响账户比例和官方移除与数据删除措施，读者可据此判断自身风险。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/zorza5qoi8jpivt5g2c5zapni"
-      }
-    },
-    {
-      "id": "fi3uyoc02ivhdaqwi4kn3ewte",
-      "title": "GenDB-V：AI生成且经形式化验证的数据库系统",
-      "originalTitle": "Towards AI-Generated and Formally Verified Database Systems",
-      "summary": "GenDB-V 是一个用 AI 智能体合成、并用 Verus 形式化验证的数据库引擎项目，作者为 Jiale Lao 和 Immanuel Trummer，论文见 arXiv:2611.02779。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/fi3uyoc02ivhdaqwi4kn3ewte",
-        "original": "https://github.com/GenLang-V/GenDB-V"
-      },
-      "publishedAt": "2026-12-29T12:06:41.000Z",
-      "discoveredAt": "2026-12-29T12:23:07.369Z",
-      "category": "paper",
-      "score": 78,
-      "selected": true,
-      "reason": "论文展示了用AI智能体合成并形式化验证数据库引擎的完整流程，给出了TPC-H和SEC-EDGAR上的性能数据，可帮助读者评估验证代码在数据库场景的可行性。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/fi3uyoc02ivhdaqwi4kn3ewte"
-      }
-    },
-    {
       "id": "dt5tl2h5j7uoh2kbqvjib5hi4",
       "title": "Anthropic 被曝在 Claude 桌面端悄悄收集电脑信息，引发众怒后紧急停用",
       "originalTitle": "Anthropic 被曝悄悄引入电脑信息收集工具，引发众怒后又紧急停用",
@@ -1292,5 +1246,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-01T12:00:14.927Z"
+  "syncedAt": "2027-01-01T14:00:17.776Z"
 }
