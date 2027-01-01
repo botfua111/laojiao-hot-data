@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "78d95afd",
-  "updatedAt": "2027-01-01T10:30:23.354Z",
+  "version": "45e081fe",
+  "updatedAt": "2027-01-01T10:45:11.594Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T10:30:11.592Z",
-      "hash": "0ed1eee6",
-      "file": "hot/data/v/0ed1eee6/hot.json",
+      "syncedAt": "2027-01-01T10:45:11.594Z",
+      "hash": "1ae65f52",
+      "file": "hot/data/v/1ae65f52/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -18,7 +18,7 @@
             "rank": 1,
             "id": "t9ds6ne3xn72cit37rctzqcpy",
             "storyPublicId": "a9c71762-7df9-4752-b7df-ff23ce97f093",
-            "title": "OpenAI回应Codex关闭隐私开关后仍上传代码",
+            "title": "OpenAI承认Codex关闭隐私开关仍上传代码并称已修复",
             "source": {
               "name": "蓝点网"
             },
@@ -116,7 +116,7 @@
             "rank": 5,
             "id": "u33o8c6e4ca7n8mitp3ro6yzd",
             "storyPublicId": "a2e179f9-7a3b-4b7d-a53c-b7c48bee640c",
-            "title": "Anthropic承认误向合作方Sift共享用户信息",
+            "title": "Anthropic承认误向Sift共享用户信息并致歉",
             "source": {
               "name": "IT之家·人工智能"
             },
@@ -253,7 +253,7 @@
             "latestAt": "2026-12-31T00:48:22.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T10:30:11.592Z"
+        "syncedAt": "2027-01-01T10:45:11.594Z"
       }
     },
     "selected": {
@@ -296,12 +296,12 @@
     }
   },
   "retained": [
-    "hot/data/v/0ed1eee6/hot.json",
+    "hot/data/v/1ae65f52/hot.json",
     "hot/data/v/9e73f0e0/selected.json",
     "hot/data/v/0ff59248/catalog.json",
+    "hot/data/v/0ed1eee6/hot.json",
     "hot/data/v/7bd87a61/selected.json",
     "hot/data/v/8223ba40/hot.json",
-    "hot/data/v/e2d1342b/hot.json",
     "hot/data/v/fecf8bfb/selected.json",
     "hot/data/v/61645369/catalog.json",
     "hot/data/v/91dd793f/catalog.json",
