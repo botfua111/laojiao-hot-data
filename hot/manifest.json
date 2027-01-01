@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "75aae961",
-  "updatedAt": "2027-01-01T00:15:15.140Z",
+  "version": "9c6d4933",
+  "updatedAt": "2027-01-01T00:15:29.471Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T00:00:27.459Z",
-      "hash": "17e439ce",
-      "file": "hot/data/v/17e439ce/hot.json",
+      "syncedAt": "2027-01-01T00:15:29.471Z",
+      "hash": "6060f260",
+      "file": "hot/data/v/6060f260/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -71,6 +71,30 @@
           },
           {
             "rank": 3,
+            "id": "onqkoptswzon0yaw023jynwhr",
+            "storyPublicId": "66591e71-736d-4cbc-8f62-053f3078a07d",
+            "title": "马斯克推出Grok5超越模型并开放",
+            "source": {
+              "name": "新智元"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/onqkoptswzon0yaw023jynwhr",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753691&idx=1&sn=6a5c7e8d7c065b12ad541003f4ab21ca&chksm=f0b8dbe4bbb09b898e7aad4c2b4d6168d8ecae0661e13a1e70510975abc5f0669d3c3fdd9ee1&xtrack=1",
+              "story": "http://localhost:3000/story/66591e71-736d-4cbc-8f62-053f3078a07d"
+            },
+            "sourceCount": 4,
+            "signalCount": 0,
+            "participantCount": 4,
+            "sourceNames": [
+              "新智元",
+              "机器之心",
+              "9to5Mac",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2027-01-01T00:04:16.000Z"
+          },
+          {
+            "rank": 4,
             "id": "i3zfr276zgfgnizld0ljny72t",
             "storyPublicId": "be98442a-e731-40ab-9c11-884fb2633fc3",
             "title": "阿里发布Qwen-Image-3.5，榜单名次说法不一",
@@ -94,29 +118,6 @@
               "阿里云"
             ],
             "latestAt": "2026-12-31T07:51:31.000Z"
-          },
-          {
-            "rank": 4,
-            "id": "hxzq6ibb7tjy8zsa4xfu9kg6d",
-            "storyPublicId": "66591e71-736d-4cbc-8f62-053f3078a07d",
-            "title": "马斯克推出Grok5超越模型并开放",
-            "source": {
-              "name": "机器之心"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/hxzq6ibb7tjy8zsa4xfu9kg6d",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084450&idx=1&sn=c815bc66a12af52e9af055028b7a7165&chksm=852397fcf5a8ded5eb8339332c5444f6b3be58af6c830984be0587d3ae0f0a4c6fe8b39ddccf&xtrack=1",
-              "story": "http://localhost:3000/story/66591e71-736d-4cbc-8f62-053f3078a07d"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "机器之心",
-              "9to5Mac",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-31T23:54:04.000Z"
           },
           {
             "rank": 5,
@@ -168,6 +169,29 @@
           },
           {
             "rank": 7,
+            "id": "nr4tew7ssjrx5uez8ox4alr2w",
+            "storyPublicId": "9aee66bd-522b-47e9-a46e-6f5332894eb7",
+            "title": "Meta 首席 AI 官汪滔争议言论与道歉",
+            "source": {
+              "name": "新智元"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/nr4tew7ssjrx5uez8ox4alr2w",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753691&idx=2&sn=62ae334b56847a38f09d630c5fdb30a5&chksm=f0e20928afb9e8149abf37ccbead24a511ab9d4b6910703e2a8621e418f593d3fedbd102ec32&xtrack=1",
+              "story": "http://localhost:3000/story/9aee66bd-522b-47e9-a46e-6f5332894eb7"
+            },
+            "sourceCount": 3,
+            "signalCount": 0,
+            "participantCount": 3,
+            "sourceNames": [
+              "新智元",
+              "IT之家·人工智能",
+              "CNN Business Tech"
+            ],
+            "latestAt": "2027-01-01T00:04:16.000Z"
+          },
+          {
+            "rank": 8,
             "id": "rcbbgmb5l4ncl3112z02nu4oz",
             "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
             "title": "Anthropic 因设备指纹采集被起诉，客户端仍留脚本",
@@ -190,7 +214,7 @@
             "latestAt": "2026-12-31T08:00:10.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "kwsa7dw1zttnsscxf7jgbkka0",
             "storyPublicId": "817c30d8-5ac1-478c-81f1-fa3a0cec91a1",
             "title": "Anthropic 因 SpaceX 滥用模型训练 Grok 而切断员工权限",
@@ -214,7 +238,7 @@
             "latestAt": "2026-12-31T00:48:22.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "cl9iekiec83o76ojak5e78ekl",
             "storyPublicId": "626738cb-3618-4bef-b34a-10b3da7f8798",
             "title": "面壁智能开源 MiniCPM-o 5.5 全模态智能体",
@@ -237,31 +261,9 @@
               "魔搭ModelScope社区"
             ],
             "latestAt": "2026-12-30T12:58:27.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "vhndmoc2tlfa8nipkxu7ucu1e",
-            "storyPublicId": "a2ebbbf2-1410-4398-9ddb-56e6088fd92b",
-            "title": "谷歌 Gemini 3.8 Flash、3.6 Flash API 价格翻倍",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/vhndmoc2tlfa8nipkxu7ucu1e",
-              "original": "https://www.ithome.com/1/050/618.htm",
-              "story": "http://localhost:3000/story/a2ebbbf2-1410-4398-9ddb-56e6088fd92b"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "The New Stack",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-31T20:54:19.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T00:00:27.459Z"
+        "syncedAt": "2027-01-01T00:15:29.471Z"
       }
     },
     "selected": {
@@ -301,14 +303,14 @@
     }
   },
   "retained": [
-    "hot/data/v/17e439ce/hot.json",
+    "hot/data/v/6060f260/hot.json",
     "hot/data/v/ee002d78/selected.json",
     "hot/data/v/61645369/catalog.json",
+    "hot/data/v/17e439ce/hot.json",
     "hot/data/v/3b6cca9a/selected.json",
     "hot/data/v/91dd793f/catalog.json",
     "hot/data/v/643732d3/hot.json",
     "hot/data/v/f1bf5721/selected.json",
-    "hot/data/v/31c9ad77/hot.json",
     "data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
     "data/v/f38fcb24/freeModels.json",
