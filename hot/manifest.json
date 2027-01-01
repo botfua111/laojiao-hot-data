@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "937814bc",
-  "updatedAt": "2027-01-01T08:00:06.301Z",
+  "version": "6da59ff7",
+  "updatedAt": "2027-01-01T08:00:19.390Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T07:30:39.435Z",
-      "hash": "308c9d92",
-      "file": "hot/data/v/308c9d92/hot.json",
+      "syncedAt": "2027-01-01T08:00:19.390Z",
+      "hash": "179334a7",
+      "file": "hot/data/v/179334a7/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -128,16 +128,15 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563075&idx=1&sn=03e55829b747b8a360a78b99ff8b2043&chksm=e88790a265cd5a91cb420d020037c831b5b1eb002cb279cf9a51feccefd28459756af5a8e3d5&xtrack=1",
               "story": "http://localhost:3000/story/be98442a-e731-40ab-9c11-884fb2633fc3"
             },
-            "sourceCount": 6,
+            "sourceCount": 5,
             "signalCount": 0,
-            "participantCount": 6,
+            "participantCount": 5,
             "sourceNames": [
               "量子位",
               "新智元",
               "MarkTechPost",
               "千问AI平台",
-              "IT之家·人工智能",
-              "阿里云"
+              "IT之家·人工智能"
             ],
             "latestAt": "2026-12-31T07:51:31.000Z"
           },
@@ -257,7 +256,7 @@
             "latestAt": "2026-12-31T20:54:19.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T07:30:39.435Z"
+        "syncedAt": "2027-01-01T08:00:19.390Z"
       }
     },
     "selected": {
@@ -300,13 +299,13 @@
     }
   },
   "retained": [
-    "hot/data/v/308c9d92/hot.json",
+    "hot/data/v/179334a7/hot.json",
     "hot/data/v/2dd8cd54/selected.json",
     "hot/data/v/0ff59248/catalog.json",
+    "hot/data/v/308c9d92/hot.json",
     "hot/data/v/b6d32f01/selected.json",
     "hot/data/v/3e123543/selected.json",
     "hot/data/v/e59684e6/hot.json",
-    "hot/data/v/d23cf2c7/hot.json",
     "hot/data/v/61645369/catalog.json",
     "hot/data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
