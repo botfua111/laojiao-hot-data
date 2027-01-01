@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 44,
-  "updatedAt": "2027-01-01T21:25:06.840Z",
+  "version": 45,
+  "updatedAt": "2027-01-01T21:43:00.519Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -1097,7 +1097,7 @@
       "display": "offline",
       "routerStatus": "none",
       "baseUrl": "https://api.pirouter.ai/v1",
-      "homepage": "https://pirouter.ai/",
+      "homepage": "",
       "domain": "api.pirouter.ai",
       "omrProviderIds": [
         "builtin:pirouter-ai"
@@ -1127,8 +1127,8 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 64,
-      "display": "offline",
+      "score": 68,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.publicai.co/v1",
       "homepage": "https://publicai.co",
@@ -1144,11 +1144,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 76,
-      "display": "offline",
+      "score": 79,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://qianfan.baidubce.com/v2",
-      "homepage": "https://qianfan.cloud.baidu.com/",
+      "homepage": "https://qianfan.cloud.baidu.com",
       "domain": "qianfan.baidubce.com",
       "omrProviderIds": [
         "builtin:qianfan-baidubce-com"
@@ -1161,11 +1161,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 71,
-      "display": "offline",
+      "score": 72,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.qnaigc.com/v1",
-      "homepage": "https://www.qiniu.com/ai/free-models/conatus-2026",
+      "homepage": "https://www.qiniu.com",
       "domain": "api.qnaigc.com",
       "omrProviderIds": [
         "builtin:qnaigc-com"
@@ -1178,11 +1178,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 66,
-      "display": "offline",
+      "score": 76,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://api.quotum.org/v1",
-      "homepage": "https://quotum.org/",
+      "homepage": "https://quotum.org",
       "domain": "api.quotum.org",
       "omrProviderIds": [
         "builtin:quotum-org"
@@ -1195,11 +1195,11 @@
       "group": "api",
       "grade": "other",
       "gradeLabel": "其它",
-      "score": 75,
-      "display": "offline",
+      "score": 71,
+      "display": "active",
       "routerStatus": "none",
       "baseUrl": "https://router.requesty.ai/v1",
-      "homepage": "https://app.requesty.ai/api-keys",
+      "homepage": "https://www.requesty.ai",
       "domain": "router.requesty.ai",
       "omrProviderIds": [
         "requesty"
@@ -1216,7 +1216,7 @@
       "display": "offline",
       "routerStatus": "none",
       "baseUrl": "https://gateway.respan.ai/v1",
-      "homepage": "https://www.respan.ai/",
+      "homepage": "https://www.respan.ai",
       "domain": "gateway.respan.ai",
       "omrProviderIds": [
         "builtin:respan-ai"
@@ -2258,5 +2258,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2027-01-01T21:25:32.957Z"
+  "syncedAt": "2027-01-01T21:43:27.454Z"
 }
