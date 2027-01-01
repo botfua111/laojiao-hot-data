@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 58,
+  "count": 60,
   "items": [
+    {
+      "id": "nf4a7pzan5igwix30n6dad4a8",
+      "title": "Codex 被曝关闭隐私设置后仍上传本地代码，OpenAI 回应并删除数据",
+      "originalTitle": "回旋镖来了！Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用",
+      "summary": "AI 安全研究机构 Mooth 发布报告称，即便关闭模型训练和数据分析功能，ChatGPT 桌面端的 Codex 仍可能将本地代码变更及含 API 密钥、数据库密码的文件上传至 OpenAI 服务器。",
+      "source": {
+        "name": "APPSO"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/nf4a7pzan5igwix30n6dad4a8",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124552&idx=1&sn=16dbec516a0737bec35a5dec0cd6d59c&chksm=bc59015112f2c838a2a2dd0ce810d6270ac52e651aa82d647d4e96d9237c913f52d1ff5f34e9&xtrack=1"
+      },
+      "publishedAt": "2027-01-01T01:37:26.000Z",
+      "discoveredAt": "2027-01-01T01:43:35.000Z",
+      "category": "industry",
+      "score": 76,
+      "selected": true,
+      "reason": "材料还原了隐私开关失效的技术路径与 OpenAI 的回应，便于理解 AI 编程工具在本地代码访问上的信任边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/nf4a7pzan5igwix30n6dad4a8"
+      }
+    },
+    {
+      "id": "l5rtpfpxtdussxjfhzhkmj2bh",
+      "title": "SpaceXSI 发布 Grok 5 Beta，AA 综合智能指数达 60 分",
+      "originalTitle": "马斯克11天22万张GB300训出Grok 5！跨年夜终结硅谷御三家格局",
+      "summary": "SpaceXSI（原 xAI）正式发布 Grok 5 Beta，在 Artificial Analysis 综合智能指数上较前代提升 25 分至 60 分，追平 Gemini 4 Neon（xhigh），距 GPT-6.3 Astra 的 61 分仅差 1 分。",
+      "source": {
+        "name": "量子位"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/l5rtpfpxtdussxjfhzhkmj2bh",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975238&idx=1&sn=0a9ba533ccfadb19926ebc68c4e186fa&chksm=e9338aea337296bbf920d00d36deb6da4df741a6b7b10ba4248d2026a435ea8a37dbec73c5a7&xtrack=1"
+      },
+      "publishedAt": "2027-01-01T01:15:11.000Z",
+      "discoveredAt": "2027-01-01T01:23:42.000Z",
+      "category": "ai-models",
+      "score": 81,
+      "selected": true,
+      "reason": "Grok 5 Beta 的评测成绩、训练栈改造与 API 定价一并给出，可对照前代与竞品判断其能力与成本位置。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/l5rtpfpxtdussxjfhzhkmj2bh"
+      }
+    },
+    {
+      "id": "mx9cdgm87yix30ahc2t0cwe3t",
+      "title": "Grok 5 Beta 正式发布，1.8 万亿参数、11 天完成预训练",
+      "originalTitle": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+      "summary": "Grok 5 Beta 已正式发布，官方称该模型拥有 1.8 万亿参数、使用 100 万亿 Token 训练，动用 22 万张 NVIDIA GPU 在 11 天内完成基础模型预训练。",
+      "source": {
+        "name": "爱范儿"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/mx9cdgm87yix30ahc2t0cwe3t",
+        "original": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign"
+      },
+      "publishedAt": "2026-12-31T23:50:41.000Z",
+      "discoveredAt": "2027-01-01T00:17:02.252Z",
+      "category": "ai-models",
+      "score": 84,
+      "selected": true,
+      "reason": "原文给出上一代对比的评测结果与 API 定价，可据此估算它在工程与编程任务上的成本优势。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/mx9cdgm87yix30ahc2t0cwe3t"
+      }
+    },
     {
       "id": "hoi002q81koi937sudix7dxui",
       "title": "Grok 5 Beta 发布，特斯拉展示第三代 Optimus 演示",
@@ -1313,30 +1382,7 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/csl2cm1pk19z0lgaaahm9xl5q"
       }
-    },
-    {
-      "id": "s2u1vho0ccufwlfdjbzk3qz2i",
-      "title": "Claude Desktop 被曝内置设备检查模块，Anthropic 叫停测试并在 20.3155.2 移除",
-      "originalTitle": "突发！Claude被扒出暗中扫描用户电脑，Anthropic紧急叫停",
-      "summary": "独立开发者逆向发现 Claude Desktop 内置代号 Umber Finch 的加密设备检查模块，离线实验中执行 153 次原生系统查询并生成含 136 个字段的报告。Anthropic 技术团队成员 Addy Osmani 称这是针对部分账号的反滥用测试，未读取聊天内容，目前已关闭；研究者确认 Claude Desktop 20.3155.2 已移除该模块。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/s2u1vho0ccufwlfdjbzk3qz2i",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083730&idx=1&sn=633802b075981d4df98fda28f8842c0a&chksm=850fa5249d22b5453c55059e51fd85267ffaa5ba95fcea66642c7d37698ecc6711bb5577adc1&xtrack=1"
-      },
-      "publishedAt": "2026-12-29T00:14:24.000Z",
-      "discoveredAt": "2026-12-29T00:20:39.000Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "逆向分析披露了 Claude Desktop 设备检查模块的查询范围与上报方式，也呈现了 Anthropic 的回应和移除版本。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/s2u1vho0ccufwlfdjbzk3qz2i"
-      }
     }
   ],
-  "syncedAt": "2027-01-01T00:15:15.140Z"
+  "syncedAt": "2027-01-01T01:45:16.814Z"
 }
