@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "af1b8989",
-  "updatedAt": "2027-01-01T15:15:21.760Z",
+  "version": "038f4344",
+  "updatedAt": "2027-01-01T16:00:30.202Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T14:00:33.617Z",
-      "hash": "31f9a84e",
-      "file": "hot/data/v/31f9a84e/hot.json",
+      "syncedAt": "2027-01-01T16:00:30.202Z",
+      "hash": "4421b1fa",
+      "file": "hot/data/v/4421b1fa/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -228,30 +228,28 @@
           },
           {
             "rank": 10,
-            "id": "kwsa7dw1zttnsscxf7jgbkka0",
-            "storyPublicId": "817c30d8-5ac1-478c-81f1-fa3a0cec91a1",
-            "title": "Anthropic 因 SpaceX 滥用模型训练 Grok 而切断员工权限",
+            "id": "vhndmoc2tlfa8nipkxu7ucu1e",
+            "storyPublicId": "a2ebbbf2-1410-4398-9ddb-56e6088fd92b",
+            "title": "谷歌 Gemini 3.8 Flash、3.6 Flash API 价格翻倍",
             "source": {
-              "name": "The Decoder"
+              "name": "IT之家·人工智能"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/kwsa7dw1zttnsscxf7jgbkka0",
-              "original": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-              "story": "http://localhost:3000/story/817c30d8-5ac1-478c-81f1-fa3a0cec91a1"
+              "laojiao-hot": "http://localhost:3000/items/vhndmoc2tlfa8nipkxu7ucu1e",
+              "original": "https://www.ithome.com/1/050/618.htm",
+              "story": "http://localhost:3000/story/a2ebbbf2-1410-4398-9ddb-56e6088fd92b"
             },
-            "sourceCount": 4,
+            "sourceCount": 2,
             "signalCount": 0,
-            "participantCount": 4,
+            "participantCount": 2,
             "sourceNames": [
-              "APPSO",
-              "Hacker News AI",
-              "The Decoder",
+              "The New Stack",
               "IT之家·人工智能"
             ],
-            "latestAt": "2026-12-31T00:48:22.000Z"
+            "latestAt": "2026-12-31T20:54:19.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T14:00:33.617Z"
+        "syncedAt": "2027-01-01T16:00:30.202Z"
       }
     },
     "selected": {
@@ -294,13 +292,13 @@
     }
   },
   "retained": [
-    "hot/data/v/31f9a84e/hot.json",
+    "hot/data/v/4421b1fa/hot.json",
     "hot/data/v/10a09618/selected.json",
     "hot/data/v/0ff59248/catalog.json",
+    "hot/data/v/31f9a84e/hot.json",
     "hot/data/v/4e967a18/selected.json",
     "hot/data/v/5eb60447/hot.json",
     "hot/data/v/acddfe54/selected.json",
-    "hot/data/v/57fd02cd/hot.json",
     "hot/data/v/61645369/catalog.json",
     "hot/data/v/91dd793f/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
