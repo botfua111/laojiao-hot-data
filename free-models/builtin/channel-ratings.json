@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 47,
-  "updatedAt": "2027-01-01T22:37:50.235Z",
+  "version": 48,
+  "updatedAt": "2027-01-01T22:49:46.507Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -1541,7 +1541,9 @@
       "baseUrl": "https://api.xevopay.ru/v1",
       "homepage": "https://xevopay.ru",
       "domain": "api.xevopay.ru",
-      "omrProviderIds": [],
+      "omrProviderIds": [
+        "builtin:xevopay-ru"
+      ],
       "omrChannelIds": []
     },
     {
@@ -2273,5 +2275,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2027-01-01T22:38:18.642Z"
+  "syncedAt": "2027-01-01T22:50:16.691Z"
 }
