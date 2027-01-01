@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "160eea8b",
-  "updatedAt": "2027-01-01T14:00:17.776Z",
+  "version": "252e9144",
+  "updatedAt": "2027-01-01T14:00:33.617Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T13:15:23.533Z",
-      "hash": "5eb60447",
-      "file": "hot/data/v/5eb60447/hot.json",
+      "syncedAt": "2027-01-01T14:00:33.617Z",
+      "hash": "31f9a84e",
+      "file": "hot/data/v/31f9a84e/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -16,6 +16,31 @@
         "items": [
           {
             "rank": 1,
+            "id": "onqkoptswzon0yaw023jynwhr",
+            "storyPublicId": "66591e71-736d-4cbc-8f62-053f3078a07d",
+            "title": "SpaceXSI 推出 Grok 5 测试版，Ultra 用户先行",
+            "source": {
+              "name": "新智元"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/onqkoptswzon0yaw023jynwhr",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753691&idx=1&sn=6a5c7e8d7c065b12ad541003f4ab21ca&chksm=f0b8dbe4bbb09b898e7aad4c2b4d6168d8ecae0661e13a1e70510975abc5f0669d3c3fdd9ee1&xtrack=1",
+              "story": "http://localhost:3000/story/66591e71-736d-4cbc-8f62-053f3078a07d"
+            },
+            "sourceCount": 5,
+            "signalCount": 0,
+            "participantCount": 5,
+            "sourceNames": [
+              "The Decoder",
+              "IT之家·人工智能",
+              "新智元",
+              "机器之心",
+              "9to5Mac"
+            ],
+            "latestAt": "2027-01-01T13:23:51.000Z"
+          },
+          {
+            "rank": 2,
             "id": "t9ds6ne3xn72cit37rctzqcpy",
             "storyPublicId": "a9c71762-7df9-4752-b7df-ff23ce97f093",
             "title": "OpenAI承认Codex关闭隐私开关仍上传代码并称已修复",
@@ -39,7 +64,7 @@
             "latestAt": "2027-01-01T09:04:14.000Z"
           },
           {
-            "rank": 2,
+            "rank": 3,
             "id": "mjgtvdy0qum02kroj9goaf1bq",
             "storyPublicId": "6e6aba2e-39a1-4177-b741-28afb4751a61",
             "title": "OpenAI 公布 55 篇 AI 生成数学手稿，宣称挑战多项猜想",
@@ -61,30 +86,6 @@
               "APPSO"
             ],
             "latestAt": "2027-01-01T05:08:13.000Z"
-          },
-          {
-            "rank": 3,
-            "id": "onqkoptswzon0yaw023jynwhr",
-            "storyPublicId": "66591e71-736d-4cbc-8f62-053f3078a07d",
-            "title": "SpaceXSI 推出 Grok 5 测试版，Ultra 用户先行",
-            "source": {
-              "name": "新智元"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/onqkoptswzon0yaw023jynwhr",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753691&idx=1&sn=6a5c7e8d7c065b12ad541003f4ab21ca&chksm=f0b8dbe4bbb09b898e7aad4c2b4d6168d8ecae0661e13a1e70510975abc5f0669d3c3fdd9ee1&xtrack=1",
-              "story": "http://localhost:3000/story/66591e71-736d-4cbc-8f62-053f3078a07d"
-            },
-            "sourceCount": 4,
-            "signalCount": 0,
-            "participantCount": 4,
-            "sourceNames": [
-              "IT之家·人工智能",
-              "新智元",
-              "机器之心",
-              "9to5Mac"
-            ],
-            "latestAt": "2027-01-01T06:32:41.000Z"
           },
           {
             "rank": 4,
@@ -250,7 +251,7 @@
             "latestAt": "2026-12-31T00:48:22.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T13:15:23.533Z"
+        "syncedAt": "2027-01-01T14:00:33.617Z"
       }
     },
     "selected": {
@@ -293,12 +294,12 @@
     }
   },
   "retained": [
-    "hot/data/v/5eb60447/hot.json",
+    "hot/data/v/31f9a84e/hot.json",
     "hot/data/v/4e967a18/selected.json",
     "hot/data/v/0ff59248/catalog.json",
+    "hot/data/v/5eb60447/hot.json",
     "hot/data/v/acddfe54/selected.json",
     "hot/data/v/57fd02cd/hot.json",
-    "hot/data/v/1ae65f52/hot.json",
     "hot/data/v/02b72401/selected.json",
     "hot/data/v/61645369/catalog.json",
     "hot/data/v/91dd793f/catalog.json",
