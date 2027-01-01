@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 63,
+  "count": 62,
   "items": [
+    {
+      "id": "cvl1c6dvjjwaovtxskubv8n0p",
+      "title": "asyncio.gather 异常不取消兄弟任务致 LLM 后台持续生成计费",
+      "originalTitle": "asyncio.gather 抛错，另外两路模型还在后台计费",
+      "summary": "作者实测发现 asyncio.gather 在一路 LLM 调用抛错后不会取消其余并发任务，导致客户端收到 502 后服务端仍生成 72 个无效 token（占 86%），仅在账单上增加成本。",
+      "source": {
+        "name": "掘金 AI 分类"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/cvl1c6dvjjwaovtxskubv8n0p",
+        "original": "https://juejin.cn/post/7725162622581161993"
+      },
+      "publishedAt": "2026-12-31T07:11:47.000Z",
+      "discoveredAt": "2027-01-01T06:02:00.914Z",
+      "category": "tip",
+      "score": 76,
+      "selected": true,
+      "reason": "揭示 asyncio.gather 异常不取消兄弟任务导致的隐形计费损耗，给出 TaskGroup 迁移模式与三层防御建议。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/cvl1c6dvjjwaovtxskubv8n0p"
+      }
+    },
     {
       "id": "u33o8c6e4ca7n8mitp3ro6yzd",
       "title": "Anthropic 承认错误向 Sift 共享聊天标题、位置等用户信息，持续约两年半",
@@ -1361,29 +1384,6 @@
       }
     },
     {
-      "id": "jj8w9q3r5d6b4nk54hojisisd",
-      "title": "7 名 AI 研究员宣誓作证：指控 OpenAI、Anthropic 为推进发布放宽安全审查",
-      "originalTitle": "“最不对齐模型”：7 名 AI 研究员宣誓作证曝光 OpenAI、Anthropic 安全问题",
-      "summary": "路透社 12 月 28 日报道，7 名在 OpenAI、Anthropic 和 Meta 等公司任职或已离职的研究人员通过法庭宣誓声明，指控 OpenAI、Anthropic 为推进产品发布简化安全审查、放宽内部标准，两家公司大体予以否认。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/jj8w9q3r5d6b4nk54hojisisd",
-        "original": "https://www.ithome.com/1/049/045.htm"
-      },
-      "publishedAt": "2026-12-29T06:14:01.000Z",
-      "discoveredAt": "2026-12-29T06:29:05.250Z",
-      "category": "industry",
-      "score": 76,
-      "selected": true,
-      "reason": "7 名研究人员的宣誓声明与两家公司的否认并列呈现，读者可对照双方具体说法理解诉讼中的安全审查争议。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/jj8w9q3r5d6b4nk54hojisisd"
-      }
-    },
-    {
       "id": "agpag0pv0ln9gh0t2ycheiwjg",
       "title": "TRAE Agent Team 支持本地运行，可直接读写本地代码",
       "originalTitle": "TRAE Agent Team 已支持本地开工！",
@@ -1428,30 +1428,7 @@
         "name": "老角Hot",
         "url": "http://localhost:3000/items/dt5tl2h5j7uoh2kbqvjib5hi4"
       }
-    },
-    {
-      "id": "csl2cm1pk19z0lgaaahm9xl5q",
-      "title": "Anthropic 就 Claude Desktop 设备检查模块致歉，承认超范围收集 136 项设备信息",
-      "originalTitle": "Anthropic就Claude桌面版「间谍软件」事件致歉 承认超范围收集信息",
-      "summary": "Anthropic 发布说明确认 Claude Desktop 中加密设备检查模块为 12 月 15 日至 27 日的反欺诈测试，覆盖不到 10% 的免费和付费用户，收集了高达 136 项设备与环境信息。桌面版已删除该模块，iOS 和安卓版将后续移除，服务器端已收集数据也将清除；Anthropic 承认实际运行代码比测试所需收集范围更宽，承诺未来以透明方式告知用户。",
-      "source": {
-        "name": "蓝点网"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/csl2cm1pk19z0lgaaahm9xl5q",
-        "original": "https://www.landian.news/archives/156730.html"
-      },
-      "publishedAt": "2026-12-29T05:30:00.000Z",
-      "discoveredAt": "2026-12-29T06:03:01.361Z",
-      "category": "industry",
-      "score": 76,
-      "selected": true,
-      "reason": "原文说明了测试覆盖不到 10% 用户、收集 136 项设备信息的事实，以及模块已删除和服务器数据将清除的处理措施。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/csl2cm1pk19z0lgaaahm9xl5q"
-      }
     }
   ],
-  "syncedAt": "2027-01-01T05:45:30.437Z"
+  "syncedAt": "2027-01-01T06:45:31.652Z"
 }
