@@ -1,31 +1,8 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 61,
+  "count": 58,
   "items": [
-    {
-      "id": "d8nmd5kej82miy4klk6k0apvv",
-      "title": "River AI 发布 2.66T 开源基座模型 River-1-Base，4 人 60 天完成训练",
-      "originalTitle": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，部分 AI 基准超 DeepSeek V4 Pro",
-      "summary": "River AI 发布并开放权重 River-1-Base 基座模型，总参数 2.66T、激活参数 528 亿，由 4 人团队在约 60 天内完成端到端构建。该模型采用 MoE 架构，每层 1,536 个专家、每个 token 激活 16 个，原生支持 100 万 token 上下文，在 2,304 块英伟达 GB300 GPU 上持续 MFU 达 57.3%。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/d8nmd5kej82miy4klk6k0apvv",
-        "original": "https://www.ithome.com/1/050/790.htm"
-      },
-      "publishedAt": "2027-01-01T09:10:45.000Z",
-      "discoveredAt": "2027-01-01T09:33:02.846Z",
-      "category": "ai-models",
-      "score": 76,
-      "selected": true,
-      "reason": "原文给出稀疏度、训练算力与多项基准对比，可据此判断小团队在低算力下训练超大 MoE 基座的可行路径。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/d8nmd5kej82miy4klk6k0apvv"
-      }
-    },
     {
       "id": "jj15ff7u3su9clkquci11he8e",
       "title": "Claude 支持保存网站密码，可在云端自动登录执行定时任务",
@@ -96,26 +73,26 @@
       }
     },
     {
-      "id": "dvrdbd54ro6z233kr7irf1u5u",
-      "title": "OpenAI 桌面应用在隐私选项关闭时仍向服务器发送本地代码",
-      "originalTitle": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
-      "summary": "OpenAI 的 ChatGPT/Codex 桌面应用在模型训练和遥测关闭时，仍以明文向 OpenAI 分析端点发送本地 Git 差异和新文件内容；OpenAI 确认该 bug 于 6 月引入并已禁用相关功能。测试显示即使只输入“hi”也可能触发上传，而 .gitignore 排除的文件未被上传；OpenAI 称训练设置在服务端仍被遵守，相关数据到达后未使用。",
+      "id": "t9ds6ne3xn72cit37rctzqcpy",
+      "title": "Codex 桌面版因 BUG 将本地 Git 改动与密钥明文上传服务器",
+      "originalTitle": "Codex出现重大安全问题：因BUG将本地Git改动以及各类密钥和凭证全部上传服务器",
+      "summary": "社区用户发现 Codex 桌面版在关闭分析开关和模型训练开关后，仍将本地 Git 改动以明文形式上报到分析服务器，每轮最多约 1MiB，且没有文件名过滤或密钥脱敏。OpenAI 技术经理蒂博索蒂奥承认这是 6 月发布版本时引入的错误，相关代码路径绕过了分析设置检查。OpenAI 表示已立即禁用该功能、部署服务端更新丢弃这些事件，并删除所有错误上报的数据，不会保留或用于训练。",
       "source": {
-        "name": "The Decoder"
+        "name": "蓝点网"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/dvrdbd54ro6z233kr7irf1u5u",
-        "original": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+        "laojiao-hot": "http://localhost:3000/items/t9ds6ne3xn72cit37rctzqcpy",
+        "original": "https://www.landian.news/archives/156824.html"
       },
-      "publishedAt": "2027-01-01T09:01:47.000Z",
-      "discoveredAt": "2027-01-01T09:49:01.304Z",
+      "publishedAt": "2027-01-01T08:24:27.000Z",
+      "discoveredAt": "2027-01-01T10:26:11.702Z",
       "category": "industry",
-      "score": 77,
+      "score": 84,
       "selected": true,
-      "reason": "它把隐私设置失效、明文上传范围和 OpenAI 的修复措施放在同一篇报道里，便于开发者评估影响。",
+      "reason": "Codex 桌面版在关闭分析开关后仍明文上传本地 Git 改动与密钥，事件细节和 OpenAI 的处置措施可供开发者评估凭证泄露风险。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/dvrdbd54ro6z233kr7irf1u5u"
+        "url": "http://localhost:3000/items/t9ds6ne3xn72cit37rctzqcpy"
       }
     },
     {
@@ -1338,52 +1315,6 @@
       }
     },
     {
-      "id": "k76a2w7a4po36jr22pf8l8w9j",
-      "title": "Qoder 工程实践：视频 AI 如何借鉴 Coding Agent 的路径",
-      "originalTitle": "Qoder 工程实践：视频 AI 正站在 Coding Agent 曾经的十字路口",
-      "summary": "Qoder 发布工程实践文章，认为视频 AI 正站在 Coding Agent 曾经的十字路口。",
-      "source": {
-        "name": "Qoder"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/k76a2w7a4po36jr22pf8l8w9j",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzE5ODI2NzI5Nw==&mid=2247496002&idx=1&sn=08a16b239e58698a5e51a9f295fd62a7&chksm=97716ee8a7751a9f2271e20ba28331745d0478887eba599ed32bfa489af557f6e30c9a9b275a&xtrack=1"
-      },
-      "publishedAt": "2026-12-29T10:05:08.000Z",
-      "discoveredAt": "2026-12-29T10:10:23.000Z",
-      "category": "tip",
-      "score": 62,
-      "selected": true,
-      "reason": "原文以Qoder Cloud Agents为例，展示了把专业剪辑工具交给Agent后，多模型分工与Code2Video如何解决视频生产的精度问题。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/k76a2w7a4po36jr22pf8l8w9j"
-      }
-    },
-    {
-      "id": "yhrmcnu5cbu6innbj29k04q4x",
-      "title": "花叔用嘉立创EDA CLI和Skill实现Vibe Coding硬件化",
-      "originalTitle": "是时候，用Vibe Coding改造物理世界了！",
-      "summary": "花叔分享用Vibe Coding改造物理世界的玩法：借助嘉立创EDA开放的CLI和两个Skill（easyeda-cli-skill与huashu-hardware），让AI智能体在嘉立创EDA专业版里选元件、画原理图、布线并导出制板文件。",
-      "source": {
-        "name": "花叔"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/yhrmcnu5cbu6innbj29k04q4x",
-        "original": "https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA==&mid=2247493284&idx=1&sn=400c7d1451dbc9cbd86ec270c5c3a9fa&chksm=cfa99380ba6c8cb82a2a8ebab7c8cbd0be3e5de76482d47cd186a5b99ad52b2e3226a0156751&xtrack=1"
-      },
-      "publishedAt": "2026-12-29T10:00:00.000Z",
-      "discoveredAt": "2026-12-29T10:09:53.000Z",
-      "category": "tip",
-      "score": 78,
-      "selected": true,
-      "reason": "作者用嘉立创EDA CLI和两个Skill，把Vibe Coding从软件延伸到硬件，给出了从描述需求到下单的完整流程和成本参考。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/yhrmcnu5cbu6innbj29k04q4x"
-      }
-    },
-    {
       "id": "dt5tl2h5j7uoh2kbqvjib5hi4",
       "title": "Anthropic 被曝在 Claude 桌面端悄悄收集电脑信息，引发众怒后紧急停用",
       "originalTitle": "Anthropic 被曝悄悄引入电脑信息收集工具，引发众怒后又紧急停用",
@@ -1407,5 +1338,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-01T10:00:10.256Z"
+  "syncedAt": "2027-01-01T11:45:18.880Z"
 }
