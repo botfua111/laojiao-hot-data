@@ -1,8 +1,100 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 54,
+  "count": 58,
   "items": [
+    {
+      "id": "hoi002q81koi937sudix7dxui",
+      "title": "Grok 5 Beta 发布，特斯拉展示第三代 Optimus 演示",
+      "originalTitle": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+      "summary": "Grok 5 Beta 正式发布，官方称其拥有 1.8 万亿参数、使用 100 万亿 Token 训练，并在 SpaceX 与特斯拉工程评测中取得高分；同一天特斯拉展示了第三代 Optimus 的自主踢足球与协作搬运演示。",
+      "source": {
+        "name": "APPSO"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hoi002q81koi937sudix7dxui",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124520&idx=1&sn=d5ebd17859ac9f6c77982b62bcb1cbe5&chksm=bceef58a79df51117a28c2bb8d7d3cd341b103e6a95758aefa7fe11cfd95ae771faecec79b23&xtrack=1"
+      },
+      "publishedAt": "2026-12-31T23:48:00.000Z",
+      "discoveredAt": "2026-12-31T23:53:25.000Z",
+      "category": "ai-models",
+      "score": 77,
+      "selected": true,
+      "reason": "Grok 5 Beta 公布了参数、训练规模、评测与 API 成本数据，读者可据此比较其工程任务表现与使用成本。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hoi002q81koi937sudix7dxui"
+      }
+    },
+    {
+      "id": "hxzq6ibb7tjy8zsa4xfu9kg6d",
+      "title": "SpaceX Super Intelligence 发布 Grok 5 Beta，参数规模达 1.8 万亿",
+      "originalTitle": "马斯克发布Grok 5，22万张GPU训练11天",
+      "summary": "SpaceX Super Intelligence 发布 Grok 5 Beta，这是一款面向编程、工程和知识工作的模型，参数规模为 1.8 万亿，训练数据规模为 100 万亿 Token。",
+      "source": {
+        "name": "机器之心"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hxzq6ibb7tjy8zsa4xfu9kg6d",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084450&idx=1&sn=c815bc66a12af52e9af055028b7a7165&chksm=852397fcf5a8ded5eb8339332c5444f6b3be58af6c830984be0587d3ae0f0a4c6fe8b39ddccf&xtrack=1"
+      },
+      "publishedAt": "2026-12-31T23:54:04.000Z",
+      "discoveredAt": "2026-12-31T23:58:27.000Z",
+      "category": "ai-models",
+      "score": 76,
+      "selected": true,
+      "reason": "文章给出了参数规模、训练资源、价格和工程基准表现，读者可据此比较其成本与能力。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hxzq6ibb7tjy8zsa4xfu9kg6d"
+      }
+    },
+    {
+      "id": "h3dz1yzwhcc33nqkoh8fgedco",
+      "title": "AI 智能体提出数学新方法，专家称其思路难以理解",
+      "originalTitle": "AI is coming up with math that even experts find strange",
+      "summary": "TechCrunch 转述《纽约时报》报道称，OpenAI 今年秋天让 AI 智能体寻找数学与计算机科学突破，用被称为 tensor geometry 的方法处理了黎曼猜想，该方法源自 AI 对芯片逻辑电路问题的研究。",
+      "source": {
+        "name": "TechCrunch · AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/h3dz1yzwhcc33nqkoh8fgedco",
+        "original": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+      },
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "discoveredAt": "2026-12-31T20:03:01.469Z",
+      "category": "opinion",
+      "score": 76,
+      "selected": true,
+      "reason": "文章转述《纽约时报》报道，呈现 AI 智能体在数学与计算机科学中提出新方法后，专家对理解难度与创新定义的讨论。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/h3dz1yzwhcc33nqkoh8fgedco"
+      }
+    },
+    {
+      "id": "ga6113d70ryeaoyrgrkpwsd2h",
+      "title": "OpenAI 工程师 Brendan Gregg 分享用 AI 智能体修复性能问题的提示词",
+      "originalTitle": "OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”",
+      "summary": "OpenAI 性能工程师 Brendan Gregg 分享了他用于让 AI 智能体分析 CPU profile、按预期加速排序优化项并执行修复的提示词，他估计工程师现在每周可修复数十个性能问题。",
+      "source": {
+        "name": "The New Stack"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ga6113d70ryeaoyrgrkpwsd2h",
+        "original": "https://thenewstack.io/brendan-gregg-performance-prompts/"
+      },
+      "publishedAt": "2026-12-31T18:05:29.000Z",
+      "discoveredAt": "2026-12-31T19:03:01.829Z",
+      "category": "tip",
+      "score": 77,
+      "selected": true,
+      "reason": "原文给出 Gregg 用于让 AI 智能体分析 CPU profile、按预期加速排序并执行修复的提示词，以及 OpenAI 内部 Performance Factory 的 Codex 调查流程。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ga6113d70ryeaoyrgrkpwsd2h"
+      }
+    },
     {
       "id": "lfo6qr506gn2mmc6tyk4tmud3",
       "title": "Igotchu：面向AI编码智能体的证据门控安全与SEO审计技能发布",
@@ -1246,5 +1338,5 @@
       }
     }
   ],
-  "syncedAt": "2026-12-31T18:15:30.201Z"
+  "syncedAt": "2027-01-01T00:00:15.694Z"
 }
