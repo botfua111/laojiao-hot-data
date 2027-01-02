@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "7fd85ad7",
-  "updatedAt": "2027-01-02T11:30:11.105Z",
+  "version": "3d8273cd",
+  "updatedAt": "2027-01-02T11:45:17.386Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-02T09:45:06.030Z",
-      "hash": "d57b653e",
-      "file": "hot/data/v/d57b653e/hot.json",
-      "count": 10,
+      "syncedAt": "2027-01-02T11:45:17.386Z",
+      "hash": "5b7153c4",
+      "file": "hot/data/v/5b7153c4/hot.json",
+      "count": 9,
       "inline": {
         "schemaVersion": 1,
-        "count": 10,
+        "count": 9,
         "items": [
           {
             "rank": 1,
@@ -220,31 +220,9 @@
               "CNET"
             ],
             "latestAt": "2027-01-01T15:22:15.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "vhndmoc2tlfa8nipkxu7ucu1e",
-            "storyPublicId": "a2ebbbf2-1410-4398-9ddb-56e6088fd92b",
-            "title": "谷歌 Gemini 3.8 Flash、3.6 Flash API 价格翻倍",
-            "source": {
-              "name": "IT之家·人工智能"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/vhndmoc2tlfa8nipkxu7ucu1e",
-              "original": "https://www.ithome.com/1/050/618.htm",
-              "story": "http://localhost:3000/story/a2ebbbf2-1410-4398-9ddb-56e6088fd92b"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "The New Stack",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2026-12-31T20:54:19.000Z"
           }
         ],
-        "syncedAt": "2027-01-02T09:45:06.030Z"
+        "syncedAt": "2027-01-02T11:45:17.386Z"
       }
     },
     "selected": {
@@ -287,13 +265,13 @@
     }
   },
   "retained": [
-    "hot/data/v/d57b653e/hot.json",
+    "hot/data/v/5b7153c4/hot.json",
     "hot/data/v/63cf032a/selected.json",
     "hot/data/v/35418ebf/catalog.json",
+    "hot/data/v/d57b653e/hot.json",
     "hot/data/v/b239d4e2/selected.json",
     "hot/data/v/9dd8864f/selected.json",
     "hot/data/v/e3b5aa67/hot.json",
-    "hot/data/v/1b44dadc/hot.json",
     "hot/data/v/5a16baf4/catalog.json",
     "hot/data/v/ca759e1c/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
