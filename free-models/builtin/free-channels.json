@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 32,
-  "updatedAt": "2027-01-01T23:03:45.835Z",
+  "version": 33,
+  "updatedAt": "2027-01-02T15:31:08.680Z",
   "channels": [
     {
       "key": "builtin:340c3ae118",
@@ -1405,7 +1405,27 @@
       "domain": "api.xevopay.ru",
       "grade": "other",
       "score": 69
+    },
+    {
+      "key": "builtin:argonaut",
+      "name": "Argonaut",
+      "baseUrl": "https://argoai.top/v1",
+      "protocol": "openai",
+      "models": [
+        "qwen4-35b-a3b-abliterated",
+        "aethos-symbiosis-v2",
+        "aethos-palamedes",
+        "aethos-cerberus"
+      ],
+      "homepage": "https://argonautcli.com",
+      "registerUrl": "",
+      "needAccount": false,
+      "sourceItemId": "ch:argonautcli-com",
+      "note": "匿名免登录；免费档按设备限流（Qwen 10M/天、Sol 5M/天、Aethos 10M/天）",
+      "group": "product",
+      "domain": "argonautcli.com",
+      "periodTag": "other"
     }
   ],
-  "syncedAt": "2027-01-01T23:04:12.703Z"
+  "syncedAt": "2027-01-02T15:31:40.631Z"
 }
