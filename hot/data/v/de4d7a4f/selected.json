@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 45,
+  "count": 49,
   "items": [
+    {
+      "id": "sviobahaymwsr73f6k8zj5cmt",
+      "title": "韦东奕团队因AI论文提前公开422页数学论文",
+      "originalTitle": "8年心血险被AI截胡！韦神提前交卷422页论文",
+      "summary": "陈琦、Nader Masmoudi、韦东奕和章志飞在arXiv公开422页论文，证明管道泊肃叶流转捩阈值猜想，并称因Hexagon上出现AI生成的同题论文而被迫提前上传。该AI论文由Dave Goel发布，声明绝大部分工作由ChatGPT、Claude和Gemini完成，并建立在三人2019年公开的线性稳定性研究之上。",
+      "source": {
+        "name": "机器之心"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/sviobahaymwsr73f6k8zj5cmt",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084541&idx=1&sn=79967b606f34b28fd99b588532420fdf&chksm=85ef4e7f7996c2170e43fafc4d5651629fd0f73011f080a83ac4ae4f8bf80daddf87f3c943ab&xtrack=1"
+      },
+      "publishedAt": "2027-01-02T04:18:15.000Z",
+      "discoveredAt": "2027-01-02T04:20:58.000Z",
+      "category": "paper",
+      "score": 80,
+      "selected": true,
+      "reason": "材料完整还原了AI论文与人类团队在数学优先权上的竞速，并交代了Hexagon平台的设立初衷与局限。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/sviobahaymwsr73f6k8zj5cmt"
+      }
+    },
+    {
+      "id": "ow2f00k8mshpbpodw0mhvpsaf",
+      "title": "Show HN：Global AI Chips & Export Control Radar 上线，收录 321 条 AI 芯片与出口管制原始来源条目",
+      "originalTitle": "Show HN: Primary-source tracker of 321 AI chip and export-control filings",
+      "summary": "开发者发布 Global AI Chips & Export Control Radar，一个可搜索的 AI 芯片与出口管制追踪数据库，收录 321 条经编辑核验、直链原始文件的条目。条目中包含 42 条出口管制与政策 filings、100 条华为 Ascend、FlagOS 与中国芯片相关记录，覆盖 39 期已索引内容。数据库每日更新，页面不含追踪脚本，读者无需登录即可提交缺失条目或勘误。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ow2f00k8mshpbpodw0mhvpsaf",
+        "original": "https://theglobalaitimes.com/en/tracker/"
+      },
+      "publishedAt": "2027-01-02T04:07:14.000Z",
+      "discoveredAt": "2027-01-02T04:16:10.537Z",
+      "category": "ai-products",
+      "score": 77,
+      "selected": true,
+      "reason": "这份每日更新的数据库把芯片、出口管制与算力条目逐条链回原始文件，方便核对出处与时效。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ow2f00k8mshpbpodw0mhvpsaf"
+      }
+    },
+    {
+      "id": "cpc47ba0efpqplsqxpdfavvt2",
+      "title": "OpenAI被曝单季亏135亿美元！有投资人讨论换掉奥特曼",
+      "originalTitle": null,
+      "summary": "OpenAI冲刺2027年上半年IPO时，目标估值从1.4万亿美元下调至1.25万亿美元，融资目标200亿美元已募得110亿美元；2026年第三季度营收约100亿美元，计入股权激励的运营亏损达135亿美元。企业客户营收增长放缓，部分投资人私下讨论由格雷格·布罗克曼接替萨姆·奥特曼，但公司层面未做换帅决定。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/cpc47ba0efpqplsqxpdfavvt2",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753888&idx=2&sn=bd698fec841e49490170f17e38078ea1&chksm=f0e0d28cf37bdad2e8afb42f878133207500b5f1a65e3aaab0e5e5142edd04d3f420f22533ea&xtrack=1"
+      },
+      "publishedAt": "2027-01-02T03:19:09.000Z",
+      "discoveredAt": "2027-01-02T03:26:07.000Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "文章汇总多家外媒披露的OpenAI财务与融资进展，读者可据此了解其上市前的经营压力与管理层讨论。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/cpc47ba0efpqplsqxpdfavvt2"
+      }
+    },
     {
       "id": "we2rfmf012cm1mawc4kbgv3wq",
       "title": "OpenAI Codex 桌面版 Bug 导致原始 Git diff 与本地凭据被传至服务器",
@@ -208,6 +277,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/jsmsblwtx3i2ugu8ogpjy5xqe"
+      }
+    },
+    {
+      "id": "hxmgaagzd5yfqs0n6z1retjsz",
+      "title": "Agent模式下开发者与代码关系的反思",
+      "originalTitle": "【最多推荐】Agent 模式下，你和代码还有联系吗？(3/6/353)",
+      "summary": "作者探讨了AI Agent模式下开发者与代码互动的变化，指出代码生产与系统认知建立过程发生了分离。文章通过发放优惠券等案例，分析了采样失真可能导致的问题，并提出了分层抽样、主动改变采样视角等应对策略。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hxmgaagzd5yfqs0n6z1retjsz",
+        "original": "https://www.cnblogs.com/Zhang-Xiang/p/24130909"
+      },
+      "publishedAt": "2026-12-31T06:34:00.000Z",
+      "discoveredAt": "2027-01-01T03:39:00.794Z",
+      "category": "opinion",
+      "score": 79,
+      "selected": true,
+      "reason": "文章深入剖析了AI Agent时代软件开发中代码生产与认知过程分离的现象，揭示了采样失真问题，并提供了重新设计采样方式的实用方向。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hxmgaagzd5yfqs0n6z1retjsz"
       }
     },
     {
@@ -1039,5 +1131,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-02T02:45:22.672Z"
+  "syncedAt": "2027-01-02T04:30:25.184Z"
 }
