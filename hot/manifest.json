@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "010bebf3",
-  "updatedAt": "2027-01-02T09:30:11.617Z",
+  "version": "0e53ccaf",
+  "updatedAt": "2027-01-02T09:45:06.030Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-02T09:30:11.617Z",
-      "hash": "e3b5aa67",
-      "file": "hot/data/v/e3b5aa67/hot.json",
+      "syncedAt": "2027-01-02T09:45:06.030Z",
+      "hash": "d57b653e",
+      "file": "hot/data/v/d57b653e/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -113,6 +113,28 @@
           },
           {
             "rank": 5,
+            "id": "pz899s7spidm7jedwm57oikiv",
+            "storyPublicId": "b97beb6d-b3b2-4e38-b4de-f0af333466ba",
+            "title": "Physical AI 发展迅速但现放缓预警",
+            "source": {
+              "name": "Ars Technica · AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/pz899s7spidm7jedwm57oikiv",
+              "original": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+              "story": "http://localhost:3000/story/b97beb6d-b3b2-4e38-b4de-f0af333466ba"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "Hacker News AI",
+              "Ars Technica · AI"
+            ],
+            "latestAt": "2027-01-02T09:08:11.000Z"
+          },
+          {
+            "rank": 6,
             "id": "ve0xg6lity3th9kbd0cwmd9ke",
             "storyPublicId": "998ec4d3-a8f7-4936-a050-6e5865937e2c",
             "title": "纽约州 RAISE 法案生效，六家 AI 公司须 72 小时内上报安全事故",
@@ -134,7 +156,7 @@
             "latestAt": "2027-01-02T02:29:08.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "rc85zqe9hvye4iotedo0q3lzh",
             "storyPublicId": "d3389aea-7b1e-4e3e-86f3-830729a8ae13",
             "title": "Plaud 披露部分用户录音等数据泄露",
@@ -156,7 +178,7 @@
             "latestAt": "2027-01-01T21:08:31.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "u33o8c6e4ca7n8mitp3ro6yzd",
             "storyPublicId": "a2e179f9-7a3b-4b7d-a53c-b7c48bee640c",
             "title": "Anthropic承认误向Sift共享用户信息并致歉",
@@ -178,7 +200,7 @@
             "latestAt": "2027-01-01T07:21:22.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "dx8lcq19pv7eezl6qmyemdlh6",
             "storyPublicId": "6e73da46-c635-427f-a527-e2ac15f4c98c",
             "title": "美国五机构呼吁加速淘汰P-256等密码算法",
@@ -200,7 +222,7 @@
             "latestAt": "2027-01-01T15:22:15.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "vhndmoc2tlfa8nipkxu7ucu1e",
             "storyPublicId": "a2ebbbf2-1410-4398-9ddb-56e6088fd92b",
             "title": "谷歌 Gemini 3.8 Flash、3.6 Flash API 价格翻倍",
@@ -220,31 +242,9 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-31T20:54:19.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "ttizf1mnwyfkwbludhdaywi5b",
-            "storyPublicId": "d7882e6d-59d3-4a68-bf57-c19cc2014483",
-            "title": "CMU 提出潜空间编程 LSP，物理基准达 64.9%",
-            "source": {
-              "name": "机器之心"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/ttizf1mnwyfkwbludhdaywi5b",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084415&idx=1&sn=e6b1cc6325c17f0db431c4eaeab33052&chksm=85c2b41b9a57b7603874c7699107e94f04702ffd9b5f4e230bafaca79e161e70ff01b11db778&xtrack=1",
-              "story": "http://localhost:3000/story/d7882e6d-59d3-4a68-bf57-c19cc2014483"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "MarkTechPost",
-              "机器之心"
-            ],
-            "latestAt": "2026-12-31T17:58:14.000Z"
           }
         ],
-        "syncedAt": "2027-01-02T09:30:11.617Z"
+        "syncedAt": "2027-01-02T09:45:06.030Z"
       }
     },
     "selected": {
@@ -287,11 +287,11 @@
     }
   },
   "retained": [
-    "hot/data/v/e3b5aa67/hot.json",
+    "hot/data/v/d57b653e/hot.json",
     "hot/data/v/7c306212/selected.json",
     "hot/data/v/35418ebf/catalog.json",
+    "hot/data/v/e3b5aa67/hot.json",
     "hot/data/v/1b44dadc/hot.json",
-    "hot/data/v/536e7c48/hot.json",
     "hot/data/v/0cc29b0c/selected.json",
     "hot/data/v/d622d614/selected.json",
     "hot/data/v/5a16baf4/catalog.json",
