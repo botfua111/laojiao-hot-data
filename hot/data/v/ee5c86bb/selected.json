@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 46,
+  "count": 47,
   "items": [
+    {
+      "id": "cpc47ba0efpqplsqxpdfavvt2",
+      "title": "OpenAI被曝单季亏135亿美元！有投资人讨论换掉奥特曼",
+      "originalTitle": null,
+      "summary": "OpenAI冲刺2027年上半年IPO时，目标估值从1.4万亿美元下调至1.25万亿美元，融资目标200亿美元已募得110亿美元；2026年第三季度营收约100亿美元，计入股权激励的运营亏损达135亿美元。企业客户营收增长放缓，部分投资人私下讨论由格雷格·布罗克曼接替萨姆·奥特曼，但公司层面未做换帅决定。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/cpc47ba0efpqplsqxpdfavvt2",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753888&idx=2&sn=bd698fec841e49490170f17e38078ea1&chksm=f0e0d28cf37bdad2e8afb42f878133207500b5f1a65e3aaab0e5e5142edd04d3f420f22533ea&xtrack=1"
+      },
+      "publishedAt": "2027-01-02T03:19:09.000Z",
+      "discoveredAt": "2027-01-02T03:26:07.000Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "文章汇总多家外媒披露的OpenAI财务与融资进展，读者可据此了解其上市前的经营压力与管理层讨论。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/cpc47ba0efpqplsqxpdfavvt2"
+      }
+    },
     {
       "id": "we2rfmf012cm1mawc4kbgv3wq",
       "title": "OpenAI Codex 桌面版 Bug 导致原始 Git diff 与本地凭据被传至服务器",
@@ -212,9 +235,9 @@
     },
     {
       "id": "hxmgaagzd5yfqs0n6z1retjsz",
-      "title": "Agent 模式下代码生产与人类认知分离：以采样视角重审开发者与系统的联系",
-      "originalTitle": "【最多推荐】Agent 模式下，你和代码还有联系吗？(3/6/330)",
-      "summary": "作者以信号处理的采样概念类比软件开发，指出 Agent 并行生成代码使系统变化频率超越人类注意力带宽，导致代码生产与认知建立过程分离。通过优惠券超时重试的案例揭示：测试通过、审查通过可能建立在同一错误假设上，形成共同盲区。",
+      "title": "Agent模式下开发者与代码关系的反思",
+      "originalTitle": "【最多推荐】Agent 模式下，你和代码还有联系吗？(3/6/353)",
+      "summary": "作者探讨了AI Agent模式下开发者与代码互动的变化，指出代码生产与系统认知建立过程发生了分离。文章通过发放优惠券等案例，分析了采样失真可能导致的问题，并提出了分层抽样、主动改变采样视角等应对策略。",
       "source": {
         "name": "博客园·AI"
       },
@@ -225,9 +248,9 @@
       "publishedAt": "2026-12-31T06:34:00.000Z",
       "discoveredAt": "2027-01-01T03:39:00.794Z",
       "category": "opinion",
-      "score": 77,
+      "score": 79,
       "selected": true,
-      "reason": "文章用采样理论解释 Agent 编程导致代码生产与人类认知分离，提出分层抽样等四种重塑人系联系的策略。",
+      "reason": "文章深入剖析了AI Agent时代软件开发中代码生产与认知过程分离的现象，揭示了采样失真问题，并提供了重新设计采样方式的实用方向。",
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/hxmgaagzd5yfqs0n6z1retjsz"
@@ -1062,5 +1085,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-02T02:30:20.410Z"
+  "syncedAt": "2027-01-02T04:15:26.213Z"
 }
