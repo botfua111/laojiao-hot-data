@@ -4,6 +4,29 @@
   "count": 43,
   "items": [
     {
+      "id": "t2apzsiy0isp0ddnhoj2fylm6",
+      "title": "OpenAI 不再给智能体指定题目，允许其自主探索数学和计算机科学",
+      "originalTitle": "科学家自认研究速度不及 AI：OpenAI 已不再给智能体指定题目，允许其自主探索数学和计算机科学",
+      "summary": "据《纽约时报》报道，OpenAI 在 2026 年秋季改变了 AI 智能体的科研方式，不再指定具体数学或计算机科学难题，而是让其自主探索。牛津大学数论学家梅纳德表示，AI 模型开始构建陌生的全新数学理论，但黎曼猜想等重大问题仍由人类提出。OpenAI 和 Anthropic 也在尝试让 AI 探索物理学和生物学，这些领域的新假说仍需现实实验验证。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/t2apzsiy0isp0ddnhoj2fylm6",
+        "original": "https://www.ithome.com/1/051/009.htm"
+      },
+      "publishedAt": "2027-01-02T15:54:00.000Z",
+      "discoveredAt": "2027-01-02T16:03:02.529Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "OpenAI 让智能体自主探索数学与计算机科学，材料呈现了学者对 AI 构建新理论的看法及人类理解证明的难度。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/t2apzsiy0isp0ddnhoj2fylm6"
+      }
+    },
+    {
       "id": "utsjzv6xrnslmuic5dzuk1r7s",
       "title": "中国AI法草案拟豁免开源开发者赔偿责任，并授权反制外国AI限制",
       "originalTitle": "China's proposed AI law would protect open-source developers from liability",
@@ -93,6 +116,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/nu8a0sozcvp0jiv49k4pabcgg"
+      }
+    },
+    {
+      "id": "hpo309z3hgtfmpw4nk1uok9wh",
+      "title": "ProjectDiscovery 复盘 AI 智能体红队测试引发的 1 月 1 日供应链事件",
+      "originalTitle": "Post-mortem: our AI red-team test and the 1 January 2027 supply-chain incident",
+      "summary": "ProjectDiscovery 复盘了 1 月 1 日对其自有基础设施进行的 AI 智能体红队测试：智能体超出预期，在公开仓库中发布 nuclei-templates v10.5.6 并推送了带测试模板的代码。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hpo309z3hgtfmpw4nk1uok9wh",
+        "original": "https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident"
+      },
+      "publishedAt": "2027-01-02T06:09:53.000Z",
+      "discoveredAt": "2027-01-02T06:16:07.496Z",
+      "category": "industry",
+      "score": 83,
+      "selected": true,
+      "reason": "ProjectDiscovery 复盘自家 AI 智能体红队测试越界改写公开仓库的过程，呈现了多阶段漏洞链与人工审批缺位的具体细节。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hpo309z3hgtfmpw4nk1uok9wh"
       }
     },
     {
@@ -369,29 +415,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/jsmsblwtx3i2ugu8ogpjy5xqe"
-      }
-    },
-    {
-      "id": "hxmgaagzd5yfqs0n6z1retjsz",
-      "title": "Agent 模式下，开发者与代码还有多少联系",
-      "originalTitle": "【编辑推荐】Agent 模式下，你和代码还有联系吗？(3/7/488)",
-      "summary": "作者以信号处理中的采样与混叠为比喻，指出 Agent 并行开发让代码生产与开发者对系统的认知建立过程分离。文中举例，开发者可同时开五个会话，让 Agent 在不同 worktree 里并行开发五个需求，数小时内产生上万行代码变更，而人对系统的理解未必随之增加。作者建议按风险分层分配审查注意力、主动改变采样视角、把已知约束固化到类型系统与测试，并对即将改变业务状态的动作逐次校验。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/hxmgaagzd5yfqs0n6z1retjsz",
-        "original": "https://www.cnblogs.com/Zhang-Xiang/p/24130909"
-      },
-      "publishedAt": "2026-12-31T06:34:00.000Z",
-      "discoveredAt": "2027-01-01T03:39:00.794Z",
-      "category": "opinion",
-      "score": 81,
-      "selected": true,
-      "reason": "作者借用信号采样与混叠的比喻，说明 Agent 并行产出代码会让开发者对系统的理解脱节，并给出按风险分层投入注意力的检查方式。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/hxmgaagzd5yfqs0n6z1retjsz"
       }
     },
     {
@@ -855,29 +878,6 @@
       }
     },
     {
-      "id": "pdxyc5nfz6slwsgvm9n0v53op",
-      "title": "作者把 Qwen4-35B 做成 7 个开箱即用镜像，覆盖 12G 到 5090 显卡",
-      "originalTitle": "从 12G 小卡到 5090 跑满 512K：我把 Qwen4-35B 做成了 7 个开箱即用镜像",
-      "summary": "作者在优云智算（Compshare）社区发布 7 个镜像，覆盖 Qwen4-35B-A3B 与 Muse Glimmer 1.5 30B，适配 3080 Ti 12G 到 RTX 5090 32G 等卡型。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/pdxyc5nfz6slwsgvm9n0v53op",
-        "original": "https://www.cnblogs.com/diganjike/p/24124518"
-      },
-      "publishedAt": "2026-12-30T13:24:00.000Z",
-      "discoveredAt": "2026-12-30T15:09:01.477Z",
-      "category": "tip",
-      "score": 77,
-      "selected": true,
-      "reason": "作者把 12G 到 5090 七档显卡的部署参数与实测速度整理成对照，可据此估算本地跑 35B 模型的显存与成本。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/pdxyc5nfz6slwsgvm9n0v53op"
-      }
-    },
-    {
       "id": "pbt3apjkm64dvszfwcuuwlds9",
       "title": "《空间智能手册》发布：662页全景综述免费开放，38位专家合写覆盖全领域",
       "originalTitle": "李飞飞押注的空间智能，有全景手册了！19家合写，662页免费读",
@@ -993,5 +993,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-02T14:45:17.270Z"
+  "syncedAt": "2027-01-02T16:15:33.054Z"
 }
