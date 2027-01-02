@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 45,
+  "count": 44,
   "items": [
+    {
+      "id": "i2sa0i3rrtoklunraos71k64i",
+      "title": "Anthropic 因向 Sift 传输 Claude 聊天标题两年半面临集体诉讼，CTO 道歉承诺整改",
+      "originalTitle": "Claude 开年大翻车，高管刚道歉又被告！用户聊天信息被偷传两年半",
+      "summary": "Anthropic 因两起隐私事件遭遇至少四起集体诉讼：一是 2024 年 6 月至 2026 年 12 月向反欺诈商 Sift 传输 Claude 网页版、桌面版、Code 及 Duet 的聊天标题及部分用户地理位置；二是 2026 年 12 月桌面端引入 Umber Finch 反欺诈测试未经同意收集硬件标识符、网络配置及输入活动。",
+      "source": {
+        "name": "APPSO"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/i2sa0i3rrtoklunraos71k64i",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124651&idx=1&sn=825a9878a62c5e0d13abba9e4ddb04b4&chksm=bc5d469462ebc0b915873fb56f1519e1617454704f09e04c647a7d65d260739996bcdae56542&xtrack=1"
+      },
+      "publishedAt": "2027-01-02T10:29:13.000Z",
+      "discoveredAt": "2027-01-02T10:36:32.000Z",
+      "category": "industry",
+      "score": 84,
+      "selected": true,
+      "reason": "揭露 Anthropic 向反欺诈商传输聊天标题长达两年半并引发多起集体诉讼，CTO 道歉承诺整改。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/i2sa0i3rrtoklunraos71k64i"
+      }
+    },
     {
       "id": "nu8a0sozcvp0jiv49k4pabcgg",
       "title": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼",
@@ -901,29 +924,6 @@
       }
     },
     {
-      "id": "r2vadlnl8bgo4ce77rdptmmb0",
-      "title": "微软公开致谢 360，并修复图龙锋发现的 48 个 Windows 漏洞",
-      "originalTitle": "中国版“Mythos”发现多个Windows高危漏洞，微软公开致谢360",
-      "summary": "微软在 Windows 安全公告中公开致谢 360，并修复了中国版“Mythos”图龙锋发现并提交的 48 个 Windows 漏洞，其中 22 个达到高危级别，影响个人终端、政企办公系统及关键基础设施环境。",
-      "source": {
-        "name": "雷峰网"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/r2vadlnl8bgo4ce77rdptmmb0",
-        "original": "https://www.leiphone.com/category/industrynews/1DmnbrRlqhAWnhvI.html"
-      },
-      "publishedAt": "2026-12-30T07:50:00.000Z",
-      "discoveredAt": "2026-12-30T09:56:01.443Z",
-      "category": "industry",
-      "score": 77,
-      "selected": true,
-      "reason": "360 的安全智能体一次提交 48 个 Windows 漏洞、22 个为高危，可观察 AI 漏洞挖掘在真实产线上的产出形态。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/r2vadlnl8bgo4ce77rdptmmb0"
-      }
-    },
-    {
       "id": "fubzg5jkklallmnmq9irh03q6",
       "title": "蚂蚁开源全双工语音模型 LLaDA3.0-Live，扩散与自回归双轨并行",
       "originalTitle": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
@@ -967,29 +967,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/ada9e2f3vv54vwei8ooel38ke"
-      }
-    },
-    {
-      "id": "cl9iekiec83o76ojak5e78ekl",
-      "title": "实测面壁智能 MiniCPM-o 5.5：边看边听边说，还能边想边调用工具",
-      "originalTitle": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
-      "summary": "爱范儿用自建的行李转盘、模拟机场和虚拟生产线三个场景，实测了面壁智能开源发布的 MiniCPM-o 5.5，重点考察它在实时全双工交互中思考和调用工具的能力。该模型采用稀疏 MoE 架构，总参数约 35B、激活参数约 3B，支持 256K 上下文，已能在 iPad 上本地完成全双工视频通话。",
-      "source": {
-        "name": "爱范儿"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/cl9iekiec83o76ojak5e78ekl",
-        "original": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign"
-      },
-      "publishedAt": "2026-12-30T09:41:53.000Z",
-      "discoveredAt": "2026-12-30T10:17:02.186Z",
-      "category": "ai-models",
-      "score": 76,
-      "selected": true,
-      "reason": "通过行李识别、模拟机场与生产线质检三组自建实测，呈现端侧模型在实时对话中调用工具的具体表现。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/cl9iekiec83o76ojak5e78ekl"
       }
     },
     {
@@ -1039,5 +1016,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-02T08:45:34.146Z"
+  "syncedAt": "2027-01-02T10:45:16.140Z"
 }
