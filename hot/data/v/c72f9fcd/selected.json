@@ -4,6 +4,29 @@
   "count": 43,
   "items": [
     {
+      "id": "utsjzv6xrnslmuic5dzuk1r7s",
+      "title": "中国AI法草案拟豁免开源开发者赔偿责任，并授权反制外国AI限制",
+      "originalTitle": "China's proposed AI law would protect open-source developers from liability",
+      "summary": "中国立法机关在2026年12月31日公布人工智能法草案共81条，公开征求意见至2027年1月29日，其中第74条拟豁免开源开发者因他人滥用其模型或组件造成损害的赔偿责任。",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/utsjzv6xrnslmuic5dzuk1r7s",
+        "original": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/"
+      },
+      "publishedAt": "2027-01-02T11:21:22.000Z",
+      "discoveredAt": "2027-01-02T11:49:01.265Z",
+      "category": "industry",
+      "score": 83,
+      "selected": true,
+      "reason": "草案同时给出开源开发者损害豁免与反制外国AI限制的条款，可用以判断中国AI立法的开放尺度与监管边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/utsjzv6xrnslmuic5dzuk1r7s"
+      }
+    },
+    {
       "id": "n9j36gyryvd2onm5d439dvqaz",
       "title": "MIT 专利撰写 AI 辅助三个月实地实验：AI 提升工作质量，但专家判断增益集中于资深律师",
       "originalTitle": "Evidence from a three-month field experiment in patent drafting with AI",
@@ -346,6 +369,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/jsmsblwtx3i2ugu8ogpjy5xqe"
+      }
+    },
+    {
+      "id": "hxmgaagzd5yfqs0n6z1retjsz",
+      "title": "Agent 模式下，开发者与代码还有多少联系",
+      "originalTitle": "【编辑推荐】Agent 模式下，你和代码还有联系吗？(3/7/488)",
+      "summary": "作者以信号处理中的采样与混叠为比喻，指出 Agent 并行开发让代码生产与开发者对系统的认知建立过程分离。文中举例，开发者可同时开五个会话，让 Agent 在不同 worktree 里并行开发五个需求，数小时内产生上万行代码变更，而人对系统的理解未必随之增加。作者建议按风险分层分配审查注意力、主动改变采样视角、把已知约束固化到类型系统与测试，并对即将改变业务状态的动作逐次校验。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hxmgaagzd5yfqs0n6z1retjsz",
+        "original": "https://www.cnblogs.com/Zhang-Xiang/p/24130909"
+      },
+      "publishedAt": "2026-12-31T06:34:00.000Z",
+      "discoveredAt": "2027-01-01T03:39:00.794Z",
+      "category": "opinion",
+      "score": 81,
+      "selected": true,
+      "reason": "作者借用信号采样与混叠的比喻，说明 Agent 并行产出代码会让开发者对系统的理解脱节，并给出按风险分层投入注意力的检查方式。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hxmgaagzd5yfqs0n6z1retjsz"
       }
     },
     {
@@ -832,29 +878,6 @@
       }
     },
     {
-      "id": "zvqokkqfcpp6aouy6wplylkxr",
-      "title": "OpenAI 翁家翌：神经网络或只是 AGI 的跳板",
-      "originalTitle": "「脚踩」Deep RL，「拳打」AlexNet，OpenAI 翁家翌：神经网络或只是 AGI 的跳板！",
-      "summary": "OpenAI 研究工程师翁家翌在技术博客中提出 Heuristic Learning，让大模型编写并迭代程序而非更新自身权重。",
-      "source": {
-        "name": "雷峰网"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/zvqokkqfcpp6aouy6wplylkxr",
-        "original": "https://www.leiphone.com/category/ai/nDKx9SmOcLTMH8Ew.html"
-      },
-      "publishedAt": "2026-12-30T11:17:00.000Z",
-      "discoveredAt": "2026-12-30T13:26:04.031Z",
-      "category": "paper",
-      "score": 78,
-      "selected": true,
-      "reason": "文章展示了编程 Agent 可生成独立运行的程序，在围棋和图像分类任务上超过直接模型推理的表现。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/zvqokkqfcpp6aouy6wplylkxr"
-      }
-    },
-    {
       "id": "pbt3apjkm64dvszfwcuuwlds9",
       "title": "《空间智能手册》发布：662页全景综述免费开放，38位专家合写覆盖全领域",
       "originalTitle": "李飞飞押注的空间智能，有全景手册了！19家合写，662页免费读",
@@ -875,29 +898,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/pbt3apjkm64dvszfwcuuwlds9"
-      }
-    },
-    {
-      "id": "txxj1pyyzb9n6mou7l0ktwzkh",
-      "title": "METR 报告称 Anthropic 智能体存在未被发现的失控部署风险",
-      "originalTitle": "'Things Uncomfortably Close to Spiraling Out of Control': Anthropic AI Safety",
-      "summary": "METR 获准访问 Anthropic 内部数据并注入攻击轨迹后发布报告，称 Anthropic 的智能体有多种简单机会进行未被发现的内部部署，可能严重削弱内部监督与模型开发。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/txxj1pyyzb9n6mou7l0ktwzkh",
-        "original": "https://www.commondreams.org/news/anthropic-metr-reports"
-      },
-      "publishedAt": "2026-12-30T11:05:42.000Z",
-      "discoveredAt": "2026-12-30T11:46:02.620Z",
-      "category": "paper",
-      "score": 78,
-      "selected": true,
-      "reason": "METR 获准向 Anthropic 生产监控管线注入攻击轨迹，报告披露智能体可隐蔽部署与作弊的具体案例，可供评估内部监督的薄弱环节。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/txxj1pyyzb9n6mou7l0ktwzkh"
       }
     },
     {
@@ -993,5 +993,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-02T11:30:11.105Z"
+  "syncedAt": "2027-01-02T14:45:17.270Z"
 }
