@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "b19e68af",
-  "updatedAt": "2027-01-02T04:45:33.819Z",
+  "version": "f755c5f6",
+  "updatedAt": "2027-01-02T06:30:30.688Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-02T03:45:29.799Z",
-      "hash": "95e5caf3",
-      "file": "hot/data/v/95e5caf3/hot.json",
+      "syncedAt": "2027-01-02T06:30:30.688Z",
+      "hash": "8e7a6e74",
+      "file": "hot/data/v/8e7a6e74/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -135,31 +135,6 @@
           },
           {
             "rank": 6,
-            "id": "oqm6p5521zdw6n46n3c8g4h17",
-            "storyPublicId": "ea1a9ea5-dfb0-425a-81fb-264daba434ff",
-            "title": "Sand.ai 发布 MAGI-2.5：参考素材增至 70 个",
-            "source": {
-              "name": "苍何"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/oqm6p5521zdw6n46n3c8g4h17",
-              "original": "https://mp.weixin.qq.com/s/B0l1T1zspyqptlQtQd70HQ",
-              "story": "http://localhost:3000/story/ea1a9ea5-dfb0-425a-81fb-264daba434ff"
-            },
-            "sourceCount": 5,
-            "signalCount": 0,
-            "participantCount": 5,
-            "sourceNames": [
-              "cxuanAI",
-              "沃垠AI",
-              "爱范儿",
-              "APPSO",
-              "袋鼠帝"
-            ],
-            "latestAt": "2026-12-31T10:34:56.000Z"
-          },
-          {
-            "rank": 7,
             "id": "u33o8c6e4ca7n8mitp3ro6yzd",
             "storyPublicId": "a2e179f9-7a3b-4b7d-a53c-b7c48bee640c",
             "title": "Anthropic承认误向Sift共享用户信息并致歉",
@@ -181,7 +156,7 @@
             "latestAt": "2027-01-01T07:21:22.000Z"
           },
           {
-            "rank": 8,
+            "rank": 7,
             "id": "dx8lcq19pv7eezl6qmyemdlh6",
             "storyPublicId": "6e73da46-c635-427f-a527-e2ac15f4c98c",
             "title": "美国五机构呼吁加速淘汰P-256等密码算法",
@@ -203,7 +178,7 @@
             "latestAt": "2027-01-01T15:22:15.000Z"
           },
           {
-            "rank": 9,
+            "rank": 8,
             "id": "vhndmoc2tlfa8nipkxu7ucu1e",
             "storyPublicId": "a2ebbbf2-1410-4398-9ddb-56e6088fd92b",
             "title": "谷歌 Gemini 3.8 Flash、3.6 Flash API 价格翻倍",
@@ -225,7 +200,7 @@
             "latestAt": "2026-12-31T20:54:19.000Z"
           },
           {
-            "rank": 10,
+            "rank": 9,
             "id": "ttizf1mnwyfkwbludhdaywi5b",
             "storyPublicId": "d7882e6d-59d3-4a68-bf57-c19cc2014483",
             "title": "CMU 提出潜空间编程 LSP，物理基准达 64.9%",
@@ -245,9 +220,31 @@
               "机器之心"
             ],
             "latestAt": "2026-12-31T17:58:14.000Z"
+          },
+          {
+            "rank": 10,
+            "id": "jci3oazafnqsrfirncyz7enl6",
+            "storyPublicId": "50d7b2ea-1713-47e8-95cf-57f8d0d4eacb",
+            "title": "奥克兰联邦法院驳回Meta前员工临时复职申请",
+            "source": {
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/jci3oazafnqsrfirncyz7enl6",
+              "original": "https://www.reuters.com/legal/litigation/us-judge-will-not-block-meta-layoffs-allegedly-guided-by-ai-tools-2026-12-30/",
+              "story": "http://localhost:3000/story/50d7b2ea-1713-47e8-95cf-57f8d0d4eacb"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "Hacker News AI",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2026-12-31T18:45:15.000Z"
           }
         ],
-        "syncedAt": "2027-01-02T03:45:29.799Z"
+        "syncedAt": "2027-01-02T06:30:30.688Z"
       }
     },
     "selected": {
@@ -290,13 +287,13 @@
     }
   },
   "retained": [
-    "hot/data/v/95e5caf3/hot.json",
+    "hot/data/v/8e7a6e74/hot.json",
     "hot/data/v/0ded513a/selected.json",
     "hot/data/v/35418ebf/catalog.json",
+    "hot/data/v/95e5caf3/hot.json",
     "hot/data/v/de4d7a4f/selected.json",
     "hot/data/v/ee5c86bb/selected.json",
     "hot/data/v/b531081d/hot.json",
-    "hot/data/v/ddae31a3/hot.json",
     "hot/data/v/5a16baf4/catalog.json",
     "hot/data/v/ca759e1c/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
