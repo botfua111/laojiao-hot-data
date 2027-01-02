@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 47,
+  "count": 46,
   "items": [
+    {
+      "id": "cpc47ba0efpqplsqxpdfavvt2",
+      "title": "OpenAI被曝单季亏135亿美元！有投资人讨论换掉奥特曼",
+      "originalTitle": null,
+      "summary": "OpenAI冲刺2027年上半年IPO时，目标估值从1.4万亿美元下调至1.25万亿美元，融资目标200亿美元已募得110亿美元；2026年第三季度营收约100亿美元，计入股权激励的运营亏损达135亿美元。企业客户营收增长放缓，部分投资人私下讨论由格雷格·布罗克曼接替萨姆·奥特曼，但公司层面未做换帅决定。",
+      "source": {
+        "name": "新智元"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/cpc47ba0efpqplsqxpdfavvt2",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753888&idx=2&sn=bd698fec841e49490170f17e38078ea1&chksm=f0e0d28cf37bdad2e8afb42f878133207500b5f1a65e3aaab0e5e5142edd04d3f420f22533ea&xtrack=1"
+      },
+      "publishedAt": "2027-01-02T03:19:09.000Z",
+      "discoveredAt": "2027-01-02T03:26:07.000Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "文章汇总多家外媒披露的OpenAI财务与融资进展，读者可据此了解其上市前的经营压力与管理层讨论。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/cpc47ba0efpqplsqxpdfavvt2"
+      }
+    },
     {
       "id": "we2rfmf012cm1mawc4kbgv3wq",
       "title": "OpenAI Codex 桌面版 Bug 导致原始 Git diff 与本地凭据被传至服务器",
@@ -208,29 +231,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/jsmsblwtx3i2ugu8ogpjy5xqe"
-      }
-    },
-    {
-      "id": "hxmgaagzd5yfqs0n6z1retjsz",
-      "title": "Agent 模式下代码生产与人类认知分离：以采样视角重审开发者与系统的联系",
-      "originalTitle": "【最多推荐】Agent 模式下，你和代码还有联系吗？(3/6/330)",
-      "summary": "作者以信号处理的采样概念类比软件开发，指出 Agent 并行生成代码使系统变化频率超越人类注意力带宽，导致代码生产与认知建立过程分离。通过优惠券超时重试的案例揭示：测试通过、审查通过可能建立在同一错误假设上，形成共同盲区。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/hxmgaagzd5yfqs0n6z1retjsz",
-        "original": "https://www.cnblogs.com/Zhang-Xiang/p/24130909"
-      },
-      "publishedAt": "2026-12-31T06:34:00.000Z",
-      "discoveredAt": "2027-01-01T03:39:00.794Z",
-      "category": "opinion",
-      "score": 77,
-      "selected": true,
-      "reason": "文章用采样理论解释 Agent 编程导致代码生产与人类认知分离，提出分层抽样等四种重塑人系联系的策略。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/hxmgaagzd5yfqs0n6z1retjsz"
       }
     },
     {
@@ -1016,29 +1016,6 @@
       }
     },
     {
-      "id": "lryhw44v3dvp6i6vxwxct4hvg",
-      "title": "ru-skydive v1.1.0 发布：原生 Rust Windows AI 智能体，WAA 84.5% 并支持 MCP 服务器",
-      "originalTitle": "Show HN: Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server",
-      "summary": "ru-skydive v1.1.0 发布，这是一个基于 Rust + Tauri v2 的 Windows 10/11 原生 AI 智能体，在 Microsoft Windows Agent Arena 154 个真实任务上取得 84.5% 官方平均分（129/154 Pass@1），超过 Microsoft Research HCU 的 80.86% 和人类基线 74.5%。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/lryhw44v3dvp6i6vxwxct4hvg",
-        "original": "https://github.com/uniteonline/ru-open-skydive"
-      },
-      "publishedAt": "2026-12-30T02:05:40.000Z",
-      "discoveredAt": "2026-12-30T02:25:02.510Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "原文给出84.5% WAA成绩、成本对比和MCP集成方式，读者可据此判断其与OpenAI Skydive等方案的差异。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/lryhw44v3dvp6i6vxwxct4hvg"
-      }
-    },
-    {
       "id": "s3ixaere5976aii1hy82rki7x",
       "title": "Google 称两款 Gemini 4 模型代码被窃构成重大事件，但未说明原因",
       "originalTitle": "Google says the Gemini hack was material. It hasn’t said why",
@@ -1085,5 +1062,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-02T02:15:23.980Z"
+  "syncedAt": "2027-01-02T03:30:25.550Z"
 }
