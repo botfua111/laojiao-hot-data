@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "f755c5f6",
-  "updatedAt": "2027-01-02T06:30:30.688Z",
+  "version": "b0462c94",
+  "updatedAt": "2027-01-02T07:15:34.612Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-02T06:30:30.688Z",
-      "hash": "8e7a6e74",
-      "file": "hot/data/v/8e7a6e74/hot.json",
+      "syncedAt": "2027-01-02T07:15:34.612Z",
+      "hash": "536e7c48",
+      "file": "hot/data/v/536e7c48/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -223,28 +223,28 @@
           },
           {
             "rank": 10,
-            "id": "jci3oazafnqsrfirncyz7enl6",
-            "storyPublicId": "50d7b2ea-1713-47e8-95cf-57f8d0d4eacb",
-            "title": "奥克兰联邦法院驳回Meta前员工临时复职申请",
+            "id": "oqm6p5521zdw6n46n3c8g4h17",
+            "storyPublicId": "ea1a9ea5-dfb0-425a-81fb-264daba434ff",
+            "title": "Sand.ai 发布 MAGI-2.5：参考素材增至 70 个",
             "source": {
-              "name": "Hacker News AI"
+              "name": "苍何"
             },
             "links": {
-              "laojiao-hot": "http://localhost:3000/items/jci3oazafnqsrfirncyz7enl6",
-              "original": "https://www.reuters.com/legal/litigation/us-judge-will-not-block-meta-layoffs-allegedly-guided-by-ai-tools-2026-12-30/",
-              "story": "http://localhost:3000/story/50d7b2ea-1713-47e8-95cf-57f8d0d4eacb"
+              "laojiao-hot": "http://localhost:3000/items/oqm6p5521zdw6n46n3c8g4h17",
+              "original": "https://mp.weixin.qq.com/s/B0l1T1zspyqptlQtQd70HQ",
+              "story": "http://localhost:3000/story/ea1a9ea5-dfb0-425a-81fb-264daba434ff"
             },
             "sourceCount": 2,
             "signalCount": 0,
             "participantCount": 2,
             "sourceNames": [
-              "Hacker News AI",
-              "IT之家·人工智能"
+              "cxuanAI",
+              "沃垠AI"
             ],
-            "latestAt": "2026-12-31T18:45:15.000Z"
+            "latestAt": "2026-12-31T10:34:56.000Z"
           }
         ],
-        "syncedAt": "2027-01-02T06:30:30.688Z"
+        "syncedAt": "2027-01-02T07:15:34.612Z"
       }
     },
     "selected": {
@@ -287,13 +287,13 @@
     }
   },
   "retained": [
-    "hot/data/v/8e7a6e74/hot.json",
+    "hot/data/v/536e7c48/hot.json",
     "hot/data/v/0ded513a/selected.json",
     "hot/data/v/35418ebf/catalog.json",
+    "hot/data/v/8e7a6e74/hot.json",
     "hot/data/v/95e5caf3/hot.json",
     "hot/data/v/de4d7a4f/selected.json",
     "hot/data/v/ee5c86bb/selected.json",
-    "hot/data/v/b531081d/hot.json",
     "hot/data/v/5a16baf4/catalog.json",
     "hot/data/v/ca759e1c/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
