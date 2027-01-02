@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 49,
+  "count": 48,
   "items": [
+    {
+      "id": "nu8a0sozcvp0jiv49k4pabcgg",
+      "title": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼",
+      "originalTitle": null,
+      "summary": "《金融时报》等媒体披露，OpenAI 2026 年第三季度计入股权激励后运营亏损约 135 亿美元，营收约 100 亿美元，部分投资人私下讨论以总裁布罗克曼取代 CEO 奥尔特曼，公司计划 2027 年上半年 IPO。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/nu8a0sozcvp0jiv49k4pabcgg",
+        "original": "https://www.ithome.com/1/050/961.htm"
+      },
+      "publishedAt": "2027-01-02T07:38:05.000Z",
+      "discoveredAt": "2027-01-02T07:48:00.718Z",
+      "category": "industry",
+      "score": 81,
+      "selected": true,
+      "reason": "揭示 OpenAI 冲刺 IPO 前的巨额亏损与投资人对奥尔特曼信任危机，对比 Anthropic 盈利模式差异。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/nu8a0sozcvp0jiv49k4pabcgg"
+      }
+    },
     {
       "id": "sviobahaymwsr73f6k8zj5cmt",
       "title": "韦东奕团队因AI论文提前公开422页数学论文",
@@ -277,29 +300,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/jsmsblwtx3i2ugu8ogpjy5xqe"
-      }
-    },
-    {
-      "id": "hxmgaagzd5yfqs0n6z1retjsz",
-      "title": "Agent模式下开发者与代码关系的反思",
-      "originalTitle": "【最多推荐】Agent 模式下，你和代码还有联系吗？(3/6/353)",
-      "summary": "作者探讨了AI Agent模式下开发者与代码互动的变化，指出代码生产与系统认知建立过程发生了分离。文章通过发放优惠券等案例，分析了采样失真可能导致的问题，并提出了分层抽样、主动改变采样视角等应对策略。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/hxmgaagzd5yfqs0n6z1retjsz",
-        "original": "https://www.cnblogs.com/Zhang-Xiang/p/24130909"
-      },
-      "publishedAt": "2026-12-31T06:34:00.000Z",
-      "discoveredAt": "2027-01-01T03:39:00.794Z",
-      "category": "opinion",
-      "score": 79,
-      "selected": true,
-      "reason": "文章深入剖析了AI Agent时代软件开发中代码生产与认知过程分离的现象，揭示了采样失真问题，并提供了重新设计采样方式的实用方向。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/hxmgaagzd5yfqs0n6z1retjsz"
       }
     },
     {
@@ -1016,29 +1016,6 @@
       }
     },
     {
-      "id": "g97s0a5hu1p5j2d57l5m0nnid",
-      "title": "AI 学术打假时代来了，连诺奖得主都被公开处刑",
-      "originalTitle": null,
-      "summary": "一名数学系学生借助 GPT 6.3 Astra 检查 MIT 校长 Sally Kornbluth 参与的卵巢癌论文，发现图 5e 中数据点数量与 20 名患者样本不一致。",
-      "source": {
-        "name": "APPSO"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/g97s0a5hu1p5j2d57l5m0nnid",
-        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124184&idx=1&sn=8886ee11ac2348b865978b6fa8a30031&chksm=bcdbabc975e380ebc81d14f962bfdab73986581cbd1238440e13a9bdcb6729e4332ede61aab5&xtrack=1"
-      },
-      "publishedAt": "2026-12-30T07:13:35.000Z",
-      "discoveredAt": "2026-12-30T07:20:43.000Z",
-      "category": "opinion",
-      "score": 78,
-      "selected": true,
-      "reason": "文章汇总了多起 AI 辅助学术数据核查案例，并讨论了透明度、误判风险与学术评价体系对科研诚信的影响。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/g97s0a5hu1p5j2d57l5m0nnid"
-      }
-    },
-    {
       "id": "ada9e2f3vv54vwei8ooel38ke",
       "title": "Qwen-Audio-4上线千问AI平台，三款语音模型API同步开放",
       "originalTitle": null,
@@ -1131,5 +1108,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-02T04:30:25.184Z"
+  "syncedAt": "2027-01-02T08:00:39.494Z"
 }
