@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "f9b23e46",
-  "updatedAt": "2027-01-02T15:15:18.405Z",
+  "version": "1e7ec3d7",
+  "updatedAt": "2027-01-02T15:15:30.553Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-02T11:45:17.386Z",
-      "hash": "5b7153c4",
-      "file": "hot/data/v/5b7153c4/hot.json",
+      "syncedAt": "2027-01-02T15:15:30.553Z",
+      "hash": "3dfd4fb8",
+      "file": "hot/data/v/3dfd4fb8/hot.json",
       "count": 9,
       "inline": {
         "schemaVersion": 1,
@@ -27,10 +27,11 @@
               "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753691&idx=1&sn=6a5c7e8d7c065b12ad541003f4ab21ca&chksm=f0b8dbe4bbb09b898e7aad4c2b4d6168d8ecae0661e13a1e70510975abc5f0669d3c3fdd9ee1&xtrack=1",
               "story": "http://localhost:3000/story/66591e71-736d-4cbc-8f62-053f3078a07d"
             },
-            "sourceCount": 6,
+            "sourceCount": 7,
             "signalCount": 0,
-            "participantCount": 6,
+            "participantCount": 7,
             "sourceNames": [
+              "MarkTechPost",
               "新智元",
               "Datawhale",
               "The Decoder",
@@ -38,7 +39,7 @@
               "机器之心",
               "9to5Mac"
             ],
-            "latestAt": "2027-01-02T00:50:24.000Z"
+            "latestAt": "2027-01-02T14:47:06.000Z"
           },
           {
             "rank": 2,
@@ -222,7 +223,7 @@
             "latestAt": "2027-01-01T15:22:15.000Z"
           }
         ],
-        "syncedAt": "2027-01-02T11:45:17.386Z"
+        "syncedAt": "2027-01-02T15:15:30.553Z"
       }
     },
     "selected": {
@@ -265,13 +266,13 @@
     }
   },
   "retained": [
-    "hot/data/v/5b7153c4/hot.json",
+    "hot/data/v/3dfd4fb8/hot.json",
     "hot/data/v/85bda13d/selected.json",
     "hot/data/v/35418ebf/catalog.json",
+    "hot/data/v/5b7153c4/hot.json",
     "hot/data/v/9dd3c0a7/selected.json",
     "hot/data/v/c72f9fcd/selected.json",
     "hot/data/v/d57b653e/hot.json",
-    "hot/data/v/e3b5aa67/hot.json",
     "hot/data/v/5a16baf4/catalog.json",
     "hot/data/v/ca759e1c/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
