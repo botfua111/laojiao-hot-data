@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 49,
-  "updatedAt": "2027-01-01T23:03:45.835Z",
+  "version": 50,
+  "updatedAt": "2027-01-02T14:34:42.564Z",
   "items": [
     {
       "itemId": "ch:06f18dfb6b",
@@ -1657,6 +1657,22 @@
       "periodTag": "daily"
     },
     {
+      "itemId": "ch:argonautcli-com",
+      "name": "Argonaut",
+      "group": "product",
+      "grade": "other",
+      "gradeLabel": "其它",
+      "score": 83,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://argonautcli.com",
+      "domain": "argonautcli.com",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "daily"
+    },
+    {
       "itemId": "ch:bigmodel-cn-product",
       "name": "智谱",
       "group": "product",
@@ -1687,6 +1703,22 @@
       "omrProviderIds": [],
       "omrChannelIds": [],
       "periodTag": "monthly"
+    },
+    {
+      "itemId": "ch:bosagent-cn",
+      "name": "BosAgent 新年礼物",
+      "group": "product",
+      "grade": "featured",
+      "gradeLabel": "精选",
+      "score": 73,
+      "display": "active",
+      "routerStatus": "none",
+      "baseUrl": "",
+      "homepage": "https://bosagent.cn",
+      "domain": "bosagent.cn",
+      "omrProviderIds": [],
+      "omrChannelIds": [],
+      "periodTag": "daily"
     },
     {
       "itemId": "ch:c0a70555e2",
@@ -2275,5 +2307,5 @@
       "periodTag": "other"
     }
   ],
-  "syncedAt": "2027-01-01T23:04:12.707Z"
+  "syncedAt": "2027-01-02T14:35:10.694Z"
 }
