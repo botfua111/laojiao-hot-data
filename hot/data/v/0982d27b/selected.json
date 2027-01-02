@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 52,
+  "count": 49,
   "items": [
     {
       "id": "we2rfmf012cm1mawc4kbgv3wq",
-      "title": "研究者向 OpenAI Codex 输入 hi，七组私人凭证随之离开本机",
+      "title": "OpenAI Codex 桌面版 Bug 导致原始 Git diff 与本地凭据被传至服务器",
       "originalTitle": "A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer",
-      "summary": "OpenAI 正在删除 Codex 桌面应用因分析漏洞自六月起误传的本地 Git diff，称数据未经处理且从未被使用。研究者 jimmykane 展示即使分析功能关闭，未跟踪文件中的七组假凭证仍随请求上传；本地快照仅保留七天，受影响用户无法追溯哪些内容曾离开机器。",
+      "summary": "OpenAI 正在删除 Codex 桌面版自 6 月起因 Bug 误收集的本地代码变更，包括在分析功能关闭时仍被传走的原始 Git diff。开发者 jimmykane 的测试显示，七个虚构凭据出现在 analytics 请求的 session_start_diff 字段；Clark Holton 用“hi”复现了该行为。",
       "source": {
         "name": "The New Stack"
       },
@@ -18,9 +18,9 @@
       "publishedAt": "2027-01-01T18:18:05.000Z",
       "discoveredAt": "2027-01-01T19:03:01.880Z",
       "category": "industry",
-      "score": 85,
+      "score": 79,
       "selected": true,
-      "reason": "研究者用七组假凭证展示 Codex 桌面端在分析功能关闭时仍上传未跟踪文件的原始 diff，本地快照仅保留七天。",
+      "reason": "文章梳理了 Codex 桌面版误传原始 Git diff 的范围、复现细节与 OpenAI 的删除进度，读者可据此评估本地凭据暴露风险。",
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/we2rfmf012cm1mawc4kbgv3wq"
@@ -119,26 +119,26 @@
       }
     },
     {
-      "id": "t9ds6ne3xn72cit37rctzqcpy",
-      "title": "Codex 桌面版因 BUG 将本地 Git 改动与密钥明文上传服务器",
-      "originalTitle": "Codex出现重大安全问题：因BUG将本地Git改动以及各类密钥和凭证全部上传服务器",
-      "summary": "社区用户发现 Codex 桌面版在关闭分析开关和模型训练开关后，仍将本地 Git 改动以明文形式上报到分析服务器，每轮最多约 1MiB，且没有文件名过滤或密钥脱敏。OpenAI 技术经理蒂博索蒂奥承认这是 6 月发布版本时引入的错误，相关代码路径绕过了分析设置检查。OpenAI 表示已立即禁用该功能、部署服务端更新丢弃这些事件，并删除所有错误上报的数据，不会保留或用于训练。",
+      "id": "f1af8te52wuyw3gmudh8hnely",
+      "title": "OpenAI Codex 被曝隐私设置失效上传用户代码，官方承认缺陷并删除数据",
+      "originalTitle": "回旋镖来了！Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用",
+      "summary": "Mooth 研究机构和开发者 jimmykane 独立发现，ChatGPT 桌面端 Codex 在用户关闭模型训练和数据分析功能后，仍将本地 Git 仓库的未跟踪文件及含密钥的 .env 文件上传至 OpenAI 服务器。OpenAI 平台负责人 Tibo Sottiaux 确认源于 2026 年 6 月版本的缺陷，已禁用相关功能并正在删除误上传数据，但用户无法知晓具体被上传的文件内容。",
       "source": {
-        "name": "蓝点网"
+        "name": "爱范儿"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/t9ds6ne3xn72cit37rctzqcpy",
-        "original": "https://www.landian.news/archives/156824.html"
+        "laojiao-hot": "http://localhost:3000/items/f1af8te52wuyw3gmudh8hnely",
+        "original": "https://www.ifanr.com/1706107?utm_source=rss&utm_medium=rss&utm_campaign"
       },
-      "publishedAt": "2027-01-01T08:24:27.000Z",
-      "discoveredAt": "2027-01-01T10:26:11.702Z",
+      "publishedAt": "2026-12-31T22:42:08.000Z",
+      "discoveredAt": "2027-01-01T23:17:02.594Z",
       "category": "industry",
-      "score": 84,
+      "score": 90,
       "selected": true,
-      "reason": "Codex 桌面版在关闭分析开关后仍明文上传本地 Git 改动与密钥，事件细节和 OpenAI 的处置措施可供开发者评估凭证泄露风险。",
+      "reason": "揭示 Codex 在隐私开关关闭时仍上传本地代码的缺陷，提示 AI 工具本地访问权限的隐私风险需更严格审计。",
       "attribution": {
         "name": "老角Hot",
-        "url": "http://localhost:3000/items/t9ds6ne3xn72cit37rctzqcpy"
+        "url": "http://localhost:3000/items/f1af8te52wuyw3gmudh8hnely"
       }
     },
     {
@@ -1085,52 +1085,6 @@
       }
     },
     {
-      "id": "c8lf9sth8m7y9albzlgycif55",
-      "title": "摩尔线程发布 MTT S6000 AI 芯片与 96GB 显存游戏显卡 MTT S180",
-      "originalTitle": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI",
-      "summary": "摩尔线程在 MUSA 开发者大会发布 MTT S6000 旗舰 AI 芯片、MTT T1000 推理卡、96GB 显存游戏显卡 MTT S180 和 192GB 显存 MTT X500，并推出 C256 超节点与夸娥 3.0 集群方案；京东计划明年与其共建十万卡级智算集群。",
-      "source": {
-        "name": "爱范儿"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/c8lf9sth8m7y9albzlgycif55",
-        "original": "https://www.ifanr.com/1705261?utm_source=rss&utm_medium=rss&utm_campaign"
-      },
-      "publishedAt": "2026-12-29T07:00:11.000Z",
-      "discoveredAt": "2026-12-30T00:10:02.322Z",
-      "category": "ai-products",
-      "score": 78,
-      "selected": true,
-      "reason": "摩尔线程同时发布训练、推理与游戏显卡，并给出与海外旗舰的对比数据，读者可据此了解国产 GPU 的最新产品布局。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/c8lf9sth8m7y9albzlgycif55"
-      }
-    },
-    {
-      "id": "tfdminzutuxptodb3a7wx3tez",
-      "title": "谷歌 AI 芯片明年产量或追平英伟达，Meta 已同意大笔 TPU 算力订单",
-      "originalTitle": "谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单",
-      "summary": "据路透社报道，知情人士称谷歌正扩大自研 AI 芯片对外销售，预计明年在台积电等代工厂的新品产量将与英伟达大致持平。另一名知情人士透露，Meta 最近同意从谷歌与黑石集团的合资企业 Crux AI 租下 2027 年大部分 TPU 算力。谷歌及 Crux AI 均拒绝置评，英伟达和 Meta 未回应置评请求。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/tfdminzutuxptodb3a7wx3tez",
-        "original": "https://www.ithome.com/1/049/442.htm"
-      },
-      "publishedAt": "2026-12-29T23:03:39.000Z",
-      "discoveredAt": "2026-12-29T23:16:01.122Z",
-      "category": "industry",
-      "score": 78,
-      "selected": true,
-      "reason": "报道给出谷歌 TPU 产量追平英伟达的预期和 Meta 的大笔订单，读者可据此判断 AI 芯片竞争格局的走向。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/tfdminzutuxptodb3a7wx3tez"
-      }
-    },
-    {
       "id": "s3ixaere5976aii1hy82rki7x",
       "title": "Google 称两款 Gemini 4 模型代码被窃构成重大事件，但未说明原因",
       "originalTitle": "Google says the Gemini hack was material. It hasn’t said why",
@@ -1151,29 +1105,6 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/s3ixaere5976aii1hy82rki7x"
-      }
-    },
-    {
-      "id": "hp97clk8f4eqotjryk745lqt6",
-      "title": "谷歌确认Gemini 4 Carbon与Hydrogen代码遭黑客窃取，权重去向成谜",
-      "originalTitle": "突发！谷歌两款Gemini 4模型代码遭黑客窃取，权重去向成谜",
-      "summary": "谷歌在官方博客确认，12月24日至25日攻击者利用员工凭证漏洞侵入托管Gemini模型的云端测试环境，窃取了Gemini 4 Carbon和Gemini 4 Hydrogen部分版本的代码副本。谷歌已阻断访问并报告FBI，向SEC提交重大网络安全事件文件，但未明确说明模型权重是否被盗，引发外界对代码与权重区别的广泛猜测。",
-      "source": {
-        "name": "机器之心"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/hp97clk8f4eqotjryk745lqt6",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083984&idx=1&sn=44e596ba942f1cbaab18b52092018dff&chksm=8556f5d89c6c3fe83e6d5a4bc52c0991ba0bc21fc28abf8663280d1d54175edba9af1c70b3ab&xtrack=1"
-      },
-      "publishedAt": "2026-12-29T23:21:57.000Z",
-      "discoveredAt": "2026-12-29T23:27:52.000Z",
-      "category": "industry",
-      "score": 81,
-      "selected": true,
-      "reason": "谷歌确认两款Gemini 4模型代码在圣诞期间遭窃，但未说明权重是否泄露，这一关键空白决定了事件严重程度。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/hp97clk8f4eqotjryk745lqt6"
       }
     },
     {
@@ -1200,5 +1131,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-01T19:30:31.035Z"
+  "syncedAt": "2027-01-02T00:15:19.523Z"
 }
