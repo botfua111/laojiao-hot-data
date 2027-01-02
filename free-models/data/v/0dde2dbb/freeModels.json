@@ -14,7 +14,7 @@
     },
     "merged": 23,
     "integrated": 5,
-    "offline": 53,
+    "offline": 52,
     "featured": 18,
     "excellent": 1,
     "good": 5,
@@ -19865,170 +19865,251 @@
           "updatedAt": "2026-10-22T09:43:17.368Z",
           "modelsCount": 2,
           "tags": [],
-          "display": "offline",
+          "display": "active",
           "grade": "other",
-          "score": 71,
+          "score": 79,
           "scoreBreakdown": {
-            "quotaValue": 80,
-            "availability": 65,
+            "quotaValue": 90,
+            "availability": 85,
             "modelCapability": 85,
             "entryBarrier": 45,
-            "stability": 65
+            "stability": 70
           },
           "routerStatus": "none",
           "verification": {
             "method": "agent",
             "evidence": [
-              "https://maas.xfyun.cn",
-              "https://toutiao.com/article/7700759583615305000",
-              "https://bricksub.com/d/iflytek-spark-x26-1b-free-tokens"
+              "https://maas.xfyun.cn（官网为 JS 渲染 SPA，直接抓取无文本，身份经多来源交叉确认为科大讯飞星辰 MaaS 官方平台）",
+              "https://maas-api.cn-huabei-1.xf-yun.com/v2/chat/completions（实测 GET 返回 401，接口域名可达、未失效）",
+              "https://saibodan.com/deals/xfyun-free-quota（2027-01-01 复核：10 亿领取入口在，领取截止日官方页未标注；官方模型页条款：额度开通后 31 天内有效、每用户限领一次）",
+              "https://h.cba.li/posts/6（最后核验 2026-12-23：进行中，领取截止 2027-01-22，门槛手机号+实名）",
+              "https://ziliaoai.cn/6797.html（实测教程：OpenAI Chat 接口 https://maas-api.cn-huabei-1.xf-yun.com/v2/chat/completions、模型名 spark-x2.6、API Key ak- 开头、1M 上下文、兼容 OpenAI/Anthropic 协议）",
+              "https://toutiao.com/article/7700759583615305000（注册→实名→领取→建 Key→OpenAI 兼容调用全流程实录）",
+              "https://qwqqq.cn/tokens/xfyun（官方页与前端代码未公布活动截止日期）"
             ],
             "facts": {
               "name": "讯飞星辰（科大讯飞）",
               "itemId": "ch:xfyun-cn",
               "homepage": "https://maas.xfyun.cn",
-              "baseUrl": "https://maas.xfyun.cn/v2",
-              "registerUrl": "https://maas.xfyun.cn/modelSquare/base/2628905721051136",
+              "baseUrl": "https://maas-api.cn-huabei-1.xf-yun.com/v2",
+              "registerUrl": "https://maas.xfyun.cn",
               "needsAccount": true,
               "anonymous": false,
               "callable": false,
-              "quota": "新用户注册登录可领 10亿 tokens 免费体验额度（Spark-X2.6 系列），31 天有效，每账号限领一次",
-              "register": "需手机号注册 + 个人实名认证（含人脸识别），领取弹窗默认勾选自动续扣需手动取消",
+              "quota": "新用户注册并完成个人实名后限领一次 10 亿 tokens（仅限 Spark-X2.6），自领取日起 31 天内有效",
+              "register": "手机号或微信注册登录，领取前必须完成个人实名认证，免绑卡",
               "models": [
-                "Spark-X2.6",
-                "Spark-X2.6-4B"
+                "spark-x2.6"
               ],
               "modelDetails": [
                 {
-                  "id": "Spark-X2.6",
+                  "id": "spark-x2.6",
                   "vendor": "讯飞 星火",
                   "mainstream": true,
                   "contextWindow": 1000000,
                   "callable": false
-                },
-                {
-                  "id": "Spark-X2.6-4B",
-                  "vendor": "讯飞 星火",
-                  "mainstream": true,
-                  "contextWindow": null,
-                  "callable": false
                 }
               ],
-              "expiresAt": "2026-12-31"
+              "expiresAt": "",
+              "intro": "科大讯飞星辰 MaaS 模型服务平台，新用户实名领 10 亿 tokens 免费调 Spark-X2.6",
+              "logoSource": "",
+              "quotaGrants": [
+                {
+                  "period": "newcomer",
+                  "label": "新人礼",
+                  "amount": "注册并完成个人实名认证后限领一次，赠 10 亿 tokens（仅限 Spark-X2.6 模型），自领取日起 31 天内有效",
+                  "startAt": "",
+                  "endAt": ""
+                }
+              ],
+              "access": {
+                "baseUrl": "https://maas-api.cn-huabei-1.xf-yun.com/v2",
+                "registerUrl": "https://maas.xfyun.cn",
+                "homepage": "https://maas.xfyun.cn",
+                "docsUrl": "https://maas.xfyun.cn/modelSquare/base/2628905721051136",
+                "claimUrl": ""
+              },
+              "signup": {
+                "email": "no",
+                "phone": "yes",
+                "card": "none",
+                "oauth": [
+                  "wechat"
+                ]
+              },
+              "notes": [
+                "领取弹窗默认勾选『额度用尽自动转按量计费』，务必取消，否则额度用完即扣费",
+                "领取前必须完成个人实名认证（中国大陆证件），免费额度仅限 Spark-X2.6 一个模型",
+                "额度自领取日起 31 天内有效，每账号限领一次，到期清零",
+                "第三方称领取截止 2027-01-22，官方页未公布截止日，以控制台到账页为准",
+                "兼容 OpenAI Chat/Responses 与 Anthropic 协议，Chat 路径为 /v2/chat/completions"
+              ],
+              "tags": [
+                "official",
+                "realname",
+                "limited"
+              ]
             },
-            "verifiedAt": "2026-12-30T01:48:48.249Z"
+            "verifiedAt": "2027-01-01T23:03:41.822Z"
           },
-          "lastCheckedAt": "2026-12-30T01:48:48.249Z",
+          "lastCheckedAt": "2027-01-01T23:03:41.822Z",
           "gradeReason": "尚未实测/确认能正常调用（callable 未确认）"
         }
       ],
-      "display": "offline",
+      "display": "active",
       "grade": "other",
-      "score": 71,
+      "score": 79,
       "scoreBreakdown": {
-        "quotaValue": 80,
-        "availability": 65,
+        "quotaValue": 90,
+        "availability": 85,
         "modelCapability": 85,
         "entryBarrier": 45,
-        "stability": 65
+        "stability": 70
       },
       "routerStatus": "none",
       "verification": {
         "method": "agent",
         "evidence": [
-          "https://maas.xfyun.cn",
-          "https://toutiao.com/article/7700759583615305000",
-          "https://bricksub.com/d/iflytek-spark-x26-1b-free-tokens"
+          "https://maas.xfyun.cn（官网为 JS 渲染 SPA，直接抓取无文本，身份经多来源交叉确认为科大讯飞星辰 MaaS 官方平台）",
+          "https://maas-api.cn-huabei-1.xf-yun.com/v2/chat/completions（实测 GET 返回 401，接口域名可达、未失效）",
+          "https://saibodan.com/deals/xfyun-free-quota（2027-01-01 复核：10 亿领取入口在，领取截止日官方页未标注；官方模型页条款：额度开通后 31 天内有效、每用户限领一次）",
+          "https://h.cba.li/posts/6（最后核验 2026-12-23：进行中，领取截止 2027-01-22，门槛手机号+实名）",
+          "https://ziliaoai.cn/6797.html（实测教程：OpenAI Chat 接口 https://maas-api.cn-huabei-1.xf-yun.com/v2/chat/completions、模型名 spark-x2.6、API Key ak- 开头、1M 上下文、兼容 OpenAI/Anthropic 协议）",
+          "https://toutiao.com/article/7700759583615305000（注册→实名→领取→建 Key→OpenAI 兼容调用全流程实录）",
+          "https://qwqqq.cn/tokens/xfyun（官方页与前端代码未公布活动截止日期）"
         ],
         "facts": {
           "name": "讯飞星辰（科大讯飞）",
           "itemId": "ch:xfyun-cn",
           "homepage": "https://maas.xfyun.cn",
-          "baseUrl": "https://maas.xfyun.cn/v2",
-          "registerUrl": "https://maas.xfyun.cn/modelSquare/base/2628905721051136",
+          "baseUrl": "https://maas-api.cn-huabei-1.xf-yun.com/v2",
+          "registerUrl": "https://maas.xfyun.cn",
           "needsAccount": true,
           "anonymous": false,
           "callable": false,
-          "quota": "新用户注册登录可领 10亿 tokens 免费体验额度（Spark-X2.6 系列），31 天有效，每账号限领一次",
-          "register": "需手机号注册 + 个人实名认证（含人脸识别），领取弹窗默认勾选自动续扣需手动取消",
+          "quota": "新用户注册并完成个人实名后限领一次 10 亿 tokens（仅限 Spark-X2.6），自领取日起 31 天内有效",
+          "register": "手机号或微信注册登录，领取前必须完成个人实名认证，免绑卡",
           "models": [
-            "Spark-X2.6",
-            "Spark-X2.6-4B"
+            "spark-x2.6"
           ],
           "modelDetails": [
             {
-              "id": "Spark-X2.6",
+              "id": "spark-x2.6",
               "vendor": "讯飞 星火",
               "mainstream": true,
               "contextWindow": 1000000,
               "callable": false
-            },
-            {
-              "id": "Spark-X2.6-4B",
-              "vendor": "讯飞 星火",
-              "mainstream": true,
-              "contextWindow": null,
-              "callable": false
             }
           ],
-          "expiresAt": "2026-12-31"
+          "expiresAt": "",
+          "intro": "科大讯飞星辰 MaaS 模型服务平台，新用户实名领 10 亿 tokens 免费调 Spark-X2.6",
+          "logoSource": "",
+          "quotaGrants": [
+            {
+              "period": "newcomer",
+              "label": "新人礼",
+              "amount": "注册并完成个人实名认证后限领一次，赠 10 亿 tokens（仅限 Spark-X2.6 模型），自领取日起 31 天内有效",
+              "startAt": "",
+              "endAt": ""
+            }
+          ],
+          "access": {
+            "baseUrl": "https://maas-api.cn-huabei-1.xf-yun.com/v2",
+            "registerUrl": "https://maas.xfyun.cn",
+            "homepage": "https://maas.xfyun.cn",
+            "docsUrl": "https://maas.xfyun.cn/modelSquare/base/2628905721051136",
+            "claimUrl": ""
+          },
+          "signup": {
+            "email": "no",
+            "phone": "yes",
+            "card": "none",
+            "oauth": [
+              "wechat"
+            ]
+          },
+          "notes": [
+            "领取弹窗默认勾选『额度用尽自动转按量计费』，务必取消，否则额度用完即扣费",
+            "领取前必须完成个人实名认证（中国大陆证件），免费额度仅限 Spark-X2.6 一个模型",
+            "额度自领取日起 31 天内有效，每账号限领一次，到期清零",
+            "第三方称领取截止 2027-01-22，官方页未公布截止日，以控制台到账页为准",
+            "兼容 OpenAI Chat/Responses 与 Anthropic 协议，Chat 路径为 /v2/chat/completions"
+          ],
+          "tags": [
+            "official",
+            "realname",
+            "limited"
+          ]
         },
-        "verifiedAt": "2026-12-30T01:48:48.249Z"
+        "verifiedAt": "2027-01-01T23:03:41.822Z"
       },
-      "lastCheckedAt": "2026-12-30T01:48:48.249Z",
+      "lastCheckedAt": "2027-01-01T23:03:41.822Z",
       "gradeReason": "尚未实测/确认能正常调用（callable 未确认）",
-      "domain": "maas.xfyun.cn",
+      "domain": "maas-api.cn-huabei-1.xf-yun.com",
       "profile": {
         "basic": {
           "logo": "",
           "name": "讯飞星辰（科大讯飞）",
-          "intro": "官方厂商渠道（科大讯飞）。星火 X2.6 于 2026-10-22 1024 开发者节发布，端云一…"
+          "intro": "科大讯飞星辰 MaaS 模型服务平台，新用户实名领 10 亿 tokens 免费调 Spark-X…"
         },
-        "tags": [],
+        "tags": [
+          {
+            "code": "limited",
+            "label": "限时活动",
+            "tone": "warn"
+          },
+          {
+            "code": "official",
+            "label": "官方直营",
+            "tone": "good"
+          },
+          {
+            "code": "realname",
+            "label": "需实名",
+            "tone": "warn"
+          }
+        ],
         "quota": {
           "grants": [
             {
               "period": "newcomer",
-              "label": "",
-              "amount": "新用户注册登录可领 10亿 tokens 免费体验额度（Spark-X2.6 系列），31 天有效，每账号限领一次",
+              "label": "新人礼",
+              "amount": "注册并完成个人实名认证后限领一次，赠 10 亿 tokens（仅限 Spark-X2.6 模型），自领取日起 31 天内有效",
               "startAt": "",
-              "endAt": "2026-12-31"
+              "endAt": ""
             }
           ]
         },
         "models": {
-          "total": 2,
+          "total": 1,
           "filtered": false,
           "items": [
             {
-              "name": "Spark-X2.6",
+              "name": "spark-x2.6",
               "context": 1000000
-            },
-            {
-              "name": "Spark-X2.6-4B",
-              "context": null
             }
           ]
         },
         "access": {
-          "baseUrl": "https://maas.xfyun.cn/v2",
-          "registerUrl": "https://maas.xfyun.cn/modelSquare/base/2628905721051136",
+          "baseUrl": "https://maas-api.cn-huabei-1.xf-yun.com/v2",
+          "registerUrl": "https://maas.xfyun.cn",
           "homepage": "https://maas.xfyun.cn",
-          "docsUrl": "https://finance.sina.cn/stock/jdts/2026-10-22/detail-iniwarrp5970140.d.html",
+          "docsUrl": "https://maas.xfyun.cn/modelSquare/base/2628905721051136",
           "claimUrl": ""
         },
         "signup": {
-          "email": "unknown",
+          "email": "no",
           "phone": "yes",
-          "card": "unknown",
-          "oauth": null
+          "card": "none",
+          "oauth": [
+            "wechat"
+          ]
         },
         "notes": [
-          "官方厂商渠道（科大讯飞）。",
-          "星火 X2.6 于 2026-10-22 1024 开发者节发布，端云一体旗舰模型",
-          "10亿 tokens 为官方宣传的新用户体验额度，需注册登录领取",
-          "领取细则/期限/实名要求未在公开页明示，已按未知标注",
-          "需注册登录领取（讯飞账号）。"
+          "领取弹窗默认勾选『额度用尽自动转按量计费』，务必取消，否则额度用完即扣费",
+          "领取前必须完成个人实名认证（中国大陆证件），免费额度仅限 Spark-X2.6 一个模型",
+          "额度自领取日起 31 天内有效，每账号限领一次，到期清零",
+          "第三方称领取截止 2027-01-22，官方页未公布截止日，以控制台到账页为准"
         ]
       }
     },
@@ -56905,6 +56986,6 @@
     }
   ],
   "contractVersion": 5,
-  "verdictsUpdatedAt": "2027-01-01T22:37:44.842Z",
-  "syncedAt": "2027-01-01T22:38:18.589Z"
+  "verdictsUpdatedAt": "2027-01-02T01:59:46.659Z",
+  "syncedAt": "2027-01-02T02:01:10.530Z"
 }
