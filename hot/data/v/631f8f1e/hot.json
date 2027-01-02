@@ -19,36 +19,37 @@
       "signalCount": 0,
       "participantCount": 6,
       "sourceNames": [
+        "新智元",
         "Datawhale",
         "The Decoder",
         "IT之家·人工智能",
-        "新智元",
         "机器之心",
         "9to5Mac"
       ],
-      "latestAt": "2027-01-01T16:16:39.000Z"
+      "latestAt": "2027-01-02T00:50:24.000Z"
     },
     {
       "rank": 2,
-      "id": "t9ds6ne3xn72cit37rctzqcpy",
+      "id": "f1af8te52wuyw3gmudh8hnely",
       "storyPublicId": "a9c71762-7df9-4752-b7df-ff23ce97f093",
       "title": "OpenAI承认Codex关闭隐私开关仍上传代码并称已修复",
       "source": {
-        "name": "蓝点网"
+        "name": "爱范儿"
       },
       "links": {
-        "laojiao-hot": "http://localhost:3000/items/t9ds6ne3xn72cit37rctzqcpy",
-        "original": "https://www.landian.news/archives/156824.html",
+        "laojiao-hot": "http://localhost:3000/items/f1af8te52wuyw3gmudh8hnely",
+        "original": "https://www.ifanr.com/1706107?utm_source=rss&utm_medium=rss&utm_campaign",
         "story": "http://localhost:3000/story/a9c71762-7df9-4752-b7df-ff23ce97f093"
       },
-      "sourceCount": 4,
+      "sourceCount": 5,
       "signalCount": 0,
-      "participantCount": 4,
+      "participantCount": 5,
       "sourceNames": [
         "IT之家·人工智能",
         "The Decoder",
         "蓝点网",
-        "量子位"
+        "量子位",
+        "爱范儿"
       ],
       "latestAt": "2027-01-01T09:04:14.000Z"
     },
@@ -125,52 +126,6 @@
     },
     {
       "rank": 6,
-      "id": "dx8lcq19pv7eezl6qmyemdlh6",
-      "storyPublicId": "6e73da46-c635-427f-a527-e2ac15f4c98c",
-      "title": "美国五机构呼吁加速淘汰P-256等密码算法",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/dx8lcq19pv7eezl6qmyemdlh6",
-        "original": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
-        "story": "http://localhost:3000/story/6e73da46-c635-427f-a527-e2ac15f4c98c"
-      },
-      "sourceCount": 3,
-      "signalCount": 0,
-      "participantCount": 3,
-      "sourceNames": [
-        "Hacker News AI",
-        "CNET",
-        "9to5Mac"
-      ],
-      "latestAt": "2027-01-01T15:22:15.000Z"
-    },
-    {
-      "rank": 7,
-      "id": "xablhoym02azs49gt3jzweden",
-      "storyPublicId": "5539ee81-7983-4777-8e05-9c39306cb16e",
-      "title": "WorkBuddy 三款 Flash 模型开启限时免费",
-      "source": {
-        "name": "腾讯WorkBuddy"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/xablhoym02azs49gt3jzweden",
-        "original": "https://mp.weixin.qq.com/s/lucrf1kiRwhiLpZ7tI2JFw",
-        "story": "http://localhost:3000/story/5539ee81-7983-4777-8e05-9c39306cb16e"
-      },
-      "sourceCount": 3,
-      "signalCount": 0,
-      "participantCount": 3,
-      "sourceNames": [
-        "cxuanAI",
-        "IT之家·人工智能",
-        "腾讯WorkBuddy"
-      ],
-      "latestAt": "2027-01-01T12:57:51.000Z"
-    },
-    {
-      "rank": 8,
       "id": "u33o8c6e4ca7n8mitp3ro6yzd",
       "storyPublicId": "a2e179f9-7a3b-4b7d-a53c-b7c48bee640c",
       "title": "Anthropic承认误向Sift共享用户信息并致歉",
@@ -190,6 +145,50 @@
         "IT之家·人工智能"
       ],
       "latestAt": "2027-01-01T07:21:22.000Z"
+    },
+    {
+      "rank": 7,
+      "id": "dx8lcq19pv7eezl6qmyemdlh6",
+      "storyPublicId": "6e73da46-c635-427f-a527-e2ac15f4c98c",
+      "title": "美国五机构呼吁加速淘汰P-256等密码算法",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/dx8lcq19pv7eezl6qmyemdlh6",
+        "original": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
+        "story": "http://localhost:3000/story/6e73da46-c635-427f-a527-e2ac15f4c98c"
+      },
+      "sourceCount": 2,
+      "signalCount": 0,
+      "participantCount": 2,
+      "sourceNames": [
+        "Hacker News AI",
+        "CNET"
+      ],
+      "latestAt": "2027-01-01T15:22:15.000Z"
+    },
+    {
+      "rank": 8,
+      "id": "xablhoym02azs49gt3jzweden",
+      "storyPublicId": "5539ee81-7983-4777-8e05-9c39306cb16e",
+      "title": "WorkBuddy 三款 Flash 模型开启限时免费",
+      "source": {
+        "name": "腾讯WorkBuddy"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/xablhoym02azs49gt3jzweden",
+        "original": "https://mp.weixin.qq.com/s/lucrf1kiRwhiLpZ7tI2JFw",
+        "story": "http://localhost:3000/story/5539ee81-7983-4777-8e05-9c39306cb16e"
+      },
+      "sourceCount": 2,
+      "signalCount": 0,
+      "participantCount": 2,
+      "sourceNames": [
+        "cxuanAI",
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2027-01-01T12:57:51.000Z"
     },
     {
       "rank": 9,
@@ -238,5 +237,5 @@
       "latestAt": "2026-12-31T08:32:43.000Z"
     }
   ],
-  "syncedAt": "2027-01-01T22:30:15.751Z"
+  "syncedAt": "2027-01-02T01:00:31.178Z"
 }

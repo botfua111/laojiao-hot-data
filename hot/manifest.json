@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "9bf8b7f4",
-  "updatedAt": "2027-01-02T01:00:15.132Z",
+  "version": "843e4714",
+  "updatedAt": "2027-01-02T01:00:31.178Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-01T23:30:29.420Z",
-      "hash": "7964e4c1",
-      "file": "hot/data/v/7964e4c1/hot.json",
+      "syncedAt": "2027-01-02T01:00:31.178Z",
+      "hash": "631f8f1e",
+      "file": "hot/data/v/631f8f1e/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -31,14 +31,14 @@
             "signalCount": 0,
             "participantCount": 6,
             "sourceNames": [
+              "新智元",
               "Datawhale",
               "The Decoder",
               "IT之家·人工智能",
-              "新智元",
               "机器之心",
               "9to5Mac"
             ],
-            "latestAt": "2027-01-01T16:16:39.000Z"
+            "latestAt": "2027-01-02T00:50:24.000Z"
           },
           {
             "rank": 2,
@@ -138,29 +138,6 @@
           },
           {
             "rank": 6,
-            "id": "xablhoym02azs49gt3jzweden",
-            "storyPublicId": "5539ee81-7983-4777-8e05-9c39306cb16e",
-            "title": "WorkBuddy 三款 Flash 模型开启限时免费",
-            "source": {
-              "name": "腾讯WorkBuddy"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/xablhoym02azs49gt3jzweden",
-              "original": "https://mp.weixin.qq.com/s/lucrf1kiRwhiLpZ7tI2JFw",
-              "story": "http://localhost:3000/story/5539ee81-7983-4777-8e05-9c39306cb16e"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "cxuanAI",
-              "IT之家·人工智能",
-              "腾讯WorkBuddy"
-            ],
-            "latestAt": "2027-01-01T12:57:51.000Z"
-          },
-          {
-            "rank": 7,
             "id": "u33o8c6e4ca7n8mitp3ro6yzd",
             "storyPublicId": "a2e179f9-7a3b-4b7d-a53c-b7c48bee640c",
             "title": "Anthropic承认误向Sift共享用户信息并致歉",
@@ -182,7 +159,7 @@
             "latestAt": "2027-01-01T07:21:22.000Z"
           },
           {
-            "rank": 8,
+            "rank": 7,
             "id": "dx8lcq19pv7eezl6qmyemdlh6",
             "storyPublicId": "6e73da46-c635-427f-a527-e2ac15f4c98c",
             "title": "美国五机构呼吁加速淘汰P-256等密码算法",
@@ -202,6 +179,28 @@
               "CNET"
             ],
             "latestAt": "2027-01-01T15:22:15.000Z"
+          },
+          {
+            "rank": 8,
+            "id": "xablhoym02azs49gt3jzweden",
+            "storyPublicId": "5539ee81-7983-4777-8e05-9c39306cb16e",
+            "title": "WorkBuddy 三款 Flash 模型开启限时免费",
+            "source": {
+              "name": "腾讯WorkBuddy"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/xablhoym02azs49gt3jzweden",
+              "original": "https://mp.weixin.qq.com/s/lucrf1kiRwhiLpZ7tI2JFw",
+              "story": "http://localhost:3000/story/5539ee81-7983-4777-8e05-9c39306cb16e"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "cxuanAI",
+              "IT之家·人工智能"
+            ],
+            "latestAt": "2027-01-01T12:57:51.000Z"
           },
           {
             "rank": 9,
@@ -250,7 +249,7 @@
             "latestAt": "2026-12-31T08:32:43.000Z"
           }
         ],
-        "syncedAt": "2027-01-01T23:30:29.420Z"
+        "syncedAt": "2027-01-02T01:00:31.178Z"
       }
     },
     "selected": {
@@ -293,14 +292,14 @@
     }
   },
   "retained": [
-    "hot/data/v/7964e4c1/hot.json",
+    "hot/data/v/631f8f1e/hot.json",
     "hot/data/v/9d685d9c/selected.json",
     "hot/data/v/6dba9a24/catalog.json",
+    "hot/data/v/7964e4c1/hot.json",
     "hot/data/v/eba57335/selected.json",
     "hot/data/v/0982d27b/selected.json",
     "hot/data/v/0ff59248/catalog.json",
     "hot/data/v/75f46719/hot.json",
-    "hot/data/v/5cf6009f/hot.json",
     "hot/data/v/61645369/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
     "data/v/f38fcb24/freeModels.json",
