@@ -6,6 +6,34 @@
     "count": 7,
     "items": [
       {
+        "date": "2027-01-02",
+        "generatedAt": "2027-01-02T00:00:00.800Z",
+        "leadTitle": "OpenAI Codex 被曝隐私设置失效上传用户代码，官方承认缺陷并删除数据",
+        "leadParagraph": "Mooth 研究机构和开发者 jimmykane 独立发现，ChatGPT 桌面端 Codex 在用户关闭模型训练和数据分析功能后，仍将本地 Git 仓库的未跟踪文件及含密钥的 .env 文件上传至 OpenAI 服务器。OpenAI 平台负责人 Tibo Sottiaux 确认源于 2026 年 6 月版本的缺陷，已禁用相关功能并正在删除误上传数据，但用户无法知晓具体被上传的文件内容。",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/daily/2027-01-02"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/daily/2027-01-02"
+        },
+        "file": "data/reports/daily/2027-01-02.json"
+      },
+      {
+        "date": "2027-01-01",
+        "generatedAt": "2027-01-01T00:00:01.235Z",
+        "leadTitle": "Qwen-Audio-4上线千问AI平台，三款语音模型API同步开放",
+        "leadParagraph": "阿里巴巴发布新一代语音模型 Qwen-Audio-4，实时交互（Live）、语音识别（ASR）和语音合成（TTS）三款模型同步上线千问AI平台，面向开发者与企业提供API服务。",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/daily/2027-01-01"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/daily/2027-01-01"
+        },
+        "file": "data/reports/daily/2027-01-01.json"
+      },
+      {
         "date": "2026-12-31",
         "generatedAt": "2026-12-31T00:00:01.098Z",
         "leadTitle": "阿里发布图像模型Qwen-Image-3.5，Arena单图编辑榜国产第一",
@@ -74,37 +102,9 @@
           "url": "http://localhost:3000/daily/2026-12-27"
         },
         "file": "data/reports/daily/2026-12-27.json"
-      },
-      {
-        "date": "2026-12-26",
-        "generatedAt": "2026-12-26T00:00:00.628Z",
-        "leadTitle": "阿里快乐虾米2.0发布，支持人声模仿与10分钟长曲生成",
-        "leadParagraph": "阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四项核心能力。用户可用自然语言指定翻唱音色、融合最多三段参考音频的旋律或曲风，并只修改指定片段的歌词或旋律。即日起在国内上线PC网页端与安卓端APP，同时开放API调用服务。",
-        "links": {
-          "laojiao-hot": "http://localhost:3000/daily/2026-12-26"
-        },
-        "attribution": {
-          "name": "老角Hot",
-          "url": "http://localhost:3000/daily/2026-12-26"
-        },
-        "file": "data/reports/daily/2026-12-26.json"
-      },
-      {
-        "date": "2026-12-25",
-        "generatedAt": "2026-12-25T00:00:00.697Z",
-        "leadTitle": "腾讯混元发布并开源 Hy4.1 flash 模型",
-        "leadParagraph": "腾讯混元发布并开源 Hy4.1 flash 模型，该模型在前端生成和自动电脑操作等场景能力显著增强。在 OSWorld 2.1 基准上任务成功率达 74.9%，比 Hy4 flash 提升 6.8 个百分点。模型已接入腾讯云 OpenRouter 等平台，并支持通过 vLLM 和 SGLang 框架部署使用。",
-        "links": {
-          "laojiao-hot": "http://localhost:3000/daily/2026-12-25"
-        },
-        "attribution": {
-          "name": "老角Hot",
-          "url": "http://localhost:3000/daily/2026-12-25"
-        },
-        "file": "data/reports/daily/2026-12-25.json"
       }
     ],
-    "syncedAt": "2026-12-31T00:10:19.194Z"
+    "syncedAt": "2027-01-02T00:10:20.774Z"
   },
   "weekly": {
     "schemaVersion": 1,
@@ -177,9 +177,25 @@
   "monthly": {
     "schemaVersion": 1,
     "kind": "monthly",
-    "count": 0,
-    "items": [],
-    "syncedAt": "2026-12-19T06:44:52.599Z"
+    "count": 1,
+    "items": [
+      {
+        "month": "2026-12",
+        "periodStart": "2026-12-01",
+        "periodEnd": "2026-12-31",
+        "generatedAt": "2027-01-01T02:32:00.562Z",
+        "headline": "Nvidia暂停向中国出货逾350亿美元的AI芯片订单",
+        "links": {
+          "laojiao-hot": "http://localhost:3000/monthly/2026-12"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/monthly/2026-12"
+        },
+        "file": "data/reports/monthly/2026-12.json"
+      }
+    ],
+    "syncedAt": "2027-01-01T02:50:19.915Z"
   },
-  "syncedAt": "2026-12-31T00:10:19.226Z"
+  "syncedAt": "2027-01-02T00:10:20.806Z"
 }

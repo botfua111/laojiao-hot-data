@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "report": {
+    "date": "2027-01-02",
+    "generatedAt": "2027-01-02T00:00:00.800Z",
+    "windowStart": "2027-01-01T00:00:00.000Z",
+    "windowEnd": "2027-01-02T00:00:00.000Z",
+    "links": {
+      "laojiao-hot": "http://localhost:3000/daily/2027-01-02"
+    },
+    "attribution": {
+      "name": "老角Hot",
+      "url": "http://localhost:3000/daily/2027-01-02"
+    },
+    "lead": {
+      "title": "OpenAI Codex 被曝隐私设置失效上传用户代码，官方承认缺陷并删除数据",
+      "leadParagraph": "Mooth 研究机构和开发者 jimmykane 独立发现，ChatGPT 桌面端 Codex 在用户关闭模型训练和数据分析功能后，仍将本地 Git 仓库的未跟踪文件及含密钥的 .env 文件上传至 OpenAI 服务器。OpenAI 平台负责人 Tibo Sottiaux 确认源于 2026 年 6 月版本的缺陷，已禁用相关功能并正在删除误上传数据，但用户无法知晓具体被上传的文件内容。"
+    },
+    "sections": [
+      {
+        "label": "模型发布/更新",
+        "items": [
+          {
+            "id": "d8nmd5kej82miy4klk6k0apvv",
+            "title": "River AI 发布 2.66T 开源基座模型 River-1-Base，4 人团队约 60 天完成训练",
+            "summary": "River AI 发布并开放权重 River-1-Base 基座模型，由 4 人团队在约 60 天内完成端到端构建，总参数 2.66T、激活参数 528 亿，稀疏度 50.4 倍。",
+            "source": {
+              "id": "rss-ithome",
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/d8nmd5kej82miy4klk6k0apvv",
+              "original": "https://www.ithome.com/1/050/790.htm"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/d8nmd5kej82miy4klk6k0apvv"
+            }
+          },
+          {
+            "id": "mx9cdgm87yix30ahc2t0cwe3t",
+            "title": "Grok 5 Beta 正式发布，1.8 万亿参数、11 天完成预训练",
+            "summary": "Grok 5 Beta 已正式发布，官方称该模型拥有 1.8 万亿参数、使用 100 万亿 Token 训练，动用 22 万张 NVIDIA GPU 在 11 天内完成基础模型预训练。",
+            "source": {
+              "id": "rss-ifanr",
+              "name": "爱范儿"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/mx9cdgm87yix30ahc2t0cwe3t",
+              "original": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/mx9cdgm87yix30ahc2t0cwe3t"
+            }
+          },
+          {
+            "id": "l5rtpfpxtdussxjfhzhkmj2bh",
+            "title": "SpaceXSI 发布 Grok 5 Beta，AA 综合智能指数达 60 分",
+            "summary": "SpaceXSI（原 xAI）正式发布 Grok 5 Beta，在 Artificial Analysis 综合智能指数上较前代提升 25 分至 60 分，追平 Gemini 4 Neon（xhigh），距 GPT-6.3 Astra 的 61 分仅差 1 分。",
+            "source": {
+              "id": "wxrss-QbitAI",
+              "name": "量子位"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/l5rtpfpxtdussxjfhzhkmj2bh",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975238&idx=1&sn=0a9ba533ccfadb19926ebc68c4e186fa&chksm=e9338aea337296bbf920d00d36deb6da4df741a6b7b10ba4248d2026a435ea8a37dbec73c5a7&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/l5rtpfpxtdussxjfhzhkmj2bh"
+            }
+          }
+        ]
+      },
+      {
+        "label": "行业动态",
+        "items": [
+          {
+            "id": "f1af8te52wuyw3gmudh8hnely",
+            "title": "OpenAI Codex 被曝隐私设置失效上传用户代码，官方承认缺陷并删除数据",
+            "summary": "Mooth 研究机构和开发者 jimmykane 独立发现，ChatGPT 桌面端 Codex 在用户关闭模型训练和数据分析功能后，仍将本地 Git 仓库的未跟踪文件及含密钥的 .env 文件上传至 OpenAI 服务器。OpenAI 平台负责人 Tibo Sottiaux 确认源于 2026 年 6 月版本的缺陷，已禁用相关功能并正在删除误上传数据，但用户无法知晓具体被上传的文件内容。",
+            "source": {
+              "id": "rss-ifanr",
+              "name": "爱范儿"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/f1af8te52wuyw3gmudh8hnely",
+              "original": "https://www.ifanr.com/1706107?utm_source=rss&utm_medium=rss&utm_campaign"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/f1af8te52wuyw3gmudh8hnely"
+            }
+          },
+          {
+            "id": "g08zxrpxbpd8ybdbc84re1927",
+            "title": "Anthropic 就聊天标题误传第三方道歉，OpenAI 承认 Codex 回传本地代码",
+            "summary": "Anthropic 就两起隐私事故出面道歉，承认在 2024 年 6 月至 2026 年 12 月间把用户的聊天标题、项目标题和 Artifact 标题误传给第三方反欺诈公司 Sift，部分情况下还包括手机定位数据，覆盖 Claude 网页端、桌面端及 Claude Code 等产品的多个档位。",
+            "source": {
+              "id": "wxrss-acc_4fa4f45dfcb5",
+              "name": "新智元"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/g08zxrpxbpd8ybdbc84re1927",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753827&idx=1&sn=d8f7c0bc7a1be39f355f983c8b865ef9&chksm=f067a2cc5a0d39b366a8753a93f24e56f591b696e36adc1b046f4d5eb6cae47ab466833e98a4&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/g08zxrpxbpd8ybdbc84re1927"
+            }
+          },
+          {
+            "id": "jsmsblwtx3i2ugu8ogpjy5xqe",
+            "title": "两项汽车安全强制性国标今起实施，涉及车门把手机械释放与组合驾驶辅助",
+            "summary": "2027 年 1 月 1 日起，《汽车车门把手安全技术要求》和《智能网联汽车组合驾驶辅助系统安全要求》两项强制性国家标准正式实施。标准要求车门内外把手均具备机械释放能力，以便在断电、动力电池热扩散等极端情况下仍可开门逃生，并留出足够操作空间。",
+            "source": {
+              "id": "rss-ithome",
+              "name": "IT之家·人工智能"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/jsmsblwtx3i2ugu8ogpjy5xqe",
+              "original": "https://www.ithome.com/1/050/725.htm"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/jsmsblwtx3i2ugu8ogpjy5xqe"
+            }
+          },
+          {
+            "id": "derg07hm0cfoozp9our6gorvv",
+            "title": "Claude桌面客户端被曝向第三方发送聊天标题等数据，Anthropic道歉",
+            "summary": "哈佛研究员David Bellamy称，停用Claude后仍在Mac本地缓存中发现Claude桌面客户端向Sift Science发送聊天标题、账号ID和约75项设备指纹等数据，其中包含健康咨询标题；后续审计显示Windows版和企业版也受影响，Anthropic工程负责人Rahul Patil道歉并承诺审查第三方供应商与数据收集。",
+            "source": {
+              "id": "wxrss-QbitAI",
+              "name": "量子位"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/derg07hm0cfoozp9our6gorvv",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975331&idx=2&sn=11919502cd297cdfe3dad100d9b02229&chksm=e98a3f604e71dd01a713658524b1f0b5b3ec5e1e1b29973b728ecc793c118457ddd7da189463&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/derg07hm0cfoozp9our6gorvv"
+            }
+          },
+          {
+            "id": "we2rfmf012cm1mawc4kbgv3wq",
+            "title": "OpenAI Codex 桌面版 Bug 导致原始 Git diff 与本地凭据被传至服务器",
+            "summary": "OpenAI 正在删除 Codex 桌面版自 6 月起因 Bug 误收集的本地代码变更，包括在分析功能关闭时仍被传走的原始 Git diff。开发者 jimmykane 的测试显示，七个虚构凭据出现在 analytics 请求的 session_start_diff 字段；Clark Holton 用“hi”复现了该行为。",
+            "source": {
+              "id": "rss-thenewstack",
+              "name": "The New Stack"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/we2rfmf012cm1mawc4kbgv3wq",
+              "original": "https://thenewstack.io/openai-codex-analytics-bug/"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/we2rfmf012cm1mawc4kbgv3wq"
+            }
+          },
+          {
+            "id": "zd6lk85cmkywuon98jai5hugu",
+            "title": "美国国会通过 S. 6088 出口管制现代化法案，AI芯片管制扩至云端远程访问",
+            "summary": "美国国会通过 S. 6088《2026年出口管制现代化法案》，把先进AI芯片的出口管制扩大到通过云服务和互联网的远程访问，法案已送交总统特朗普。众议院12月21日以331-0通过、参议院12月19日以一致同意通过，法案要求商务部BIS在60天内发布最终规则并设定触发远程访问许可的算力总量门槛，中国、俄罗斯、伊朗、朝鲜以及香港、澳门均在适用范围。",
+            "source": {
+              "id": "rss-hn-ai",
+              "name": "Hacker News AI"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/zd6lk85cmkywuon98jai5hugu",
+              "original": "https://www.techtarget.com/news/senate-passes-sweeping-expansion-of-ai-chip-export-controls/886481/"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/zd6lk85cmkywuon98jai5hugu"
+            }
+          },
+          {
+            "id": "nf4a7pzan5igwix30n6dad4a8",
+            "title": "Codex 被曝关闭隐私设置后仍上传本地代码，OpenAI 回应并删除数据",
+            "summary": "AI 安全研究机构 Mooth 发布报告称，即便关闭模型训练和数据分析功能，ChatGPT 桌面端的 Codex 仍可能将本地代码变更及含 API 密钥、数据库密码的文件上传至 OpenAI 服务器。",
+            "source": {
+              "id": "wxrss-MjM5MjAyNDUyMA==",
+              "name": "APPSO"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/nf4a7pzan5igwix30n6dad4a8",
+              "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124552&idx=1&sn=16dbec516a0737bec35a5dec0cd6d59c&chksm=bc59015112f2c838a2a2dd0ce810d6270ac52e651aa82d647d4e96d9237c913f52d1ff5f34e9&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/nf4a7pzan5igwix30n6dad4a8"
+            }
+          }
+        ]
+      },
+      {
+        "label": "论文研究",
+        "items": [
+          {
+            "id": "pbt3apjkm64dvszfwcuuwlds9",
+            "title": "《空间智能手册》发布：662页全景综述免费开放，38位专家合写覆盖全领域",
+            "summary": "38位来自牛津、斯坦福、MIT等19家机构的学者联合发布《空间智能手册》，662页全文免费托管于arXiv。手册分五部分17章，系统梳理从1948年认知地图到2026年世界模型的发展史，详解二维到四维空间表示、感知推理生成核心技术、机器人自动驾驶医疗等应用场景及五大未解难题。配套网站提供3031篇参考文献、574个数据集基准、124个开源工具、104项里程碑工作及163张插图可按章节检索。",
+            "source": {
+              "id": "wxrss-acc_4fa4f45dfcb5",
+              "name": "新智元"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/pbt3apjkm64dvszfwcuuwlds9",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753691&idx=3&sn=fef8c374a8f3e52d57c18eae876d516d&chksm=f0f181cf306e03979520c0032278d7c058847b3e228b0ae419990a108aafd4ab840a80faff65&xtrack=1"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/pbt3apjkm64dvszfwcuuwlds9"
+            }
+          }
+        ]
+      },
+      {
+        "label": "技巧与观点",
+        "items": [
+          {
+            "id": "cvl1c6dvjjwaovtxskubv8n0p",
+            "title": "asyncio.gather 异常不取消兄弟任务致 LLM 后台持续生成计费",
+            "summary": "作者实测发现 asyncio.gather 在一路 LLM 调用抛错后不会取消其余并发任务，导致客户端收到 502 后服务端仍生成 72 个无效 token（占 86%），仅在账单上增加成本。",
+            "source": {
+              "id": "json-juejin-ai",
+              "name": "掘金 AI 分类"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/cvl1c6dvjjwaovtxskubv8n0p",
+              "original": "https://juejin.cn/post/7725162622581161993"
+            },
+            "attribution": {
+              "name": "老角Hot",
+              "url": "http://localhost:3000/items/cvl1c6dvjjwaovtxskubv8n0p"
+            }
+          }
+        ]
+      }
+    ],
+    "flashes": [
+      {
+        "id": "u33o8c6e4ca7n8mitp3ro6yzd",
+        "title": "Anthropic 承认错误向 Sift 共享聊天标题、位置等用户信息，持续约两年半",
+        "source": {
+          "id": "rss-ithome",
+          "name": "IT之家·人工智能"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/u33o8c6e4ca7n8mitp3ro6yzd",
+          "original": "https://www.ithome.com/1/050/742.htm"
+        },
+        "publishedAt": "2027-01-01T05:17:07.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/u33o8c6e4ca7n8mitp3ro6yzd"
+        }
+      },
+      {
+        "id": "fubzg5jkklallmnmq9irh03q6",
+        "title": "蚂蚁开源全双工语音模型 LLaDA3.0-Live，扩散与自回归双轨并行",
+        "source": {
+          "id": "wxrss-QbitAI",
+          "name": "量子位"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/fubzg5jkklallmnmq9irh03q6",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975313&idx=1&sn=dfdfc81ef09c1760e8567c1fbbaec036&chksm=e905b4c13d6f959d3a9a6626f6ad6c3da6f26c6e79c90aebc2f4ad5fb995a18ee3d641f14e9b&xtrack=1"
+        },
+        "publishedAt": "2027-01-01T05:01:30.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/fubzg5jkklallmnmq9irh03q6"
+        }
+      },
+      {
+        "id": "jj15ff7u3su9clkquci11he8e",
+        "title": "Claude 支持保存网站密码，可在云端自动登录执行定时任务",
+        "source": {
+          "id": "wxrss-acc_4fa4f45dfcb5",
+          "name": "新智元"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/jj15ff7u3su9clkquci11he8e",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753827&idx=2&sn=5c04e708ba3963c426d0d45eb90cddec&chksm=f04bdd170d6eb04a311a27954809ab48e17e01a2b8a14d372c3c54f23ae93cf39e4b3f26955b&xtrack=1"
+        },
+        "publishedAt": "2027-01-01T07:13:31.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/jj15ff7u3su9clkquci11he8e"
+        }
+      },
+      {
+        "id": "xablhoym02azs49gt3jzweden",
+        "title": "腾讯WorkBuddy 三款 Flash 模型限时免费",
+        "source": {
+          "id": "wxrss-MzYzODgxODMzNQ==",
+          "name": "腾讯WorkBuddy"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/xablhoym02azs49gt3jzweden",
+          "original": "https://mp.weixin.qq.com/s/lucrf1kiRwhiLpZ7tI2JFw"
+        },
+        "publishedAt": "2026-12-31T00:52:25.000Z",
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/xablhoym02azs49gt3jzweden"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "id": "g08zxrpxbpd8ybdbc84re1927",
+        "title": "Anthropic 就聊天标题误传第三方道歉，OpenAI 承认 Codex 回传本地代码",
+        "summary": "Anthropic 就两起隐私事故出面道歉，承认在 2024 年 6 月至 2026 年 12 月间把用户的聊天标题、项目标题和 Artifact 标题误传给第三方反欺诈公司 Sift，部分情况下还包括手机定位数据，覆盖 Claude 网页端、桌面端及 Claude Code 等产品的多个档位。",
+        "source": {
+          "id": "wxrss-acc_4fa4f45dfcb5",
+          "name": "新智元"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/g08zxrpxbpd8ybdbc84re1927",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753827&idx=1&sn=d8f7c0bc7a1be39f355f983c8b865ef9&chksm=f067a2cc5a0d39b366a8753a93f24e56f591b696e36adc1b046f4d5eb6cae47ab466833e98a4&xtrack=1"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/g08zxrpxbpd8ybdbc84re1927"
+        }
+      },
+      {
+        "id": "jsmsblwtx3i2ugu8ogpjy5xqe",
+        "title": "两项汽车安全强制性国标今起实施，涉及车门把手机械释放与组合驾驶辅助",
+        "summary": "2027 年 1 月 1 日起，《汽车车门把手安全技术要求》和《智能网联汽车组合驾驶辅助系统安全要求》两项强制性国家标准正式实施。标准要求车门内外把手均具备机械释放能力，以便在断电、动力电池热扩散等极端情况下仍可开门逃生，并留出足够操作空间。",
+        "source": {
+          "id": "rss-ithome",
+          "name": "IT之家·人工智能"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/jsmsblwtx3i2ugu8ogpjy5xqe",
+          "original": "https://www.ithome.com/1/050/725.htm"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/jsmsblwtx3i2ugu8ogpjy5xqe"
+        }
+      },
+      {
+        "id": "pbt3apjkm64dvszfwcuuwlds9",
+        "title": "《空间智能手册》发布：662页全景综述免费开放，38位专家合写覆盖全领域",
+        "summary": "38位来自牛津、斯坦福、MIT等19家机构的学者联合发布《空间智能手册》，662页全文免费托管于arXiv。手册分五部分17章，系统梳理从1948年认知地图到2026年世界模型的发展史，详解二维到四维空间表示、感知推理生成核心技术、机器人自动驾驶医疗等应用场景及五大未解难题。配套网站提供3031篇参考文献、574个数据集基准、124个开源工具、104项里程碑工作及163张插图可按章节检索。",
+        "source": {
+          "id": "wxrss-acc_4fa4f45dfcb5",
+          "name": "新智元"
+        },
+        "links": {
+          "laojiao-hot": "http://localhost:3000/items/pbt3apjkm64dvszfwcuuwlds9",
+          "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753691&idx=3&sn=fef8c374a8f3e52d57c18eae876d516d&chksm=f0f181cf306e03979520c0032278d7c058847b3e228b0ae419990a108aafd4ab840a80faff65&xtrack=1"
+        },
+        "attribution": {
+          "name": "老角Hot",
+          "url": "http://localhost:3000/items/pbt3apjkm64dvszfwcuuwlds9"
+        }
+      }
+    ]
+  },
+  "syncedAt": "2027-01-02T00:10:20.776Z"
+}
