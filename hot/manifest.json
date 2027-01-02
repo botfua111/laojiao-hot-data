@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "7335d76f",
-  "updatedAt": "2027-01-02T03:30:42.667Z",
+  "version": "7712059c",
+  "updatedAt": "2027-01-02T03:45:29.799Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-02T03:30:42.667Z",
-      "hash": "b531081d",
-      "file": "hot/data/v/b531081d/hot.json",
+      "syncedAt": "2027-01-02T03:45:29.799Z",
+      "hash": "95e5caf3",
+      "file": "hot/data/v/95e5caf3/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -204,28 +204,6 @@
           },
           {
             "rank": 9,
-            "id": "xablhoym02azs49gt3jzweden",
-            "storyPublicId": "5539ee81-7983-4777-8e05-9c39306cb16e",
-            "title": "WorkBuddy 三款 Flash 模型开启限时免费",
-            "source": {
-              "name": "腾讯WorkBuddy"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/xablhoym02azs49gt3jzweden",
-              "original": "https://mp.weixin.qq.com/s/lucrf1kiRwhiLpZ7tI2JFw",
-              "story": "http://localhost:3000/story/5539ee81-7983-4777-8e05-9c39306cb16e"
-            },
-            "sourceCount": 2,
-            "signalCount": 0,
-            "participantCount": 2,
-            "sourceNames": [
-              "cxuanAI",
-              "IT之家·人工智能"
-            ],
-            "latestAt": "2027-01-01T12:57:51.000Z"
-          },
-          {
-            "rank": 10,
             "id": "vhndmoc2tlfa8nipkxu7ucu1e",
             "storyPublicId": "a2ebbbf2-1410-4398-9ddb-56e6088fd92b",
             "title": "谷歌 Gemini 3.8 Flash、3.6 Flash API 价格翻倍",
@@ -245,9 +223,31 @@
               "IT之家·人工智能"
             ],
             "latestAt": "2026-12-31T20:54:19.000Z"
+          },
+          {
+            "rank": 10,
+            "id": "ttizf1mnwyfkwbludhdaywi5b",
+            "storyPublicId": "d7882e6d-59d3-4a68-bf57-c19cc2014483",
+            "title": "CMU 提出潜空间编程 LSP，物理基准达 64.9%",
+            "source": {
+              "name": "机器之心"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ttizf1mnwyfkwbludhdaywi5b",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084415&idx=1&sn=e6b1cc6325c17f0db431c4eaeab33052&chksm=85c2b41b9a57b7603874c7699107e94f04702ffd9b5f4e230bafaca79e161e70ff01b11db778&xtrack=1",
+              "story": "http://localhost:3000/story/d7882e6d-59d3-4a68-bf57-c19cc2014483"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "MarkTechPost",
+              "机器之心"
+            ],
+            "latestAt": "2026-12-31T17:58:14.000Z"
           }
         ],
-        "syncedAt": "2027-01-02T03:30:42.667Z"
+        "syncedAt": "2027-01-02T03:45:29.799Z"
       }
     },
     "selected": {
@@ -290,12 +290,12 @@
     }
   },
   "retained": [
-    "hot/data/v/b531081d/hot.json",
+    "hot/data/v/95e5caf3/hot.json",
     "hot/data/v/faf870c6/selected.json",
     "hot/data/v/35418ebf/catalog.json",
+    "hot/data/v/b531081d/hot.json",
     "hot/data/v/ddae31a3/hot.json",
     "hot/data/v/2c282042/selected.json",
-    "hot/data/v/841bdea4/hot.json",
     "hot/data/v/728729f7/selected.json",
     "hot/data/v/5a16baf4/catalog.json",
     "hot/data/v/ca759e1c/catalog.json",
