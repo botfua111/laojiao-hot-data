@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 49,
+  "count": 47,
   "items": [
     {
       "id": "we2rfmf012cm1mawc4kbgv3wq",
@@ -208,6 +208,29 @@
       "attribution": {
         "name": "老角Hot",
         "url": "http://localhost:3000/items/jsmsblwtx3i2ugu8ogpjy5xqe"
+      }
+    },
+    {
+      "id": "hxmgaagzd5yfqs0n6z1retjsz",
+      "title": "Agent 模式下代码生产与人类认知分离：以采样视角重审开发者与系统的联系",
+      "originalTitle": "【最多推荐】Agent 模式下，你和代码还有联系吗？(3/6/330)",
+      "summary": "作者以信号处理的采样概念类比软件开发，指出 Agent 并行生成代码使系统变化频率超越人类注意力带宽，导致代码生产与认知建立过程分离。通过优惠券超时重试的案例揭示：测试通过、审查通过可能建立在同一错误假设上，形成共同盲区。",
+      "source": {
+        "name": "博客园·AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/hxmgaagzd5yfqs0n6z1retjsz",
+        "original": "https://www.cnblogs.com/Zhang-Xiang/p/24130909"
+      },
+      "publishedAt": "2026-12-31T06:34:00.000Z",
+      "discoveredAt": "2027-01-01T03:39:00.794Z",
+      "category": "opinion",
+      "score": 77,
+      "selected": true,
+      "reason": "文章用采样理论解释 Agent 编程导致代码生产与人类认知分离，提出分层抽样等四种重塑人系联系的策略。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/hxmgaagzd5yfqs0n6z1retjsz"
       }
     },
     {
@@ -1016,75 +1039,6 @@
       }
     },
     {
-      "id": "jn562pskitko32d6ceoq40qww",
-      "title": "一文讲透 Agent 成本优化：输出砍掉 44%，账单为何几乎没动？",
-      "originalTitle": "一文讲透Agent成本优化：输出砍掉44%，账单为何几乎没动？",
-      "summary": "腾讯云开发者发布长文，将 Agent 任务成本拆解为模型输入、调用次数、输出与计费四个维度，梳理平台原生能力与社区工具的优化实践。文章详述工具说明与技能按需加载、程序化工具调用筛选结果、历史摘要与子代理压缩上下文、并行工具调用与 PTC 减少轮次、结构化输出与补丁式编辑控制生成量、前缀缓存与批处理降低单价等技术，并给出直接使用产品与自建 Agent 两类场景的动作清单与易误判提示。",
-      "source": {
-        "name": "腾讯云开发者"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/jn562pskitko32d6ceoq40qww",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698795&idx=1&sn=06d4e2ff7acb5ce1a608b3f9344b8a8a&chksm=ebdb837497b0bdcdea882b849368e132ced64d65798a556d430e578dad0d23b9bfec5ec75595&xtrack=1"
-      },
-      "publishedAt": "2026-12-30T00:45:00.000Z",
-      "discoveredAt": "2026-12-30T00:53:13.000Z",
-      "category": "tip",
-      "score": 79,
-      "selected": true,
-      "reason": "系统拆解 Agent 成本四大维度，给出平台与社区的可落地优化手段，帮助开发者按账单结构定位省钱点。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/jn562pskitko32d6ceoq40qww"
-      }
-    },
-    {
-      "id": "coxzc5agy2fs5up4crzvt1a7s",
-      "title": "读《Claude Code实战：Harness工程之道15》工程化实战笔记（上）",
-      "originalTitle": "读Claude Code实战：Harness工程之道15工程化实战(上)",
-      "summary": "博主lying7整理了《Claude Code实战：Harness工程之道15》工程化实战笔记（上），系统梳理成本控制、调试技巧、安全准则与大型代码库管理四大板块。",
-      "source": {
-        "name": "博客园·AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/coxzc5agy2fs5up4crzvt1a7s",
-        "original": "https://www.cnblogs.com/lying7/p/24076700"
-      },
-      "publishedAt": "2026-12-30T00:33:00.000Z",
-      "discoveredAt": "2026-12-30T00:49:01.272Z",
-      "category": "tip",
-      "score": 79,
-      "selected": true,
-      "reason": "梳理了Claude Code工程化实战的四大核心维度，提供可直接落地的成本核算、调试诊断与安全配置方法。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/coxzc5agy2fs5up4crzvt1a7s"
-      }
-    },
-    {
-      "id": "v1as7a4f2dhigup1tgzida27l",
-      "title": "GitHub匿名仓库发布1800万行Lean代码，声称证明朗兰兹互反等29项数学难题",
-      "originalTitle": "突发：数学大一统理论证明惊现Github",
-      "summary": "GitHub匿名开发者公开近100GB、1800万行Lean形式化证明代码，声称攻克数域上所有一般线性群的朗兰兹互反情形，并将大黎曼假设、拉马努金–塞尔伯格猜想等29项数学难题一并纳入。",
-      "source": {
-        "name": "量子位"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/v1as7a4f2dhigup1tgzida27l",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974112&idx=2&sn=9898ebdf0d2c5be7d6683907d767daf7&chksm=e92fee71da317755360e99af93511ddf684730543d93288e71f6e321ace2c61cd262d609043c&xtrack=1"
-      },
-      "publishedAt": "2026-12-30T00:33:36.000Z",
-      "discoveredAt": "2026-12-30T00:38:19.000Z",
-      "category": "industry",
-      "score": 83,
-      "selected": true,
-      "reason": "原文呈现了匿名GitHub仓库声称证明朗兰兹互反等29项数学难题的规模与验证进展，读者可据此了解这一AI辅助数学成果的当前状态。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/v1as7a4f2dhigup1tgzida27l"
-      }
-    },
-    {
       "id": "s3ixaere5976aii1hy82rki7x",
       "title": "Google 称两款 Gemini 4 模型代码被窃构成重大事件，但未说明原因",
       "originalTitle": "Google says the Gemini hack was material. It hasn’t said why",
@@ -1131,5 +1085,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-02T00:15:19.523Z"
+  "syncedAt": "2027-01-02T02:15:23.980Z"
 }
