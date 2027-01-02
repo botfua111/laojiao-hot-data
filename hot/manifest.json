@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "906aa795",
-  "updatedAt": "2027-01-02T12:00:13.684Z",
+  "version": "92b159b7",
+  "updatedAt": "2027-01-02T13:30:15.446Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
@@ -226,11 +226,11 @@
       }
     },
     "selected": {
-      "syncedAt": "2027-01-02T12:00:13.684Z",
-      "hash": "7be86baf",
-      "file": "hot/data/v/7be86baf/selected.json",
+      "syncedAt": "2027-01-02T13:30:15.446Z",
+      "hash": "642ed312",
+      "file": "hot/data/v/642ed312/selected.json",
       "windowDays": 3,
-      "count": 43
+      "count": 42
     },
     "catalog": {
       "syncedAt": "2027-01-02T02:20:55.033Z",
@@ -266,11 +266,11 @@
   },
   "retained": [
     "hot/data/v/5b7153c4/hot.json",
-    "hot/data/v/7be86baf/selected.json",
+    "hot/data/v/642ed312/selected.json",
     "hot/data/v/35418ebf/catalog.json",
+    "hot/data/v/7be86baf/selected.json",
     "hot/data/v/63cf032a/selected.json",
     "hot/data/v/d57b653e/hot.json",
-    "hot/data/v/b239d4e2/selected.json",
     "hot/data/v/e3b5aa67/hot.json",
     "hot/data/v/5a16baf4/catalog.json",
     "hot/data/v/ca759e1c/catalog.json",
