@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 46,
+  "count": 48,
   "items": [
+    {
+      "id": "sviobahaymwsr73f6k8zj5cmt",
+      "title": "韦东奕团队因AI论文提前公开422页数学论文",
+      "originalTitle": "8年心血险被AI截胡！韦神提前交卷422页论文",
+      "summary": "陈琦、Nader Masmoudi、韦东奕和章志飞在arXiv公开422页论文，证明管道泊肃叶流转捩阈值猜想，并称因Hexagon上出现AI生成的同题论文而被迫提前上传。该AI论文由Dave Goel发布，声明绝大部分工作由ChatGPT、Claude和Gemini完成，并建立在三人2019年公开的线性稳定性研究之上。",
+      "source": {
+        "name": "机器之心"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/sviobahaymwsr73f6k8zj5cmt",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084541&idx=1&sn=79967b606f34b28fd99b588532420fdf&chksm=85ef4e7f7996c2170e43fafc4d5651629fd0f73011f080a83ac4ae4f8bf80daddf87f3c943ab&xtrack=1"
+      },
+      "publishedAt": "2027-01-02T04:18:15.000Z",
+      "discoveredAt": "2027-01-02T04:20:58.000Z",
+      "category": "paper",
+      "score": 80,
+      "selected": true,
+      "reason": "材料完整还原了AI论文与人类团队在数学优先权上的竞速，并交代了Hexagon平台的设立初衷与局限。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/sviobahaymwsr73f6k8zj5cmt"
+      }
+    },
+    {
+      "id": "ow2f00k8mshpbpodw0mhvpsaf",
+      "title": "Show HN：Global AI Chips & Export Control Radar 上线，收录 321 条 AI 芯片与出口管制原始来源条目",
+      "originalTitle": "Show HN: Primary-source tracker of 321 AI chip and export-control filings",
+      "summary": "开发者发布 Global AI Chips & Export Control Radar，一个可搜索的 AI 芯片与出口管制追踪数据库，收录 321 条经编辑核验、直链原始文件的条目。条目中包含 42 条出口管制与政策 filings、100 条华为 Ascend、FlagOS 与中国芯片相关记录，覆盖 39 期已索引内容。数据库每日更新，页面不含追踪脚本，读者无需登录即可提交缺失条目或勘误。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/ow2f00k8mshpbpodw0mhvpsaf",
+        "original": "https://theglobalaitimes.com/en/tracker/"
+      },
+      "publishedAt": "2027-01-02T04:07:14.000Z",
+      "discoveredAt": "2027-01-02T04:16:10.537Z",
+      "category": "ai-products",
+      "score": 77,
+      "selected": true,
+      "reason": "这份每日更新的数据库把芯片、出口管制与算力条目逐条链回原始文件，方便核对出处与时效。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/ow2f00k8mshpbpodw0mhvpsaf"
+      }
+    },
     {
       "id": "cpc47ba0efpqplsqxpdfavvt2",
       "title": "OpenAI被曝单季亏135亿美元！有投资人讨论换掉奥特曼",
@@ -1062,5 +1108,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-02T03:30:25.550Z"
+  "syncedAt": "2027-01-02T04:45:33.819Z"
 }
