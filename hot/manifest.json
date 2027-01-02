@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "b2d2325f",
-  "updatedAt": "2027-01-02T02:45:22.672Z",
+  "version": "43e5cf94",
+  "updatedAt": "2027-01-02T02:45:39.597Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-02T01:00:31.178Z",
-      "hash": "631f8f1e",
-      "file": "hot/data/v/631f8f1e/hot.json",
+      "syncedAt": "2027-01-02T02:45:39.597Z",
+      "hash": "841bdea4",
+      "file": "hot/data/v/841bdea4/hot.json",
       "count": 10,
       "inline": {
         "schemaVersion": 1,
@@ -91,6 +91,28 @@
           },
           {
             "rank": 4,
+            "id": "ve0xg6lity3th9kbd0cwmd9ke",
+            "storyPublicId": "998ec4d3-a8f7-4936-a050-6e5865937e2c",
+            "title": "纽约州 RAISE 法案生效，AI 公司须 72 小时内上报安全事故",
+            "source": {
+              "name": "机器之心"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/ve0xg6lity3th9kbd0cwmd9ke",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084524&idx=1&sn=093f4ca67d50a558da47545cd37cb323&chksm=8525a40686973ad02862919728b2cc7e0938745e25c3df8e058349b64fc069b29aa79d276a60&xtrack=1",
+              "story": "http://localhost:3000/story/998ec4d3-a8f7-4936-a050-6e5865937e2c"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "机器之心",
+              "CNBC Technology"
+            ],
+            "latestAt": "2027-01-02T02:29:08.000Z"
+          },
+          {
+            "rank": 5,
             "id": "rc85zqe9hvye4iotedo0q3lzh",
             "storyPublicId": "d3389aea-7b1e-4e3e-86f3-830729a8ae13",
             "title": "Plaud 披露部分用户录音等数据泄露",
@@ -112,7 +134,7 @@
             "latestAt": "2027-01-01T21:08:31.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "id": "oqm6p5521zdw6n46n3c8g4h17",
             "storyPublicId": "ea1a9ea5-dfb0-425a-81fb-264daba434ff",
             "title": "Sand.ai 发布 MAGI-2.5：参考素材增至 70 个",
@@ -137,7 +159,7 @@
             "latestAt": "2026-12-31T10:34:56.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "u33o8c6e4ca7n8mitp3ro6yzd",
             "storyPublicId": "a2e179f9-7a3b-4b7d-a53c-b7c48bee640c",
             "title": "Anthropic承认误向Sift共享用户信息并致歉",
@@ -159,7 +181,7 @@
             "latestAt": "2027-01-01T07:21:22.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "dx8lcq19pv7eezl6qmyemdlh6",
             "storyPublicId": "6e73da46-c635-427f-a527-e2ac15f4c98c",
             "title": "美国五机构呼吁加速淘汰P-256等密码算法",
@@ -181,7 +203,7 @@
             "latestAt": "2027-01-01T15:22:15.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "xablhoym02azs49gt3jzweden",
             "storyPublicId": "5539ee81-7983-4777-8e05-9c39306cb16e",
             "title": "WorkBuddy 三款 Flash 模型开启限时免费",
@@ -203,7 +225,7 @@
             "latestAt": "2027-01-01T12:57:51.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "rcbbgmb5l4ncl3112z02nu4oz",
             "storyPublicId": "8687a1fe-7d62-4c40-8b93-5a0a88e5f132",
             "title": "Anthropic 因设备指纹采集被起诉，客户端仍留脚本",
@@ -224,32 +246,9 @@
               "量子位"
             ],
             "latestAt": "2026-12-31T08:00:10.000Z"
-          },
-          {
-            "rank": 10,
-            "id": "ada9e2f3vv54vwei8ooel38ke",
-            "storyPublicId": "ec14b39d-b78b-46ff-ae16-6236e4b9ee2d",
-            "title": "阿里发布Qwen-Audio-4系列语音模型，三款API上线千问平台",
-            "source": {
-              "name": "千问AI平台"
-            },
-            "links": {
-              "laojiao-hot": "http://localhost:3000/items/ada9e2f3vv54vwei8ooel38ke",
-              "original": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563080&idx=1&sn=8d49b5de654405f15547e704abf55a82&chksm=e84178e47314e6a994433f405690b3f4969b4ae0277bc0d68fe6e71cf413806ee1d3225fb65b&xtrack=1",
-              "story": "http://localhost:3000/story/ec14b39d-b78b-46ff-ae16-6236e4b9ee2d"
-            },
-            "sourceCount": 3,
-            "signalCount": 0,
-            "participantCount": 3,
-            "sourceNames": [
-              "MarkTechPost",
-              "千问AI平台",
-              "阿里云"
-            ],
-            "latestAt": "2026-12-31T08:32:43.000Z"
           }
         ],
-        "syncedAt": "2027-01-02T01:00:31.178Z"
+        "syncedAt": "2027-01-02T02:45:39.597Z"
       }
     },
     "selected": {
@@ -292,15 +291,15 @@
     }
   },
   "retained": [
-    "hot/data/v/631f8f1e/hot.json",
+    "hot/data/v/841bdea4/hot.json",
     "hot/data/v/2c282042/selected.json",
     "hot/data/v/35418ebf/catalog.json",
+    "hot/data/v/631f8f1e/hot.json",
     "hot/data/v/728729f7/selected.json",
     "hot/data/v/b0554c78/selected.json",
     "hot/data/v/5a16baf4/catalog.json",
     "hot/data/v/ca759e1c/catalog.json",
     "hot/data/v/7964e4c1/hot.json",
-    "hot/data/v/75f46719/hot.json",
     "data/v/e1e9e6f4/freeModels.json",
     "data/v/f38fcb24/freeModels.json",
     "data/v/96b498bd/freeModels.json"
