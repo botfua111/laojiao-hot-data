@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "windowDays": 3,
-  "count": 47,
+  "count": 46,
   "items": [
+    {
+      "id": "nu8a0sozcvp0jiv49k4pabcgg",
+      "title": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼",
+      "originalTitle": null,
+      "summary": "《金融时报》等媒体披露，OpenAI 2026 年第三季度计入股权激励后运营亏损约 135 亿美元，营收约 100 亿美元，部分投资人私下讨论以总裁布罗克曼取代 CEO 奥尔特曼，公司计划 2027 年上半年 IPO。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/nu8a0sozcvp0jiv49k4pabcgg",
+        "original": "https://www.ithome.com/1/050/961.htm"
+      },
+      "publishedAt": "2027-01-02T07:38:05.000Z",
+      "discoveredAt": "2027-01-02T07:48:00.718Z",
+      "category": "industry",
+      "score": 81,
+      "selected": true,
+      "reason": "揭示 OpenAI 冲刺 IPO 前的巨额亏损与投资人对奥尔特曼信任危机，对比 Anthropic 盈利模式差异。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/nu8a0sozcvp0jiv49k4pabcgg"
+      }
+    },
     {
       "id": "sviobahaymwsr73f6k8zj5cmt",
       "title": "韦东奕团队因AI论文提前公开422页数学论文",
@@ -947,52 +970,6 @@
       }
     },
     {
-      "id": "k1i81t2kw9aj992lm7767bwrt",
-      "title": "字节跳动 UI-TARS-desktop 相关 npm 包存在 CVSS 10.0 远程命令执行漏洞",
-      "originalTitle": "字节跳动 UI-TARS 被曝 CVSS 10.0 满分漏洞，攻击者可远程执行命令",
-      "summary": "字节跳动开源项目 UI-TARS-desktop 的 MCP 服务器存在编号为 CVE-2026-81735 的严重漏洞，CVSS 评分 10.0，攻击者可在未认证情况下远程执行系统命令，该漏洞已被发现遭到野外利用。",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/k1i81t2kw9aj992lm7767bwrt",
-        "original": "https://www.ithome.com/1/049/807.htm"
-      },
-      "publishedAt": "2026-12-30T07:50:04.000Z",
-      "discoveredAt": "2026-12-30T08:03:02.071Z",
-      "category": "industry",
-      "score": 78,
-      "selected": true,
-      "reason": "原文披露了字节跳动 UI-TARS-desktop 相关 npm 包存在 CVSS 10.0 漏洞且已被野外利用，读者可据此评估自身部署风险。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/k1i81t2kw9aj992lm7767bwrt"
-      }
-    },
-    {
-      "id": "i3zfr276zgfgnizld0ljny72t",
-      "title": "阿里发布图像模型Qwen-Image-3.5，Arena单图编辑榜国产第一",
-      "originalTitle": "单图编辑国模第一！Qwen-Image-3.5来了",
-      "summary": "阿里发布新一代图像模型 Qwen-Image-3.5，在 Arena 单图编辑榜单以 1481 分位列国产模型第一、全球第二，并在多图编辑和文生图榜单同为国模第一。",
-      "source": {
-        "name": "千问AI平台"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/i3zfr276zgfgnizld0ljny72t",
-        "original": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563075&idx=1&sn=03e55829b747b8a360a78b99ff8b2043&chksm=e88790a265cd5a91cb420d020037c831b5b1eb002cb279cf9a51feccefd28459756af5a8e3d5&xtrack=1"
-      },
-      "publishedAt": "2026-12-30T08:22:05.000Z",
-      "discoveredAt": "2026-12-30T08:26:12.000Z",
-      "category": "ai-models",
-      "score": 74,
-      "selected": true,
-      "reason": "阿里公布了多轮连续编辑、最多10张参考图与单张0.08元的具体参数，可供横向比较国内外图像模型的能力与成本。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/i3zfr276zgfgnizld0ljny72t"
-      }
-    },
-    {
       "id": "ada9e2f3vv54vwei8ooel38ke",
       "title": "Qwen-Audio-4上线千问AI平台，三款语音模型API同步开放",
       "originalTitle": null,
@@ -1085,5 +1062,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-02T07:30:31.786Z"
+  "syncedAt": "2027-01-02T08:30:33.019Z"
 }
