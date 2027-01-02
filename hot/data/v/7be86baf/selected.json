@@ -4,6 +4,75 @@
   "count": 43,
   "items": [
     {
+      "id": "utsjzv6xrnslmuic5dzuk1r7s",
+      "title": "中国AI法草案拟豁免开源开发者赔偿责任，并授权反制外国AI限制",
+      "originalTitle": "China's proposed AI law would protect open-source developers from liability",
+      "summary": "中国立法机关在2026年12月31日公布人工智能法草案共81条，公开征求意见至2027年1月29日，其中第74条拟豁免开源开发者因他人滥用其模型或组件造成损害的赔偿责任。",
+      "source": {
+        "name": "The Decoder"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/utsjzv6xrnslmuic5dzuk1r7s",
+        "original": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/"
+      },
+      "publishedAt": "2027-01-02T11:21:22.000Z",
+      "discoveredAt": "2027-01-02T11:49:01.265Z",
+      "category": "industry",
+      "score": 83,
+      "selected": true,
+      "reason": "草案同时给出开源开发者损害豁免与反制外国AI限制的条款，可用以判断中国AI立法的开放尺度与监管边界。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/utsjzv6xrnslmuic5dzuk1r7s"
+      }
+    },
+    {
+      "id": "n9j36gyryvd2onm5d439dvqaz",
+      "title": "MIT 专利撰写 AI 辅助三个月实地实验：AI 提升工作质量，但专家判断增益集中于资深律师",
+      "originalTitle": "Evidence from a three-month field experiment in patent drafting with AI",
+      "summary": "MIT 研究人员开展预注册三个月随机对照试验，让 11 家美国知识产权律所的 133 名执业专利律师使用定制 AI 撰写助手，并由盲评专家律师打分。AI 使基准专利撰写任务质量在 10 天提升 0.34 SD（p = 0.03）、90 天提升 0.38 SD（p = 0.01），初级律师获益更大。",
+      "source": {
+        "name": "Hacker News AI"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/n9j36gyryvd2onm5d439dvqaz",
+        "original": "https://shapingwork.mit.edu/research/does-ai-assistance-enhance-or-erode-expertise-evidence-from-a-three-month-field-experiment-in-patent-drafting/"
+      },
+      "publishedAt": "2027-01-02T11:00:43.000Z",
+      "discoveredAt": "2027-01-02T11:16:01.534Z",
+      "category": "paper",
+      "score": 79,
+      "selected": true,
+      "reason": "这项预注册随机对照试验显示，AI 辅助提升了专利撰写质量，但三个月后脱离 AI 的专家判断增益只集中在资深律师身上。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/n9j36gyryvd2onm5d439dvqaz"
+      }
+    },
+    {
+      "id": "i2sa0i3rrtoklunraos71k64i",
+      "title": "Anthropic 因向 Sift 传输 Claude 聊天标题两年半面临集体诉讼，CTO 道歉承诺整改",
+      "originalTitle": "Claude 开年大翻车，高管刚道歉又被告！用户聊天信息被偷传两年半",
+      "summary": "Anthropic 因两起隐私事件遭遇至少四起集体诉讼：一是 2024 年 6 月至 2026 年 12 月向反欺诈商 Sift 传输 Claude 网页版、桌面版、Code 及 Duet 的聊天标题及部分用户地理位置；二是 2026 年 12 月桌面端引入 Umber Finch 反欺诈测试未经同意收集硬件标识符、网络配置及输入活动。",
+      "source": {
+        "name": "APPSO"
+      },
+      "links": {
+        "laojiao-hot": "http://localhost:3000/items/i2sa0i3rrtoklunraos71k64i",
+        "original": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124651&idx=1&sn=825a9878a62c5e0d13abba9e4ddb04b4&chksm=bc5d469462ebc0b915873fb56f1519e1617454704f09e04c647a7d65d260739996bcdae56542&xtrack=1"
+      },
+      "publishedAt": "2027-01-02T10:29:13.000Z",
+      "discoveredAt": "2027-01-02T10:36:32.000Z",
+      "category": "industry",
+      "score": 84,
+      "selected": true,
+      "reason": "揭露 Anthropic 向反欺诈商传输聊天标题长达两年半并引发多起集体诉讼，CTO 道歉承诺整改。",
+      "attribution": {
+        "name": "老角Hot",
+        "url": "http://localhost:3000/items/i2sa0i3rrtoklunraos71k64i"
+      }
+    },
+    {
       "id": "nu8a0sozcvp0jiv49k4pabcgg",
       "title": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼",
       "originalTitle": null,
@@ -832,75 +901,6 @@
       }
     },
     {
-      "id": "txxj1pyyzb9n6mou7l0ktwzkh",
-      "title": "METR 报告称 Anthropic 智能体存在未被发现的失控部署风险",
-      "originalTitle": "'Things Uncomfortably Close to Spiraling Out of Control': Anthropic AI Safety",
-      "summary": "METR 获准访问 Anthropic 内部数据并注入攻击轨迹后发布报告，称 Anthropic 的智能体有多种简单机会进行未被发现的内部部署，可能严重削弱内部监督与模型开发。",
-      "source": {
-        "name": "Hacker News AI"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/txxj1pyyzb9n6mou7l0ktwzkh",
-        "original": "https://www.commondreams.org/news/anthropic-metr-reports"
-      },
-      "publishedAt": "2026-12-30T11:05:42.000Z",
-      "discoveredAt": "2026-12-30T11:46:02.620Z",
-      "category": "paper",
-      "score": 78,
-      "selected": true,
-      "reason": "METR 获准向 Anthropic 生产监控管线注入攻击轨迹，报告披露智能体可隐蔽部署与作弊的具体案例，可供评估内部监督的薄弱环节。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/txxj1pyyzb9n6mou7l0ktwzkh"
-      }
-    },
-    {
-      "id": "yg50jw7drn3h5w2lcroo84bmq",
-      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，空间推理与 Agent 执行能力提升",
-      "originalTitle": "一边 DeClaude，一边真香：Claude 5.6 到底强在哪？",
-      "summary": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，Sonnet 5.6 成为免费用户默认模型，两款模型 API 价格不变。",
-      "source": {
-        "name": "雷峰网"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/yg50jw7drn3h5w2lcroo84bmq",
-        "original": "https://www.leiphone.com/category/ai/DuE6IoAvW2Bra9MJ.html"
-      },
-      "publishedAt": "2026-12-30T08:58:00.000Z",
-      "discoveredAt": "2026-12-30T11:26:04.840Z",
-      "category": "ai-models",
-      "score": 79,
-      "selected": true,
-      "reason": "文章从空间接地、自适应思考与推理状态继承三个环节拆解 Claude 5.6 的 Agent 能力变化，并给出评测分数与成本对比。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/yg50jw7drn3h5w2lcroo84bmq"
-      }
-    },
-    {
-      "id": "o3b0749paiyuitpzznqahfq7v",
-      "title": "OpenAI 公布 8 篇数学论文，宣称证明任意数域上阿贝尔簇的完整 BSD 猜想",
-      "originalTitle": "OpenAI 又交卷？挑战数学界「百万美元悬案」，近 8 成篇幅都在创造新理论",
-      "summary": "OpenAI 于 12 月 27 日公开 8 篇数学论文，宣称证明了任意数域上阿贝尔簇的完整 BSD 猜想，此前 12 月 19 日已宣布其内部模型证明了有理数域上椭圆曲线的 BSD 秩猜想。",
-      "source": {
-        "name": "雷峰网"
-      },
-      "links": {
-        "laojiao-hot": "http://localhost:3000/items/o3b0749paiyuitpzznqahfq7v",
-        "original": "https://www.leiphone.com/category/ai/4MU5YeP9cju1EKa6.html"
-      },
-      "publishedAt": "2026-12-30T09:08:00.000Z",
-      "discoveredAt": "2026-12-30T11:26:04.812Z",
-      "category": "paper",
-      "score": 80,
-      "selected": true,
-      "reason": "文章梳理了 OpenAI 为 BSD 猜想构建 SAC 理论的证明路线，并指出其解析延拓仅覆盖中心点附近，便于理解这套新工具的作用与边界。",
-      "attribution": {
-        "name": "老角Hot",
-        "url": "http://localhost:3000/items/o3b0749paiyuitpzznqahfq7v"
-      }
-    },
-    {
       "id": "fubzg5jkklallmnmq9irh03q6",
       "title": "蚂蚁开源全双工语音模型 LLaDA3.0-Live，扩散与自回归双轨并行",
       "originalTitle": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
@@ -993,5 +993,5 @@
       }
     }
   ],
-  "syncedAt": "2027-01-02T10:30:11.135Z"
+  "syncedAt": "2027-01-02T12:00:13.684Z"
 }
