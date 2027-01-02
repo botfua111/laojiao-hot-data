@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
   "name": "laojiao-hot-data",
-  "version": "eb47522c",
-  "updatedAt": "2027-01-02T08:45:48.755Z",
+  "version": "010bebf3",
+  "updatedAt": "2027-01-02T09:30:11.617Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/laojiao-hot-data@main/",
   "channels": {
     "hot": {
-      "syncedAt": "2027-01-02T08:45:48.755Z",
-      "hash": "1b44dadc",
-      "file": "hot/data/v/1b44dadc/hot.json",
-      "count": 9,
+      "syncedAt": "2027-01-02T09:30:11.617Z",
+      "hash": "e3b5aa67",
+      "file": "hot/data/v/e3b5aa67/hot.json",
+      "count": 10,
       "inline": {
         "schemaVersion": 1,
-        "count": 9,
+        "count": 10,
         "items": [
           {
             "rank": 1,
@@ -67,6 +67,28 @@
           },
           {
             "rank": 3,
+            "id": "csokfg13yhd8019ndiwbgg6sb",
+            "storyPublicId": "063a5afb-938a-4d34-993b-2ff00b06045d",
+            "title": "Anthropic 在美三州对 Claude 新用户强制年龄验证",
+            "source": {
+              "name": "新智元"
+            },
+            "links": {
+              "laojiao-hot": "http://localhost:3000/items/csokfg13yhd8019ndiwbgg6sb",
+              "original": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753874&idx=1&sn=ace18931e5ae6217bc510d84390c0c89&chksm=f0929b36d53410ea732785c219d653c5a5efd0228a2e43c3b3bca87b672469831812ea053a53&xtrack=1",
+              "story": "http://localhost:3000/story/063a5afb-938a-4d34-993b-2ff00b06045d"
+            },
+            "sourceCount": 2,
+            "signalCount": 0,
+            "participantCount": 2,
+            "sourceNames": [
+              "IT之家·人工智能",
+              "新智元"
+            ],
+            "latestAt": "2027-01-02T09:06:44.000Z"
+          },
+          {
+            "rank": 4,
             "id": "mjgtvdy0qum02kroj9goaf1bq",
             "storyPublicId": "6e6aba2e-39a1-4177-b741-28afb4751a61",
             "title": "OpenAI 公布 55 篇 AI 生成数学手稿，宣称挑战多项猜想",
@@ -90,7 +112,7 @@
             "latestAt": "2027-01-01T05:08:13.000Z"
           },
           {
-            "rank": 4,
+            "rank": 5,
             "id": "ve0xg6lity3th9kbd0cwmd9ke",
             "storyPublicId": "998ec4d3-a8f7-4936-a050-6e5865937e2c",
             "title": "纽约州 RAISE 法案生效，六家 AI 公司须 72 小时内上报安全事故",
@@ -112,7 +134,7 @@
             "latestAt": "2027-01-02T02:29:08.000Z"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "id": "rc85zqe9hvye4iotedo0q3lzh",
             "storyPublicId": "d3389aea-7b1e-4e3e-86f3-830729a8ae13",
             "title": "Plaud 披露部分用户录音等数据泄露",
@@ -134,7 +156,7 @@
             "latestAt": "2027-01-01T21:08:31.000Z"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "id": "u33o8c6e4ca7n8mitp3ro6yzd",
             "storyPublicId": "a2e179f9-7a3b-4b7d-a53c-b7c48bee640c",
             "title": "Anthropic承认误向Sift共享用户信息并致歉",
@@ -156,7 +178,7 @@
             "latestAt": "2027-01-01T07:21:22.000Z"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "id": "dx8lcq19pv7eezl6qmyemdlh6",
             "storyPublicId": "6e73da46-c635-427f-a527-e2ac15f4c98c",
             "title": "美国五机构呼吁加速淘汰P-256等密码算法",
@@ -178,7 +200,7 @@
             "latestAt": "2027-01-01T15:22:15.000Z"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "id": "vhndmoc2tlfa8nipkxu7ucu1e",
             "storyPublicId": "a2ebbbf2-1410-4398-9ddb-56e6088fd92b",
             "title": "谷歌 Gemini 3.8 Flash、3.6 Flash API 价格翻倍",
@@ -200,7 +222,7 @@
             "latestAt": "2026-12-31T20:54:19.000Z"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "id": "ttizf1mnwyfkwbludhdaywi5b",
             "storyPublicId": "d7882e6d-59d3-4a68-bf57-c19cc2014483",
             "title": "CMU 提出潜空间编程 LSP，物理基准达 64.9%",
@@ -222,7 +244,7 @@
             "latestAt": "2026-12-31T17:58:14.000Z"
           }
         ],
-        "syncedAt": "2027-01-02T08:45:48.755Z"
+        "syncedAt": "2027-01-02T09:30:11.617Z"
       }
     },
     "selected": {
@@ -265,13 +287,13 @@
     }
   },
   "retained": [
-    "hot/data/v/1b44dadc/hot.json",
+    "hot/data/v/e3b5aa67/hot.json",
     "hot/data/v/7c306212/selected.json",
     "hot/data/v/35418ebf/catalog.json",
+    "hot/data/v/1b44dadc/hot.json",
     "hot/data/v/536e7c48/hot.json",
     "hot/data/v/0cc29b0c/selected.json",
     "hot/data/v/d622d614/selected.json",
-    "hot/data/v/8e7a6e74/hot.json",
     "hot/data/v/5a16baf4/catalog.json",
     "hot/data/v/ca759e1c/catalog.json",
     "data/v/e1e9e6f4/freeModels.json",
